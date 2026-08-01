@@ -8,9 +8,14 @@
 			"reference": "ACT4:19",
 			"children": [
 				{
-					"id": "t4H1uIdNtzYGQAiN7",
+					"id": "tIwaDYgH4yOm3ibzl",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "tDw6GZRxayNGMc8wW"
+					},
 					"name": "Enhanced Parry (@Melee weapon skill@)",
-					"reference": "B51",
+					"reference": "B51,MA43",
 					"tags": [
 						"Advantage",
 						"Mental"
@@ -18,21 +23,30 @@
 					"points_per_level": 5,
 					"features": [
 						{
-							"type": "attribute_bonus",
-							"attribute": "parry",
-							"amount": 1
+							"type": "weapon_parry_bonus",
+							"selection_type": "weapons_with_required_skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "@Melee weapon skill@"
+							},
+							"level": {
+								"compare": "at_least"
+							},
+							"amount": 1,
+							"leveled": true
 						}
 					],
 					"can_level": true,
 					"levels": 1,
 					"calc": {
-						"points": 5
+						"points": 5,
+						"current_level": 1
 					}
 				},
 				{
 					"id": "T2nyoXP8Ue_K1tO_e",
 					"name": "Total of 8 points in any combination of weapon perks and techniques from Furious Fists pp15-19 for which you have the prerequisites.",
-					"notes": "Optionall, put some of thse points towards Crossbow, Thrown Weapon (Any), or Blowpipe.",
+					"local_notes": "Optionall, put some of thse points towards Crossbow, Thrown Weapon (Any), or Blowpipe.",
 					"calc": {
 						"points": 0
 					}
@@ -52,7 +66,7 @@
 				{
 					"id": "S6Ybry6V5L13aoczJ",
 					"name": "A total of 12 points in any combination of",
-					"notes": "Optionall, put some of thse points towards Crossbow, Thrown Weapon (Any), or Blowpipe.",
+					"local_notes": "Optionall, put some of thse points towards Crossbow, Thrown Weapon (Any), or Blowpipe.",
 					"children": [
 						{
 							"id": "s5LU6TpxpJ7aQwwSD",

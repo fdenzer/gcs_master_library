@@ -32,7 +32,8 @@
 							"can_level": true,
 							"levels": 2,
 							"calc": {
-								"points": 40
+								"points": 40,
+								"current_level": 2
 							}
 						}
 					],
@@ -57,14 +58,13 @@
 								{
 									"id": "mEZF-qCvTalwPtgOM",
 									"name": "Reaction Bonus",
-									"notes": "Students of the arcane, gullible college students, monster-hunters."
+									"local_notes": "Students of the arcane, gullible college students, monster-hunters."
 								},
 								{
 									"id": "m6cwIJ0qHlvouNnX0",
 									"name": "Alternative Benefit",
-									"notes": "+1/level to Fright Checks caused by supernatural beings and effects, and by reading sanity-destroying tomes (because you know what to expect).",
-									"cost": 2,
-									"cost_type": "points",
+									"local_notes": "+1/level to Fright Checks caused by supernatural beings and effects, and by reading sanity-destroying tomes (because you know what to expect).",
+									"cost_adj": "2",
 									"affects": "levels_only",
 									"disabled": true
 								}
@@ -195,7 +195,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 10
+								"points": 10,
+								"current_level": 1
 							}
 						},
 						{
@@ -206,7 +207,7 @@
 									"id": "tKiUlN4yUeN8LuItZ",
 									"name": "Increased Perception",
 									"reference": "B16",
-									"notes": "Up to 3",
+									"local_notes": "Up to 3",
 									"tags": [
 										"Advantage",
 										"Attribute",
@@ -225,14 +226,15 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 5
+										"points": 5,
+										"current_level": 1
 									}
 								},
 								{
 									"id": "t4nZCGvMoWkUcy7KC",
 									"name": "Increased Will",
 									"reference": "B16",
-									"notes": "Up to 3",
+									"local_notes": "Up to 3",
 									"tags": [
 										"Advantage",
 										"Attribute",
@@ -250,7 +252,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 5
+										"points": 5,
+										"current_level": 1
 									}
 								},
 								{
@@ -273,7 +276,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 2
+										"points": 2,
+										"current_level": 1
 									}
 								},
 								{
@@ -296,7 +300,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 2
+										"points": 2,
+										"current_level": 1
 									}
 								},
 								{
@@ -319,7 +324,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 2
+										"points": 2,
+										"current_level": 1
 									}
 								},
 								{
@@ -342,7 +348,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 2
+										"points": 2,
+										"current_level": 1
 									}
 								},
 								{
@@ -358,7 +365,7 @@
 											"id": "mlc_n3ZvKXSJlceLB",
 											"name": "Concious",
 											"reference": "P45",
-											"cost": 50,
+											"cost_adj": "50%",
 											"disabled": true
 										}
 									],
@@ -395,39 +402,35 @@
 											"id": "m-ATpiEOIqDM_YA1S",
 											"name": "@Rare Substance/Condition@",
 											"reference": "B48",
-											"cost": 5,
-											"cost_type": "points",
+											"cost_adj": "5",
 											"disabled": true
 										},
 										{
 											"id": "mDfJ2e8g3Eh-eeIBr",
 											"name": "@Occasional Substance/Condition@",
 											"reference": "B48",
-											"cost": 10,
-											"cost_type": "points",
+											"cost_adj": "10",
 											"disabled": true
 										},
 										{
 											"id": "mc3Jx7dd5VGklS29s",
 											"name": "@Common Substance/Condition@",
 											"reference": "B48",
-											"cost": 20,
-											"cost_type": "points",
+											"cost_adj": "20",
 											"disabled": true
 										},
 										{
 											"id": "mxmqDbuBSYpFs9JN5",
 											"name": "@Very Common Substance/Condition@",
 											"reference": "B48",
-											"cost": 30,
-											"cost_type": "points",
+											"cost_adj": "30",
 											"disabled": true
 										},
 										{
 											"id": "mAt8yALIuqtSpTNFZ",
 											"name": "Precise",
 											"reference": "B48",
-											"cost": 100,
+											"cost_adj": "100%",
 											"disabled": true
 										},
 										{
@@ -440,14 +443,14 @@
 											"id": "mD5YKIcpyIGJ97dX5",
 											"name": "Vague",
 											"reference": "B48",
-											"cost": -50,
+											"cost_adj": "-50%",
 											"disabled": true
 										},
 										{
 											"id": "mh_dYvsd-OJpd1tAQ",
 											"name": "Analyzing",
 											"reference": "P47",
-											"cost": 100,
+											"cost_adj": "100%",
 											"disabled": true
 										}
 									],
@@ -467,7 +470,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 1
+										"points": 1,
+										"current_level": 1
 									}
 								},
 								{
@@ -483,7 +487,7 @@
 											"id": "mn8AfOSE9RpKY-EQ0",
 											"name": "Inspired",
 											"reference": "P56",
-											"cost": 100,
+											"cost_adj": "100%",
 											"disabled": true
 										}
 									],
@@ -506,76 +510,67 @@
 											"id": "morechbkr2eQpCIV3",
 											"name": "Native",
 											"reference": "B23",
-											"cost": -6,
-											"cost_type": "points",
+											"cost_adj": "-6",
 											"disabled": true
 										},
 										{
 											"id": "moXgDWM5-vcjzkUUs",
 											"name": "Spoken",
 											"reference": "B24",
-											"notes": "None",
-											"cost_type": "points",
+											"local_notes": "None",
 											"disabled": true
 										},
 										{
 											"id": "m9Ys_HcCys163efeP",
 											"name": "Spoken",
 											"reference": "B24",
-											"notes": "Broken",
-											"cost": 1,
-											"cost_type": "points"
+											"local_notes": "Broken",
+											"cost_adj": "1"
 										},
 										{
 											"id": "mOwEdfYeY5obIpPiG",
 											"name": "Spoken",
 											"reference": "B24",
-											"notes": "Accented",
-											"cost": 2,
-											"cost_type": "points",
+											"local_notes": "Accented",
+											"cost_adj": "2",
 											"disabled": true
 										},
 										{
 											"id": "mrcNuJUW_KJ1ADsW-",
 											"name": "Spoken",
 											"reference": "B24",
-											"notes": "Native",
-											"cost": 3,
-											"cost_type": "points",
+											"local_notes": "Native",
+											"cost_adj": "3",
 											"disabled": true
 										},
 										{
 											"id": "m-ySDznrsiHIkRQh6",
 											"name": "Written",
 											"reference": "B24",
-											"notes": "None",
-											"cost_type": "points",
+											"local_notes": "None",
 											"disabled": true
 										},
 										{
 											"id": "m9gSmFoVHXcQow9pD",
 											"name": "Written",
 											"reference": "B24",
-											"notes": "Broken",
-											"cost": 1,
-											"cost_type": "points",
+											"local_notes": "Broken",
+											"cost_adj": "1",
 											"disabled": true
 										},
 										{
 											"id": "m6Q0os61Zjj9I6Zw2",
 											"name": "Written",
 											"reference": "B24",
-											"notes": "Accented",
-											"cost": 2,
-											"cost_type": "points"
+											"local_notes": "Accented",
+											"cost_adj": "2"
 										},
 										{
 											"id": "mMQYRA0GTdoSBPPV1",
 											"name": "Written",
 											"reference": "B24",
-											"notes": "Native",
-											"cost": 3,
-											"cost_type": "points",
+											"local_notes": "Native",
+											"cost_adj": "3",
 											"disabled": true
 										}
 									],
@@ -587,7 +582,7 @@
 									"id": "tJYo04Ju0M6JBpsq4",
 									"name": "Language: @Dead Language@",
 									"reference": "B24",
-									"notes": "With Language Talent",
+									"local_notes": "With Language Talent",
 									"tags": [
 										"Advantage",
 										"Language",
@@ -612,43 +607,38 @@
 											"id": "m_RhjbfGHIAjeDm51",
 											"name": "Native",
 											"reference": "B23",
-											"cost": -4,
-											"cost_type": "points",
+											"cost_adj": "-4",
 											"disabled": true
 										},
 										{
 											"id": "me-p5xfSSJ3mh490n",
 											"name": "Spoken",
 											"reference": "B24",
-											"notes": "Accented",
-											"cost": 1,
-											"cost_type": "points"
+											"local_notes": "Accented",
+											"cost_adj": "1"
 										},
 										{
 											"id": "mwIWMaQ-KC3PZj-yB",
 											"name": "Spoken",
 											"reference": "B24",
-											"notes": "Native",
-											"cost": 2,
-											"cost_type": "points",
+											"local_notes": "Native",
+											"cost_adj": "2",
 											"disabled": true
 										},
 										{
 											"id": "mpHgfpK5soc1EXRjI",
 											"name": "Written",
 											"reference": "B24",
-											"notes": "Accented",
-											"cost": 1,
-											"cost_type": "points",
+											"local_notes": "Accented",
+											"cost_adj": "1",
 											"disabled": true
 										},
 										{
 											"id": "mCUDVJhZ337LUztVH",
 											"name": "Written",
 											"reference": "B24",
-											"notes": "Native",
-											"cost": 2,
-											"cost_type": "points"
+											"local_notes": "Native",
+											"cost_adj": "2"
 										}
 									],
 									"calc": {
@@ -668,14 +658,13 @@
 										{
 											"id": "mpO6PJbSRSptqOW3Q",
 											"name": "Reaction Bonus",
-											"notes": "Students of the arcane, gullible college students, monster-hunters."
+											"local_notes": "Students of the arcane, gullible college students, monster-hunters."
 										},
 										{
 											"id": "mA1U44Ghv-m9_8nAO",
 											"name": "Alternative Benefit",
-											"notes": "+1/level to Fright Checks caused by supernatural beings and effects, and by reading sanity-destroying tomes (because you know what to expect).",
-											"cost": 2,
-											"cost_type": "points",
+											"local_notes": "+1/level to Fright Checks caused by supernatural beings and effects, and by reading sanity-destroying tomes (because you know what to expect).",
+											"cost_adj": "2",
 											"affects": "levels_only",
 											"disabled": true
 										}
@@ -806,7 +795,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 10
+										"points": 10,
+										"current_level": 1
 									}
 								},
 								{
@@ -822,14 +812,14 @@
 											"id": "mDEp3jTkqgJDomRdX",
 											"name": "Wishing",
 											"reference": "P73",
-											"cost": 100,
+											"cost_adj": "100%",
 											"disabled": true
 										},
 										{
 											"id": "m4CFRfPJbWNrEh1d7",
 											"name": "Wishing",
 											"reference": "P73",
-											"notes": "For others only",
+											"local_notes": "For others only",
 											"disabled": true
 										}
 									],
@@ -837,7 +827,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 15
+										"points": 15,
+										"current_level": 1
 									}
 								},
 								{
@@ -867,15 +858,15 @@
 											"id": "m6Tvzk5C7QyebqSPA",
 											"name": "Specialized",
 											"reference": "B87",
-											"notes": "@Type: Angels, Demons, Elementals, Faerie, Ghosts, etc.@",
-											"cost": -50,
+											"local_notes": "@Type: Angels, Demons, Elementals, Faerie, Ghosts, etc.@",
+											"cost_adj": "-50%",
 											"disabled": true
 										},
 										{
 											"id": "mzrP5p_HTqWBqCIkG",
 											"name": "Remote",
 											"reference": "P48",
-											"cost": 50,
+											"cost_adj": "50%",
 											"disabled": true
 										}
 									],
@@ -942,23 +933,20 @@
 											"id": "mbj4y7WnJJjxZLf5R",
 											"name": "Minor",
 											"reference": "B130",
-											"cost": -5,
-											"cost_type": "points"
+											"cost_adj": "-5"
 										},
 										{
 											"id": "mfmI0UBFxlqbHi_5U",
 											"name": "Major",
 											"reference": "B130",
-											"cost": -10,
-											"cost_type": "points",
+											"cost_adj": "-10",
 											"disabled": true
 										},
 										{
 											"id": "myxbSN91gUtmgorUt",
 											"name": "Severe",
 											"reference": "B130",
-											"cost": -15,
-											"cost_type": "points",
+											"cost_adj": "-15",
 											"disabled": true
 										}
 									],
@@ -979,23 +967,20 @@
 											"id": "m65QecYIYgNs9oZWA",
 											"name": "Minor",
 											"reference": "B130",
-											"cost": -5,
-											"cost_type": "points"
+											"cost_adj": "-5"
 										},
 										{
 											"id": "mrKk1gWtbMGu4mVr2",
 											"name": "Major",
 											"reference": "B130",
-											"cost": -10,
-											"cost_type": "points",
+											"cost_adj": "-10",
 											"disabled": true
 										},
 										{
 											"id": "mpsU-yo2GuTs-c20G",
 											"name": "Severe",
 											"reference": "B130",
-											"cost": -15,
-											"cost_type": "points",
+											"cost_adj": "-15",
 											"disabled": true
 										}
 									],
@@ -1007,7 +992,7 @@
 									"id": "t1vypF1nHm0EDce9Y",
 									"name": "Odious Personal Habit",
 									"reference": "B22",
-									"notes": "Annoying Skeptic",
+									"local_notes": "Annoying Skeptic",
 									"tags": [
 										"Disadvantage",
 										"Physical"
@@ -1017,23 +1002,20 @@
 											"id": "mGTa_bjAIXhQWlfn2",
 											"name": "-1 Reaction",
 											"reference": "B22",
-											"cost": -5,
-											"cost_type": "points"
+											"cost_adj": "-5"
 										},
 										{
 											"id": "mwbfVi4fj5CwFc77D",
 											"name": "-2 Reaction",
 											"reference": "B22",
-											"cost": -10,
-											"cost_type": "points",
+											"cost_adj": "-10",
 											"disabled": true
 										},
 										{
 											"id": "mZV3cAl1vhFRCMGzc",
 											"name": "-3 Reaction",
 											"reference": "B22",
-											"cost": -15,
-											"cost_type": "points",
+											"cost_adj": "-15",
 											"disabled": true
 										}
 									],
@@ -1049,7 +1031,7 @@
 						{
 							"id": "TTGQjpYo95pHWk2lC",
 							"name": "-15 points chosen from",
-							"notes": "Or from previous list",
+							"local_notes": "Or from previous list",
 							"children": [
 								{
 									"id": "tGaLHDVcFQaH60izI",
@@ -1090,62 +1072,55 @@
 											"id": "m4MeKJwem4MXDGZMx",
 											"name": "People Affected",
 											"reference": "B27",
-											"notes": "Almost everyone",
-											"cost": 1,
-											"cost_type": "multiplier",
+											"local_notes": "Almost everyone",
+											"cost_adj": "x1",
 											"disabled": true
 										},
 										{
 											"id": "mpKV-ymGeld_qRZ3z",
 											"name": "People Affected",
 											"reference": "B27",
-											"notes": "Almost everyone except @large class of people@",
-											"cost": 0.67,
-											"cost_type": "multiplier",
+											"local_notes": "Almost everyone except @large class of people@",
+											"cost_adj": "x2/3",
 											"disabled": true
 										},
 										{
 											"id": "mhf0CMB1nPHWPO38y",
 											"name": "People Affected",
 											"reference": "B27",
-											"notes": "@Large class of people@",
-											"cost": 0.5,
-											"cost_type": "multiplier",
+											"local_notes": "@Large class of people@",
+											"cost_adj": "x0.5",
 											"disabled": true
 										},
 										{
 											"id": "mYkjz7IPdGmb1VSil",
 											"name": "People Affected",
 											"reference": "B27",
-											"notes": "@Small class of people@",
-											"cost": 0.33,
-											"cost_type": "multiplier",
+											"local_notes": "@Small class of people@",
+											"cost_adj": "x1/3",
 											"disabled": true
 										},
 										{
 											"id": "mgrjfCR6OgaPqY4Rj",
 											"name": "Recognized all the time",
 											"reference": "B28",
-											"cost": 1,
-											"cost_type": "multiplier",
+											"cost_adj": "x1",
 											"disabled": true
 										},
 										{
 											"id": "mE_XPH18JuM_UpjcP",
 											"name": "Recognized sometimes",
 											"reference": "B28",
-											"notes": "10-",
-											"cost": 0.5,
-											"cost_type": "multiplier",
+											"local_notes": "10-",
+											"cost_adj": "x0.5",
 											"disabled": true
 										},
 										{
 											"id": "mcklmiVQKZ6ugz4eN",
 											"name": "Recognized occasionally",
 											"reference": "B28",
-											"notes": "7-",
-											"cost": 0.33,
-											"cost_type": "multiplier",
+											"local_notes": "7-",
+											"cost_adj": "x1/3",
 											"disabled": true
 										}
 									],
@@ -1154,7 +1129,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": -5
+										"points": -5,
+										"current_level": 1
 									}
 								},
 								{
@@ -1229,7 +1205,7 @@
 					"id": "T9QKpeaiIKYOnV794",
 					"name": "Ghost Hunter",
 					"reference": "H41",
-					"notes": "This lens includes the 4 points of second skills covered by Occultist",
+					"local_notes": "This lens includes the 4 points of second skills covered by Occultist",
 					"children": [
 						{
 							"id": "taNQqvLqDoJqcFoha",
@@ -1245,76 +1221,67 @@
 									"id": "mA9MF5bCBqThDlZXb",
 									"name": "Native",
 									"reference": "B23",
-									"cost": -6,
-									"cost_type": "points",
+									"cost_adj": "-6",
 									"disabled": true
 								},
 								{
 									"id": "mp2LJShudIHmuFr40",
 									"name": "Spoken",
 									"reference": "B24",
-									"notes": "None",
-									"cost_type": "points",
+									"local_notes": "None",
 									"disabled": true
 								},
 								{
 									"id": "m5Z9my05Qjm3NMIYh",
 									"name": "Spoken",
 									"reference": "B24",
-									"notes": "Broken",
-									"cost": 1,
-									"cost_type": "points"
+									"local_notes": "Broken",
+									"cost_adj": "1"
 								},
 								{
 									"id": "m3N6NC7083uYHSDrQ",
 									"name": "Spoken",
 									"reference": "B24",
-									"notes": "Accented",
-									"cost": 2,
-									"cost_type": "points",
+									"local_notes": "Accented",
+									"cost_adj": "2",
 									"disabled": true
 								},
 								{
 									"id": "mWIGHYGVVyyy289t-",
 									"name": "Spoken",
 									"reference": "B24",
-									"notes": "Native",
-									"cost": 3,
-									"cost_type": "points",
+									"local_notes": "Native",
+									"cost_adj": "3",
 									"disabled": true
 								},
 								{
 									"id": "mBNdAZZ4-OFeWqXvu",
 									"name": "Written",
 									"reference": "B24",
-									"notes": "None",
-									"cost_type": "points",
+									"local_notes": "None",
 									"disabled": true
 								},
 								{
 									"id": "mPE_cb4R-BNAECla8",
 									"name": "Written",
 									"reference": "B24",
-									"notes": "Broken",
-									"cost": 1,
-									"cost_type": "points"
+									"local_notes": "Broken",
+									"cost_adj": "1"
 								},
 								{
 									"id": "mYVZdGH8JHCQQ3TOG",
 									"name": "Written",
 									"reference": "B24",
-									"notes": "Accented",
-									"cost": 2,
-									"cost_type": "points",
+									"local_notes": "Accented",
+									"cost_adj": "2",
 									"disabled": true
 								},
 								{
 									"id": "mVY4TO0nNM9uAlFUb",
 									"name": "Written",
 									"reference": "B24",
-									"notes": "Native",
-									"cost": 3,
-									"cost_type": "points",
+									"local_notes": "Native",
+									"cost_adj": "3",
 									"disabled": true
 								}
 							],
@@ -1354,76 +1321,67 @@
 									"id": "mahqCoCqQymNhx6ty",
 									"name": "Native",
 									"reference": "B23",
-									"cost": -6,
-									"cost_type": "points",
+									"cost_adj": "-6",
 									"disabled": true
 								},
 								{
 									"id": "mIoJvWthl-_W6vaoR",
 									"name": "Spoken",
 									"reference": "B24",
-									"notes": "None",
-									"cost_type": "points",
+									"local_notes": "None",
 									"disabled": true
 								},
 								{
 									"id": "mNcQDyAIMZIcJVB9J",
 									"name": "Spoken",
 									"reference": "B24",
-									"notes": "Broken",
-									"cost": 1,
-									"cost_type": "points",
+									"local_notes": "Broken",
+									"cost_adj": "1",
 									"disabled": true
 								},
 								{
 									"id": "mFiTXW5KCubd6BBrc",
 									"name": "Spoken",
 									"reference": "B24",
-									"notes": "Accented",
-									"cost": 2,
-									"cost_type": "points"
+									"local_notes": "Accented",
+									"cost_adj": "2"
 								},
 								{
 									"id": "m-OyPd6DPXAjFFh9p",
 									"name": "Spoken",
 									"reference": "B24",
-									"notes": "Native",
-									"cost": 3,
-									"cost_type": "points",
+									"local_notes": "Native",
+									"cost_adj": "3",
 									"disabled": true
 								},
 								{
 									"id": "me-jHGBkp8DTinFjr",
 									"name": "Written",
 									"reference": "B24",
-									"notes": "None",
-									"cost_type": "points",
+									"local_notes": "None",
 									"disabled": true
 								},
 								{
 									"id": "mv33iQg2eqMWvWXho",
 									"name": "Written",
 									"reference": "B24",
-									"notes": "Broken",
-									"cost": 1,
-									"cost_type": "points",
+									"local_notes": "Broken",
+									"cost_adj": "1",
 									"disabled": true
 								},
 								{
 									"id": "mEb8FwfpJe4uNmCNH",
 									"name": "Written",
 									"reference": "B24",
-									"notes": "Accented",
-									"cost": 2,
-									"cost_type": "points"
+									"local_notes": "Accented",
+									"cost_adj": "2"
 								},
 								{
 									"id": "mAk-D8_1v3S5UQjL6",
 									"name": "Written",
 									"reference": "B24",
-									"notes": "Native",
-									"cost": 3,
-									"cost_type": "points",
+									"local_notes": "Native",
+									"cost_adj": "3",
 									"disabled": true
 								}
 							],
@@ -2121,7 +2079,7 @@
 					"id": "SrajZqsNLMtZLDc0o",
 					"name": "Ghost Hunter",
 					"reference": "H41",
-					"notes": "This lense includes the 4 points of skills covered by Occultist",
+					"local_notes": "This lense includes the 4 points of skills covered by Occultist",
 					"children": [
 						{
 							"id": "s05OPDTbc0S-4z86Q",

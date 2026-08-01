@@ -27,7 +27,8 @@
 					"can_level": true,
 					"levels": 5,
 					"calc": {
-						"points": 25
+						"points": 25,
+						"current_level": 5
 					}
 				},
 				{
@@ -51,7 +52,8 @@
 					"can_level": true,
 					"levels": 7,
 					"calc": {
-						"points": 140
+						"points": 140,
+						"current_level": 7
 					}
 				},
 				{
@@ -75,7 +77,8 @@
 					"can_level": true,
 					"levels": 4,
 					"calc": {
-						"points": 40
+						"points": 40,
+						"current_level": 4
 					}
 				},
 				{
@@ -99,7 +102,8 @@
 					"can_level": true,
 					"levels": 1,
 					"calc": {
-						"points": 20
+						"points": 20,
+						"current_level": 1
 					}
 				},
 				{
@@ -124,7 +128,8 @@
 					"can_level": true,
 					"levels": 5,
 					"calc": {
-						"points": 25
+						"points": 25,
+						"current_level": 5
 					}
 				},
 				{
@@ -148,7 +153,8 @@
 					"can_level": true,
 					"levels": 3,
 					"calc": {
-						"points": 15
+						"points": 15,
+						"current_level": 3
 					}
 				}
 			],
@@ -168,7 +174,7 @@
 							"id": "tLNs6ptg1sMlUDG6N",
 							"name": "Enhanced Time Sense",
 							"reference": "B52,MA44",
-							"notes": "You immediately act in combat before those without Enhanced Time Sense; Never freeze",
+							"local_notes": "You immediately act in combat before those without Enhanced Time Sense; Never freeze",
 							"tags": [
 								"Advantage",
 								"Exotic",
@@ -246,7 +252,7 @@
 								{
 									"id": "mcdqDH7Hx3a7PqT49",
 									"name": "Unarmed only",
-									"cost": -40,
+									"cost_adj": "-40%",
 									"disabled": true
 								}
 							],
@@ -291,14 +297,14 @@
 									"id": "mAI6VqRiVPcR1r1_I",
 									"name": "Feather Fall",
 									"reference": "P43",
-									"cost": 20,
+									"cost_adj": "20%",
 									"disabled": true
 								},
 								{
 									"id": "mZkffaQeTXr_GuKCj",
 									"name": "Parachute",
 									"reference": "P43",
-									"cost": -30,
+									"cost_adj": "-30%",
 									"disabled": true
 								}
 							],
@@ -331,7 +337,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 5
+										"points": 5,
+										"current_level": 1
 									}
 								},
 								{
@@ -354,14 +361,15 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 15
+										"points": 15,
+										"current_level": 1
 									}
 								},
 								{
 									"id": "tpIWUDuvvvVCj6K-z",
 									"name": "Enhanced Move (Type)",
 									"reference": "B52,P49",
-									"notes": "Multiply normal  Move by 1 + level",
+									"local_notes": "Multiply normal  Move by 1 + level",
 									"tags": [
 										"Advantage",
 										"Exotic",
@@ -372,7 +380,7 @@
 											"id": "mP8OvT9TVXuSzafcP",
 											"name": "Handling Bonus",
 											"reference": "B52",
-											"cost": 5,
+											"cost_adj": "5%",
 											"levels": 1,
 											"disabled": true
 										},
@@ -380,7 +388,7 @@
 											"id": "mKwcmm_7GMjgMF_gL",
 											"name": "Handling Penalty",
 											"reference": "B52",
-											"cost": -5,
+											"cost_adj": "-5%",
 											"levels": 1,
 											"disabled": true
 										},
@@ -388,37 +396,37 @@
 											"id": "m_FfY5emDbFPIPe8a",
 											"name": "Newtonian",
 											"reference": "B52",
-											"cost": -50,
+											"cost_adj": "-50%",
 											"disabled": true
 										},
 										{
 											"id": "mVOwR23Ns8-Uo9IAr",
 											"name": "Road-Bound",
 											"reference": "B52",
-											"cost": -50,
+											"cost_adj": "-50%",
 											"disabled": true
 										},
 										{
 											"id": "mC94_2WLWEQhPAVRQ",
 											"name": "All-Out",
 											"reference": "P49",
-											"cost": -20,
+											"cost_adj": "-20%",
 											"disabled": true
 										},
 										{
 											"id": "mysI7Cr0NwA_BH_xi",
 											"name": "Cosmic",
 											"reference": "SU26",
-											"notes": "Instantaneous Acceleration",
-											"cost": 50,
+											"local_notes": "Instantaneous Acceleration",
+											"cost_adj": "50%",
 											"disabled": true
 										},
 										{
 											"id": "mJvDSsD02FXd4KwI4",
 											"name": "Cosmic",
 											"reference": "SU27",
-											"notes": "Complete Maneuverability",
-											"cost": 50,
+											"local_notes": "Complete Maneuverability",
+											"cost_adj": "50%",
 											"disabled": true
 										}
 									],
@@ -426,7 +434,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 20
+										"points": 20,
+										"current_level": 1
 									}
 								},
 								{
@@ -449,7 +458,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 10
+										"points": 10,
+										"current_level": 1
 									}
 								},
 								{
@@ -471,12 +481,18 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 5
+										"points": 5,
+										"current_level": 1
 									}
 								},
 								{
-									"id": "tO9_ODgN4Bn7jf-bE",
-									"name": "Enhanced Parry (Melee Weapon Skill)",
+									"id": "tpuwdGWKhqDDrtP74",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "tDw6GZRxayNGMc8wW"
+									},
+									"name": "Enhanced Parry (@Melee weapon skill@)",
 									"reference": "B51,MA43",
 									"tags": [
 										"Advantage",
@@ -485,15 +501,21 @@
 									"points_per_level": 5,
 									"features": [
 										{
-											"type": "conditional_modifier",
-											"situation": "to Parry with ",
-											"amount": 1
+											"type": "weapon_parry_bonus",
+											"selection_type": "weapons_with_required_skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "@Melee weapon skill@"
+											},
+											"amount": 1,
+											"leveled": true
 										}
 									],
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 5
+										"points": 5,
+										"current_level": 1
 									}
 								}
 							],
@@ -514,15 +536,15 @@
 									"id": "m2hcjiXbZ-ezNf5Jf",
 									"name": "Multi-Strike",
 									"reference": "P49",
-									"cost": 20,
+									"cost_adj": "20%",
 									"disabled": true
 								},
 								{
 									"id": "mSTajAmH7K30NyD9Q",
 									"name": "Single Skill",
 									"reference": "P49",
-									"notes": "@Skill@",
-									"cost": -20,
+									"local_notes": "@Skill@",
+									"cost_adj": "-20%",
 									"disabled": true
 								}
 							],
@@ -530,7 +552,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 25
+								"points": 25,
+								"current_level": 1
 							}
 						},
 						{
@@ -541,7 +564,7 @@
 									"id": "tcZylzs6J1Vgyh0wJ",
 									"name": "Fit",
 									"reference": "B55",
-									"notes": "Recover FP at twice the normal rate (but not FP spent for spells or psi powers)",
+									"local_notes": "Recover FP at twice the normal rate (but not FP spent for spells or psi powers)",
 									"tags": [
 										"Advantage",
 										"Physical"
@@ -562,7 +585,7 @@
 									"id": "tLplHh1a_z0oL3ceM",
 									"name": "Very Fit",
 									"reference": "B55",
-									"notes": "Recover FP at twice the normal rate; lose FP at half the normal rate (in both cases, not FP spent for spells or psi powers)",
+									"local_notes": "Recover FP at twice the normal rate; lose FP at half the normal rate (in both cases, not FP spent for spells or psi powers)",
 									"tags": [
 										"Advantage",
 										"Physical"
@@ -588,7 +611,7 @@
 							"id": "tWN_I0rNfDo7eSntI",
 							"name": "High Pain Threshold",
 							"reference": "B59",
-							"notes": "Never suffer shock penalties when injured",
+							"local_notes": "Never suffer shock penalties when injured",
 							"tags": [
 								"Advantage",
 								"Physical"
@@ -637,7 +660,7 @@
 								{
 									"id": "mAjYyyBwmsd_gP1d2",
 									"name": "Chi",
-									"cost": -10
+									"cost_adj": "-10%"
 								}
 							],
 							"points_per_level": 10,
@@ -652,14 +675,15 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 9
+								"points": 9,
+								"current_level": 1
 							}
 						},
 						{
 							"id": "t-WbAVNEPvUbb9Ule",
 							"name": "Longevity",
 							"reference": "B66",
-							"notes": "You fail aging rolls only on a 17 or 18, or only on an 18 if your modified HT is 17 or better",
+							"local_notes": "You fail aging rolls only on a 17 or 18, or only on an 18 if your modified HT is 17 or better",
 							"tags": [
 								"Advantage",
 								"Physical"
@@ -729,7 +753,7 @@
 							"id": "tAMWMGTB7zBazWLpx",
 							"name": "Signature Gear",
 							"reference": "B85",
-							"notes": "For equipment normally bought with money, each point gives goods worth up to 50% of the average campaign starting wealth (but never cash).",
+							"local_notes": "For equipment normally bought with money, each point gives goods worth up to 50% of the average campaign starting wealth (but never cash).",
 							"tags": [
 								"Advantage",
 								"Social"
@@ -738,7 +762,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 1
+								"points": 1,
+								"current_level": 1
 							}
 						},
 						{
@@ -770,7 +795,7 @@
 							"id": "tazVDPAzxgEygdCSh",
 							"name": "Unfazeable",
 							"reference": "B95",
-							"notes": "Exempt from fright checks. Reaction modifiers do not affect you.",
+							"local_notes": "Exempt from fright checks. Reaction modifiers do not affect you.",
 							"tags": [
 								"Advantage",
 								"Mental"
@@ -780,7 +805,7 @@
 									"id": "m-_MRPvZ2xnN19kZV",
 									"name": "Familiar Horrors",
 									"reference": "H20",
-									"cost": -50,
+									"cost_adj": "-50%",
 									"disabled": true
 								}
 							],
@@ -802,40 +827,35 @@
 									"id": "mJMf-z1bXD0sX0EC4",
 									"name": "One weapon",
 									"reference": "B99",
-									"cost": 20,
-									"cost_type": "points",
+									"cost_adj": "20",
 									"disabled": true
 								},
 								{
 									"id": "mzgCTzSUo6MqLBWdj",
 									"name": "Two weapons",
 									"reference": "B99",
-									"cost": 25,
-									"cost_type": "points",
+									"cost_adj": "25",
 									"disabled": true
 								},
 								{
 									"id": "mSx8j0KXNWuTczFsO",
 									"name": "Small class",
 									"reference": "B99",
-									"cost": 30,
-									"cost_type": "points",
+									"cost_adj": "30",
 									"disabled": true
 								},
 								{
 									"id": "mvoWDJWPux8EJC-vH",
 									"name": "Medium class",
 									"reference": "B99",
-									"cost": 35,
-									"cost_type": "points",
+									"cost_adj": "35",
 									"disabled": true
 								},
 								{
 									"id": "mUgeUjs8Ty8qQOJoT",
 									"name": "Large class",
 									"reference": "B99",
-									"cost": 40,
-									"cost_type": "points",
+									"cost_adj": "40",
 									"disabled": true
 								}
 							],
@@ -861,7 +881,7 @@
 					"id": "tmyAFESPA2SR8a9LG",
 					"name": "Charitable",
 					"reference": "B125",
-					"notes": "Make a self-control roll in any situation where you could render aid or are specifically asked for help, but should resist the urge",
+					"local_notes": "Make a self-control roll in any situation where you could render aid or are specifically asked for help, but should resist the urge",
 					"tags": [
 						"Disadvantage",
 						"Mental"
@@ -880,7 +900,7 @@
 							"id": "t0lwQTBSW00WoZDGI",
 							"name": "Code of Honor (Chivalry)",
 							"reference": "B127",
-							"notes": "Protect any lady, and anyone weaker than yourself. Never break your word. Never ignore an insult to yourself, a lady, your liege-lord, or your faith; insults may only be wiped out by an apology or a duel (not necessarily to the death!). Never take advantage of an opponent in any way; weapons and circumstances must be equal (even in open war if the foe is also noble and chivalrous). Accept any challenge to arms from anyone of greater or equal rank.",
+							"local_notes": "Protect any lady, and anyone weaker than yourself. Never break your word. Never ignore an insult to yourself, a lady, your liege-lord, or your faith; insults may only be wiped out by an apology or a duel (not necessarily to the death!). Never take advantage of an opponent in any way; weapons and circumstances must be equal (even in open war if the foe is also noble and chivalrous). Accept any challenge to arms from anyone of greater or equal rank.",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -894,7 +914,7 @@
 							"id": "tF1IrWchfiWHgL8sB",
 							"name": "Code of Honor (Gentleman's)",
 							"reference": "B127",
-							"notes": "Never break your word. Never ignore an insult to yourself, a lady, or your flag; insults may only be wiped out by an apology or a duel (not necessarily to the death!). Never take advantage of an opponent in any way; weapons and circumstances must be equal (except in open war). This only applies between gentlemen.",
+							"local_notes": "Never break your word. Never ignore an insult to yourself, a lady, or your flag; insults may only be wiped out by an apology or a duel (not necessarily to the death!). Never take advantage of an opponent in any way; weapons and circumstances must be equal (except in open war). This only applies between gentlemen.",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -908,7 +928,7 @@
 							"id": "tgsRQ2O-IN9ZpBu6S",
 							"name": "Code of Honor (Pirate's)",
 							"reference": "B127",
-							"notes": "Always avenge an insult, regardless of the danger; your buddy’s foe is your own; never attack a fellow crewman or buddy except in a fair, open duel.",
+							"local_notes": "Always avenge an insult, regardless of the danger; your buddy’s foe is your own; never attack a fellow crewman or buddy except in a fair, open duel.",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -922,7 +942,7 @@
 							"id": "taVXr_pYIk23TLsbr",
 							"name": "Code of Honor (Professional)",
 							"reference": "B127",
-							"notes": "Adhere to the ethics of your profession; always do your job to the best of your ability; support your guild, union, or professional association.",
+							"local_notes": "Adhere to the ethics of your profession; always do your job to the best of your ability; support your guild, union, or professional association.",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -936,7 +956,7 @@
 							"id": "tWFrl4_-dCVKWG6vL",
 							"name": "Code of Honor (Soldier's)",
 							"reference": "B127",
-							"notes": "An officer should be tough but fair, lead from the front, and look out for his men; an enlisted man should look out for his buddies and take care of his kit. Every soldier should be willing to fight and die for the honor of his unit, service, and country; follow orders; obey the “rules of war”; treat an honorable enemy with respect (a dishonorable enemy deserves a bullet); and wear the uniform with pride.",
+							"local_notes": "An officer should be tough but fair, lead from the front, and look out for his men; an enlisted man should look out for his buddies and take care of his kit. Every soldier should be willing to fight and die for the honor of his unit, service, and country; follow orders; obey the “rules of war”; treat an honorable enemy with respect (a dishonorable enemy deserves a bullet); and wear the uniform with pride.",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -1033,7 +1053,7 @@
 							"id": "t-k-EAZvHpAbYg5Nu",
 							"name": "Pacifism: Cannot Harm Innocents",
 							"reference": "B148",
-							"notes": "You may fight – you may even start fights – but you may only use deadly force on a foe that is attempting to do you serious harm. Capture is not “serious harm” unless you are already under penalty of death or have a Code of Honor that would require suicide if captured. You never intentionally do anything that causes, or even threatens to cause, injury to the uninvolved – particularly if they are “ordinary folks.”",
+							"local_notes": "You may fight – you may even start fights – but you may only use deadly force on a foe that is attempting to do you serious harm. Capture is not “serious harm” unless you are already under penalty of death or have a Code of Honor that would require suicide if captured. You never intentionally do anything that causes, or even threatens to cause, injury to the uninvolved – particularly if they are “ordinary folks.”",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -1043,7 +1063,7 @@
 									"id": "mBODqkVy2MLLiV1IX",
 									"name": "Species-Specific",
 									"reference": "UT32",
-									"cost": -80,
+									"cost_adj": "-80%",
 									"disabled": true
 								}
 							],
@@ -1056,7 +1076,7 @@
 							"id": "t-1-kCNzxITNeXyTR",
 							"name": "Pacifism: Cannot Kill",
 							"reference": "B148",
-							"notes": "You may fight – you may even start fights – but you may never do anything that seems likely to kill another. This includes abandoning a wounded foe to die “on his own”! You must do your best to keep your companions from killing, too. If you do kill someone (or feel responsible for a death), you immediately suffer a nervous breakdown. Roll 3d and be totally morose and useless for that many days. During this time, you must make a Will roll to offer any sort of violence toward anyone, for any reason.",
+							"local_notes": "You may fight – you may even start fights – but you may never do anything that seems likely to kill another. This includes abandoning a wounded foe to die “on his own”! You must do your best to keep your companions from killing, too. If you do kill someone (or feel responsible for a death), you immediately suffer a nervous breakdown. Roll 3d and be totally morose and useless for that many days. During this time, you must make a Will roll to offer any sort of violence toward anyone, for any reason.",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -1066,7 +1086,7 @@
 									"id": "mMlb694IUXSKeycsD",
 									"name": "Species-Specific",
 									"reference": "UT32",
-									"cost": -80,
+									"cost_adj": "-80%",
 									"disabled": true
 								}
 							],
@@ -1079,7 +1099,7 @@
 							"id": "tPPHjl81IwpEmBlns",
 							"name": "Pacifism: Reluctant Killer",
 							"reference": "B148",
-							"notes": "You are psychologically unprepared to kill people. Whenever you make a deadly attack (e.g., with a knife or a gun) against an obvious person whose face is visible to you, you are at -4 to hit and may not Aim. If you cannot see the foe’s face (due to a mask, darkness, or distance, or because you attacked from behind), the penalty is only -2, save in close combat. You have no penalty to attack a vehicle (even an occupied one), an opponent you do not believe is a person (including things with Horrific or Monstrous appearance), or a target you can’t actually see (e.g., a set of map coordinates or a blip on a radar screen). If you kill a recognizable person, the effect on you is the same as for Pacifism: Cannot Kill. You have no problem with your allies killing; you may even supply ammo, loaded weapons, and encouragement! You just can’t do the killing yourself.",
+							"local_notes": "You are psychologically unprepared to kill people. Whenever you make a deadly attack (e.g., with a knife or a gun) against an obvious person whose face is visible to you, you are at -4 to hit and may not Aim. If you cannot see the foe’s face (due to a mask, darkness, or distance, or because you attacked from behind), the penalty is only -2, save in close combat. You have no penalty to attack a vehicle (even an occupied one), an opponent you do not believe is a person (including things with Horrific or Monstrous appearance), or a target you can’t actually see (e.g., a set of map coordinates or a blip on a radar screen). If you kill a recognizable person, the effect on you is the same as for Pacifism: Cannot Kill. You have no problem with your allies killing; you may even supply ammo, loaded weapons, and encouragement! You just can’t do the killing yourself.",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -1089,7 +1109,7 @@
 									"id": "mIZvl3ZsoN0WI6ppL",
 									"name": "Species-Specific",
 									"reference": "UT32",
-									"cost": -80,
+									"cost_adj": "-80%",
 									"disabled": true
 								}
 							],
@@ -1120,24 +1140,21 @@
 									"id": "mMgwW5NknWQbZ_bHJ",
 									"name": "Minor",
 									"reference": "B161",
-									"cost": -5,
-									"cost_type": "points",
+									"cost_adj": "-5",
 									"disabled": true
 								},
 								{
 									"id": "mXJ7cShax6dTJzgZv",
 									"name": "Major",
 									"reference": "B161",
-									"cost": -10,
-									"cost_type": "points",
+									"cost_adj": "-10",
 									"disabled": true
 								},
 								{
 									"id": "mDdpUEnCJytzMt-SZ",
 									"name": "Great",
 									"reference": "B161",
-									"cost": -15,
-									"cost_type": "points"
+									"cost_adj": "-15"
 								}
 							],
 							"calc": {
@@ -1157,23 +1174,20 @@
 									"id": "mc9v-E3U9U8PonJ3p",
 									"name": "Minor",
 									"reference": "B161",
-									"cost": -5,
-									"cost_type": "points",
+									"cost_adj": "-5",
 									"disabled": true
 								},
 								{
 									"id": "mFM6_FT8NzSjwKQYp",
 									"name": "Major",
 									"reference": "B161",
-									"cost": -10,
-									"cost_type": "points"
+									"cost_adj": "-10"
 								},
 								{
 									"id": "mw762xMqF4G-jPu9J",
 									"name": "Great",
 									"reference": "B161",
-									"cost": -15,
-									"cost_type": "points",
+									"cost_adj": "-15",
 									"disabled": true
 								}
 							],
@@ -1194,23 +1208,20 @@
 									"id": "mJJ8PM3jUeOgNiDEX",
 									"name": "Minor",
 									"reference": "B161",
-									"cost": -5,
-									"cost_type": "points"
+									"cost_adj": "-5"
 								},
 								{
 									"id": "mA2x1cjXa_SYxOL0n",
 									"name": "Major",
 									"reference": "B161",
-									"cost": -10,
-									"cost_type": "points",
+									"cost_adj": "-10",
 									"disabled": true
 								},
 								{
 									"id": "m9WdDFOm3OVRdEhf5",
 									"name": "Great",
 									"reference": "B161",
-									"cost": -15,
-									"cost_type": "points",
+									"cost_adj": "-15",
 									"disabled": true
 								}
 							],
@@ -1828,7 +1839,7 @@
 	"notes": [
 		{
 			"id": "nbpd8Nj216uWR8NgK",
-			"text": "500 points - Years of esoteric studies have made you a master of the martial arts, and also of meditation and the control of your body’s chi. You may look too old and feeble to survive being shouted at, or you may have gained true mastery in young\nadulthood – but anyone who challenges you learns how competent you are. Your gifts aren’t superpowers in the usual sense, but learned abilities that anyone could master if he shared your self-discipline and years of practice."
+			"markdown": "500 points - Years of esoteric studies have made you a master of the martial arts, and also of meditation and the control of your body’s chi. You may look too old and feeble to survive being shouted at, or you may have gained true mastery in young\nadulthood – but anyone who challenges you learns how competent you are. Your gifts aren’t superpowers in the usual sense, but learned abilities that anyone could master if he shared your self-discipline and years of practice."
 		}
 	]
 }

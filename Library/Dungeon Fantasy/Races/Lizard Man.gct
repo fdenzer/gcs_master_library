@@ -10,14 +10,34 @@
 			"container_type": "ancestry",
 			"children": [
 				{
-					"id": "tuUugiQLwIL8_y43p",
+					"id": "tELYuGtebdh41CKkM",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Martial Arts/Martial Arts Traits.adq",
+						"id": "t1EQWxaQ-jHONu6CT"
+					},
 					"name": "Born Biter",
-					"reference": "DF3:15",
-					"tags": [
-						"Physical"
+					"reference": "MA115, DF3:15, DFRC2:53, FFK9, FUR15",
+					"local_notes": "Can hold on and worry targets after a bite (if not already permitted)",
+					"features": [
+						{
+							"type": "conditional_modifier",
+							"situation": "for attackers to hit your face, nose or jaw",
+							"amount": 1,
+							"per_level": true
+						},
+						{
+							"type": "conditional_modifier",
+							"situation": "to SM for determining what you can bite",
+							"amount": 1,
+							"per_level": true
+						}
 					],
+					"can_level": true,
+					"levels": 3,
 					"calc": {
-						"points": 0
+						"points": 0,
+						"current_level": 3
 					}
 				},
 				{
@@ -31,6 +51,7 @@
 					"weapons": [
 						{
 							"id": "w2VvifRRgE5F1z-RJ",
+							"sv": 1,
 							"damage": {
 								"type": "cut",
 								"st": "thr"
@@ -74,6 +95,7 @@
 					"weapons": [
 						{
 							"id": "w2a3W2biIFF8768jx",
+							"sv": 1,
 							"damage": {
 								"type": "cut",
 								"st": "thr",
@@ -122,68 +144,68 @@
 							"id": "mMjT0mDVd607KrcUb",
 							"name": "Ablative",
 							"reference": "B47",
-							"cost": -80,
+							"cost_adj": "-80%",
 							"disabled": true
 						},
 						{
 							"id": "mmozU-SKQi_WTKYQZ",
 							"name": "Absorption",
 							"reference": "B46",
-							"notes": "Enhances @Trait@",
-							"cost": 80,
+							"local_notes": "Enhances @Trait@",
+							"cost_adj": "80%",
 							"disabled": true
 						},
 						{
 							"id": "mGZLRw25G-rgLuK3S",
 							"name": "Absorption",
 							"reference": "B46",
-							"notes": "Enhances any trait",
-							"cost": 100,
+							"local_notes": "Enhances any trait",
+							"cost_adj": "100%",
 							"disabled": true
 						},
 						{
 							"id": "mN2X-AA35q6XvzbAK",
 							"name": "Absorption",
 							"reference": "B46",
-							"notes": "Healing only",
-							"cost": 80,
+							"local_notes": "Healing only",
+							"cost_adj": "80%",
 							"disabled": true
 						},
 						{
 							"id": "mRyuwAaWkf0j521N2",
 							"name": "Can't wear armor",
 							"reference": "B47",
-							"cost": -40,
+							"cost_adj": "-40%",
 							"disabled": true
 						},
 						{
 							"id": "msolvI0aQlPOY0SH9",
 							"name": "Directional",
 							"reference": "B47",
-							"notes": "@Direction: Back, Right, Left, Top or Underside@",
-							"cost": -40,
+							"local_notes": "@Direction: Back, Right, Left, Top or Underside@",
+							"cost_adj": "-40%",
 							"disabled": true
 						},
 						{
 							"id": "m792vb7gmNl-mSY71",
 							"name": "Directional",
 							"reference": "B47",
-							"notes": "Front",
-							"cost": -20,
+							"local_notes": "Front",
+							"cost_adj": "-20%",
 							"disabled": true
 						},
 						{
 							"id": "mY3GqYxp5XX-50evY",
 							"name": "Flexible",
 							"reference": "B47",
-							"cost": -20,
+							"cost_adj": "-20%",
 							"disabled": true
 						},
 						{
 							"id": "m9LHJ8M9EYE-9M2kY",
 							"name": "Hardened",
 							"reference": "B47",
-							"cost": 20,
+							"cost_adj": "20%",
 							"levels": 1,
 							"disabled": true
 						},
@@ -191,53 +213,53 @@
 							"id": "mMS6MuiE4dW4iHNFU",
 							"name": "Limited",
 							"reference": "B46",
-							"notes": "@Common Attack Form@",
-							"cost": -40,
+							"local_notes": "@Common Attack Form@",
+							"cost_adj": "-40%",
 							"disabled": true
 						},
 						{
 							"id": "mUwCOcirX7fEI3-5s",
 							"name": "Limited",
 							"reference": "B46",
-							"notes": "@Occasional Attack Form@",
-							"cost": -60,
+							"local_notes": "@Occasional Attack Form@",
+							"cost_adj": "-60%",
 							"disabled": true
 						},
 						{
 							"id": "mUU6tD6qtn8CPAs3p",
 							"name": "Limited",
 							"reference": "B46",
-							"notes": "@Rare Attack Form@",
-							"cost": -80,
+							"local_notes": "@Rare Attack Form@",
+							"cost_adj": "-80%",
 							"disabled": true
 						},
 						{
 							"id": "mka4ojT-AWCyeTAo2",
 							"name": "Limited",
 							"reference": "B46",
-							"notes": "@Very Common Attack Form@",
-							"cost": -20,
+							"local_notes": "@Very Common Attack Form@",
+							"cost_adj": "-20%",
 							"disabled": true
 						},
 						{
 							"id": "mkIBg7SGMAJgxSjlN",
 							"name": "Reflection",
 							"reference": "B47",
-							"cost": 100,
+							"cost_adj": "100%",
 							"disabled": true
 						},
 						{
 							"id": "mbW2B1c5RZzUhaaFG",
 							"name": "Semi-Ablative",
 							"reference": "B47",
-							"cost": -20,
+							"cost_adj": "-20%",
 							"disabled": true
 						},
 						{
 							"id": "mP8L1I0r1nZQ7GLVk",
 							"name": "Tough Skin",
 							"reference": "B47",
-							"cost": -40
+							"cost_adj": "-40%"
 						}
 					],
 					"points_per_level": 5,
@@ -358,7 +380,8 @@
 					"can_level": true,
 					"levels": 2,
 					"calc": {
-						"points": 6
+						"points": 6,
+						"current_level": 2
 					}
 				},
 				{
@@ -382,7 +405,8 @@
 					"can_level": true,
 					"levels": 1,
 					"calc": {
-						"points": -20
+						"points": -20,
+						"current_level": 1
 					}
 				},
 				{
@@ -463,7 +487,8 @@
 					"can_level": true,
 					"levels": 1,
 					"calc": {
-						"points": 5
+						"points": 5,
+						"current_level": 1
 					}
 				},
 				{
@@ -487,7 +512,8 @@
 					"can_level": true,
 					"levels": 1,
 					"calc": {
-						"points": 10
+						"points": 10,
+						"current_level": 1
 					}
 				},
 				{
@@ -504,14 +530,14 @@
 							"id": "mCRQyd7z4ssSGfxP0",
 							"name": "No Fine Manipulators",
 							"reference": "B15",
-							"cost": -40,
+							"cost_adj": "-40%",
 							"disabled": true
 						},
 						{
 							"id": "mEmnBAWI7JRT1l5ez",
 							"name": "Size",
 							"reference": "B15",
-							"cost": -10,
+							"cost_adj": "-10%",
 							"levels": 1,
 							"disabled": true
 						},
@@ -519,7 +545,7 @@
 							"id": "mpoeWuERX94kNX_FD",
 							"name": "Super-Effort",
 							"reference": "SU24",
-							"cost": 300,
+							"cost_adj": "300%",
 							"disabled": true
 						}
 					],
@@ -535,7 +561,8 @@
 					"can_level": true,
 					"levels": 2,
 					"calc": {
-						"points": 20
+						"points": 20,
+						"current_level": 2
 					}
 				},
 				{
@@ -551,7 +578,8 @@
 					"can_level": true,
 					"levels": 2,
 					"calc": {
-						"points": 2
+						"points": 2,
+						"current_level": 2
 					}
 				},
 				{
@@ -567,8 +595,8 @@
 							"id": "ma9kS_d7EOh12h9SN",
 							"name": "Easy to Hit",
 							"reference": "B75",
-							"notes": "Others can target your eyes at only -6 to hit",
-							"cost": -20,
+							"local_notes": "Others can target your eyes at only -6 to hit",
+							"cost_adj": "-20%",
 							"disabled": true
 						}
 					],
@@ -581,7 +609,7 @@
 					"id": "t1RcCrOSynwVbMntN",
 					"name": "Social Stigma (Monster)",
 					"reference": "DF3:11",
-					"notes": "-3 reaction; -6 to skills; Denied entry to town on 9 or less",
+					"local_notes": "-3 reaction; -6 to skills; Denied entry to town on 9 or less",
 					"tags": [
 						"Disadvantage",
 						"Social"
@@ -615,7 +643,7 @@
 						{
 							"id": "m4OYupZMrCyi0ES37",
 							"name": "Clumsy",
-							"cost": -20,
+							"cost_adj": "-20%",
 							"levels": 2
 						}
 					],
@@ -623,6 +651,7 @@
 					"weapons": [
 						{
 							"id": "wGV-Fw_wJGlnOwR0u",
+							"sv": 1,
 							"damage": {
 								"type": "cr",
 								"st": "thr",
@@ -663,6 +692,7 @@
 					"weapons": [
 						{
 							"id": "w9UbcayNmeymhho7O",
+							"sv": 1,
 							"damage": {
 								"type": "cut",
 								"st": "thr",
@@ -700,7 +730,8 @@
 					"can_level": true,
 					"levels": 3,
 					"calc": {
-						"points": 3
+						"points": 3,
+						"current_level": 3
 					}
 				},
 				{
@@ -717,15 +748,14 @@
 							"id": "mLHio78JC8ekY1-X8",
 							"name": "Unstable on solid ground",
 							"reference": "B93",
-							"cost": -5,
-							"cost_type": "points",
+							"cost_adj": "-5",
 							"disabled": true
 						},
 						{
 							"id": "m1bEUz_mz62stTIw7",
 							"name": "Active",
 							"reference": "P84",
-							"cost": 300,
+							"cost_adj": "300%",
 							"disabled": true
 						}
 					],

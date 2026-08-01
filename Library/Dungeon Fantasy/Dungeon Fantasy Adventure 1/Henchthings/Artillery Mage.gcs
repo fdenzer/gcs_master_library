@@ -50,7 +50,7 @@
 				"type": "integer",
 				"name": "ST",
 				"full_name": "Strength",
-				"attribute_base": "10",
+				"base": "10",
 				"cost_per_point": 10,
 				"cost_adj_percent_per_sm": 10
 			},
@@ -59,7 +59,7 @@
 				"type": "integer",
 				"name": "DX",
 				"full_name": "Dexterity",
-				"attribute_base": "10",
+				"base": "10",
 				"cost_per_point": 20
 			},
 			{
@@ -67,7 +67,7 @@
 				"type": "integer",
 				"name": "IQ",
 				"full_name": "Intelligence",
-				"attribute_base": "10",
+				"base": "10",
 				"cost_per_point": 20
 			},
 			{
@@ -75,21 +75,21 @@
 				"type": "integer",
 				"name": "HT",
 				"full_name": "Health",
-				"attribute_base": "10",
+				"base": "10",
 				"cost_per_point": 10
 			},
 			{
 				"id": "will",
 				"type": "integer",
 				"name": "Will",
-				"attribute_base": "$iq",
+				"base": "$iq",
 				"cost_per_point": 5
 			},
 			{
 				"id": "fright_check",
 				"type": "integer",
 				"name": "Fright Check",
-				"attribute_base": "$will",
+				"base": "$will",
 				"cost_per_point": 2
 			},
 			{
@@ -97,49 +97,49 @@
 				"type": "integer",
 				"name": "Per",
 				"full_name": "Perception",
-				"attribute_base": "$iq",
+				"base": "$iq",
 				"cost_per_point": 5
 			},
 			{
 				"id": "vision",
 				"type": "integer",
 				"name": "Vision",
-				"attribute_base": "$per",
+				"base": "$per",
 				"cost_per_point": 2
 			},
 			{
 				"id": "hearing",
 				"type": "integer",
 				"name": "Hearing",
-				"attribute_base": "$per",
+				"base": "$per",
 				"cost_per_point": 2
 			},
 			{
 				"id": "taste_smell",
 				"type": "integer",
 				"name": "Taste \u0026 Smell",
-				"attribute_base": "$per",
+				"base": "$per",
 				"cost_per_point": 2
 			},
 			{
 				"id": "touch",
 				"type": "integer",
 				"name": "Touch",
-				"attribute_base": "$per",
+				"base": "$per",
 				"cost_per_point": 2
 			},
 			{
 				"id": "basic_speed",
 				"type": "decimal",
 				"name": "Basic Speed",
-				"attribute_base": "($dx+$ht)/4",
+				"base": "($dx + $ht) / 4",
 				"cost_per_point": 20
 			},
 			{
 				"id": "basic_move",
 				"type": "integer",
 				"name": "Basic Move",
-				"attribute_base": "floor($basic_speed)",
+				"base": "Math.floor($basic_speed)",
 				"cost_per_point": 5
 			},
 			{
@@ -147,12 +147,12 @@
 				"type": "pool",
 				"name": "FP",
 				"full_name": "Fatigue Points",
-				"attribute_base": "$ht",
+				"base": "$ht",
 				"cost_per_point": 3,
 				"thresholds": [
 					{
 						"state": "Unconscious",
-						"expression": "-$fp",
+						"value": "-$fp",
 						"ops": [
 							"halve_move",
 							"halve_dodge",
@@ -161,7 +161,7 @@
 					},
 					{
 						"state": "Collapse",
-						"expression": "0",
+						"value": "0",
 						"explanation": "Roll vs. Will to do anything besides talk or rest; failure causes unconsciousness\nEach FP you lose below 0 also causes 1 HP of injury\nMove, Dodge and ST are halved (B426)",
 						"ops": [
 							"halve_move",
@@ -171,7 +171,7 @@
 					},
 					{
 						"state": "Tired",
-						"expression": "round($fp/3)",
+						"value": "Math.round($fp / 3)",
 						"explanation": "Move, Dodge and ST are halved (B426)",
 						"ops": [
 							"halve_move",
@@ -181,11 +181,11 @@
 					},
 					{
 						"state": "Tiring",
-						"expression": "$fp-1"
+						"value": "$fp - 1"
 					},
 					{
 						"state": "Rested",
-						"expression": "$fp"
+						"value": "$fp"
 					}
 				]
 			},
@@ -194,13 +194,13 @@
 				"type": "pool",
 				"name": "HP",
 				"full_name": "Hit Points",
-				"attribute_base": "$st",
+				"base": "$st",
 				"cost_per_point": 2,
 				"cost_adj_percent_per_sm": 10,
 				"thresholds": [
 					{
 						"state": "Dead",
-						"expression": "round(-$hp*5)",
+						"value": "Math.round(-$hp * 5)",
 						"ops": [
 							"halve_move",
 							"halve_dodge"
@@ -208,7 +208,7 @@
 					},
 					{
 						"state": "Dying #4",
-						"expression": "round(-$hp*4)",
+						"value": "Math.round(-$hp * 4)",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-4 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -217,7 +217,7 @@
 					},
 					{
 						"state": "Dying #3",
-						"expression": "round(-$hp*3)",
+						"value": "Math.round(-$hp * 3)",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-3 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -226,7 +226,7 @@
 					},
 					{
 						"state": "Dying #2",
-						"expression": "round(-$hp*2)",
+						"value": "Math.round(-$hp * 2)",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-2 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -235,7 +235,7 @@
 					},
 					{
 						"state": "Dying #1",
-						"expression": "-$hp",
+						"value": "-$hp",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-1 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -244,7 +244,7 @@
 					},
 					{
 						"state": "Collapse",
-						"expression": "0",
+						"value": "0",
 						"explanation": "Roll vs. HT every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -253,7 +253,7 @@
 					},
 					{
 						"state": "Reeling",
-						"expression": "round($hp/3)",
+						"value": "Math.round($hp / 3)",
 						"explanation": "Move and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -262,11 +262,11 @@
 					},
 					{
 						"state": "Wounded",
-						"expression": "$hp-1"
+						"value": "$hp - 1"
 					},
 					{
 						"state": "Healthy",
-						"expression": "$hp"
+						"value": "$hp"
 					}
 				]
 			}
@@ -463,8 +463,7 @@
 		"modifiers_display": "inline",
 		"notes_display": "inline",
 		"skill_level_adj_display": "tooltip",
-		"show_spell_adj": true,
-		"exclude_unspent_points_from_total": false
+		"show_spell_adj": true
 	},
 	"attributes": [
 		{
@@ -604,57 +603,57 @@
 				{
 					"id": "mCW2134SyWFXysfor",
 					"name": "Dance",
-					"cost": -40,
+					"cost_adj": "-40%",
 					"affects": "levels_only",
 					"disabled": true
 				},
 				{
 					"id": "mbiE-enPiQEpInGSg",
 					"name": "Dark-Aspected",
-					"cost": -50,
+					"cost_adj": "-50%",
 					"affects": "levels_only",
 					"disabled": true
 				},
 				{
 					"id": "mWi-JkEDYrloUG7Ni",
 					"name": "Day-Aspected",
-					"cost": -40,
+					"cost_adj": "-40%",
 					"affects": "levels_only",
 					"disabled": true
 				},
 				{
 					"id": "mJZ3DrOLArNxlEzvx",
 					"name": "Musical",
-					"cost": -50,
+					"cost_adj": "-50%",
 					"affects": "levels_only",
 					"disabled": true
 				},
 				{
 					"id": "m_SQHRosgFyfxlBjN",
 					"name": "Night-Aspected",
-					"cost": -40,
+					"cost_adj": "-40%",
 					"affects": "levels_only",
 					"disabled": true
 				},
 				{
 					"id": "mCl66NC7m3azyGala",
 					"name": "One College",
-					"notes": "@College@",
-					"cost": -40,
+					"local_notes": "@College@",
+					"cost_adj": "-40%",
 					"affects": "levels_only",
 					"disabled": true
 				},
 				{
 					"id": "mKDsj_nrBJUcNV6JA",
 					"name": "Solitary",
-					"cost": -40,
+					"cost_adj": "-40%",
 					"affects": "levels_only",
 					"disabled": true
 				},
 				{
 					"id": "mW85628fSaryAG_c1",
 					"name": "Song",
-					"cost": -40,
+					"cost_adj": "-40%",
 					"affects": "levels_only",
 					"disabled": true
 				}
@@ -682,7 +681,8 @@
 			"can_level": true,
 			"levels": 3,
 			"calc": {
-				"points": 35
+				"points": 35,
+				"current_level": 3
 			}
 		},
 		{
@@ -692,6 +692,7 @@
 			"weapons": [
 				{
 					"id": "wsPLhI2oy2_4kwzPp",
+					"sv": 1,
 					"damage": {
 						"type": "cr",
 						"st": "thr",
@@ -715,6 +716,7 @@
 				},
 				{
 					"id": "wdMdNiXkRm4zyr72o",
+					"sv": 1,
 					"damage": {
 						"type": "cr",
 						"st": "thr",
@@ -748,6 +750,7 @@
 				},
 				{
 					"id": "w05HopLu9hgpdVnNv",
+					"sv": 1,
 					"damage": {
 						"type": "cr",
 						"st": "thr"
@@ -799,52 +802,52 @@
 					"id": "mP6SPuJXPoHYS1Zr0",
 					"name": "Abilities Only",
 					"reference": "P119",
-					"cost": -10,
+					"cost_adj": "-10%",
 					"disabled": true
 				},
 				{
 					"id": "mf0medMnC6EJ-wVsR",
 					"name": "One Power",
 					"reference": "P119",
-					"cost": -50,
+					"cost_adj": "-50%",
 					"disabled": true
 				},
 				{
 					"id": "mKt-JTTVTkoJPzDYF",
 					"name": "Slow Recharge",
 					"reference": "P119",
-					"notes": "1/hour",
-					"cost": -20,
+					"local_notes": "1/hour",
+					"cost_adj": "-20%",
 					"disabled": true
 				},
 				{
 					"id": "mxHq1IfrBTgOeDsuM",
 					"name": "Slow Recharge",
 					"reference": "P119",
-					"notes": "1/day",
-					"cost": -60,
+					"local_notes": "1/day",
+					"cost_adj": "-60%",
 					"disabled": true
 				},
 				{
 					"id": "mDxeGaT81dHZ07e25",
 					"name": "Special Recharge",
 					"reference": "P119",
-					"cost": -70,
+					"cost_adj": "-70%",
 					"disabled": true
 				},
 				{
 					"id": "mRel7nwtPscK3YLWb",
 					"name": "Special Recharge",
 					"reference": "P119",
-					"notes": "1/s bleed",
-					"cost": -80,
+					"local_notes": "1/s bleed",
+					"cost_adj": "-80%",
 					"disabled": true
 				},
 				{
 					"id": "mbQgYET4AGW4wM7Rm",
 					"name": "Stunts Only",
 					"reference": "P119",
-					"cost": -10,
+					"cost_adj": "-10%",
 					"disabled": true
 				}
 			],
@@ -852,7 +855,8 @@
 			"can_level": true,
 			"levels": 3,
 			"calc": {
-				"points": 9
+				"points": 9,
+				"current_level": 3
 			}
 		}
 	],
@@ -1092,7 +1096,7 @@
 			"id": "PYXzu37mDMdUdxJGr",
 			"name": "Earth",
 			"reference": "DFA1:43",
-			"notes": "Dozer",
+			"local_notes": "Dozer",
 			"children": [
 				{
 					"id": "pTpUm4MJXEq1htWgQ",
@@ -1133,6 +1137,7 @@
 					"weapons": [
 						{
 							"id": "WkIt2-eu2Rrnk9EbB",
+							"sv": 1,
 							"damage": {
 								"type": "cr/point",
 								"base": "1d+1"
@@ -1266,6 +1271,7 @@
 					"weapons": [
 						{
 							"id": "wMFISaSG8Y9JTAxx5",
+							"sv": 1,
 							"damage": {
 								"type": "Blinds"
 							},
@@ -1422,7 +1428,7 @@
 			"id": "PLh0oag92OnanAbvJ",
 			"name": "Fire",
 			"reference": "DFA1:43",
-			"notes": "Flame Thrower",
+			"local_notes": "Flame Thrower",
 			"children": [
 				{
 					"id": "pLAFQlRpRPUDbGj4G",
@@ -1531,6 +1537,7 @@
 					"weapons": [
 						{
 							"id": "wA3kzTDckYUarfLWj",
+							"sv": 1,
 							"damage": {
 								"type": "burn",
 								"base": "1d-1"
@@ -1599,6 +1606,7 @@
 					"weapons": [
 						{
 							"id": "wpW05FhkvLNAMn2al",
+							"sv": 1,
 							"damage": {
 								"type": "point burn/point",
 								"base": "1"
@@ -1705,6 +1713,7 @@
 					"weapons": [
 						{
 							"id": "WM-XLcWLjqNXfJ4Z4",
+							"sv": 1,
 							"damage": {
 								"type": "burn/point",
 								"base": "1d"
@@ -1870,7 +1879,7 @@
 			"id": "PVyEbQ57nSvkSLy5A",
 			"name": "Water ",
 			"reference": "DFA1:43",
-			"notes": "Cannon",
+			"local_notes": "Cannon",
 			"children": [
 				{
 					"id": "pSwFTh_kOFGnm8bbE",
@@ -1966,6 +1975,7 @@
 					"weapons": [
 						{
 							"id": "WVf7nQKIPCOzTFLqf",
+							"sv": 1,
 							"damage": {
 								"type": "imp/point",
 								"base": "1d-1"
@@ -2034,6 +2044,7 @@
 					"weapons": [
 						{
 							"id": "WRtIU6Ao2DZ7JtLew",
+							"sv": 1,
 							"damage": {
 								"type": "cr/point",
 								"base": "1d"
@@ -2178,16 +2189,17 @@
 			"id": "eyXUJW3xOiXWxf319",
 			"description": "Quarterstaff, Fine, Decorated, Enchanted",
 			"reference": "LT61",
-			"notes": "Provides 4FP as a power item and has Staff spell",
+			"local_notes": "Provides 4FP as a power item and has Staff spell",
 			"tech_level": "0",
 			"tags": [
 				"Melee Weapon"
 			],
-			"value": 340,
-			"weight": "4 lb",
+			"base_value": "340",
+			"base_weight": "4 lb",
 			"weapons": [
 				{
 					"id": "wgmTmYPlCVqSAeISw",
+					"sv": 1,
 					"damage": {
 						"type": "cr",
 						"st": "sw",
@@ -2225,6 +2237,7 @@
 				},
 				{
 					"id": "wpAcxYbPG4TSZUKDL",
+					"sv": 1,
 					"damage": {
 						"type": "cr",
 						"st": "thr",
@@ -2262,6 +2275,7 @@
 				},
 				{
 					"id": "wOXrqcNeeKnWNvgFA",
+					"sv": 1,
 					"damage": {
 						"type": "cr",
 						"st": "sw",
@@ -2299,6 +2313,7 @@
 				},
 				{
 					"id": "w71_blxoQ3e7ZGqUH",
+					"sv": 1,
 					"damage": {
 						"type": "cr",
 						"st": "thr",
@@ -2338,7 +2353,9 @@
 			"quantity": 1,
 			"equipped": true,
 			"calc": {
+				"value": 340,
 				"extended_value": 340,
+				"weight": "4 lb",
 				"extended_weight": "4 lb"
 			}
 		},
@@ -2350,8 +2367,8 @@
 			"tags": [
 				"Body Armor"
 			],
-			"value": 30,
-			"weight": "6 lb",
+			"base_value": "30",
+			"base_weight": "6 lb",
 			"features": [
 				{
 					"type": "dr_bonus",
@@ -2378,7 +2395,9 @@
 			"quantity": 1,
 			"equipped": true,
 			"calc": {
+				"value": 30,
 				"extended_value": 30,
+				"weight": "6 lb",
 				"extended_weight": "6 lb"
 			}
 		},
@@ -2390,11 +2409,13 @@
 			"tags": [
 				"Clothing"
 			],
-			"weight": "2 lb",
+			"base_weight": "2 lb",
 			"quantity": 1,
 			"equipped": true,
 			"calc": {
+				"value": 0,
 				"extended_value": 0,
+				"weight": "2 lb",
 				"extended_weight": "2 lb"
 			}
 		},
@@ -2406,12 +2427,14 @@
 			"tags": [
 				"Clothing"
 			],
-			"value": 40,
-			"weight": "2 lb",
+			"base_value": "40",
+			"base_weight": "2 lb",
 			"quantity": 1,
 			"equipped": true,
 			"calc": {
+				"value": 40,
 				"extended_value": 40,
+				"weight": "2 lb",
 				"extended_weight": "2 lb"
 			}
 		}
@@ -2419,17 +2442,17 @@
 	"notes": [
 		{
 			"id": "n88_KGqI5N5ROu0Gc",
-			"text": "This is a minor magician with a handful of damage-dealing\r spells. He typically stands at the back and hurls the occasional\r Missile spell.  Authorized only two of these\rthree sets of spells:\r\n1. Create Earth-15; Earth to Stone-15; Sand Jet-15; Seek\rEarth-15; Shape Earth-15; Stone Missile-15.\r\n2. Create Air-15; Create Fire-15; Fire Cloud-15; Fireball-15;\rIgnite Fire-15; Seek Air-15; Shape Air-15; Shape Fire-15.\r\n3. Create Water-15; Ice Dagger-15; Ice Sphere-15; Purify\rWater-15; Seek Water-15; Shape Water-15.",
+			"markdown": "This is a minor magician with a handful of damage-dealing\r spells. He typically stands at the back and hurls the occasional\r Missile spell.  Authorized only two of these\rthree sets of spells:\r\n1. Create Earth-15; Earth to Stone-15; Sand Jet-15; Seek\rEarth-15; Shape Earth-15; Stone Missile-15.\r\n2. Create Air-15; Create Fire-15; Fire Cloud-15; Fireball-15;\rIgnite Fire-15; Seek Air-15; Shape Air-15; Shape Fire-15.\r\n3. Create Water-15; Ice Dagger-15; Ice Sphere-15; Purify\rWater-15; Seek Water-15; Shape Water-15.",
 			"reference": "DFA1:43"
 		},
 		{
 			"id": "nmW1jPJglyiyY1zMx",
-			"text": "In any group of henchmen where there isn’t\ralready a character better at it, at least one character in the\rgroup has one of the following support skills at skill level 12:\r• First Aid\r• Forced Entry\r• Navigation (Land)\r• Survival (Desert)",
+			"markdown": "In any group of henchmen where there isn’t\ralready a character better at it, at least one character in the\rgroup has one of the following support skills at skill level 12:\r• First Aid\r• Forced Entry\r• Navigation (Land)\r• Survival (Desert)",
 			"reference": "DFA1:43"
 		},
 		{
 			"id": "nWzWHEOqQ6kDZ5oNd",
-			"text": "Their equipment is not listed in detail, but they may also be\rassumed to be carrying rations, canteens, rope, torches or\rlanterns, and other bits of gear one might expect from prepared\rtravelers in the wilderness. Loadouts provides several\rkits for this purpose.",
+			"markdown": "Their equipment is not listed in detail, but they may also be\rassumed to be carrying rations, canteens, rope, torches or\rlanterns, and other bits of gear one might expect from prepared\rtravelers in the wilderness. Loadouts provides several\rkits for this purpose.",
 			"reference": "DFA1:43"
 		}
 	],

@@ -32,7 +32,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": -10
+								"points": -10,
+								"current_level": 1
 							}
 						},
 						{
@@ -48,7 +49,7 @@
 								{
 									"id": "mLDbRlvh8EgtpWYJc",
 									"name": "No Fine Manipulators",
-									"cost": -40,
+									"cost_adj": "-40%",
 									"disabled": true
 								}
 							],
@@ -64,7 +65,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 20
+								"points": 20,
+								"current_level": 1
 							}
 						},
 						{
@@ -88,7 +90,8 @@
 							"can_level": true,
 							"levels": 4,
 							"calc": {
-								"points": 80
+								"points": 80,
+								"current_level": 4
 							}
 						}
 					],
@@ -103,6 +106,13 @@
 						{
 							"id": "TubfzPRBM-fj2c7v8",
 							"name": "10 points chosen from",
+							"template_picker": {
+								"type": "points",
+								"qualifier": {
+									"compare": "is",
+									"qualifier": 10
+								}
+							},
 							"children": [
 								{
 									"id": "tkn6p5rq-p7wLo2ji",
@@ -124,7 +134,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 2
+										"points": 2,
+										"current_level": 1
 									}
 								},
 								{
@@ -147,7 +158,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 2
+										"points": 2,
+										"current_level": 1
 									}
 								},
 								{
@@ -170,7 +182,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 2
+										"points": 2,
+										"current_level": 1
 									}
 								},
 								{
@@ -193,7 +206,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 2
+										"points": 2,
+										"current_level": 1
 									}
 								},
 								{
@@ -209,8 +223,7 @@
 											"id": "mGK7HOWR7DcRmcM-1",
 											"name": "Photographic",
 											"reference": "B51",
-											"cost": 5,
-											"cost_type": "points",
+											"cost_adj": "5",
 											"disabled": true
 										}
 									],
@@ -232,8 +245,7 @@
 											"id": "mE4TUcEZCc246K4Bw",
 											"name": "Photographic",
 											"reference": "B51",
-											"cost": 5,
-											"cost_type": "points"
+											"cost_adj": "5"
 										}
 									],
 									"base_points": 5,
@@ -254,7 +266,7 @@
 											"id": "mILAXmE6q1Iw830HG",
 											"name": "Remote",
 											"reference": "P48",
-											"cost": 50,
+											"cost_adj": "50%",
 											"disabled": true
 										}
 									],
@@ -319,78 +331,69 @@
 											"id": "m1rkIokO9I_r_L7If",
 											"name": "Native",
 											"reference": "B23",
-											"cost": -6,
-											"cost_type": "points",
+											"cost_adj": "-6",
 											"disabled": true
 										},
 										{
 											"id": "m7y4BxO46FWdrO_aN",
 											"name": "Spoken",
 											"reference": "B24",
-											"notes": "None",
-											"cost_type": "points",
+											"local_notes": "None",
 											"disabled": true
 										},
 										{
 											"id": "mBW8ZBytYI9XNeYoA",
 											"name": "Spoken",
 											"reference": "B24",
-											"notes": "Broken",
-											"cost": 1,
-											"cost_type": "points",
+											"local_notes": "Broken",
+											"cost_adj": "1",
 											"disabled": true
 										},
 										{
 											"id": "mB7EGBkUKh403-rRy",
 											"name": "Spoken",
 											"reference": "B24",
-											"notes": "Accented",
-											"cost": 2,
-											"cost_type": "points",
+											"local_notes": "Accented",
+											"cost_adj": "2",
 											"disabled": true
 										},
 										{
 											"id": "mytVTjc92VMCogeu1",
 											"name": "Spoken",
 											"reference": "B24",
-											"notes": "Native",
-											"cost": 3,
-											"cost_type": "points",
+											"local_notes": "Native",
+											"cost_adj": "3",
 											"disabled": true
 										},
 										{
 											"id": "m28BqWPacwkkD0CJa",
 											"name": "Written",
 											"reference": "B24",
-											"notes": "None",
-											"cost_type": "points",
+											"local_notes": "None",
 											"disabled": true
 										},
 										{
 											"id": "m5TwL9Ef-dzwm6cPw",
 											"name": "Written",
 											"reference": "B24",
-											"notes": "Broken",
-											"cost": 1,
-											"cost_type": "points",
+											"local_notes": "Broken",
+											"cost_adj": "1",
 											"disabled": true
 										},
 										{
 											"id": "m1pKs8VAhnpy0W62u",
 											"name": "Written",
 											"reference": "B24",
-											"notes": "Accented",
-											"cost": 2,
-											"cost_type": "points",
+											"local_notes": "Accented",
+											"cost_adj": "2",
 											"disabled": true
 										},
 										{
 											"id": "mY5XxcYn10G84DPiA",
 											"name": "Written",
 											"reference": "B24",
-											"notes": "Native",
-											"cost": 3,
-											"cost_type": "points",
+											"local_notes": "Native",
+											"cost_adj": "3",
 											"disabled": true
 										}
 									],
@@ -402,7 +405,7 @@
 									"id": "tG3B2zulR-O6gfCuQ",
 									"name": "Patron",
 									"reference": "B72",
-									"notes": "Note that if you take Enemy (Mages’ Guild), you may not take Duty (To Mages’ Guild) or Patron (Mages’ Guild), unless the campaign features rival guilds.",
+									"local_notes": "Note that if you take Enemy (Mages’ Guild), you may not take Duty (To Mages’ Guild) or Patron (Mages’ Guild), unless the campaign features rival guilds.",
 									"tags": [
 										"Advantage",
 										"Social"
@@ -412,174 +415,160 @@
 											"id": "mCOx9c_nVJDzaAbrJ",
 											"name": "@Who: Individual with 150% of PC's starting points@",
 											"reference": "B72",
-											"cost": 10,
-											"cost_type": "points",
+											"cost_adj": "10",
 											"disabled": true
 										},
 										{
 											"id": "m6IaMDyvFIkkAMXeh",
 											"name": "@Who: Organization with assets of at least 1000 times starting wealth@",
 											"reference": "B72",
-											"cost": 10,
-											"cost_type": "points",
+											"cost_adj": "10",
 											"disabled": true
 										},
 										{
 											"id": "m1sVohEFX4Xeigh7H",
 											"name": "@Who: Individual with twice the PC's starting points@",
 											"reference": "B72",
-											"cost": 15,
-											"cost_type": "points",
+											"cost_adj": "15",
 											"disabled": true
 										},
 										{
 											"id": "mj-v8ff6rAjq8kTCf",
 											"name": "Mages Guild",
 											"reference": "B72",
-											"cost": 15,
-											"cost_type": "points"
+											"cost_adj": "15"
 										},
 										{
 											"id": "mqQi5Xgs5UbofIiun",
 											"name": "@Who: An ultra-powerful individual@",
 											"reference": "B72",
-											"cost": 20,
-											"cost_type": "points",
+											"cost_adj": "20",
 											"disabled": true
 										},
 										{
 											"id": "mDRjVodcsfeAzb-C9",
 											"name": "@Who: Organization with assets of at least 100000 times starting wealth@",
 											"reference": "B72",
-											"cost": 20,
-											"cost_type": "points",
+											"cost_adj": "20",
 											"disabled": true
 										},
 										{
 											"id": "mmPMc8QkZmLJILs-w",
 											"name": "@Who: Organization with assets of at least 1000000 times starting wealth@",
 											"reference": "B72",
-											"cost": 25,
-											"cost_type": "points",
+											"cost_adj": "25",
 											"disabled": true
 										},
 										{
 											"id": "mTkCbehjDCO9pWfzD",
 											"name": "@Who: A national government or giant multi-national organization@",
 											"reference": "B72",
-											"cost": 30,
-											"cost_type": "points",
+											"cost_adj": "30",
 											"disabled": true
 										},
 										{
 											"id": "mufmjqty9fD-G4TbG",
 											"name": "@Who: A deity@",
 											"reference": "B72",
-											"cost": 30,
-											"cost_type": "points",
+											"cost_adj": "30",
 											"disabled": true
 										},
 										{
 											"id": "m4yrn9zv9YXv95kkh",
 											"name": "Appears almost all the time",
 											"reference": "B36",
-											"notes": "15-",
-											"cost": 3,
-											"cost_type": "multiplier",
+											"local_notes": "15-",
+											"cost_adj": "x3",
 											"disabled": true
 										},
 										{
 											"id": "mloyh856-ouVGZ_rf",
 											"name": "Appears quite often",
 											"reference": "B36",
-											"notes": "12-",
-											"cost": 2,
-											"cost_type": "multiplier",
+											"local_notes": "12-",
+											"cost_adj": "x2",
 											"disabled": true
 										},
 										{
 											"id": "mIaIhznUGRLuo02Kq",
 											"name": "Appears fairly often",
 											"reference": "B36",
-											"notes": "9-",
-											"cost": 1,
-											"cost_type": "multiplier",
+											"local_notes": "9-",
+											"cost_adj": "x1",
 											"disabled": true
 										},
 										{
 											"id": "mESK2VBfeldf_gIqX",
 											"name": "Appears quite rarely",
 											"reference": "B36",
-											"notes": "6-",
-											"cost": 0.5,
-											"cost_type": "multiplier"
+											"local_notes": "6-",
+											"cost_adj": "x0.5"
 										},
 										{
 											"id": "mHsARwlr2-vrHzxqv",
 											"name": "Equipment",
 											"reference": "B73",
-											"notes": "@Equipment worth no more than average starting wealth@",
-											"cost": 50,
+											"local_notes": "@Equipment worth no more than average starting wealth@",
+											"cost_adj": "50%",
 											"disabled": true
 										},
 										{
 											"id": "miG33160_YgiE2rql",
 											"name": "Equipment",
 											"reference": "B73",
-											"notes": "@Equipment worth more than average starting wealth@",
-											"cost": 100,
+											"local_notes": "@Equipment worth more than average starting wealth@",
+											"cost_adj": "100%",
 											"disabled": true
 										},
 										{
 											"id": "mRrnog68Vzkp-2XJJ",
 											"name": "Highly Accessible",
 											"reference": "B73",
-											"cost": 50,
+											"cost_adj": "50%",
 											"disabled": true
 										},
 										{
 											"id": "m4vpTTk4cniJpKUfj",
 											"name": "Special Abilities",
 											"reference": "B73",
-											"notes": "@Extensive social or political power@",
-											"cost": 50,
+											"local_notes": "@Extensive social or political power@",
+											"cost_adj": "50%",
 											"disabled": true
 										},
 										{
 											"id": "mt-XRvBMkkkkWWlHQ",
 											"name": "Special Abilities",
 											"reference": "B73",
-											"notes": "@Magical powers in a non-magical world, higher TL equipment, grants special powers or is supernatural@",
-											"cost": 100,
+											"local_notes": "@Magical powers in a non-magical world, higher TL equipment, grants special powers or is supernatural@",
+											"cost_adj": "100%",
 											"disabled": true
 										},
 										{
 											"id": "m0dPmlcvFZrakAUTP",
 											"name": "Minimal Interventions",
 											"reference": "B73",
-											"cost": -50,
+											"cost_adj": "-50%",
 											"disabled": true
 										},
 										{
 											"id": "mm4VHO-seFzj_guc_",
 											"name": "Secret",
 											"reference": "B73",
-											"cost": -50,
+											"cost_adj": "-50%",
 											"disabled": true
 										},
 										{
 											"id": "mBEWR23Wd0RYOC3bX",
 											"name": "Unwilling",
 											"reference": "B74",
-											"cost": -50,
+											"cost_adj": "-50%",
 											"disabled": true
 										},
 										{
 											"id": "m683k4A_oG0Srnd7Q",
 											"name": "Favor",
 											"reference": "B55",
-											"cost": 0.2,
-											"cost_type": "multiplier",
+											"cost_adj": "x0.2",
 											"disabled": true
 										}
 									],
@@ -591,7 +580,7 @@
 									"id": "t0IocPg7lzjW1Tbig",
 									"name": "Signature Gear",
 									"reference": "B85",
-									"notes": "For equipment normally bought with money, each point gives goods worth up to 50% of the average campaign starting wealth (but never cash).",
+									"local_notes": "For equipment normally bought with money, each point gives goods worth up to 50% of the average campaign starting wealth (but never cash).",
 									"tags": [
 										"Advantage",
 										"Social"
@@ -600,7 +589,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 1
+										"points": 1,
+										"current_level": 1
 									}
 								}
 							],
@@ -621,57 +611,57 @@
 								{
 									"id": "mGRpULz8NgnQsB1pP",
 									"name": "Dance",
-									"cost": -40,
+									"cost_adj": "-40%",
 									"affects": "levels_only",
 									"disabled": true
 								},
 								{
 									"id": "ma-H3fnQ6lXKxZz7N",
 									"name": "Dark-Aspected",
-									"cost": -50,
+									"cost_adj": "-50%",
 									"affects": "levels_only",
 									"disabled": true
 								},
 								{
 									"id": "mgcL4wVPSJ5bImOMt",
 									"name": "Day-Aspected",
-									"cost": -40,
+									"cost_adj": "-40%",
 									"affects": "levels_only",
 									"disabled": true
 								},
 								{
 									"id": "mFHUPl6BdL02XclZm",
 									"name": "Musical",
-									"cost": -50,
+									"cost_adj": "-50%",
 									"affects": "levels_only",
 									"disabled": true
 								},
 								{
 									"id": "m7hhkuZ6srqskR4yw",
 									"name": "Night-Aspected",
-									"cost": -40,
+									"cost_adj": "-40%",
 									"affects": "levels_only",
 									"disabled": true
 								},
 								{
 									"id": "mxxmAOUoexB6aXSKl",
 									"name": "One College",
-									"notes": "@College@",
-									"cost": -40,
+									"local_notes": "@College@",
+									"cost_adj": "-40%",
 									"affects": "levels_only",
 									"disabled": true
 								},
 								{
 									"id": "m4_dygDSdos5OwL4J",
 									"name": "Solitary",
-									"cost": -40,
+									"cost_adj": "-40%",
 									"affects": "levels_only",
 									"disabled": true
 								},
 								{
 									"id": "m8QOiq0w_rWnXdj_c",
 									"name": "Song",
-									"cost": -40,
+									"cost_adj": "-40%",
 									"affects": "levels_only",
 									"disabled": true
 								}
@@ -699,7 +689,8 @@
 							"can_level": true,
 							"levels": 3,
 							"calc": {
-								"points": 35
+								"points": 35,
+								"current_level": 3
 							}
 						}
 					],
@@ -714,6 +705,13 @@
 						{
 							"id": "TdB8knIChJA77LN5r",
 							"name": "-25 points chosen from",
+							"template_picker": {
+								"type": "points",
+								"qualifier": {
+									"compare": "is",
+									"qualifier": -25
+								}
+							},
 							"children": [
 								{
 									"id": "tJRGiLjbVIf5IlhUz",
@@ -729,69 +727,60 @@
 											"id": "mjpjGvGXzzkaA7Sdr",
 											"name": "Cost: Cheap",
 											"reference": "B122",
-											"cost": -5,
-											"cost_type": "points"
+											"cost_adj": "-5"
 										},
 										{
 											"id": "meHSfQ5W88Q5KML3P",
 											"name": "Cost: Expensive",
 											"reference": "B122",
-											"cost": -10,
-											"cost_type": "points",
+											"cost_adj": "-10",
 											"disabled": true
 										},
 										{
 											"id": "mhK8Y2-WFDzcSjomX",
 											"name": "Cost: Very Expensive",
 											"reference": "B122",
-											"cost": -20,
-											"cost_type": "points",
+											"cost_adj": "-20",
 											"disabled": true
 										},
 										{
 											"id": "m5zJFxC-4Oxy_oJfX",
 											"name": "Effects: Hallucinogenic",
 											"reference": "B122",
-											"cost": -10,
-											"cost_type": "points",
+											"cost_adj": "-10",
 											"disabled": true
 										},
 										{
 											"id": "mOecFn8Ck0gYI8aNo",
 											"name": "Effects: Highly Addictive (-5 on withdrawal roll)",
 											"reference": "B122",
-											"cost": -5,
-											"cost_type": "points"
+											"cost_adj": "-5"
 										},
 										{
 											"id": "m7NtYeLztWXQNl6Mm",
 											"name": "Effects: Incapacitating",
 											"reference": "B122",
-											"cost": -10,
-											"cost_type": "points",
+											"cost_adj": "-10",
 											"disabled": true
 										},
 										{
 											"id": "mbfvqyOCzGBN1ZMdu",
 											"name": "Effects: Totally Addictive (-10 on withdrawal roll)",
 											"reference": "B122",
-											"cost": -10,
-											"cost_type": "points",
+											"cost_adj": "-10",
 											"disabled": true
 										},
 										{
 											"id": "mGs8ri3F-8TapBZkE",
 											"name": "Illegal",
 											"reference": "B122",
-											"cost_type": "points",
 											"disabled": true
 										},
 										{
 											"id": "meSonOLtdil4bth1u",
 											"name": "Legal",
 											"reference": "B122",
-											"cost": 5,
-											"cost_type": "points"
+											"cost_adj": "5"
 										}
 									],
 									"calc": {
@@ -854,7 +843,7 @@
 									"id": "tgSGskkusOL0iuDk6",
 									"name": "Duty (Mages' Guild)",
 									"reference": "B133",
-									"notes": "Note that if you take Enemy (Mages’ Guild), you may not take Duty (To Mages’ Guild) or Patron (Mages’ Guild), unless the campaign features rival guilds.",
+									"local_notes": "Note that if you take Enemy (Mages’ Guild), you may not take Duty (To Mages’ Guild) or Patron (Mages’ Guild), unless the campaign features rival guilds.",
 									"tags": [
 										"Disadvantage",
 										"Social"
@@ -863,49 +852,42 @@
 										{
 											"id": "man6MkqiV9cJKlBgU",
 											"name": "FR: 6",
-											"cost": -2,
-											"cost_type": "points",
+											"cost_adj": "-2",
 											"disabled": true
 										},
 										{
 											"id": "mu52nSiRv2xC0lSlf",
 											"name": "FR: 9",
-											"cost": -5,
-											"cost_type": "points"
+											"cost_adj": "-5"
 										},
 										{
 											"id": "mipEB347ceobZwgHI",
 											"name": "FR: 12",
-											"cost": -10,
-											"cost_type": "points",
+											"cost_adj": "-10",
 											"disabled": true
 										},
 										{
 											"id": "mZIJcqNHS5ZsBLZe0",
 											"name": "FR: 15",
-											"cost": -15,
-											"cost_type": "points",
+											"cost_adj": "-15",
 											"disabled": true
 										},
 										{
 											"id": "mhnYS5RjoYdioMkpe",
 											"name": "Extremely Hazardous",
-											"cost": -5,
-											"cost_type": "points",
+											"cost_adj": "-5",
 											"disabled": true
 										},
 										{
 											"id": "mxZNtWBqkkL_NEsCf",
 											"name": "Involuntary",
-											"cost": -5,
-											"cost_type": "points",
+											"cost_adj": "-5",
 											"disabled": true
 										},
 										{
 											"id": "mLD5x-ZW35I9pOtgF",
 											"name": "Nonhazardous",
-											"cost": 5,
-											"cost_type": "points",
+											"cost_adj": "5",
 											"disabled": true
 										}
 									],
@@ -917,7 +899,7 @@
 									"id": "tt6M9YPtYIq82WQ4T",
 									"name": "Enemy (Mages' Guild)",
 									"reference": "B135",
-									"notes": "Note that if you take Enemy (Mages’ Guild), you may not take Duty (To Mages’ Guild) or Patron (Mages’ Guild), unless the campaign features rival guilds.",
+									"local_notes": "Note that if you take Enemy (Mages’ Guild), you may not take Duty (To Mages’ Guild) or Patron (Mages’ Guild), unless the campaign features rival guilds.",
 									"tags": [
 										"Disadvantage",
 										"Social"
@@ -927,150 +909,132 @@
 											"id": "mCECLXXHdiDsgMLnG",
 											"name": "Weak Individual",
 											"reference": "B135",
-											"notes": "50% of your starting points",
-											"cost": -5,
-											"cost_type": "points",
+											"local_notes": "50% of your starting points",
+											"cost_adj": "-5",
 											"disabled": true
 										},
 										{
 											"id": "mjDtD0ShC7tXT6bst",
 											"name": "Equal Individual",
 											"reference": "B135",
-											"notes": "100% of your starting points",
-											"cost": -10,
-											"cost_type": "points",
+											"local_notes": "100% of your starting points",
+											"cost_adj": "-10",
 											"disabled": true
 										},
 										{
 											"id": "mTclj3UDnBM7NdEdO",
 											"name": "Powerful Individual",
 											"reference": "B135",
-											"notes": "\u003e150% of your starting points",
-											"cost": -20,
-											"cost_type": "points",
+											"local_notes": "\\\u003e150% of your starting points",
+											"cost_adj": "-20",
 											"disabled": true
 										},
 										{
 											"id": "mn2xylgoLWZ29i-RC",
 											"name": "Weak Group",
 											"reference": "B135",
-											"cost": -10,
-											"cost_type": "points",
+											"cost_adj": "-10",
 											"disabled": true
 										},
 										{
 											"id": "ma4G53HdOB49aZfgv",
 											"name": "Medium Group",
 											"reference": "B135",
-											"cost": -20,
-											"cost_type": "points",
+											"cost_adj": "-20",
 											"disabled": true
 										},
 										{
 											"id": "mo2zipWb5lWETvBH5",
 											"name": "Appears almost all the time",
 											"reference": "B36",
-											"notes": "15-",
-											"cost": 3,
-											"cost_type": "multiplier",
+											"local_notes": "15-",
+											"cost_adj": "x3",
 											"disabled": true
 										},
 										{
 											"id": "mSDQGZL2apEyne2uw",
 											"name": "Appears quite often",
 											"reference": "B36",
-											"notes": "12-",
-											"cost": 2,
-											"cost_type": "multiplier",
+											"local_notes": "12-",
+											"cost_adj": "x2",
 											"disabled": true
 										},
 										{
 											"id": "mqP1jabSVz2FOdos9",
 											"name": "Appears fairly often",
 											"reference": "B36",
-											"notes": "9-",
-											"cost": 1,
-											"cost_type": "multiplier",
+											"local_notes": "9-",
+											"cost_adj": "x1",
 											"disabled": true
 										},
 										{
 											"id": "mAMgIFVnXQO95YxIo",
 											"name": "Appears quite rarely",
 											"reference": "B36",
-											"notes": "6-",
-											"cost": 0.5,
-											"cost_type": "multiplier"
+											"local_notes": "6-",
+											"cost_adj": "x0.5"
 										},
 										{
 											"id": "mB4bZEx7hrDWYMPTu",
 											"name": "Large/Powerful Group",
 											"reference": "B135",
-											"cost": -30,
-											"cost_type": "points"
+											"cost_adj": "-30"
 										},
 										{
 											"id": "mFmvhyrTsG1bhn38T",
 											"name": "Utterly Formidable Group",
 											"reference": "B135",
-											"cost": -40,
-											"cost_type": "points",
+											"cost_adj": "-40",
 											"disabled": true
 										},
 										{
 											"id": "m2IskirVmmEZVeM5D",
 											"name": "Unknown",
 											"reference": "B135",
-											"cost": -5,
-											"cost_type": "points",
+											"cost_adj": "-5",
 											"disabled": true
 										},
 										{
 											"id": "mXxURNBDBYafcxuFx",
 											"name": "Evil Twin",
 											"reference": "B135",
-											"cost_type": "points",
 											"disabled": true
 										},
 										{
 											"id": "m5fkh9qtPlCiMp6FP",
 											"name": "Evil Twin",
 											"reference": "B135",
-											"notes": "More skilled or extra abilities",
-											"cost": -5,
-											"cost_type": "points",
+											"local_notes": "More skilled or extra abilities",
+											"cost_adj": "-5",
 											"disabled": true
 										},
 										{
 											"id": "mkxtiQR53qdgQsYYE",
 											"name": "Evil Twin",
 											"reference": "B135",
-											"notes": "More skilled and extra abilities",
-											"cost": -10,
-											"cost_type": "points",
+											"local_notes": "More skilled and extra abilities",
+											"cost_adj": "-10",
 											"disabled": true
 										},
 										{
 											"id": "mtmZPHkjG6j8QcweD",
 											"name": "Watcher",
 											"reference": "B135",
-											"cost": 0.25,
-											"cost_type": "multiplier",
+											"cost_adj": "x0.25",
 											"disabled": true
 										},
 										{
 											"id": "mpeZR6Kf1XphEPdxH",
 											"name": "Rival",
 											"reference": "B135",
-											"cost": 0.5,
-											"cost_type": "multiplier",
+											"cost_adj": "x0.5",
 											"disabled": true
 										},
 										{
 											"id": "mMht7v2NNEnlKs40x",
 											"name": "Hunter",
 											"reference": "B135",
-											"cost": 1,
-											"cost_type": "multiplier",
+											"cost_adj": "x1",
 											"disabled": true
 										}
 									],
@@ -1104,7 +1068,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": -2
+										"points": -2,
+										"current_level": 1
 									}
 								},
 								{
@@ -1160,7 +1125,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": -3
+										"points": -3,
+										"current_level": 1
 									}
 								},
 								{
@@ -1180,7 +1146,7 @@
 									"id": "t68psvCokCuhqV17X",
 									"name": "Obsession",
 									"reference": "B146",
-									"notes": "Acquiring magical power",
+									"local_notes": "Acquiring magical power",
 									"tags": [
 										"Disadvantage",
 										"Physical"
@@ -1190,16 +1156,14 @@
 											"id": "m1sOkJlIcw-UAtvex",
 											"name": "Short term",
 											"reference": "B146",
-											"cost": -5,
-											"cost_type": "points",
+											"cost_adj": "-5",
 											"disabled": true
 										},
 										{
 											"id": "mKHerDRnh1Rtdzl8G",
 											"name": "Long term",
 											"reference": "B146",
-											"cost": -10,
-											"cost_type": "points"
+											"cost_adj": "-10"
 										}
 									],
 									"calc": {
@@ -1210,7 +1174,7 @@
 									"id": "tshkiuoq4gQBPQkdY",
 									"name": "Obsession",
 									"reference": "B146",
-									"notes": "Acquiring magical power",
+									"local_notes": "Acquiring magical power",
 									"tags": [
 										"Disadvantage",
 										"Physical"
@@ -1220,15 +1184,13 @@
 											"id": "mn45Kkq0Phbb1OrF7",
 											"name": "Short term",
 											"reference": "B146",
-											"cost": -5,
-											"cost_type": "points"
+											"cost_adj": "-5"
 										},
 										{
 											"id": "mrJUu3PPOGbYHir7d",
 											"name": "Long term",
 											"reference": "B146",
-											"cost": -10,
-											"cost_type": "points",
+											"cost_adj": "-10",
 											"disabled": true
 										}
 									],
@@ -1254,7 +1216,7 @@
 									"id": "t38UBbBecgwWa3PQn",
 									"name": "Overweight",
 									"reference": "B19",
-									"notes": "+1 ST vs. knockback",
+									"local_notes": "+1 ST vs. knockback",
 									"tags": [
 										"Physical",
 										"Quirk"
@@ -1372,23 +1334,20 @@
 											"id": "mMYnq0xs1aweTU2mh",
 											"name": "Minor",
 											"reference": "B161",
-											"cost": -5,
-											"cost_type": "points"
+											"cost_adj": "-5"
 										},
 										{
 											"id": "mntkfHv3u-gbNA-5S",
 											"name": "Major",
 											"reference": "B161",
-											"cost": -10,
-											"cost_type": "points",
+											"cost_adj": "-10",
 											"disabled": true
 										},
 										{
 											"id": "mUF4jqfcNHdGMd3Zi",
 											"name": "Great",
 											"reference": "B161",
-											"cost": -15,
-											"cost_type": "points",
+											"cost_adj": "-15",
 											"disabled": true
 										}
 									],
@@ -2638,6 +2597,7 @@
 									"weapons": [
 										{
 											"id": "WjwvzZ0Vraojh8eKR",
+											"sv": 1,
 											"damage": {
 												"type": "burn/point",
 												"base": "1d-1"
@@ -2897,6 +2857,7 @@
 									"weapons": [
 										{
 											"id": "wC9XtHvylt56f2VNd",
+											"sv": 1,
 											"damage": {
 												"type": "cr +1d/point",
 												"st": "thr",
@@ -3317,6 +3278,7 @@
 									"weapons": [
 										{
 											"id": "wGxjqXQUMEbzIZv2z",
+											"sv": 1,
 											"damage": {
 												"type": "cr +1d",
 												"st": "thr",
@@ -4823,7 +4785,7 @@
 									"id": "pMZKcMBwF8xzoYscY",
 									"name": "Icy Weapon",
 									"reference": "M185",
-									"notes": "+2 freezing damage to melee weapons",
+									"local_notes": "+2 freezing damage to melee weapons",
 									"tags": [
 										"Water"
 									],

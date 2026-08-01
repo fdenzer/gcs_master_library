@@ -16,7 +16,7 @@
 							"id": "t5Pf0EXgjXfK89joP",
 							"name": "Style Familiarity",
 							"reference": "MA49",
-							"notes": "Double-Knife",
+							"local_notes": "Double-Knife",
 							"tags": [
 								"Mental",
 								"Perk"
@@ -30,7 +30,7 @@
 							"id": "t0JegNkPpiz51Fay8",
 							"name": "Armor Familiarity (Main-Gauche)",
 							"reference": "MA49",
-							"notes": "Let you ignore one encumbrance level",
+							"local_notes": "Let you ignore one encumbrance level",
 							"tags": [
 								"Mental",
 								"Perk"
@@ -45,7 +45,7 @@
 							"id": "txbY21wVhfwHVyDkV",
 							"name": "Form Mastery (Knife)",
 							"reference": "MA50",
-							"notes": "Let you switch skill at any time",
+							"local_notes": "Let you switch skill at any time",
 							"tags": [
 								"Mental",
 								"Perk"
@@ -60,7 +60,7 @@
 							"id": "tXlm4TIgYVHfHVAlu",
 							"name": "Off-Hand Weapon Training (Knife)",
 							"reference": "MA50",
-							"notes": "Replaces equal-named technique on p. B232",
+							"local_notes": "Replaces equal-named technique on p. B232",
 							"tags": [
 								"Mental",
 								"Perk"
@@ -89,7 +89,7 @@
 							"id": "t3UtvNCc9TvFGcY_y",
 							"name": "Weapon Adaptation (Shortsword to Knife)",
 							"reference": "MA52",
-							"notes": "Let you use one class of weapons with a different skill.",
+							"local_notes": "Let you use one class of weapons with a different skill.",
 							"tags": [
 								"Mental",
 								"Perk"
@@ -127,7 +127,7 @@
 							"id": "tyJbHYh6sCv9t_WTH",
 							"name": "Combat Reflexes",
 							"reference": "B43",
-							"notes": "Never freeze",
+							"local_notes": "Never freeze",
 							"tags": [
 								"Advantage",
 								"Mental"
@@ -214,60 +214,89 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 0
+								"points": 0,
+								"current_level": 0
 							}
 						},
 						{
-							"id": "t2F-V5vk_HAvP4Sut",
-							"name": "Enhanced Parry (Knife)",
+							"id": "tbmmqv55kr8PY9fGQ",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tDw6GZRxayNGMc8wW"
+							},
+							"name": "Enhanced Parry (@Melee weapon skill@)",
 							"reference": "B51,MA43",
 							"tags": [
 								"Advantage",
 								"Mental"
 							],
+							"replacements": {
+								"Melee weapon skill": "Knife"
+							},
 							"disabled": true,
 							"points_per_level": 5,
 							"features": [
 								{
-									"type": "conditional_modifier",
-									"situation": "to Parry with Knnife",
-									"amount": 1
+									"type": "weapon_parry_bonus",
+									"selection_type": "weapons_with_required_skill",
+									"name": {
+										"compare": "is",
+										"qualifier": "@Melee weapon skill@"
+									},
+									"amount": 1,
+									"leveled": true
 								}
 							],
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 0
+								"points": 0,
+								"current_level": 0
 							}
 						},
 						{
-							"id": "tNZO9Wjb91V6S8PxL",
-							"name": "Enhanced Parry (Main-Gauche)",
+							"id": "tX3YWeUOBzT8-SYE-",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tDw6GZRxayNGMc8wW"
+							},
+							"name": "Enhanced Parry (@Melee weapon skill@)",
 							"reference": "B51,MA43",
 							"tags": [
 								"Advantage",
 								"Mental"
 							],
+							"replacements": {
+								"Melee weapon skill": "Main Gauche"
+							},
 							"disabled": true,
 							"points_per_level": 5,
 							"features": [
 								{
-									"type": "conditional_modifier",
-									"situation": "to Parry with Main-Gauche",
-									"amount": 1
+									"type": "weapon_parry_bonus",
+									"selection_type": "weapons_with_required_skill",
+									"name": {
+										"compare": "is",
+										"qualifier": "@Melee weapon skill@"
+									},
+									"amount": 1,
+									"leveled": true
 								}
 							],
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 0
+								"points": 0,
+								"current_level": 0
 							}
 						},
 						{
 							"id": "tfwLD6z1m5I9D1tOL",
 							"name": "Indomitable",
 							"reference": "B60",
-							"notes": "Impossible to influence through ordinary words or actions",
+							"local_notes": "Impossible to influence through ordinary words or actions",
 							"tags": [
 								"Advantage",
 								"Mental"
@@ -282,7 +311,7 @@
 							"id": "tsos4UmUrNX06GuyR",
 							"name": "Bloodlust",
 							"reference": "B125",
-							"notes": "You must make a self-control roll whenever you need to accept a surrender, evade a sentry, take a prisoner, etc.",
+							"local_notes": "You must make a self-control roll whenever you need to accept a surrender, evade a sentry, take a prisoner, etc.",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -307,7 +336,7 @@
 							"id": "tX_cpRCrhUtEONLSE",
 							"name": "Off-Hand Weapon Training (Shortsword)",
 							"reference": "MA50",
-							"notes": "Replaces equal-named technique on p. B232",
+							"local_notes": "Replaces equal-named technique on p. B232",
 							"tags": [
 								"Mental",
 								"Perk"
@@ -1349,6 +1378,7 @@
 							"weapons": [
 								{
 									"id": "wkLeoFdoT9054-sc-",
+									"sv": 1,
 									"damage": {
 										"type": "",
 										"st": "thr",
@@ -1428,7 +1458,7 @@
 	"notes": [
 		{
 			"id": "n_aDRyQuLSfpgw4yG",
-			"text": "The template as written has \"Fast-Draw (Shortsword)\" however the skill \"Fast-Draw (Sword)\" is for anything bigger than a knife so would be the appropriate skill for the Main-Gauche",
+			"markdown": "The template as written has \"Fast-Draw (Shortsword)\" however the skill \"Fast-Draw (Sword)\" is for anything bigger than a knife so would be the appropriate skill for the Main-Gauche",
 			"reference": "B194",
 			"reference_highlight": "blade larger than a knife"
 		}

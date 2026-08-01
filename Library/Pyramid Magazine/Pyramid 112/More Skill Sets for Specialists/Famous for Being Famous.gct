@@ -15,7 +15,7 @@
 							"id": "tDf7FCqZ8lvhbUl8p",
 							"name": "Luck",
 							"reference": "B66",
-							"notes": "Usable once per hour of play",
+							"local_notes": "Usable once per hour of play",
 							"tags": [
 								"Advantage",
 								"Mental"
@@ -25,29 +25,29 @@
 									"id": "mkmwldVZq3VMeDYmc",
 									"name": "Active",
 									"reference": "B66",
-									"cost": -40,
+									"cost_adj": "-40%",
 									"disabled": true
 								},
 								{
 									"id": "m2LAY_0mZlUqMZ7Ex",
 									"name": "Aspected",
 									"reference": "B66",
-									"notes": "@Aspect@",
-									"cost": -20,
+									"local_notes": "@Aspect@",
+									"cost_adj": "-20%",
 									"disabled": true
 								},
 								{
 									"id": "mfuTK-BP_KN3-hWnn",
 									"name": "Defensive",
 									"reference": "B66",
-									"cost": -20,
+									"cost_adj": "-20%",
 									"disabled": true
 								},
 								{
 									"id": "meas0A8_wbqLUbHgh",
 									"name": "Wishing",
 									"reference": "P59",
-									"cost": 100,
+									"cost_adj": "100%",
 									"disabled": true
 								}
 							],
@@ -69,14 +69,14 @@
 									"id": "m3vWUZyiRqKEdW6Ks",
 									"name": "Wishing",
 									"reference": "P73",
-									"cost": 100,
+									"cost_adj": "100%",
 									"disabled": true
 								},
 								{
 									"id": "myCV9a-ReoH9r1vu_",
 									"name": "Wishing",
 									"reference": "P73",
-									"notes": "For others only",
+									"local_notes": "For others only",
 									"disabled": true
 								}
 							],
@@ -84,7 +84,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 15
+								"points": 15,
+								"current_level": 1
 							}
 						}
 					],
@@ -105,60 +106,53 @@
 							"id": "mh2zHtmA2ZoksbubQ",
 							"name": "People Affected",
 							"reference": "B27",
-							"notes": "Almost everyone",
-							"cost": 1,
-							"cost_type": "multiplier"
+							"local_notes": "Almost everyone",
+							"cost_adj": "x1"
 						},
 						{
 							"id": "mifoBGUIcO-rYjjII",
 							"name": "People Affected",
 							"reference": "B27",
-							"notes": "Almost everyone except @large class of people@",
-							"cost": 0.67,
-							"cost_type": "multiplier",
+							"local_notes": "Almost everyone except @large class of people@",
+							"cost_adj": "x0.67",
 							"disabled": true
 						},
 						{
 							"id": "m-ozuM16DDXPvd20u",
 							"name": "People Affected",
 							"reference": "B27",
-							"notes": "@Large class of people@",
-							"cost": 0.5,
-							"cost_type": "multiplier",
+							"local_notes": "@Large class of people@",
+							"cost_adj": "x0.5",
 							"disabled": true
 						},
 						{
 							"id": "mf67ArR0LqkwPXSYN",
 							"name": "People Affected",
 							"reference": "B27",
-							"notes": "@Small class of people@",
-							"cost": 0.33,
-							"cost_type": "multiplier",
+							"local_notes": "@Small class of people@",
+							"cost_adj": "x0.33",
 							"disabled": true
 						},
 						{
 							"id": "mHec3VxLNrMfCg6rj",
 							"name": "Recognized all the time",
 							"reference": "B28",
-							"cost": 1,
-							"cost_type": "multiplier"
+							"cost_adj": "x1"
 						},
 						{
 							"id": "m1k3UM70Sed9joqnk",
 							"name": "Recognized sometimes",
 							"reference": "B28",
-							"notes": "10-",
-							"cost": 0.5,
-							"cost_type": "multiplier",
+							"local_notes": "10-",
+							"cost_adj": "x0.5",
 							"disabled": true
 						},
 						{
 							"id": "mj-wd8vbpD47WyE9g",
 							"name": "Recognized occasionally",
 							"reference": "B28",
-							"notes": "7-",
-							"cost": 0.33,
-							"cost_type": "multiplier",
+							"local_notes": "7-",
+							"cost_adj": "x0.33",
 							"disabled": true
 						}
 					],
@@ -167,7 +161,8 @@
 					"can_level": true,
 					"levels": 2,
 					"calc": {
-						"points": 10
+						"points": 10,
+						"current_level": 2
 					}
 				}
 			],

@@ -30,7 +30,8 @@
 					"can_level": true,
 					"levels": 2,
 					"calc": {
-						"points": -20
+						"points": -20,
+						"current_level": 2
 					}
 				},
 				{
@@ -54,7 +55,8 @@
 					"can_level": true,
 					"levels": 2,
 					"calc": {
-						"points": -40
+						"points": -40,
+						"current_level": 2
 					}
 				},
 				{
@@ -78,14 +80,15 @@
 					"can_level": true,
 					"levels": 3,
 					"calc": {
-						"points": 60
+						"points": 60,
+						"current_level": 3
 					}
 				},
 				{
 					"id": "thRU2NAAJEV16Gg_o",
 					"name": "Low TL",
 					"reference": "B22",
-					"notes": "TL 10",
+					"local_notes": "TL 10",
 					"tags": [
 						"Disadvantage",
 						"Social"
@@ -94,7 +97,8 @@
 					"can_level": true,
 					"levels": 1,
 					"calc": {
-						"points": -5
+						"points": -5,
+						"current_level": 1
 					}
 				},
 				{
@@ -163,7 +167,8 @@
 					"can_level": true,
 					"levels": 2,
 					"calc": {
-						"points": 10
+						"points": 10,
+						"current_level": 2
 					}
 				},
 				{
@@ -178,6 +183,7 @@
 					"weapons": [
 						{
 							"id": "wh008Gqi5j3q1-77w",
+							"sv": 1,
 							"damage": {
 								"type": "cut",
 								"st": "thr",
@@ -209,6 +215,7 @@
 						},
 						{
 							"id": "wrKcSITtXrPASa7HT",
+							"sv": 1,
 							"damage": {
 								"type": "cut",
 								"st": "thr"
@@ -254,76 +261,67 @@
 							"id": "m0J5wkS-zz2HYa8A2",
 							"name": "Native",
 							"reference": "B23",
-							"cost": -6,
-							"cost_type": "points"
+							"cost_adj": "-6"
 						},
 						{
 							"id": "m6wXpDQ_pBVOEBqEW",
 							"name": "Spoken",
 							"reference": "B24",
-							"notes": "None",
-							"cost_type": "points",
+							"local_notes": "None",
 							"disabled": true
 						},
 						{
 							"id": "mb0_6UV3ot4lBlO7u",
 							"name": "Spoken",
 							"reference": "B24",
-							"notes": "Broken",
-							"cost": 1,
-							"cost_type": "points",
+							"local_notes": "Broken",
+							"cost_adj": "1",
 							"disabled": true
 						},
 						{
 							"id": "m-k3NZZd912dEU37R",
 							"name": "Spoken",
 							"reference": "B24",
-							"notes": "Accented",
-							"cost": 2,
-							"cost_type": "points",
+							"local_notes": "Accented",
+							"cost_adj": "2",
 							"disabled": true
 						},
 						{
 							"id": "mSk86PdoGaijZm70l",
 							"name": "Spoken",
 							"reference": "B24",
-							"notes": "Native",
-							"cost": 3,
-							"cost_type": "points"
+							"local_notes": "Native",
+							"cost_adj": "3"
 						},
 						{
 							"id": "ma8GTNExTLAU_bEyY",
 							"name": "Written",
 							"reference": "B24",
-							"notes": "None",
-							"cost_type": "points",
+							"local_notes": "None",
 							"disabled": true
 						},
 						{
 							"id": "mS-r0GVIAHIrrwcyV",
 							"name": "Written",
 							"reference": "B24",
-							"notes": "Broken",
-							"cost": 1,
-							"cost_type": "points",
+							"local_notes": "Broken",
+							"cost_adj": "1",
 							"disabled": true
 						},
 						{
 							"id": "mMgqVGr-aQIXjzBbg",
 							"name": "Written",
 							"reference": "B24",
-							"notes": "Accented",
-							"cost": 2,
-							"cost_type": "points",
+							"local_notes": "Accented",
+							"cost_adj": "2",
 							"disabled": true
 						},
 						{
 							"id": "m7S7XflQqWpF9rmro",
 							"name": "Written",
 							"reference": "B24",
-							"notes": "Native",
-							"cost": 3,
-							"cost_type": "points"
+							"local_notes": "Native",
+							"cost_adj": "3"
 						}
 					],
 					"calc": {
@@ -334,7 +332,7 @@
 					"id": "t6bpjTZ-rCmjKstfh",
 					"name": "Truthfulness",
 					"reference": "B159",
-					"notes": "Make a self-control roll whenever you must keep silent about an uncomfortable truth (lying by omission). Roll at -5 if you actually have to tell a falsehood! If you fail, you blurt out the truth, or stumble so much that your lie is obvious.",
+					"local_notes": "Make a self-control roll whenever you must keep silent about an uncomfortable truth (lying by omission). Roll at -5 if you actually have to tell a falsehood! If you fail, you blurt out the truth, or stumble so much that your lie is obvious.",
 					"tags": [
 						"Disadvantage",
 						"Mental"
@@ -369,13 +367,12 @@
 						{
 							"id": "mvnT_VttOmk_-Tcux",
 							"name": "Alternate Benefit",
-							"notes": "@Alternate Benefit@",
+							"local_notes": "@Alternate Benefit@",
 							"disabled": true
 						},
 						{
 							"id": "mt0Tm_OfkkzzQhYwz",
 							"name": "Alternative Cost",
-							"cost_type": "points",
 							"affects": "levels_only",
 							"disabled": true
 						}
@@ -547,7 +544,8 @@
 					"can_level": true,
 					"levels": 1,
 					"calc": {
-						"points": 15
+						"points": 15,
+						"current_level": 1
 					}
 				}
 			],

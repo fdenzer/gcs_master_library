@@ -43,7 +43,7 @@
 				"type": "integer",
 				"name": "ST",
 				"full_name": "Strength",
-				"attribute_base": "10",
+				"base": "10",
 				"cost_per_point": 10,
 				"cost_adj_percent_per_sm": 10
 			},
@@ -52,7 +52,7 @@
 				"type": "integer",
 				"name": "DX",
 				"full_name": "Dexterity",
-				"attribute_base": "10",
+				"base": "10",
 				"cost_per_point": 20
 			},
 			{
@@ -60,7 +60,7 @@
 				"type": "integer",
 				"name": "IQ",
 				"full_name": "Intelligence",
-				"attribute_base": "10",
+				"base": "10",
 				"cost_per_point": 20
 			},
 			{
@@ -68,21 +68,21 @@
 				"type": "integer",
 				"name": "HT",
 				"full_name": "Health",
-				"attribute_base": "10",
+				"base": "10",
 				"cost_per_point": 10
 			},
 			{
 				"id": "will",
 				"type": "integer",
 				"name": "Will",
-				"attribute_base": "$iq",
+				"base": "$iq",
 				"cost_per_point": 5
 			},
 			{
 				"id": "fright_check",
 				"type": "integer",
 				"name": "Fright Check",
-				"attribute_base": "$will",
+				"base": "$will",
 				"cost_per_point": 2
 			},
 			{
@@ -90,49 +90,49 @@
 				"type": "integer",
 				"name": "Per",
 				"full_name": "Perception",
-				"attribute_base": "$iq",
+				"base": "$iq",
 				"cost_per_point": 5
 			},
 			{
 				"id": "vision",
 				"type": "integer",
 				"name": "Vision",
-				"attribute_base": "$per",
+				"base": "$per",
 				"cost_per_point": 2
 			},
 			{
 				"id": "hearing",
 				"type": "integer",
 				"name": "Hearing",
-				"attribute_base": "$per",
+				"base": "$per",
 				"cost_per_point": 2
 			},
 			{
 				"id": "taste_smell",
 				"type": "integer",
 				"name": "Taste \u0026 Smell",
-				"attribute_base": "$per",
+				"base": "$per",
 				"cost_per_point": 2
 			},
 			{
 				"id": "touch",
 				"type": "integer",
 				"name": "Touch",
-				"attribute_base": "$per",
+				"base": "$per",
 				"cost_per_point": 2
 			},
 			{
 				"id": "basic_speed",
 				"type": "decimal",
 				"name": "Basic Speed",
-				"attribute_base": "($dx+$ht)/4",
+				"base": "($dx + $ht) / 4",
 				"cost_per_point": 20
 			},
 			{
 				"id": "basic_move",
 				"type": "integer",
 				"name": "Basic Move",
-				"attribute_base": "floor($basic_speed)",
+				"base": "Math.floor($basic_speed)",
 				"cost_per_point": 5
 			},
 			{
@@ -140,12 +140,12 @@
 				"type": "pool",
 				"name": "FP",
 				"full_name": "Fatigue Points",
-				"attribute_base": "$ht",
+				"base": "$ht",
 				"cost_per_point": 3,
 				"thresholds": [
 					{
 						"state": "Unconscious",
-						"expression": "-$fp",
+						"value": "-$fp",
 						"ops": [
 							"halve_move",
 							"halve_dodge",
@@ -154,7 +154,7 @@
 					},
 					{
 						"state": "Collapse",
-						"expression": "0",
+						"value": "0",
 						"explanation": "Roll vs. Will to do anything besides talk or rest; failure causes unconsciousness\nEach FP you lose below 0 also causes 1 HP of injury\nMove, Dodge and ST are halved (B426)",
 						"ops": [
 							"halve_move",
@@ -164,7 +164,7 @@
 					},
 					{
 						"state": "Tired",
-						"expression": "round($fp/3)",
+						"value": "Math.round($fp / 3)",
 						"explanation": "Move, Dodge and ST are halved (B426)",
 						"ops": [
 							"halve_move",
@@ -174,11 +174,11 @@
 					},
 					{
 						"state": "Tiring",
-						"expression": "$fp-1"
+						"value": "$fp - 1"
 					},
 					{
 						"state": "Rested",
-						"expression": "$fp"
+						"value": "$fp"
 					}
 				]
 			},
@@ -187,13 +187,13 @@
 				"type": "pool",
 				"name": "HP",
 				"full_name": "Hit Points",
-				"attribute_base": "$st",
+				"base": "$st",
 				"cost_per_point": 2,
 				"cost_adj_percent_per_sm": 10,
 				"thresholds": [
 					{
 						"state": "Dead",
-						"expression": "round(-$hp*5)",
+						"value": "Math.round(-$hp * 5)",
 						"ops": [
 							"halve_move",
 							"halve_dodge"
@@ -201,7 +201,7 @@
 					},
 					{
 						"state": "Dying #4",
-						"expression": "round(-$hp*4)",
+						"value": "Math.round(-$hp * 4)",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-4 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -210,7 +210,7 @@
 					},
 					{
 						"state": "Dying #3",
-						"expression": "round(-$hp*3)",
+						"value": "Math.round(-$hp * 3)",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-3 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -219,7 +219,7 @@
 					},
 					{
 						"state": "Dying #2",
-						"expression": "round(-$hp*2)",
+						"value": "Math.round(-$hp * 2)",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-2 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -228,7 +228,7 @@
 					},
 					{
 						"state": "Dying #1",
-						"expression": "-$hp",
+						"value": "-$hp",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-1 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -237,7 +237,7 @@
 					},
 					{
 						"state": "Collapse",
-						"expression": "0",
+						"value": "0",
 						"explanation": "Roll vs. HT every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -246,7 +246,7 @@
 					},
 					{
 						"state": "Reeling",
-						"expression": "round($hp/3)",
+						"value": "Math.round($hp / 3)",
 						"explanation": "Move and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -255,11 +255,11 @@
 					},
 					{
 						"state": "Wounded",
-						"expression": "$hp-1"
+						"value": "$hp - 1"
 					},
 					{
 						"state": "Healthy",
-						"expression": "$hp"
+						"value": "$hp"
 					}
 				]
 			},
@@ -272,31 +272,31 @@
 				"id": "cm10",
 				"type": "integer_ref",
 				"name": "CM x 0.1",
-				"attribute_base": "ceil(0.1*$cm)"
+				"base": "Math.ceil(0.1 * $cm)"
 			},
 			{
 				"id": "cm05",
 				"type": "integer_ref",
 				"name": "CM x 0.5",
-				"attribute_base": "ceil(0.5*$cm)"
+				"base": "Math.ceil(0.5 * $cm)"
 			},
 			{
 				"id": "cm",
 				"type": "integer_ref",
 				"name": "CM",
-				"attribute_base": "$st+if(has_trait(Lifting ST),trait_level(Lifting ST),0)+if(skill_level(Sumo Wrestling)-$dx \u003c 1,0,1)+if(skill_level(Sumo Wrestling)-$dx \u003e 1,1,0)+if(has_trait(Wrestling Master),if(skill_level(Wrestling)-$dx \u003c 1,0,skill_level(Wrestling)-$dx),if(skill_level(Wrestling)-$dx \u003c 1,0,1)+if(skill_level(Wrestling)-$dx \u003e 1,1,0))"
+				"base": "$st + iff(entity.hasTrait(\"Lifting ST\"), entity.traitLevel(\"Lifting ST\"), 0) + iff(entity.skillLevel(\"Sumo Wrestling\") - $dx \u003c 1, 0, 1) + iff(entity.skillLevel(\"Sumo Wrestling\") - $dx \u003e 1, 1, 0) + iff(entity.hasTrait(\"Wrestling Master\"), iff(entity.skillLevel(\"Wrestling\") - $dx \u003c 1, 0, entity.skillLevel(\"Wrestling\") - $dx), iff(entity.skillLevel(\"Wrestling\") - $dx \u003c 1, 0, 1) + iff(entity.skillLevel(\"Wrestling\") - $dx \u003e 1, 1, 0))"
 			},
 			{
 				"id": "cm15",
 				"type": "integer_ref",
 				"name": "CM x 1.5",
-				"attribute_base": "ceil(1.5*$cm)"
+				"base": "Math.ceil(1.5 * $cm)"
 			},
 			{
 				"id": "cm2",
 				"type": "integer_ref",
 				"name": "CM x 2",
-				"attribute_base": "ceil(2*$cm)"
+				"base": "Math.ceil(2 * $cm)"
 			}
 		],
 		"body_type": {
@@ -642,6 +642,7 @@
 			"weapons": [
 				{
 					"id": "woc0R-r12DeeM4fqs",
+					"sv": 1,
 					"damage": {
 						"type": "cr",
 						"st": "thr",
@@ -675,6 +676,7 @@
 				},
 				{
 					"id": "wcxxJYSbYnDBE8ihf",
+					"sv": 1,
 					"damage": {
 						"type": "cr",
 						"st": "thr"
@@ -737,16 +739,39 @@
 					"can_level": true,
 					"levels": 3,
 					"calc": {
-						"points": 6
+						"points": 6,
+						"current_level": 3
 					}
 				},
 				{
-					"id": "t0AMoVaORcUILDtrz",
+					"id": "t2ssMHHTFlzbbuV-L",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Martial Arts/Martial Arts Traits.adq",
+						"id": "t1EQWxaQ-jHONu6CT"
+					},
 					"name": "Born Biter",
+					"reference": "MA115, DF3:15, DFRC2:53, FFK9, FUR15",
+					"local_notes": "Can hold on and worry targets after a bite (if not already permitted)",
+					"features": [
+						{
+							"type": "conditional_modifier",
+							"situation": "for attackers to hit your face, nose or jaw",
+							"amount": 1,
+							"per_level": true
+						},
+						{
+							"type": "conditional_modifier",
+							"situation": "to SM for determining what you can bite",
+							"amount": 1,
+							"per_level": true
+						}
+					],
 					"can_level": true,
 					"levels": 2,
 					"calc": {
-						"points": 0
+						"points": 0,
+						"current_level": 2
 					}
 				},
 				{
@@ -795,7 +820,8 @@
 					"can_level": true,
 					"levels": 6,
 					"calc": {
-						"points": -120
+						"points": -120,
+						"current_level": 6
 					}
 				},
 				{
@@ -819,7 +845,8 @@
 					"can_level": true,
 					"levels": 4,
 					"calc": {
-						"points": -40
+						"points": -40,
+						"current_level": 4
 					}
 				},
 				{
@@ -836,14 +863,14 @@
 							"id": "m8wiVKPi_0K8pvmAo",
 							"name": "Emotion Sense",
 							"reference": "B49",
-							"cost": 50,
+							"cost_adj": "50%",
 							"disabled": true
 						},
 						{
 							"id": "m_-5y68UdoRlBbC4N",
 							"name": "Profiling",
 							"reference": "P47",
-							"cost": 50,
+							"cost_adj": "50%",
 							"disabled": true
 						}
 					],
@@ -882,7 +909,7 @@
 							"id": "mhSS2AAzVp4aN7AXz",
 							"name": "Handling Bonus",
 							"reference": "B52",
-							"cost": 5,
+							"cost_adj": "5%",
 							"levels": 1,
 							"disabled": true
 						},
@@ -890,7 +917,7 @@
 							"id": "m5gg5PoVCF7Uslz5k",
 							"name": "Handling Penalty",
 							"reference": "B52",
-							"cost": -5,
+							"cost_adj": "-5%",
 							"levels": 1,
 							"disabled": true
 						},
@@ -898,37 +925,37 @@
 							"id": "mFw_vHHmurC0T6P_o",
 							"name": "Newtonian",
 							"reference": "B52",
-							"cost": -50,
+							"cost_adj": "-50%",
 							"disabled": true
 						},
 						{
 							"id": "mpkIb7AGYeV4nyTdt",
 							"name": "Road-Bound",
 							"reference": "B52",
-							"cost": -50,
+							"cost_adj": "-50%",
 							"disabled": true
 						},
 						{
 							"id": "m_A93FsYm2mSaLYAJ",
 							"name": "All-Out",
 							"reference": "P49",
-							"cost": -20,
+							"cost_adj": "-20%",
 							"disabled": true
 						},
 						{
 							"id": "m7DW_GykJc90Vqeab",
 							"name": "Cosmic",
 							"reference": "SU26",
-							"notes": "Instantaneous Acceleration",
-							"cost": 50,
+							"local_notes": "Instantaneous Acceleration",
+							"cost_adj": "50%",
 							"disabled": true
 						},
 						{
 							"id": "mqcB38oyWr_3jpyUV",
 							"name": "Cosmic",
 							"reference": "SU27",
-							"notes": "Complete Maneuverability",
-							"cost": 50,
+							"local_notes": "Complete Maneuverability",
+							"cost_adj": "50%",
 							"disabled": true
 						}
 					],
@@ -958,7 +985,8 @@
 					"can_level": true,
 					"levels": 3,
 					"calc": {
-						"points": 9
+						"points": 9,
+						"current_level": 3
 					}
 				},
 				{
@@ -975,30 +1003,27 @@
 							"id": "moaPUoAALd8_p3TYs",
 							"name": "4",
 							"reference": "B54",
-							"cost": 5,
-							"cost_type": "points"
+							"cost_adj": "5"
 						},
 						{
 							"id": "mZ3fk3WlcNZIjNWaG",
 							"name": "@5 or 6@",
 							"reference": "B55",
-							"cost": 10,
-							"cost_type": "points",
+							"cost_adj": "10",
 							"disabled": true
 						},
 						{
 							"id": "m0YwUocmCChwErXly",
 							"name": "@7+@",
 							"reference": "B55",
-							"cost": 15,
-							"cost_type": "points",
+							"cost_adj": "15",
 							"disabled": true
 						},
 						{
 							"id": "maBwUSNRfSKJrbRjR",
 							"name": "Long",
 							"reference": "B55",
-							"cost": 100,
+							"cost_adj": "100%",
 							"levels": 1,
 							"disabled": true
 						},
@@ -1006,21 +1031,21 @@
 							"id": "mWDVxEA2vIXdz96JS",
 							"name": "Cannot Kick",
 							"reference": "B55",
-							"cost": -50,
+							"cost_adj": "-50%",
 							"disabled": true
 						},
 						{
 							"id": "meBDiFR7yRhxecYZS",
 							"name": "Extra Flexible",
 							"reference": "MATG27",
-							"cost": 50,
+							"cost_adj": "50%",
 							"disabled": true
 						},
 						{
 							"id": "mAiO0oHBIwomPqu0G",
 							"name": "Prehensile Feet",
 							"reference": "MATG28",
-							"cost": 20,
+							"cost_adj": "20%",
 							"disabled": true
 						}
 					],
@@ -1046,7 +1071,7 @@
 					"id": "tV23pFELVd_KDLvDq",
 					"name": "Gluttony",
 					"reference": "B137",
-					"notes": "Make a self-control roll when presented with a tempting morsel or good wine that, for some reason, you should resist. If you fail, you partake – regardless of the consequences.",
+					"local_notes": "Make a self-control roll when presented with a tempting morsel or good wine that, for some reason, you should resist. If you fail, you partake – regardless of the consequences.",
 					"tags": [
 						"Disadvantage",
 						"Mental"
@@ -1092,7 +1117,8 @@
 					"can_level": true,
 					"levels": 4,
 					"calc": {
-						"points": 20
+						"points": 20,
+						"current_level": 4
 					}
 				},
 				{
@@ -1108,7 +1134,7 @@
 						{
 							"id": "mFikM_YZWE0Z0hwAD",
 							"name": "No Fine Manipulators",
-							"cost": -40
+							"cost_adj": "-40%"
 						}
 					],
 					"points_per_level": 20,
@@ -1123,7 +1149,8 @@
 					"can_level": true,
 					"levels": 2,
 					"calc": {
-						"points": 24
+						"points": 24,
+						"current_level": 2
 					}
 				},
 				{
@@ -1148,7 +1175,8 @@
 					"can_level": true,
 					"levels": 8,
 					"calc": {
-						"points": 40
+						"points": 40,
+						"current_level": 8
 					}
 				},
 				{
@@ -1172,7 +1200,8 @@
 					"can_level": true,
 					"levels": 6,
 					"calc": {
-						"points": 30
+						"points": 30,
+						"current_level": 6
 					}
 				},
 				{
@@ -1189,14 +1218,14 @@
 							"id": "mL1x7z4P2gd-Ked3S",
 							"name": "No Fine Manipulators",
 							"reference": "B15",
-							"cost": -40,
+							"cost_adj": "-40%",
 							"disabled": true
 						},
 						{
 							"id": "ml500epcW657Xgf5D",
 							"name": "Size",
 							"reference": "B15",
-							"cost": -10,
+							"cost_adj": "-10%",
 							"levels": 1,
 							"disabled": true
 						},
@@ -1204,15 +1233,14 @@
 							"id": "mm8B_msnrIcu3MSVC",
 							"name": "Super-Effort",
 							"reference": "P58",
-							"cost": 400,
+							"cost_adj": "400%",
 							"disabled": true
 						},
 						{
 							"id": "m7OhuZM_NU123SNAh",
 							"name": "Know Your Own Strength Variant Price",
 							"reference": "PY83:18",
-							"cost": 4,
-							"cost_type": "points",
+							"cost_adj": "4",
 							"affects": "levels_only",
 							"disabled": true
 						},
@@ -1220,14 +1248,14 @@
 							"id": "mROOxLvrBzWoyls3l",
 							"name": "@Limb@ Grip ST",
 							"reference": "MATG28",
-							"cost": -70,
+							"cost_adj": "-70%",
 							"disabled": true
 						},
 						{
 							"id": "mGxzu0bb4Zsk4Dvuu",
 							"name": "Bite ST",
 							"reference": "MATG28",
-							"cost": -70,
+							"cost_adj": "-70%",
 							"disabled": true
 						}
 					],
@@ -1244,7 +1272,8 @@
 					"can_level": true,
 					"levels": 2,
 					"calc": {
-						"points": 6
+						"points": 6,
+						"current_level": 2
 					}
 				},
 				{
@@ -1284,7 +1313,7 @@
 							"id": "ttm1_EARspMyC-mow",
 							"name": "Hidebound",
 							"reference": "B138",
-							"notes": "-2 penalty on any task that requires creativity or invention, including most rolls against Artist skill, all Engineer rolls for new inventions, and all skill rolls made to use the Gadgeteer advantage.",
+							"local_notes": "-2 penalty on any task that requires creativity or invention, including most rolls against Artist skill, all Engineer rolls for new inventions, and all skill rolls made to use the Gadgeteer advantage.",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -1334,7 +1363,8 @@
 					"can_level": true,
 					"levels": 5,
 					"calc": {
-						"points": 5
+						"points": 5,
+						"current_level": 5
 					}
 				},
 				{
@@ -1375,20 +1405,20 @@
 							"id": "mf22fA_bXVlTyaPuZ",
 							"name": "Cast-Iron Stomach",
 							"reference": "B80",
-							"cost": -50
+							"cost_adj": "-50%"
 						},
 						{
 							"id": "mXse4EcwYrRWKchK7",
 							"name": "Food Only",
 							"reference": "B80",
-							"cost": -50,
+							"cost_adj": "-50%",
 							"disabled": true
 						},
 						{
 							"id": "mZnJurt4FSf7NkSoa",
 							"name": "Water Only",
 							"reference": "B80",
-							"cost": -50,
+							"cost_adj": "-50%",
 							"disabled": true
 						}
 					],
@@ -1396,7 +1426,8 @@
 					"can_level": true,
 					"levels": 2,
 					"calc": {
-						"points": 2
+						"points": 2,
+						"current_level": 2
 					}
 				},
 				{
@@ -1413,8 +1444,7 @@
 							"id": "mVPgqkduXHja5gqvF",
 							"name": "Provided by Vampiric Bite",
 							"reference": "B96",
-							"cost": -1,
-							"cost_type": "points",
+							"cost_adj": "-1",
 							"disabled": true
 						}
 					],
@@ -1422,6 +1452,7 @@
 					"weapons": [
 						{
 							"id": "wcXYHz7Qe1jOixL7O",
+							"sv": 1,
 							"damage": {
 								"type": "cut",
 								"st": "thr",
@@ -1461,14 +1492,15 @@
 					"can_level": true,
 					"levels": 2,
 					"calc": {
-						"points": -20
+						"points": -20,
+						"current_level": 2
 					}
 				},
 				{
 					"id": "t9l25ClG4M7403kzK",
 					"name": "Temperature Tolerance",
 					"reference": "B93",
-					"notes": "Cold",
+					"local_notes": "Cold",
 					"tags": [
 						"Advantage",
 						"Physical"
@@ -1477,7 +1509,8 @@
 					"can_level": true,
 					"levels": 1,
 					"calc": {
-						"points": 1
+						"points": 1,
+						"current_level": 1
 					}
 				},
 				{
@@ -1494,8 +1527,7 @@
 							"id": "mmUoG3dSOeofdmS2D",
 							"name": "No normal hearing",
 							"reference": "B94",
-							"cost": -5,
-							"cost_type": "points",
+							"cost_adj": "-5",
 							"disabled": true
 						}
 					],
@@ -1668,7 +1700,7 @@
 		}
 	],
 	"created_date": "2024-01-27T17:59:18+08:00",
-	"modified_date": "2024-01-27T18:10:47+08:00",
+	"modified_date": "2026-05-29T19:53:12+01:00",
 	"calc": {
 		"swing": "1d-2",
 		"thrust": "1d-4",

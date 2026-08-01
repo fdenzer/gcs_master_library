@@ -50,7 +50,7 @@
 				"type": "integer",
 				"name": "ST",
 				"full_name": "Strength",
-				"attribute_base": "10",
+				"base": "10",
 				"cost_per_point": 10,
 				"cost_adj_percent_per_sm": 10
 			},
@@ -59,7 +59,7 @@
 				"type": "integer",
 				"name": "DX",
 				"full_name": "Dexterity",
-				"attribute_base": "10",
+				"base": "10",
 				"cost_per_point": 20
 			},
 			{
@@ -67,7 +67,7 @@
 				"type": "integer",
 				"name": "IQ",
 				"full_name": "Intelligence",
-				"attribute_base": "10",
+				"base": "10",
 				"cost_per_point": 20
 			},
 			{
@@ -75,21 +75,21 @@
 				"type": "integer",
 				"name": "HT",
 				"full_name": "Health",
-				"attribute_base": "10",
+				"base": "10",
 				"cost_per_point": 10
 			},
 			{
 				"id": "will",
 				"type": "integer",
 				"name": "Will",
-				"attribute_base": "$iq",
+				"base": "$iq",
 				"cost_per_point": 5
 			},
 			{
 				"id": "fright_check",
 				"type": "integer",
 				"name": "Fright Check",
-				"attribute_base": "$will",
+				"base": "$will",
 				"cost_per_point": 2
 			},
 			{
@@ -97,49 +97,49 @@
 				"type": "integer",
 				"name": "Per",
 				"full_name": "Perception",
-				"attribute_base": "$iq",
+				"base": "$iq",
 				"cost_per_point": 5
 			},
 			{
 				"id": "vision",
 				"type": "integer",
 				"name": "Vision",
-				"attribute_base": "$per",
+				"base": "$per",
 				"cost_per_point": 2
 			},
 			{
 				"id": "hearing",
 				"type": "integer",
 				"name": "Hearing",
-				"attribute_base": "$per",
+				"base": "$per",
 				"cost_per_point": 2
 			},
 			{
 				"id": "taste_smell",
 				"type": "integer",
 				"name": "Taste \u0026 Smell",
-				"attribute_base": "$per",
+				"base": "$per",
 				"cost_per_point": 2
 			},
 			{
 				"id": "touch",
 				"type": "integer",
 				"name": "Touch",
-				"attribute_base": "$per",
+				"base": "$per",
 				"cost_per_point": 2
 			},
 			{
 				"id": "basic_speed",
 				"type": "decimal",
 				"name": "Basic Speed",
-				"attribute_base": "($dx+$ht)/4",
+				"base": "($dx + $ht) / 4",
 				"cost_per_point": 20
 			},
 			{
 				"id": "basic_move",
 				"type": "integer",
 				"name": "Basic Move",
-				"attribute_base": "floor($basic_speed)",
+				"base": "Math.floor($basic_speed)",
 				"cost_per_point": 5
 			},
 			{
@@ -147,12 +147,12 @@
 				"type": "pool",
 				"name": "FP",
 				"full_name": "Fatigue Points",
-				"attribute_base": "$ht",
+				"base": "$ht",
 				"cost_per_point": 3,
 				"thresholds": [
 					{
 						"state": "Unconscious",
-						"expression": "-$fp",
+						"value": "-$fp",
 						"ops": [
 							"halve_move",
 							"halve_dodge",
@@ -161,7 +161,7 @@
 					},
 					{
 						"state": "Collapse",
-						"expression": "0",
+						"value": "0",
 						"explanation": "Roll vs. Will to do anything besides talk or rest; failure causes unconsciousness\nEach FP you lose below 0 also causes 1 HP of injury\nMove, Dodge and ST are halved (B426)",
 						"ops": [
 							"halve_move",
@@ -171,7 +171,7 @@
 					},
 					{
 						"state": "Tired",
-						"expression": "round($fp/3)",
+						"value": "Math.round($fp / 3)",
 						"explanation": "Move, Dodge and ST are halved (B426)",
 						"ops": [
 							"halve_move",
@@ -181,11 +181,11 @@
 					},
 					{
 						"state": "Tiring",
-						"expression": "$fp-1"
+						"value": "$fp - 1"
 					},
 					{
 						"state": "Rested",
-						"expression": "$fp"
+						"value": "$fp"
 					}
 				]
 			},
@@ -194,13 +194,13 @@
 				"type": "pool",
 				"name": "HP",
 				"full_name": "Hit Points",
-				"attribute_base": "$st",
+				"base": "$st",
 				"cost_per_point": 2,
 				"cost_adj_percent_per_sm": 10,
 				"thresholds": [
 					{
 						"state": "Dead",
-						"expression": "round(-$hp*5)",
+						"value": "Math.round(-$hp * 5)",
 						"ops": [
 							"halve_move",
 							"halve_dodge"
@@ -208,7 +208,7 @@
 					},
 					{
 						"state": "Dying #4",
-						"expression": "round(-$hp*4)",
+						"value": "Math.round(-$hp * 4)",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-4 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -217,7 +217,7 @@
 					},
 					{
 						"state": "Dying #3",
-						"expression": "round(-$hp*3)",
+						"value": "Math.round(-$hp * 3)",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-3 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -226,7 +226,7 @@
 					},
 					{
 						"state": "Dying #2",
-						"expression": "round(-$hp*2)",
+						"value": "Math.round(-$hp * 2)",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-2 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -235,7 +235,7 @@
 					},
 					{
 						"state": "Dying #1",
-						"expression": "-$hp",
+						"value": "-$hp",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-1 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -244,7 +244,7 @@
 					},
 					{
 						"state": "Collapse",
-						"expression": "0",
+						"value": "0",
 						"explanation": "Roll vs. HT every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -253,7 +253,7 @@
 					},
 					{
 						"state": "Reeling",
-						"expression": "round($hp/3)",
+						"value": "Math.round($hp / 3)",
 						"explanation": "Move and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -262,11 +262,11 @@
 					},
 					{
 						"state": "Wounded",
-						"expression": "$hp-1"
+						"value": "$hp - 1"
 					},
 					{
 						"state": "Healthy",
-						"expression": "$hp"
+						"value": "$hp"
 					}
 				]
 			}
@@ -463,8 +463,7 @@
 		"modifiers_display": "inline",
 		"notes_display": "inline",
 		"skill_level_adj_display": "tooltip",
-		"show_spell_adj": true,
-		"exclude_unspent_points_from_total": false
+		"show_spell_adj": true
 	},
 	"attributes": [
 		{
@@ -626,7 +625,8 @@
 			"can_level": true,
 			"levels": 1,
 			"calc": {
-				"points": 2
+				"points": 2,
+				"current_level": 1
 			}
 		},
 		{
@@ -657,25 +657,35 @@
 		},
 		{
 			"id": "tWz5g6m8QdIeq-3Ak",
-			"name": "Low Status ",
-			"reference": "B28",
-			"notes": "Poor Farmhand",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Traits.adq",
+				"id": "tn-kBo-qGnIc4wYlI"
+			},
+			"name": "Low Status",
+			"reference": "B28, L8, DW37",
+			"local_notes": "@Description@",
 			"tags": [
 				"Disadvantage",
 				"Social"
 			],
+			"replacements": {
+				"Description": "Poor Farmhand"
+			},
 			"points_per_level": -5,
 			"can_level": true,
 			"levels": 1,
 			"calc": {
-				"points": -5
+				"points": -5,
+				"resolved_notes": "Poor Farmhand",
+				"current_level": 1
 			}
 		},
 		{
 			"id": "ts--MaI_syCs1MwUk",
 			"name": "Poor",
 			"reference": "B25",
-			"notes": "Starting wealth is 1/5 normal",
+			"local_notes": "Starting wealth is 1/5 normal",
 			"tags": [
 				"Disadvantage",
 				"Social",
@@ -690,7 +700,7 @@
 			"id": "tFtSy3sl75M6Wnjvk",
 			"name": "One Hand",
 			"reference": "B147",
-			"notes": "You cannot use two-handed weapons, wield two weapons at once (or a weapon and a shield), or perform any task that requires two arms",
+			"local_notes": "You cannot use two-handed weapons, wield two weapons at once (or a weapon and a shield), or perform any task that requires two arms",
 			"tags": [
 				"Disadvantage",
 				"Physical"
@@ -720,47 +730,41 @@
 					"id": "mi-jQm5iBd1xnv17s",
 					"name": "Friends and Companions",
 					"reference": "B153",
-					"cost": -5,
-					"cost_type": "points",
+					"cost_adj": "-5",
 					"disabled": true
 				},
 				{
 					"id": "mPHBMmPr8mPzeiMX2",
 					"name": "Dunker Gang",
 					"reference": "B153",
-					"cost": -5,
-					"cost_type": "points"
+					"cost_adj": "-5"
 				},
 				{
 					"id": "mGjaK6X09gx6jhHxu",
 					"name": "@Individual@",
 					"reference": "B153",
-					"cost": -2,
-					"cost_type": "points",
+					"cost_adj": "-2",
 					"disabled": true
 				},
 				{
 					"id": "mgxJVhH9xHBYnnwN5",
 					"name": "@Large Group@",
 					"reference": "B153",
-					"cost": -10,
-					"cost_type": "points",
+					"cost_adj": "-10",
 					"disabled": true
 				},
 				{
 					"id": "meAiR3FxyXDnAArW7",
 					"name": "@Entire Race@",
 					"reference": "B153",
-					"cost": -15,
-					"cost_type": "points",
+					"cost_adj": "-15",
 					"disabled": true
 				},
 				{
 					"id": "m-44IHnNR2gFnSclz",
 					"name": "Every Living Being",
 					"reference": "B153",
-					"cost": -20,
-					"cost_type": "points",
+					"cost_adj": "-20",
 					"disabled": true
 				}
 			],
@@ -772,7 +776,7 @@
 			"id": "t8N5i8dqHBBRAvhUL",
 			"name": "Overconfidence",
 			"reference": "B148",
-			"notes": "You must make a self-control roll any time the GM feels you show an unreasonable degree of caution. If you fail, you must go ahead as though you were able to handle the situation!",
+			"local_notes": "You must make a self-control roll any time the GM feels you show an unreasonable degree of caution. If you fail, you must go ahead as though you were able to handle the situation!",
 			"tags": [
 				"Disadvantage",
 				"Mental"
@@ -799,7 +803,7 @@
 			"id": "tHBAuQaWDO2MhylHY",
 			"name": "Fit",
 			"reference": "B55",
-			"notes": "Recover FP at twice the normal rate (but not FP spent for spells or psi powers)",
+			"local_notes": "Recover FP at twice the normal rate (but not FP spent for spells or psi powers)",
 			"tags": [
 				"Advantage",
 				"Physical"
@@ -848,6 +852,7 @@
 			"weapons": [
 				{
 					"id": "wgT-UFwfaW-MCVfo7",
+					"sv": 1,
 					"damage": {
 						"type": "cr",
 						"st": "thr",
@@ -871,6 +876,7 @@
 				},
 				{
 					"id": "w6mp46WYzlvfMVoqq",
+					"sv": 1,
 					"damage": {
 						"type": "cr",
 						"st": "thr",
@@ -904,6 +910,7 @@
 				},
 				{
 					"id": "wI7WjEqMBAmw0nduW",
+					"sv": 1,
 					"damage": {
 						"type": "cr",
 						"st": "thr"
@@ -946,7 +953,7 @@
 			"id": "sziC2H502Zl-1Ci-i",
 			"name": "Area Knowledge",
 			"reference": "B176",
-			"notes": "General nature of its settlements and towns, political allegiances, leaders, and most citizens of Status 5+",
+			"local_notes": "General nature of its settlements and towns, political allegiances, leaders, and most citizens of Status 5+",
 			"tags": [
 				"Everyman",
 				"Knowledge"
@@ -1432,12 +1439,14 @@
 			"tags": [
 				"Clothing"
 			],
-			"value": 80,
-			"weight": "3 lb",
+			"base_value": "80",
+			"base_weight": "3 lb",
 			"quantity": 1,
 			"equipped": true,
 			"calc": {
+				"value": 80,
 				"extended_value": 80,
+				"weight": "3 lb",
 				"extended_weight": "3 lb"
 			}
 		},
@@ -1449,11 +1458,12 @@
 			"tags": [
 				"Firearms"
 			],
-			"value": 100,
-			"weight": "1 lb",
+			"base_value": "100",
+			"base_weight": "1 lb",
 			"weapons": [
 				{
 					"id": "W8vT_SaOwui7v0nl1",
+					"sv": 1,
 					"damage": {
 						"type": "pi+",
 						"base": "1d"
@@ -1543,7 +1553,9 @@
 			"quantity": 1,
 			"equipped": true,
 			"calc": {
+				"value": 100,
 				"extended_value": 100,
+				"weight": "1 lb",
 				"extended_weight": "1 lb"
 			}
 		},
@@ -1556,11 +1568,12 @@
 				"Melee Weapon",
 				"Missile Weapon"
 			],
-			"value": 30,
-			"weight": "0.5 lb",
+			"base_value": "30",
+			"base_weight": "0.5 lb",
 			"weapons": [
 				{
 					"id": "wOIQ3Q8LvR7EKAnX8",
+					"sv": 1,
 					"damage": {
 						"type": "cut",
 						"st": "sw",
@@ -1603,6 +1616,7 @@
 				},
 				{
 					"id": "wbNG5Zp04l2fme3zX",
+					"sv": 1,
 					"damage": {
 						"type": "imp",
 						"st": "thr",
@@ -1645,6 +1659,7 @@
 				},
 				{
 					"id": "W2CEp4rIKSi9dPeEw",
+					"sv": 1,
 					"damage": {
 						"type": "imp",
 						"st": "thr",
@@ -1677,25 +1692,29 @@
 			"quantity": 1,
 			"equipped": true,
 			"calc": {
+				"value": 30,
 				"extended_value": 30,
+				"weight": "0.5 lb",
 				"extended_weight": "0.5 lb"
 			}
 		},
 		{
 			"id": "eugQLhjzqsYVxkH4A",
 			"description": "Vial of Nitroglycerine",
-			"notes": "7d+1 cr ex - don't drop it!",
+			"local_notes": "7d+1 cr ex - don't drop it!",
 			"legality_class": "4",
 			"quantity": 1,
 			"equipped": true,
 			"calc": {
+				"value": 0,
 				"extended_value": 0,
+				"weight": "0 lb",
 				"extended_weight": "0 lb"
 			}
 		}
 	],
 	"created_date": "2024-06-10T23:01:17-07:00",
-	"modified_date": "2024-06-11T12:32:45-07:00",
+	"modified_date": "2026-06-29T21:08:48+01:00",
 	"calc": {
 		"swing": "1d",
 		"thrust": "1d-2",

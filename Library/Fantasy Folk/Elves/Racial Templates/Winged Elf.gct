@@ -30,7 +30,8 @@
 					"can_level": true,
 					"levels": 1,
 					"calc": {
-						"points": -10
+						"points": -10,
+						"current_level": 1
 					}
 				},
 				{
@@ -54,7 +55,8 @@
 					"can_level": true,
 					"levels": 1,
 					"calc": {
-						"points": 20
+						"points": 20,
+						"current_level": 1
 					}
 				},
 				{
@@ -78,7 +80,8 @@
 					"can_level": true,
 					"levels": 1,
 					"calc": {
-						"points": 5
+						"points": 5,
+						"current_level": 1
 					}
 				},
 				{
@@ -102,14 +105,69 @@
 					}
 				},
 				{
-					"id": "tgzkK4PTBsOHAeoPa",
+					"id": "t4i4qh6U0gA4Ooeso",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Power Ups/Power Ups Traits.adq",
+						"id": "tmcxLSlmTsms7d0wG"
+					},
 					"name": "Talent (Forest Guardian)",
-					"reference": "FFE18",
-					"notes": "(Elves only)",
+					"reference": "PU3:10, DF3:7, DFA44, FFE18",
 					"tags": [
 						"Advantage",
+						"Exotic",
 						"Mental",
+						"Supernatural",
 						"Talent"
+					],
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "ends_with",
+									"qualifier": "Elf"
+								}
+							}
+						]
+					},
+					"modifiers": [
+						{
+							"id": "MiKvVuWf098XEVOJh",
+							"name": "Benefits",
+							"children": [
+								{
+									"id": "mimTNI2LRmrjC0_yt",
+									"name": "Reaction Bonus",
+									"use_level_from_trait": true,
+									"features": [
+										{
+											"type": "reaction_bonus",
+											"situation": "From druids, Faeries, and bunnies.",
+											"amount": 1,
+											"per_level": true
+										}
+									]
+								},
+								{
+									"id": "mmq-kXCgxkBqJCBJv",
+									"name": "Alternative Benefit",
+									"use_level_from_trait": true,
+									"features": [
+										{
+											"type": "conditional_modifier",
+											"situation": "Bonus to notice intruders, etc in woodland where you've lived from 6-level months.",
+											"amount": 1,
+											"per_level": true
+										}
+									],
+									"disabled": true
+								}
+							]
+						}
 					],
 					"points_per_level": 5,
 					"features": [
@@ -170,18 +228,13 @@
 							},
 							"amount": 1,
 							"per_level": true
-						},
-						{
-							"type": "reaction_bonus",
-							"situation": "from druids, faeries and bunnies",
-							"amount": 1,
-							"per_level": true
 						}
 					],
 					"can_level": true,
 					"levels": 2,
 					"calc": {
-						"points": 10
+						"points": 10,
+						"current_level": 2
 					}
 				},
 				{
@@ -215,14 +268,15 @@
 					],
 					"can_level": true,
 					"calc": {
-						"points": 5
+						"points": 5,
+						"current_level": 0
 					}
 				},
 				{
 					"id": "trhjNkDHfwKaoHF_0",
 					"name": "Elven Gear",
 					"reference": "FFE17",
-					"notes": "10% off final price of gear qualified as \"Elven\" (GM's decision)",
+					"local_notes": "10% off final price of gear qualified as \"Elven\" (GM's decision)",
 					"tags": [
 						"Perk",
 						"Social"
@@ -261,10 +315,7 @@
 					"id": "TrGyyw4l0vryIrkYG",
 					"name": "Select if unaging",
 					"template_picker": {
-						"type": "count",
-						"qualifier": {
-							"qualifier": 1
-						}
+						"type": "count"
 					},
 					"children": [
 						{
@@ -295,7 +346,7 @@
 	"notes": [
 		{
 			"id": "nzr7oFSELxX_HtcAo",
-			"text": "Elf racial template from GURPS Dungeon Fantasy 3: The Next Level"
+			"markdown": "Elf racial template from GURPS Dungeon Fantasy 3: The Next Level"
 		}
 	]
 }

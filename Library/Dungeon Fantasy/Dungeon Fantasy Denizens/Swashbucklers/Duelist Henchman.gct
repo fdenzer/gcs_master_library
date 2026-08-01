@@ -32,7 +32,8 @@
 							"can_level": true,
 							"levels": 2,
 							"calc": {
-								"points": 10
+								"points": 10,
+								"current_level": 2
 							}
 						},
 						{
@@ -48,7 +49,7 @@
 								{
 									"id": "mG18gJsoYsxTsRyZm",
 									"name": "No Fine Manipulators",
-									"cost": -40,
+									"cost_adj": "-40%",
 									"disabled": true
 								}
 							],
@@ -64,7 +65,8 @@
 							"can_level": true,
 							"levels": 4,
 							"calc": {
-								"points": 80
+								"points": 80,
+								"current_level": 4
 							}
 						},
 						{
@@ -88,7 +90,8 @@
 							"can_level": true,
 							"levels": 2,
 							"calc": {
-								"points": 20
+								"points": 20,
+								"current_level": 2
 							}
 						}
 					],
@@ -121,7 +124,7 @@
 									"id": "tHseVwLxp8UKsUHlw",
 									"name": "Combat Reflexes",
 									"reference": "B43",
-									"notes": "Never freeze; +6 on all IQ rolls to wake up or to recover from surprise or mental stun; Your side gets +1 to initiative rolls (+2 if you're the leader)",
+									"local_notes": "Never freeze; +6 on all IQ rolls to wake up or to recover from surprise or mental stun; Your side gets +1 to initiative rolls (+2 if you're the leader)",
 									"tags": [
 										"Advantage",
 										"Mental"
@@ -208,13 +211,19 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 15
+										"points": 15,
+										"current_level": 1
 									}
 								},
 								{
-									"id": "tu6GB7CXx8UmOZlcD",
+									"id": "tV8XhaLaYE_V--eRw",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "tDw6GZRxayNGMc8wW"
+									},
 									"name": "Enhanced Parry (@Melee weapon skill@)",
-									"reference": "B51",
+									"reference": "B51,MA43",
 									"tags": [
 										"Advantage",
 										"Mental"
@@ -222,15 +231,21 @@
 									"points_per_level": 5,
 									"features": [
 										{
-											"type": "attribute_bonus",
-											"attribute": "parry",
-											"amount": 1
+											"type": "weapon_parry_bonus",
+											"selection_type": "weapons_with_required_skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "@Melee weapon skill@"
+											},
+											"amount": 1,
+											"leveled": true
 										}
 									],
 									"can_level": true,
 									"levels": 3,
 									"calc": {
-										"points": 15
+										"points": 15,
+										"current_level": 3
 									}
 								},
 								{
@@ -246,15 +261,15 @@
 											"id": "m9aHutye_UcoYK7fb",
 											"name": "Multi-Strike",
 											"reference": "P49",
-											"cost": 20,
+											"cost_adj": "20%",
 											"disabled": true
 										},
 										{
 											"id": "mozgG6L-6dZAAKFUv",
 											"name": "Single Skill",
 											"reference": "P49",
-											"notes": "@Skill@",
-											"cost": -20,
+											"local_notes": "@Skill@",
+											"cost_adj": "-20%",
 											"disabled": true
 										}
 									],
@@ -262,14 +277,15 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 25
+										"points": 25,
+										"current_level": 1
 									}
 								},
 								{
 									"id": "tY1jjPIXnKBkHqINZ",
 									"name": "Fit",
 									"reference": "B55",
-									"notes": "+1 to all HT rolls to stay conscious, avoid death, resist disease, resist poison; recover FP at twice the normal rate (but not FP spent for spells or psi powers)",
+									"local_notes": "+1 to all HT rolls to stay conscious, avoid death, resist disease, resist poison; recover FP at twice the normal rate (but not FP spent for spells or psi powers)",
 									"tags": [
 										"Advantage",
 										"Physical"
@@ -283,7 +299,7 @@
 									"id": "tqZKMkpx4S4baYGYS",
 									"name": "Fit, Very",
 									"reference": "B55",
-									"notes": "+2 to all HT rolls to stay conscious, avoid death, resist disease, resist poison; recover FP at twice the normal rate; lose FP at half the normal rate (in both cases, not FP spent for spells or psi powers)",
+									"local_notes": "+2 to all HT rolls to stay conscious, avoid death, resist disease, resist poison; recover FP at twice the normal rate; lose FP at half the normal rate (in both cases, not FP spent for spells or psi powers)",
 									"tags": [
 										"Advantage",
 										"Physical"
@@ -305,7 +321,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 2
+										"points": 2,
+										"current_level": 1
 									}
 								},
 								{
@@ -329,7 +346,8 @@
 									"can_level": true,
 									"levels": 3,
 									"calc": {
-										"points": 15
+										"points": 15,
+										"current_level": 3
 									}
 								},
 								{
@@ -353,7 +371,8 @@
 									"can_level": true,
 									"levels": 4,
 									"calc": {
-										"points": 20
+										"points": 20,
+										"current_level": 4
 									}
 								},
 								{
@@ -369,7 +388,7 @@
 										{
 											"id": "mMHmRhAvmuU-0lNny",
 											"name": "No Fine Manipulators",
-											"cost": -40,
+											"cost_adj": "-40%",
 											"disabled": true
 										}
 									],
@@ -385,7 +404,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 20
+										"points": 20,
+										"current_level": 1
 									}
 								},
 								{
@@ -409,7 +429,8 @@
 									"can_level": true,
 									"levels": 2,
 									"calc": {
-										"points": 20
+										"points": 20,
+										"current_level": 2
 									}
 								},
 								{
@@ -426,14 +447,14 @@
 											"id": "mhnxe3AQbIxR-6-Bp",
 											"name": "No Fine Manipulators",
 											"reference": "B15",
-											"cost": -40,
+											"cost_adj": "-40%",
 											"disabled": true
 										},
 										{
 											"id": "mo7jy9E5TFVF4-DW3",
 											"name": "Size",
 											"reference": "B15",
-											"cost": -10,
+											"cost_adj": "-10%",
 											"levels": 1,
 											"disabled": true
 										},
@@ -441,7 +462,7 @@
 											"id": "mNp2BNHJJlGFzuATw",
 											"name": "Super-Effort",
 											"reference": "SU24",
-											"cost": 300,
+											"cost_adj": "300%",
 											"disabled": true
 										}
 									],
@@ -457,7 +478,8 @@
 									"can_level": true,
 									"levels": 2,
 									"calc": {
-										"points": 20
+										"points": 20,
+										"current_level": 2
 									}
 								},
 								{
@@ -481,14 +503,15 @@
 									"can_level": true,
 									"levels": 5,
 									"calc": {
-										"points": 25
+										"points": 25,
+										"current_level": 5
 									}
 								},
 								{
 									"id": "tCuwfqSt1iTcgPAhS",
 									"name": "Luck",
 									"reference": "B66",
-									"notes": "Usable once per hour of play",
+									"local_notes": "Usable once per hour of play",
 									"tags": [
 										"Advantage",
 										"Mental"
@@ -512,29 +535,29 @@
 											"id": "mRxlpWrEx4thwp0tE",
 											"name": "Active",
 											"reference": "B66",
-											"cost": -40,
+											"cost_adj": "-40%",
 											"disabled": true
 										},
 										{
 											"id": "m2qKOiz3hd18PjAjL",
 											"name": "Aspected",
 											"reference": "B66",
-											"notes": "@Aspect@",
-											"cost": -20,
+											"local_notes": "@Aspect@",
+											"cost_adj": "-20%",
 											"disabled": true
 										},
 										{
 											"id": "mhkA-v4GyPFAQXVXn",
 											"name": "Defensive",
 											"reference": "B66",
-											"cost": -20,
+											"cost_adj": "-20%",
 											"disabled": true
 										},
 										{
 											"id": "mrvDcOKYk6kfSVufa",
 											"name": "Wishing",
 											"reference": "P59",
-											"cost": 100,
+											"cost_adj": "100%",
 											"disabled": true
 										}
 									],
@@ -547,7 +570,7 @@
 									"id": "tMKo28J0j8SIiXl_h",
 									"name": "Luck, Extraordinary",
 									"reference": "B66",
-									"notes": "Usable once per 30 minutes of play",
+									"local_notes": "Usable once per 30 minutes of play",
 									"tags": [
 										"Advantage",
 										"Mental"
@@ -571,29 +594,29 @@
 											"id": "m3pMcbWdyCF56pA_4",
 											"name": "Active",
 											"reference": "B66",
-											"cost": -40,
+											"cost_adj": "-40%",
 											"disabled": true
 										},
 										{
 											"id": "muRUJ9N6YzpMzEZ9B",
 											"name": "Aspected",
 											"reference": "B66",
-											"notes": "@Aspect@",
-											"cost": -20,
+											"local_notes": "@Aspect@",
+											"cost_adj": "-20%",
 											"disabled": true
 										},
 										{
 											"id": "mXoT6k7707M6LO-Nm",
 											"name": "Defensive",
 											"reference": "B66",
-											"cost": -20,
+											"cost_adj": "-20%",
 											"disabled": true
 										},
 										{
 											"id": "mfjKcXbbht5tq7S8j",
 											"name": "Wishing",
 											"reference": "P59",
-											"cost": 100,
+											"cost_adj": "100%",
 											"disabled": true
 										}
 									],
@@ -657,14 +680,14 @@
 											"id": "mbv3wJnTFZFSkQiYi",
 											"name": "Wishing",
 											"reference": "P73",
-											"cost": 100,
+											"cost_adj": "100%",
 											"disabled": true
 										},
 										{
 											"id": "mmCGd0AwmVVrb0cKw",
 											"name": "Wishing",
 											"reference": "P73",
-											"notes": "For others only",
+											"local_notes": "For others only",
 											"disabled": true
 										}
 									],
@@ -672,14 +695,15 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 15
+										"points": 15,
+										"current_level": 1
 									}
 								},
 								{
 									"id": "tAByntI0TJ-uOTMfB",
 									"name": "Signature Gear",
 									"reference": "B85",
-									"notes": "For equipment normally bought with money, each point gives goods worth up to 50% of the average campaign starting wealth (but never cash).",
+									"local_notes": "For equipment normally bought with money, each point gives goods worth up to 50% of the average campaign starting wealth (but never cash).",
 									"tags": [
 										"Advantage",
 										"Social"
@@ -688,7 +712,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 1
+										"points": 1,
+										"current_level": 1
 									}
 								},
 								{
@@ -704,13 +729,13 @@
 										{
 											"id": "m2OlAXQ-MY5KW4UVm",
 											"name": "No Fine Manipulators",
-											"cost": -40,
+											"cost_adj": "-40%",
 											"disabled": true
 										},
 										{
 											"id": "me_iKKw5BR0hjehet",
 											"name": "Size",
-											"cost": -10,
+											"cost_adj": "-10%",
 											"levels": 1,
 											"disabled": true
 										},
@@ -718,15 +743,15 @@
 											"id": "mVo7GEwtSq45NB-07",
 											"name": "Super Effort",
 											"reference": "SU24",
-											"cost": 400,
+											"cost_adj": "400%",
 											"disabled": true
 										},
 										{
 											"id": "mtQkhsLLCcOEIW512",
 											"name": "One Attack Only",
 											"reference": "P79",
-											"notes": "@Attack@",
-											"cost": -60,
+											"local_notes": "@Attack@",
+											"cost_adj": "-60%",
 											"disabled": true
 										}
 									],
@@ -743,7 +768,8 @@
 									"can_level": true,
 									"levels": 2,
 									"calc": {
-										"points": 10
+										"points": 10,
+										"current_level": 2
 									}
 								},
 								{
@@ -759,7 +785,7 @@
 											"id": "mV5jmO8rWw35a0EjW",
 											"name": "Familiar Horrors",
 											"reference": "H20",
-											"cost": 50,
+											"cost_adj": "50%",
 											"disabled": true
 										}
 									],
@@ -782,69 +808,61 @@
 											"id": "m_CH9M64Su6UFuX93",
 											"name": "Dead Broke",
 											"reference": "B25",
-											"notes": "Starting wealth is $0",
-											"cost": -25,
-											"cost_type": "points",
+											"local_notes": "Starting wealth is $0",
+											"cost_adj": "-25",
 											"disabled": true
 										},
 										{
 											"id": "mIbaSGz-a0zOqPSY_",
 											"name": "Poor",
 											"reference": "B25",
-											"notes": "Starting wealth is 1/5 average",
-											"cost": -15,
-											"cost_type": "points",
+											"local_notes": "Starting wealth is 1/5 average",
+											"cost_adj": "-15",
 											"disabled": true
 										},
 										{
 											"id": "mIB3Wan8p0wV0aFmb",
 											"name": "Struggling",
 											"reference": "B25",
-											"notes": "Starting wealth is 1/2 average",
-											"cost": -10,
-											"cost_type": "points",
+											"local_notes": "Starting wealth is 1/2 average",
+											"cost_adj": "-10",
 											"disabled": true
 										},
 										{
 											"id": "mWMTPJUS8rG7IhWPe",
 											"name": "Average",
 											"reference": "B25",
-											"cost_type": "points",
 											"disabled": true
 										},
 										{
 											"id": "mCgaeazK6SusHhusz",
 											"name": "Comfortable",
 											"reference": "B25",
-											"notes": "Starting wealth is 2x average",
-											"cost": 10,
-											"cost_type": "points"
+											"local_notes": "Starting wealth is 2x average",
+											"cost_adj": "10"
 										},
 										{
 											"id": "mUytG_YeT4dwu66Zn",
 											"name": "Wealthy",
 											"reference": "B25",
-											"notes": "Starting wealth is 5x average",
-											"cost": 20,
-											"cost_type": "points",
+											"local_notes": "Starting wealth is 5x average",
+											"cost_adj": "20",
 											"disabled": true
 										},
 										{
 											"id": "mQTUvc3Af8dQIYpJn",
 											"name": "Very Wealthy",
 											"reference": "B25",
-											"notes": "Starting wealth is 20x average",
-											"cost": 30,
-											"cost_type": "points",
+											"local_notes": "Starting wealth is 20x average",
+											"cost_adj": "30",
 											"disabled": true
 										},
 										{
 											"id": "msdc1FXE8YvrMiLrI",
 											"name": "Filthy Rich",
 											"reference": "B25",
-											"notes": "Starting wealth is 100x average",
-											"cost": 50,
-											"cost_type": "points",
+											"local_notes": "Starting wealth is 100x average",
+											"cost_adj": "50",
 											"disabled": true
 										}
 									],
@@ -856,7 +874,7 @@
 									"id": "tuulF-2Acx-o_xdOD",
 									"name": "Weapon Bond",
 									"reference": "DF1:14",
-									"notes": "+1 to effective skill when using @a specific weapon@",
+									"local_notes": "+1 to effective skill when using @a specific weapon@",
 									"tags": [
 										"Advantage",
 										"Perk",
@@ -880,39 +898,34 @@
 											"id": "mSS4cqDajepspHpvc",
 											"name": "One weapon",
 											"reference": "B99",
-											"cost": 20,
-											"cost_type": "points"
+											"cost_adj": "20"
 										},
 										{
 											"id": "miWBYvJzNaq4dJ9Zn",
 											"name": "Two weapons",
 											"reference": "B99",
-											"cost": 25,
-											"cost_type": "points",
+											"cost_adj": "25",
 											"disabled": true
 										},
 										{
 											"id": "mTOAPolNqW1dKwr_G",
 											"name": "Small class",
 											"reference": "B99",
-											"cost": 30,
-											"cost_type": "points",
+											"cost_adj": "30",
 											"disabled": true
 										},
 										{
 											"id": "me-D6Uhrt9fH2rT0I",
 											"name": "Medium class",
 											"reference": "B99",
-											"cost": 35,
-											"cost_type": "points",
+											"cost_adj": "35",
 											"disabled": true
 										},
 										{
 											"id": "mCpOxfUQWS6YPD_h9",
 											"name": "Large class",
 											"reference": "B99",
-											"cost": 40,
-											"cost_type": "points",
+											"cost_adj": "40",
 											"disabled": true
 										}
 									],
@@ -982,7 +995,7 @@
 									"id": "tT69zOp76cNSm_myM",
 									"name": "Obsession",
 									"reference": "B146",
-									"notes": "Become the best  swordsman in the world!",
+									"local_notes": "Become the best  swordsman in the world!",
 									"tags": [
 										"Disadvantage",
 										"Physical"
@@ -992,16 +1005,14 @@
 											"id": "mISihj2jXCRq3T842",
 											"name": "Short term",
 											"reference": "B146",
-											"cost": -5,
-											"cost_type": "points",
+											"cost_adj": "-5",
 											"disabled": true
 										},
 										{
 											"id": "mIwqLrodp0rHnUTV1",
 											"name": "Long term",
 											"reference": "B146",
-											"cost": -10,
-											"cost_type": "points"
+											"cost_adj": "-10"
 										}
 									],
 									"calc": {
@@ -1035,24 +1046,21 @@
 											"id": "mMrzwJBBaYCsfh1em",
 											"name": "Minor",
 											"reference": "B161",
-											"cost": -5,
-											"cost_type": "points",
+											"cost_adj": "-5",
 											"disabled": true
 										},
 										{
 											"id": "mBiwzokdcD-OiNa6P",
 											"name": "Major",
 											"reference": "B161",
-											"cost": -10,
-											"cost_type": "points",
+											"cost_adj": "-10",
 											"disabled": true
 										},
 										{
 											"id": "mFJGRJsPTNmmTfH2w",
 											"name": "Great",
 											"reference": "B161",
-											"cost": -15,
-											"cost_type": "points"
+											"cost_adj": "-15"
 										}
 									],
 									"calc": {
@@ -1072,23 +1080,20 @@
 											"id": "mCZ-N4mevE-s8CjIT",
 											"name": "Minor",
 											"reference": "B161",
-											"cost": -5,
-											"cost_type": "points"
+											"cost_adj": "-5"
 										},
 										{
 											"id": "m4nio1SdVFET7_v8H",
 											"name": "Major",
 											"reference": "B161",
-											"cost": -10,
-											"cost_type": "points",
+											"cost_adj": "-10",
 											"disabled": true
 										},
 										{
 											"id": "moS0cpZ0uge3jimUx",
 											"name": "Great",
 											"reference": "B161",
-											"cost": -15,
-											"cost_type": "points",
+											"cost_adj": "-15",
 											"disabled": true
 										}
 									],
@@ -1109,23 +1114,20 @@
 											"id": "mSM6Vpr9B_VQWgr4e",
 											"name": "Minor",
 											"reference": "B161",
-											"cost": -5,
-											"cost_type": "points",
+											"cost_adj": "-5",
 											"disabled": true
 										},
 										{
 											"id": "mGVbJagIHhwwPxY58",
 											"name": "Major",
 											"reference": "B161",
-											"cost": -10,
-											"cost_type": "points"
+											"cost_adj": "-10"
 										},
 										{
 											"id": "mUYqfZOC0C2-jzKdV",
 											"name": "Great",
 											"reference": "B161",
-											"cost": -15,
-											"cost_type": "points",
+											"cost_adj": "-15",
 											"disabled": true
 										}
 									],
@@ -1146,24 +1148,21 @@
 											"id": "mh0rmYUeRkOWW4j6u",
 											"name": "Minor",
 											"reference": "B161",
-											"cost": -5,
-											"cost_type": "points",
+											"cost_adj": "-5",
 											"disabled": true
 										},
 										{
 											"id": "m9mZM2ADAywMuiS-7",
 											"name": "Major",
 											"reference": "B161",
-											"cost": -10,
-											"cost_type": "points",
+											"cost_adj": "-10",
 											"disabled": true
 										},
 										{
 											"id": "mZD6Su98Ye1uySSw5",
 											"name": "Great",
 											"reference": "B161",
-											"cost": -15,
-											"cost_type": "points"
+											"cost_adj": "-15"
 										}
 									],
 									"calc": {
@@ -1183,23 +1182,20 @@
 											"id": "mkktMnSOR35WtL0DN",
 											"name": "Minor",
 											"reference": "B161",
-											"cost": -5,
-											"cost_type": "points"
+											"cost_adj": "-5"
 										},
 										{
 											"id": "m1Z25X_hLiwAi-tG6",
 											"name": "Major",
 											"reference": "B161",
-											"cost": -10,
-											"cost_type": "points",
+											"cost_adj": "-10",
 											"disabled": true
 										},
 										{
 											"id": "mBlLTPyrfqq9wEpQq",
 											"name": "Great",
 											"reference": "B161",
-											"cost": -15,
-											"cost_type": "points",
+											"cost_adj": "-15",
 											"disabled": true
 										}
 									],
@@ -1215,7 +1211,7 @@
 						{
 							"id": "TWNnPBqajWjDp9uC5",
 							"name": "Another -35 points from:",
-							"notes": "Or chosen from previous list",
+							"local_notes": "Or chosen from previous list",
 							"children": [
 								{
 									"id": "tNszJovSF0W2pr6zo",
@@ -1356,7 +1352,7 @@
 									"id": "t9OKzE7OfrkV9RyBB",
 									"name": "No Sense of Humor",
 									"reference": "B146",
-									"notes": "-2 Reaction",
+									"local_notes": "-2 Reaction",
 									"tags": [
 										"Disadvantage",
 										"Physical"
@@ -1392,47 +1388,41 @@
 											"id": "mgjT2kb5weTIVeaiY",
 											"name": "Friends and Companions",
 											"reference": "B153",
-											"cost": -5,
-											"cost_type": "points",
+											"cost_adj": "-5",
 											"disabled": true
 										},
 										{
 											"id": "mVroQwRXOuPAmURRd",
 											"name": "Adventuring Companions",
 											"reference": "B153",
-											"cost": -5,
-											"cost_type": "points"
+											"cost_adj": "-5"
 										},
 										{
 											"id": "m7v999_zfC9CJ0Yto",
 											"name": "@Individual@",
 											"reference": "B153",
-											"cost": -2,
-											"cost_type": "points",
+											"cost_adj": "-2",
 											"disabled": true
 										},
 										{
 											"id": "mtAIYMwydGgfZReFF",
 											"name": "@Large Group@",
 											"reference": "B153",
-											"cost": -10,
-											"cost_type": "points",
+											"cost_adj": "-10",
 											"disabled": true
 										},
 										{
 											"id": "m88_E5-oHHjvGGmdY",
 											"name": "@Entire Race@",
 											"reference": "B153",
-											"cost": -15,
-											"cost_type": "points",
+											"cost_adj": "-15",
 											"disabled": true
 										},
 										{
 											"id": "m8ZYh0EhMJsJxZmyK",
 											"name": "Every Living Being",
 											"reference": "B153",
-											"cost": -20,
-											"cost_type": "points",
+											"cost_adj": "-20",
 											"disabled": true
 										}
 									],

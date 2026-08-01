@@ -19,14 +19,14 @@
 						{
 							"id": "mh86U8XQukEKNpxjb",
 							"name": "Size",
-							"cost": -10,
+							"cost_adj": "-10%",
 							"levels": 1,
 							"disabled": true
 						},
 						{
 							"id": "mZ2mWa2qORayCmRhB",
 							"name": "No Fine Manipulators",
-							"cost": -40,
+							"cost_adj": "-40%",
 							"disabled": true
 						}
 					],
@@ -42,7 +42,8 @@
 					"can_level": true,
 					"levels": 3,
 					"calc": {
-						"points": 6
+						"points": 6,
+						"current_level": 3
 					}
 				}
 			],
@@ -86,7 +87,8 @@
 					"can_level": true,
 					"levels": 4,
 					"calc": {
-						"points": 80
+						"points": 80,
+						"current_level": 4
 					}
 				},
 				{
@@ -110,7 +112,8 @@
 					"can_level": true,
 					"levels": 2,
 					"calc": {
-						"points": 20
+						"points": 20,
+						"current_level": 2
 					}
 				},
 				{
@@ -126,7 +129,7 @@
 						{
 							"id": "mAlm5cKxjms6ZtMli",
 							"name": "No Fine Manipulators",
-							"cost": -40,
+							"cost_adj": "-40%",
 							"disabled": true
 						}
 					],
@@ -142,7 +145,8 @@
 					"can_level": true,
 					"levels": 2,
 					"calc": {
-						"points": 40
+						"points": 40,
+						"current_level": 2
 					}
 				}
 			],
@@ -172,70 +176,62 @@
 									"id": "mZKw6UK-1vjm4BCrZ",
 									"name": "Dead Broke",
 									"reference": "B25",
-									"notes": "Starting wealth is $0",
-									"cost": -25,
-									"cost_type": "points",
+									"local_notes": "Starting wealth is $0",
+									"cost_adj": "-25",
 									"disabled": true
 								},
 								{
 									"id": "m_Fyc_W3BbaejY0P-",
 									"name": "Poor",
 									"reference": "B25",
-									"notes": "Starting wealth is 1/5 average",
-									"cost": -15,
-									"cost_type": "points",
+									"local_notes": "Starting wealth is 1/5 average",
+									"cost_adj": "-15",
 									"disabled": true
 								},
 								{
 									"id": "mn20qY0-PEJ-FX5yD",
 									"name": "Struggling",
 									"reference": "B25",
-									"notes": "Starting wealth is 1/2 average",
-									"cost": -10,
-									"cost_type": "points",
+									"local_notes": "Starting wealth is 1/2 average",
+									"cost_adj": "-10",
 									"disabled": true
 								},
 								{
 									"id": "mI7mQBLrhvKPCp-zW",
 									"name": "Average",
 									"reference": "B25",
-									"cost_type": "points",
 									"disabled": true
 								},
 								{
 									"id": "mO6eiK1uIIG7VTfPm",
 									"name": "Comfortable",
 									"reference": "B25",
-									"notes": "Starting wealth is 2x average",
-									"cost": 10,
-									"cost_type": "points",
+									"local_notes": "Starting wealth is 2x average",
+									"cost_adj": "10",
 									"disabled": true
 								},
 								{
 									"id": "mUBuvYHr_4j3MhUSo",
 									"name": "Wealthy",
 									"reference": "B25",
-									"notes": "Starting wealth is 5x average",
-									"cost": 20,
-									"cost_type": "points",
+									"local_notes": "Starting wealth is 5x average",
+									"cost_adj": "20",
 									"disabled": true
 								},
 								{
 									"id": "myMR5PMIBuFKDpnqI",
 									"name": "Very Wealthy",
 									"reference": "B25",
-									"notes": "Starting wealth is 20x average",
-									"cost": 30,
-									"cost_type": "points",
+									"local_notes": "Starting wealth is 20x average",
+									"cost_adj": "30",
 									"disabled": true
 								},
 								{
 									"id": "mpfzLrKKlBaT3D4p6",
 									"name": "Filthy Rich",
 									"reference": "B25",
-									"notes": "Starting wealth is 100x average",
-									"cost": 50,
-									"cost_type": "points",
+									"local_notes": "Starting wealth is 100x average",
+									"cost_adj": "50",
 									"disabled": true
 								}
 							],
@@ -339,7 +335,7 @@
 							"id": "t0NHXGaOhSb4PEhkY",
 							"name": "Unfazeable",
 							"reference": "B95",
-							"notes": "Exempt from fright checks. Reaction modifiers do not affect you.",
+							"local_notes": "Exempt from fright checks. Reaction modifiers do not affect you.",
 							"tags": [
 								"Advantage",
 								"Mental"
@@ -349,7 +345,7 @@
 									"id": "mYcRhXlntwRd4gqt3",
 									"name": "Familiar Horrors",
 									"reference": "H20",
-									"cost": -50,
+									"cost_adj": "-50%",
 									"disabled": true
 								}
 							],
@@ -371,14 +367,13 @@
 								{
 									"id": "mIAiev8qRVTqSCgRq",
 									"name": "Alternate Benefit",
-									"notes": "Bonus to resist covered skills",
+									"local_notes": "Bonus to resist covered skills",
 									"disabled": true
 								},
 								{
 									"id": "mRrkiiMiR1pY66mKE",
 									"name": "Alternative Cost",
-									"cost": -2,
-									"cost_type": "points",
+									"cost_adj": "-2",
 									"affects": "levels_only",
 									"disabled": true
 								}
@@ -561,14 +556,15 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 15
+								"points": 15,
+								"current_level": 1
 							}
 						},
 						{
 							"id": "tur9Co6p_VVKeyTDG",
 							"name": "Talent (Driver's Reflexes)",
 							"reference": "ACT1:19",
-							"notes": "Level 1-4",
+							"local_notes": "Level 1-4",
 							"tags": [
 								"Advantage",
 								"Mental"
@@ -619,7 +615,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 5
+								"points": 5,
+								"current_level": 1
 							}
 						},
 						{
@@ -635,176 +632,162 @@
 									"id": "mzxVCKlMhTSxzEwp1",
 									"name": "@Who: Individual with 150% of PC's starting points@",
 									"reference": "B72",
-									"cost": 10,
-									"cost_type": "points",
+									"cost_adj": "10",
 									"disabled": true
 								},
 								{
 									"id": "mB2Fnw3bR4N-vgyNj",
 									"name": "@Who: Organization with assets of at least 1000 times starting wealth@",
 									"reference": "B72",
-									"cost": 10,
-									"cost_type": "points",
+									"cost_adj": "10",
 									"disabled": true
 								},
 								{
 									"id": "m8WVHigNoYdwenJ4k",
 									"name": "@Who: Individual with twice the PC's starting points@",
 									"reference": "B72",
-									"cost": 15,
-									"cost_type": "points",
+									"cost_adj": "15",
 									"disabled": true
 								},
 								{
 									"id": "mAPnNWJl1GG-hN8Q8",
 									"name": "@Who: Organization with assets of at least 10000 times starting wealth@",
 									"reference": "B72",
-									"cost": 15,
-									"cost_type": "points",
+									"cost_adj": "15",
 									"disabled": true
 								},
 								{
 									"id": "msmlwhWL4lzKs1WEb",
 									"name": "@Who: An ultra-powerful individual@",
 									"reference": "B72",
-									"cost": 20,
-									"cost_type": "points",
+									"cost_adj": "20",
 									"disabled": true
 								},
 								{
 									"id": "mDLopyJAkd36zrtuA",
 									"name": "@Who: Organization with assets of at least 100000 times starting wealth@",
 									"reference": "B72",
-									"cost": 20,
-									"cost_type": "points",
+									"cost_adj": "20",
 									"disabled": true
 								},
 								{
 									"id": "mQmxhyHvCo4HuYY6L",
 									"name": "@Who: Organization with assets of at least 1000000 times starting wealth@",
 									"reference": "B72",
-									"cost": 25,
-									"cost_type": "points",
+									"cost_adj": "25",
 									"disabled": true
 								},
 								{
 									"id": "mWsl3KixSzx5_4HG5",
 									"name": "@Who: A national government or giant multi-national organization@",
 									"reference": "B72",
-									"cost": 30,
-									"cost_type": "points",
+									"cost_adj": "30",
 									"disabled": true
 								},
 								{
 									"id": "mNK2OqfNuz6Zn-409",
 									"name": "@Who: A deity@",
 									"reference": "B72",
-									"cost": 30,
-									"cost_type": "points",
+									"cost_adj": "30",
 									"disabled": true
 								},
 								{
 									"id": "mOUjruox2W4PWb57G",
 									"name": "Appears almost all the time",
 									"reference": "B36",
-									"notes": "15-",
-									"cost": 3,
-									"cost_type": "multiplier",
+									"local_notes": "15-",
+									"cost_adj": "x3",
 									"disabled": true
 								},
 								{
 									"id": "m5w4dT5sNFgDeYCyV",
 									"name": "Appears quite often",
 									"reference": "B36",
-									"notes": "12-",
-									"cost": 2,
-									"cost_type": "multiplier",
+									"local_notes": "12-",
+									"cost_adj": "x2",
 									"disabled": true
 								},
 								{
 									"id": "mIVabgh2NVtwanC7d",
 									"name": "Appears fairly often",
 									"reference": "B36",
-									"notes": "9-",
-									"cost": 1,
-									"cost_type": "multiplier",
+									"local_notes": "9-",
+									"cost_adj": "x1",
 									"disabled": true
 								},
 								{
 									"id": "mFGbWJQjKs51RJYSj",
 									"name": "Appears quite rarely",
 									"reference": "B36",
-									"notes": "6-",
-									"cost": 0.5,
-									"cost_type": "multiplier",
+									"local_notes": "6-",
+									"cost_adj": "x0.5",
 									"disabled": true
 								},
 								{
 									"id": "mReIy6els9OIaSfdQ",
 									"name": "Equipment",
 									"reference": "B73",
-									"notes": "@Equipment worth no more than average starting wealth@",
-									"cost": 50,
+									"local_notes": "@Equipment worth no more than average starting wealth@",
+									"cost_adj": "50%",
 									"disabled": true
 								},
 								{
 									"id": "mtjvKYzY4xBxW3mX8",
 									"name": "Equipment",
 									"reference": "B73",
-									"notes": "@Equipment worth more than average starting wealth@",
-									"cost": 100,
+									"local_notes": "@Equipment worth more than average starting wealth@",
+									"cost_adj": "100%",
 									"disabled": true
 								},
 								{
 									"id": "m5N15vmxetlh06LsE",
 									"name": "Highly Accessible",
 									"reference": "B73",
-									"cost": 50,
+									"cost_adj": "50%",
 									"disabled": true
 								},
 								{
 									"id": "meHIbiksmsWNihu4w",
 									"name": "Special Abilities",
 									"reference": "B73",
-									"notes": "@Extensive social or political power@",
-									"cost": 50,
+									"local_notes": "@Extensive social or political power@",
+									"cost_adj": "50%",
 									"disabled": true
 								},
 								{
 									"id": "m1LiDd2h1JvodK9tq",
 									"name": "Special Abilities",
 									"reference": "B73",
-									"notes": "@Magical powers in a non-magical world, higher TL equipment, grants special powers or is supernatural@",
-									"cost": 100,
+									"local_notes": "@Magical powers in a non-magical world, higher TL equipment, grants special powers or is supernatural@",
+									"cost_adj": "100%",
 									"disabled": true
 								},
 								{
 									"id": "mNFOsL9F6mbhm1N-A",
 									"name": "Minimal Interventions",
 									"reference": "B73",
-									"cost": -50,
+									"cost_adj": "-50%",
 									"disabled": true
 								},
 								{
 									"id": "mTsQGR4QyjfWoLNVA",
 									"name": "Secret",
 									"reference": "B73",
-									"cost": -50,
+									"cost_adj": "-50%",
 									"disabled": true
 								},
 								{
 									"id": "m094XU0c8uwQY_TiJ",
 									"name": "Unwilling",
 									"reference": "B74",
-									"cost": -50,
+									"cost_adj": "-50%",
 									"disabled": true
 								},
 								{
 									"id": "m9vagr_65FEJv4beu",
 									"name": "Favor",
 									"reference": "B55",
-									"cost": 0.2,
-									"cost_type": "multiplier",
+									"cost_adj": "x0.2",
 									"disabled": true
 								}
 							],
@@ -816,7 +799,7 @@
 							"id": "tpR24UpRAsy2GD9fB",
 							"name": "Luck",
 							"reference": "B66",
-							"notes": "Usable once per hour of play",
+							"local_notes": "Usable once per hour of play",
 							"tags": [
 								"Advantage",
 								"Mental"
@@ -826,29 +809,29 @@
 									"id": "maHrZFBU3yiykMvjg",
 									"name": "Active",
 									"reference": "B66",
-									"cost": -40,
+									"cost_adj": "-40%",
 									"disabled": true
 								},
 								{
 									"id": "mcLmn8-wAoV9DHuze",
 									"name": "Aspected",
 									"reference": "B66",
-									"notes": "@Aspect@",
-									"cost": -20,
+									"local_notes": "@Aspect@",
+									"cost_adj": "-20%",
 									"disabled": true
 								},
 								{
 									"id": "m_5gJdWKfzcsdq-tr",
 									"name": "Defensive",
 									"reference": "B66",
-									"cost": -20,
+									"cost_adj": "-20%",
 									"disabled": true
 								},
 								{
 									"id": "mdLnB1ruz_7xFdhym",
 									"name": "Wishing",
 									"reference": "P59",
-									"cost": 100,
+									"cost_adj": "100%",
 									"disabled": true
 								}
 							],
@@ -871,14 +854,14 @@
 									"id": "m2G4M0ANj8KksAQnU",
 									"name": "No Fine Manipulators",
 									"reference": "B15",
-									"cost": -40,
+									"cost_adj": "-40%",
 									"disabled": true
 								},
 								{
 									"id": "mq6i3gKPfMZWgdU9X",
 									"name": "Size",
 									"reference": "B15",
-									"cost": -10,
+									"cost_adj": "-10%",
 									"levels": 1,
 									"disabled": true
 								},
@@ -886,7 +869,7 @@
 									"id": "md-Rf7SAGlJPAvJx9",
 									"name": "Super-Effort",
 									"reference": "SU24",
-									"cost": 300,
+									"cost_adj": "300%",
 									"disabled": true
 								}
 							],
@@ -902,14 +885,15 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 10
+								"points": 10,
+								"current_level": 1
 							}
 						},
 						{
 							"id": "tWIyMw4jwTsyxzY0a",
 							"name": "Honest Face",
 							"reference": "B101",
-							"notes": "+1 to trained Acting skill for the sole purpose of \"acting innocent\"",
+							"local_notes": "+1 to trained Acting skill for the sole purpose of \"acting innocent\"",
 							"tags": [
 								"Perk",
 								"Physical"
@@ -953,7 +937,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 2
+								"points": 2,
+								"current_level": 1
 							}
 						},
 						{
@@ -970,29 +955,29 @@
 									"id": "mVckXlheBS5RsyxKa",
 									"name": "Copy",
 									"reference": "B55",
-									"cost": -20,
+									"cost_adj": "-20%",
 									"disabled": true
 								},
 								{
 									"id": "m70PNujtZK3h_8cs-",
 									"name": "Requires Body",
 									"reference": "B55",
-									"cost": -20,
+									"cost_adj": "-20%",
 									"disabled": true
 								},
 								{
 									"id": "mAwt_l-TNvnmMQVBe",
 									"name": "Requires Body",
 									"reference": "B55",
-									"notes": "@Illegal, rare or expensive body@",
-									"cost": -40,
+									"local_notes": "@Illegal, rare or expensive body@",
+									"cost_adj": "-40%",
 									"disabled": true
 								},
 								{
 									"id": "mziy5R3KScYYmHz1v",
 									"name": "Brain Pod",
 									"reference": "RSWL19",
-									"cost": -20,
+									"cost_adj": "-20%",
 									"disabled": true
 								}
 							],
@@ -1000,7 +985,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 25
+								"points": 25,
+								"current_level": 1
 							}
 						},
 						{
@@ -1016,14 +1002,14 @@
 								{
 									"id": "mYKRSRGa4cK5qdRTL",
 									"name": "Size",
-									"cost": -10,
+									"cost_adj": "-10%",
 									"levels": 1,
 									"disabled": true
 								},
 								{
 									"id": "mSf7ZHG-8MzBedqFs",
 									"name": "No Fine Manipulators",
-									"cost": -40,
+									"cost_adj": "-40%",
 									"disabled": true
 								}
 							],
@@ -1039,7 +1025,8 @@
 							"can_level": true,
 							"levels": 2,
 							"calc": {
-								"points": 4
+								"points": 4,
+								"current_level": 2
 							}
 						},
 						{
@@ -1055,14 +1042,14 @@
 								{
 									"id": "mD_dfJparFAiRGstZ",
 									"name": "Size",
-									"cost": -10,
+									"cost_adj": "-10%",
 									"levels": 1,
 									"disabled": true
 								},
 								{
 									"id": "m55DOSFeRUc-dj7Gy",
 									"name": "No Fine Manipulators",
-									"cost": -40,
+									"cost_adj": "-40%",
 									"disabled": true
 								}
 							],
@@ -1078,7 +1065,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 2
+								"points": 2,
+								"current_level": 1
 							}
 						},
 						{
@@ -1093,112 +1081,97 @@
 								{
 									"id": "m41idyyxtjl6uc0Wf",
 									"name": "Effective skill",
-									"notes": "12",
-									"cost": 1,
-									"cost_type": "points",
+									"local_notes": "12",
+									"cost_adj": "1",
 									"disabled": true
 								},
 								{
 									"id": "mhs0UqiA7MBS7pIrk",
 									"name": "Effective skill",
-									"notes": "15",
-									"cost": 2,
-									"cost_type": "points",
+									"local_notes": "15",
+									"cost_adj": "2",
 									"disabled": true
 								},
 								{
 									"id": "mPL7Wb9rwvdxeFGVX",
 									"name": "Effective skill",
-									"notes": "18",
-									"cost": 3,
-									"cost_type": "points"
+									"local_notes": "18",
+									"cost_adj": "3"
 								},
 								{
 									"id": "mMS71iE1Za3MhG4bO",
 									"name": "Effective skill",
-									"notes": "21",
-									"cost": 4,
-									"cost_type": "points",
+									"local_notes": "21",
+									"cost_adj": "4",
 									"disabled": true
 								},
 								{
 									"id": "mpXrZK1QeWIzE87KQ",
 									"name": "Can obtain information using supernatural talents",
-									"cost": 1,
-									"cost_type": "points",
+									"cost_adj": "1",
 									"disabled": true
 								},
 								{
 									"id": "mFD85hblEHL7DaznM",
 									"name": "Group",
-									"cost": 5,
-									"cost_type": "multiplier",
+									"cost_adj": "x5",
 									"disabled": true
 								},
 								{
 									"id": "ms4n-xYuUe8Uv0vFp",
 									"name": "Appears almost all the time",
-									"notes": "15-",
-									"cost": 3,
-									"cost_type": "multiplier",
+									"local_notes": "15-",
+									"cost_adj": "x3",
 									"disabled": true
 								},
 								{
 									"id": "m3b4tY_AY3oEOHAXm",
 									"name": "Appears quite often",
-									"notes": "12-",
-									"cost": 2,
-									"cost_type": "multiplier",
+									"local_notes": "12-",
+									"cost_adj": "x2",
 									"disabled": true
 								},
 								{
 									"id": "mDUSS5Fs8Lu0RfubF",
 									"name": "Appears fairly often",
-									"notes": "9-",
-									"cost": 1,
-									"cost_type": "multiplier"
+									"local_notes": "9-",
+									"cost_adj": "x1"
 								},
 								{
 									"id": "miTqeTI1nAPq-6i6N",
 									"name": "Appears quite rarely",
-									"notes": "6-",
-									"cost": 0.5,
-									"cost_type": "multiplier",
+									"local_notes": "6-",
+									"cost_adj": "x0.5",
 									"disabled": true
 								},
 								{
 									"id": "mUU6u9NydQ0tNpodG",
 									"name": "Completely reliable",
-									"cost": 3,
-									"cost_type": "multiplier",
+									"cost_adj": "x3",
 									"disabled": true
 								},
 								{
 									"id": "mO94VQw5sbX4rpT36",
 									"name": "Usually reliable",
-									"cost": 2,
-									"cost_type": "multiplier"
+									"cost_adj": "x2"
 								},
 								{
 									"id": "mISF1Pidnptpn6MxB",
 									"name": "Somewhat reliable",
-									"cost": 1,
-									"cost_type": "multiplier",
+									"cost_adj": "x1",
 									"disabled": true
 								},
 								{
 									"id": "mwx87_W2YoX1eDq_0",
 									"name": "Unreliable",
-									"cost": 0.5,
-									"cost_type": "multiplier",
+									"cost_adj": "x0.5",
 									"disabled": true
 								},
 								{
 									"id": "m4jBIrcESVzt43va7",
 									"name": "Favor",
 									"reference": "B55",
-									"cost": 0.2,
-									"cost_type": "multiplier",
+									"cost_adj": "x0.2",
 									"disabled": true
 								}
 							],
@@ -1218,112 +1191,97 @@
 								{
 									"id": "mjMqqpBMoQRbNABuc",
 									"name": "Effective skill",
-									"notes": "12",
-									"cost": 1,
-									"cost_type": "points",
+									"local_notes": "12",
+									"cost_adj": "1",
 									"disabled": true
 								},
 								{
 									"id": "mWcauO5CWTi_5Cy3U",
 									"name": "Effective skill",
-									"notes": "15",
-									"cost": 2,
-									"cost_type": "points"
+									"local_notes": "15",
+									"cost_adj": "2"
 								},
 								{
 									"id": "m_tD3dyQfJWYOFWkW",
 									"name": "Effective skill",
-									"notes": "18",
-									"cost": 3,
-									"cost_type": "points",
+									"local_notes": "18",
+									"cost_adj": "3",
 									"disabled": true
 								},
 								{
 									"id": "m0zXkJ1Junqyj66oh",
 									"name": "Effective skill",
-									"notes": "21",
-									"cost": 4,
-									"cost_type": "points",
+									"local_notes": "21",
+									"cost_adj": "4",
 									"disabled": true
 								},
 								{
 									"id": "mS13FNbHkvhKGgtpo",
 									"name": "Can obtain information using supernatural talents",
-									"cost": 1,
-									"cost_type": "points",
+									"cost_adj": "1",
 									"disabled": true
 								},
 								{
 									"id": "mnElW-f98I_5T7-uM",
 									"name": "Group",
-									"cost": 5,
-									"cost_type": "multiplier",
+									"cost_adj": "x5",
 									"disabled": true
 								},
 								{
 									"id": "mg9OqcIgIo9igLRtG",
 									"name": "Appears almost all the time",
-									"notes": "15-",
-									"cost": 3,
-									"cost_type": "multiplier",
+									"local_notes": "15-",
+									"cost_adj": "x3",
 									"disabled": true
 								},
 								{
 									"id": "mC5PJWn3ZhKkgWow8",
 									"name": "Appears quite often",
-									"notes": "12-",
-									"cost": 2,
-									"cost_type": "multiplier",
+									"local_notes": "12-",
+									"cost_adj": "x2",
 									"disabled": true
 								},
 								{
 									"id": "m3i_U4Vk6ADBqaIbV",
 									"name": "Appears fairly often",
-									"notes": "9-",
-									"cost": 1,
-									"cost_type": "multiplier"
+									"local_notes": "9-",
+									"cost_adj": "x1"
 								},
 								{
 									"id": "mPQ-4XCBI40SXeP-X",
 									"name": "Appears quite rarely",
-									"notes": "6-",
-									"cost": 0.5,
-									"cost_type": "multiplier",
+									"local_notes": "6-",
+									"cost_adj": "x0.5",
 									"disabled": true
 								},
 								{
 									"id": "m9DfHkJD1yC38uTW3",
 									"name": "Completely reliable",
-									"cost": 3,
-									"cost_type": "multiplier",
+									"cost_adj": "x3",
 									"disabled": true
 								},
 								{
 									"id": "m_UzXEvJJRCiObz6j",
 									"name": "Usually reliable",
-									"cost": 2,
-									"cost_type": "multiplier"
+									"cost_adj": "x2"
 								},
 								{
 									"id": "mv-8alSEt3TZHYyG_",
 									"name": "Somewhat reliable",
-									"cost": 1,
-									"cost_type": "multiplier",
+									"cost_adj": "x1",
 									"disabled": true
 								},
 								{
 									"id": "mMzWDo35rmvdVGbW5",
 									"name": "Unreliable",
-									"cost": 0.5,
-									"cost_type": "multiplier",
+									"cost_adj": "x0.5",
 									"disabled": true
 								},
 								{
 									"id": "m4f7jZJpS0MPBdPQw",
 									"name": "Favor",
 									"reference": "B55",
-									"cost": 0.2,
-									"cost_type": "multiplier",
+									"cost_adj": "x0.2",
 									"disabled": true
 								}
 							],
@@ -1343,112 +1301,97 @@
 								{
 									"id": "m4mZq7GNKw2x1fZE7",
 									"name": "Effective skill",
-									"notes": "12",
-									"cost": 1,
-									"cost_type": "points"
+									"local_notes": "12",
+									"cost_adj": "1"
 								},
 								{
 									"id": "mWWMWczClbVInvtRz",
 									"name": "Effective skill",
-									"notes": "15",
-									"cost": 2,
-									"cost_type": "points",
+									"local_notes": "15",
+									"cost_adj": "2",
 									"disabled": true
 								},
 								{
 									"id": "m0UPXJUDCOkBAxfsJ",
 									"name": "Effective skill",
-									"notes": "18",
-									"cost": 3,
-									"cost_type": "points",
+									"local_notes": "18",
+									"cost_adj": "3",
 									"disabled": true
 								},
 								{
 									"id": "mKChbA15g_RGBAhmS",
 									"name": "Effective skill",
-									"notes": "21",
-									"cost": 4,
-									"cost_type": "points",
+									"local_notes": "21",
+									"cost_adj": "4",
 									"disabled": true
 								},
 								{
 									"id": "mqs-U4qb-TsMrOyb9",
 									"name": "Can obtain information using supernatural talents",
-									"cost": 1,
-									"cost_type": "points",
+									"cost_adj": "1",
 									"disabled": true
 								},
 								{
 									"id": "mYArBk4fvtNSnYphb",
 									"name": "Group",
-									"cost": 5,
-									"cost_type": "multiplier",
+									"cost_adj": "x5",
 									"disabled": true
 								},
 								{
 									"id": "m34VlrTu9ZFq7naxj",
 									"name": "Appears almost all the time",
-									"notes": "15-",
-									"cost": 3,
-									"cost_type": "multiplier",
+									"local_notes": "15-",
+									"cost_adj": "x3",
 									"disabled": true
 								},
 								{
 									"id": "m0s1rWqr4IurX_7f_",
 									"name": "Appears quite often",
-									"notes": "12-",
-									"cost": 2,
-									"cost_type": "multiplier",
+									"local_notes": "12-",
+									"cost_adj": "x2",
 									"disabled": true
 								},
 								{
 									"id": "mggX_REFHFuno-2la",
 									"name": "Appears fairly often",
-									"notes": "9-",
-									"cost": 1,
-									"cost_type": "multiplier"
+									"local_notes": "9-",
+									"cost_adj": "x1"
 								},
 								{
 									"id": "mbmEnSCKxOWPFOgu_",
 									"name": "Appears quite rarely",
-									"notes": "6-",
-									"cost": 0.5,
-									"cost_type": "multiplier",
+									"local_notes": "6-",
+									"cost_adj": "x0.5",
 									"disabled": true
 								},
 								{
 									"id": "me5OhU5ULhQXhQ-XC",
 									"name": "Completely reliable",
-									"cost": 3,
-									"cost_type": "multiplier",
+									"cost_adj": "x3",
 									"disabled": true
 								},
 								{
 									"id": "mOGqOSYILGzcOI0oZ",
 									"name": "Usually reliable",
-									"cost": 2,
-									"cost_type": "multiplier"
+									"cost_adj": "x2"
 								},
 								{
 									"id": "mWckBfrTidX1Q999u",
 									"name": "Somewhat reliable",
-									"cost": 1,
-									"cost_type": "multiplier",
+									"cost_adj": "x1",
 									"disabled": true
 								},
 								{
 									"id": "m0hyAEBVbwP8PvCr5",
 									"name": "Unreliable",
-									"cost": 0.5,
-									"cost_type": "multiplier",
+									"cost_adj": "x0.5",
 									"disabled": true
 								},
 								{
 									"id": "mrKqpaI14Zf29E5vG",
 									"name": "Favor",
 									"reference": "B55",
-									"cost": 0.2,
-									"cost_type": "multiplier",
+									"cost_adj": "x0.2",
 									"disabled": true
 								}
 							],
@@ -1468,111 +1411,96 @@
 								{
 									"id": "m-rx3ObKGH3pu83fU",
 									"name": "Effective skill",
-									"notes": "12",
-									"cost": 1,
-									"cost_type": "points",
+									"local_notes": "12",
+									"cost_adj": "1",
 									"disabled": true
 								},
 								{
 									"id": "mv06YuJ6U3p4osLFT",
 									"name": "Effective skill",
-									"notes": "15",
-									"cost": 2,
-									"cost_type": "points",
+									"local_notes": "15",
+									"cost_adj": "2",
 									"disabled": true
 								},
 								{
 									"id": "maSvsHmDAA9mxpX8J",
 									"name": "Effective skill",
-									"notes": "18",
-									"cost": 3,
-									"cost_type": "points"
+									"local_notes": "18",
+									"cost_adj": "3"
 								},
 								{
 									"id": "mUYlzubxUSzVo_7mY",
 									"name": "Effective skill",
-									"notes": "21",
-									"cost": 4,
-									"cost_type": "points",
+									"local_notes": "21",
+									"cost_adj": "4",
 									"disabled": true
 								},
 								{
 									"id": "mTSLD4ZfJkVxrvizx",
 									"name": "Can obtain information using supernatural talents",
-									"cost": 1,
-									"cost_type": "points",
+									"cost_adj": "1",
 									"disabled": true
 								},
 								{
 									"id": "m6kLfTT1B8cYc15-V",
 									"name": "Group",
-									"cost": 5,
-									"cost_type": "multiplier"
+									"cost_adj": "x5"
 								},
 								{
 									"id": "mVprT9mJuMFVWskNY",
 									"name": "Appears almost all the time",
-									"notes": "15-",
-									"cost": 3,
-									"cost_type": "multiplier",
+									"local_notes": "15-",
+									"cost_adj": "x3",
 									"disabled": true
 								},
 								{
 									"id": "mI_i_bu5qwoZr-kwv",
 									"name": "Appears quite often",
-									"notes": "12-",
-									"cost": 2,
-									"cost_type": "multiplier",
+									"local_notes": "12-",
+									"cost_adj": "x2",
 									"disabled": true
 								},
 								{
 									"id": "m4fk1uX-k-Y0ZQN8J",
 									"name": "Appears fairly often",
-									"notes": "9-",
-									"cost": 1,
-									"cost_type": "multiplier"
+									"local_notes": "9-",
+									"cost_adj": "x1"
 								},
 								{
 									"id": "mHOm7qZ5-AiBmrK8f",
 									"name": "Appears quite rarely",
-									"notes": "6-",
-									"cost": 0.5,
-									"cost_type": "multiplier",
+									"local_notes": "6-",
+									"cost_adj": "x0.5",
 									"disabled": true
 								},
 								{
 									"id": "mFKfJt5H_gyY4rSC2",
 									"name": "Completely reliable",
-									"cost": 3,
-									"cost_type": "multiplier",
+									"cost_adj": "x3",
 									"disabled": true
 								},
 								{
 									"id": "mRjl6ewFdeArlUigf",
 									"name": "Usually reliable",
-									"cost": 2,
-									"cost_type": "multiplier",
+									"cost_adj": "x2",
 									"disabled": true
 								},
 								{
 									"id": "m0StBwQ7r5oC9tJCa",
 									"name": "Somewhat reliable",
-									"cost": 1,
-									"cost_type": "multiplier"
+									"cost_adj": "x1"
 								},
 								{
 									"id": "mu1pSE77xlIwbhGDJ",
 									"name": "Unreliable",
-									"cost": 0.5,
-									"cost_type": "multiplier",
+									"cost_adj": "x0.5",
 									"disabled": true
 								},
 								{
 									"id": "muZqoRmlmMUS2PxFc",
 									"name": "Favor",
 									"reference": "B55",
-									"cost": 0.2,
-									"cost_type": "multiplier",
+									"cost_adj": "x0.2",
 									"disabled": true
 								}
 							],
@@ -1592,111 +1520,96 @@
 								{
 									"id": "m2YzX9I8ECkOc2MYY",
 									"name": "Effective skill",
-									"notes": "12",
-									"cost": 1,
-									"cost_type": "points",
+									"local_notes": "12",
+									"cost_adj": "1",
 									"disabled": true
 								},
 								{
 									"id": "muPiqA5-ovNZC1aNY",
 									"name": "Effective skill",
-									"notes": "15",
-									"cost": 2,
-									"cost_type": "points"
+									"local_notes": "15",
+									"cost_adj": "2"
 								},
 								{
 									"id": "mUjNJ1Bliy2mZpRgQ",
 									"name": "Effective skill",
-									"notes": "18",
-									"cost": 3,
-									"cost_type": "points",
+									"local_notes": "18",
+									"cost_adj": "3",
 									"disabled": true
 								},
 								{
 									"id": "mA53Jts4jOOG7_1--",
 									"name": "Effective skill",
-									"notes": "21",
-									"cost": 4,
-									"cost_type": "points",
+									"local_notes": "21",
+									"cost_adj": "4",
 									"disabled": true
 								},
 								{
 									"id": "mf4i--o5_o6uTCgTK",
 									"name": "Can obtain information using supernatural talents",
-									"cost": 1,
-									"cost_type": "points",
+									"cost_adj": "1",
 									"disabled": true
 								},
 								{
 									"id": "mzDSxfb4fjV0NDjQN",
 									"name": "Group",
-									"cost": 5,
-									"cost_type": "multiplier"
+									"cost_adj": "x5"
 								},
 								{
 									"id": "m_5eFP_t2WUDas46y",
 									"name": "Appears almost all the time",
-									"notes": "15-",
-									"cost": 3,
-									"cost_type": "multiplier",
+									"local_notes": "15-",
+									"cost_adj": "x3",
 									"disabled": true
 								},
 								{
 									"id": "mMlcTPYO6r_IQPfIt",
 									"name": "Appears quite often",
-									"notes": "12-",
-									"cost": 2,
-									"cost_type": "multiplier",
+									"local_notes": "12-",
+									"cost_adj": "x2",
 									"disabled": true
 								},
 								{
 									"id": "madvPfSTKThhnCgN6",
 									"name": "Appears fairly often",
-									"notes": "9-",
-									"cost": 1,
-									"cost_type": "multiplier"
+									"local_notes": "9-",
+									"cost_adj": "x1"
 								},
 								{
 									"id": "mr9mN0YPqC6PcdGdH",
 									"name": "Appears quite rarely",
-									"notes": "6-",
-									"cost": 0.5,
-									"cost_type": "multiplier",
+									"local_notes": "6-",
+									"cost_adj": "x0.5",
 									"disabled": true
 								},
 								{
 									"id": "mV1eVsAYeu66hXfbp",
 									"name": "Completely reliable",
-									"cost": 3,
-									"cost_type": "multiplier",
+									"cost_adj": "x3",
 									"disabled": true
 								},
 								{
 									"id": "mJw8x1jcxd2NDlKAX",
 									"name": "Usually reliable",
-									"cost": 2,
-									"cost_type": "multiplier",
+									"cost_adj": "x2",
 									"disabled": true
 								},
 								{
 									"id": "mZ_4OkPheM4KfLr5R",
 									"name": "Somewhat reliable",
-									"cost": 1,
-									"cost_type": "multiplier"
+									"cost_adj": "x1"
 								},
 								{
 									"id": "mMtlD-dweZ_qn3UHN",
 									"name": "Unreliable",
-									"cost": 0.5,
-									"cost_type": "multiplier",
+									"cost_adj": "x0.5",
 									"disabled": true
 								},
 								{
 									"id": "mqNZ0XeeESojkkkcD",
 									"name": "Favor",
 									"reference": "B55",
-									"cost": 0.2,
-									"cost_type": "multiplier",
+									"cost_adj": "x0.2",
 									"disabled": true
 								}
 							],
@@ -1716,111 +1629,96 @@
 								{
 									"id": "msV2SYXLVu-7n6ofk",
 									"name": "Effective skill",
-									"notes": "12",
-									"cost": 1,
-									"cost_type": "points"
+									"local_notes": "12",
+									"cost_adj": "1"
 								},
 								{
 									"id": "mJP6_nofb6LXencWQ",
 									"name": "Effective skill",
-									"notes": "15",
-									"cost": 2,
-									"cost_type": "points",
+									"local_notes": "15",
+									"cost_adj": "2",
 									"disabled": true
 								},
 								{
 									"id": "mUBflgbkD86Kh8C7j",
 									"name": "Effective skill",
-									"notes": "18",
-									"cost": 3,
-									"cost_type": "points",
+									"local_notes": "18",
+									"cost_adj": "3",
 									"disabled": true
 								},
 								{
 									"id": "mTjZ-Pte3y1XXrUEz",
 									"name": "Effective skill",
-									"notes": "21",
-									"cost": 4,
-									"cost_type": "points",
+									"local_notes": "21",
+									"cost_adj": "4",
 									"disabled": true
 								},
 								{
 									"id": "mRNWr60SrWIfDw35S",
 									"name": "Can obtain information using supernatural talents",
-									"cost": 1,
-									"cost_type": "points",
+									"cost_adj": "1",
 									"disabled": true
 								},
 								{
 									"id": "mo0HsiAVvGTb9-VYf",
 									"name": "Group",
-									"cost": 5,
-									"cost_type": "multiplier"
+									"cost_adj": "x5"
 								},
 								{
 									"id": "moiF1V4XP7_rzbgEN",
 									"name": "Appears almost all the time",
-									"notes": "15-",
-									"cost": 3,
-									"cost_type": "multiplier",
+									"local_notes": "15-",
+									"cost_adj": "x3",
 									"disabled": true
 								},
 								{
 									"id": "mxh3NjJoE87RdqveL",
 									"name": "Appears quite often",
-									"notes": "12-",
-									"cost": 2,
-									"cost_type": "multiplier",
+									"local_notes": "12-",
+									"cost_adj": "x2",
 									"disabled": true
 								},
 								{
 									"id": "m-aLmSGqRWJzkZbKz",
 									"name": "Appears fairly often",
-									"notes": "9-",
-									"cost": 1,
-									"cost_type": "multiplier"
+									"local_notes": "9-",
+									"cost_adj": "x1"
 								},
 								{
 									"id": "m2lTDML3AQAKS_0LK",
 									"name": "Appears quite rarely",
-									"notes": "6-",
-									"cost": 0.5,
-									"cost_type": "multiplier",
+									"local_notes": "6-",
+									"cost_adj": "x0.5",
 									"disabled": true
 								},
 								{
 									"id": "m87ZIT8uvfb1O9iup",
 									"name": "Completely reliable",
-									"cost": 3,
-									"cost_type": "multiplier",
+									"cost_adj": "x3",
 									"disabled": true
 								},
 								{
 									"id": "mf4wg4izAwO46OHQZ",
 									"name": "Usually reliable",
-									"cost": 2,
-									"cost_type": "multiplier",
+									"cost_adj": "x2",
 									"disabled": true
 								},
 								{
 									"id": "mhRKPL3hhksB0Fvt1",
 									"name": "Somewhat reliable",
-									"cost": 1,
-									"cost_type": "multiplier"
+									"cost_adj": "x1"
 								},
 								{
 									"id": "mp1LoEynj3wyk8K1e",
 									"name": "Unreliable",
-									"cost": 0.5,
-									"cost_type": "multiplier",
+									"cost_adj": "x0.5",
 									"disabled": true
 								},
 								{
 									"id": "mRE9k47P5v1TvwKyc",
 									"name": "Favor",
 									"reference": "B55",
-									"cost": 0.2,
-									"cost_type": "multiplier",
+									"cost_adj": "x0.2",
 									"disabled": true
 								}
 							],
@@ -1832,7 +1730,7 @@
 							"id": "tBOu9mFFAwte0-kij",
 							"name": "Combat Reflexes",
 							"reference": "B43",
-							"notes": "Never freeze; +6 on all IQ rolls to wake up or to recover from surprise or mental stun; Your side gets +1 to initiative rolls (+2 if you're the leader)",
+							"local_notes": "Never freeze; +6 on all IQ rolls to wake up or to recover from surprise or mental stun; Your side gets +1 to initiative rolls (+2 if you're the leader)",
 							"tags": [
 								"Advantage",
 								"Mental"
@@ -1953,7 +1851,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 5
+								"points": 5,
+								"current_level": 1
 							}
 						},
 						{
@@ -1969,8 +1868,7 @@
 									"id": "m3uXw_5WlCT-q2GCW",
 									"name": "Attractive",
 									"reference": "B21",
-									"cost": 4,
-									"cost_type": "points",
+									"cost_adj": "4",
 									"features": [
 										{
 											"type": "reaction_bonus",
@@ -1984,15 +1882,13 @@
 									"id": "mr84WhXGvW1LknM0G",
 									"name": "Average",
 									"reference": "B21",
-									"cost_type": "points",
 									"disabled": true
 								},
 								{
 									"id": "mRr8S5M5K7uUyvKOe",
 									"name": "Beautiful",
 									"reference": "B21",
-									"cost": 12,
-									"cost_type": "points",
+									"cost_adj": "12",
 									"features": [
 										{
 											"type": "reaction_bonus",
@@ -2006,8 +1902,7 @@
 									"id": "mf8qBXAdQqEBZ41th",
 									"name": "Beautiful (Androgynous)",
 									"reference": "B21",
-									"cost": 12,
-									"cost_type": "points",
+									"cost_adj": "12",
 									"features": [
 										{
 											"type": "reaction_bonus",
@@ -2021,8 +1916,7 @@
 									"id": "moeaouTLm1ZJvvbv7",
 									"name": "Beautiful (Impressive)",
 									"reference": "B21",
-									"cost": 12,
-									"cost_type": "points",
+									"cost_adj": "12",
 									"features": [
 										{
 											"type": "reaction_bonus",
@@ -2036,8 +1930,7 @@
 									"id": "mJ-iHksrU59UO6S-r",
 									"name": "Handsome",
 									"reference": "B21",
-									"cost": 12,
-									"cost_type": "points",
+									"cost_adj": "12",
 									"features": [
 										{
 											"type": "reaction_bonus",
@@ -2051,8 +1944,7 @@
 									"id": "mzw_CvN_rvC19jobH",
 									"name": "Handsome (Androgynous)",
 									"reference": "B21",
-									"cost": 12,
-									"cost_type": "points",
+									"cost_adj": "12",
 									"features": [
 										{
 											"type": "reaction_bonus",
@@ -2066,8 +1958,7 @@
 									"id": "mT2Z-V7jJgWN8fDnA",
 									"name": "Handsome (Impressive)",
 									"reference": "B21",
-									"cost": 12,
-									"cost_type": "points",
+									"cost_adj": "12",
 									"features": [
 										{
 											"type": "reaction_bonus",
@@ -2081,8 +1972,7 @@
 									"id": "mPilVBSmxfhOLkd7b",
 									"name": "Hideous",
 									"reference": "B21",
-									"cost": -16,
-									"cost_type": "points",
+									"cost_adj": "-16",
 									"features": [
 										{
 											"type": "reaction_bonus",
@@ -2096,8 +1986,7 @@
 									"id": "mqgGpDl7I0O9l0XNq",
 									"name": "Horrific",
 									"reference": "B21",
-									"cost": -24,
-									"cost_type": "points",
+									"cost_adj": "-24",
 									"features": [
 										{
 											"type": "reaction_bonus",
@@ -2111,15 +2000,13 @@
 									"id": "mco5GHax5zsYZ5Yqy",
 									"name": "Impressive",
 									"reference": "B21",
-									"cost_type": "points",
 									"disabled": true
 								},
 								{
 									"id": "m6EUHEVO2Jbcgd73u",
 									"name": "Monstrous",
 									"reference": "B21",
-									"cost": -20,
-									"cost_type": "points",
+									"cost_adj": "-20",
 									"features": [
 										{
 											"type": "reaction_bonus",
@@ -2133,16 +2020,15 @@
 									"id": "me5l68CnTwjKEOlVj",
 									"name": "Off-the-Shelf Looks",
 									"reference": "B21",
-									"notes": "Halves the usual reaction bonus - adjust manually",
-									"cost": -50,
+									"local_notes": "Halves the usual reaction bonus - adjust manually",
+									"cost_adj": "-50%",
 									"disabled": true
 								},
 								{
 									"id": "mgvdN9SsqcZ056GG3",
 									"name": "Transcendent",
 									"reference": "B21",
-									"cost": 20,
-									"cost_type": "points",
+									"cost_adj": "20",
 									"features": [
 										{
 											"type": "reaction_bonus",
@@ -2156,8 +2042,7 @@
 									"id": "mv3JqeZ1vAl6wctFP",
 									"name": "Transcendent (Androgynous)",
 									"reference": "B21",
-									"cost": 20,
-									"cost_type": "points",
+									"cost_adj": "20",
 									"features": [
 										{
 											"type": "reaction_bonus",
@@ -2171,8 +2056,7 @@
 									"id": "mZLW7iGq8cIHDOYrf",
 									"name": "Transcendent (Impressive)",
 									"reference": "B21",
-									"cost": 20,
-									"cost_type": "points",
+									"cost_adj": "20",
 									"features": [
 										{
 											"type": "reaction_bonus",
@@ -2186,8 +2070,7 @@
 									"id": "mxF7UV7my-743Y_Kd",
 									"name": "Ugly",
 									"reference": "B21",
-									"cost": -8,
-									"cost_type": "points",
+									"cost_adj": "-8",
 									"features": [
 										{
 											"type": "reaction_bonus",
@@ -2201,8 +2084,7 @@
 									"id": "mmVWtn3n_WGWAJw92",
 									"name": "Unattractive",
 									"reference": "B21",
-									"cost": -4,
-									"cost_type": "points",
+									"cost_adj": "-4",
 									"features": [
 										{
 											"type": "reaction_bonus",
@@ -2216,15 +2098,14 @@
 									"id": "m6Z6jDpVTwu2m1GYZ",
 									"name": "Universal",
 									"reference": "B21",
-									"cost": 25,
+									"cost_adj": "25%",
 									"disabled": true
 								},
 								{
 									"id": "m-PtCgsAXmkct48_M",
 									"name": "Very Beautiful",
 									"reference": "B21",
-									"cost": 16,
-									"cost_type": "points",
+									"cost_adj": "16",
 									"features": [
 										{
 											"type": "reaction_bonus",
@@ -2238,8 +2119,7 @@
 									"id": "mHKSfwRhf6vim5Te0",
 									"name": "Very Beautiful (Androgynous)",
 									"reference": "B21",
-									"cost": 16,
-									"cost_type": "points",
+									"cost_adj": "16",
 									"features": [
 										{
 											"type": "reaction_bonus",
@@ -2253,8 +2133,7 @@
 									"id": "mvqB1j8dYsYAbvY9i",
 									"name": "Very Beautiful (Impressive)",
 									"reference": "B21",
-									"cost": 16,
-									"cost_type": "points",
+									"cost_adj": "16",
 									"features": [
 										{
 											"type": "reaction_bonus",
@@ -2268,8 +2147,7 @@
 									"id": "mPiLMcxs_bSlVOfrw",
 									"name": "Very Handsome",
 									"reference": "B21",
-									"cost": 16,
-									"cost_type": "points",
+									"cost_adj": "16",
 									"features": [
 										{
 											"type": "reaction_bonus",
@@ -2283,8 +2161,7 @@
 									"id": "mSUW0tL1aunlUa9PE",
 									"name": "Very Handsome (Androgynous)",
 									"reference": "B21",
-									"cost": 16,
-									"cost_type": "points",
+									"cost_adj": "16",
 									"features": [
 										{
 											"type": "reaction_bonus",
@@ -2298,8 +2175,7 @@
 									"id": "mrHm4OMqO157w9lvO",
 									"name": "Very Handsome (Impressive)",
 									"reference": "B21",
-									"cost": 16,
-									"cost_type": "points",
+									"cost_adj": "16",
 									"features": [
 										{
 											"type": "reaction_bonus",
@@ -2328,15 +2204,14 @@
 									"id": "mgQfb4pLahRNd9U_W",
 									"name": "Requires signal",
 									"reference": "B34",
-									"cost": -20,
+									"cost_adj": "-20%",
 									"disabled": true
 								},
 								{
 									"id": "mCP-ghttgy2EYSFht",
 									"name": "3D Spatial Sense",
 									"reference": "B34",
-									"cost": 5,
-									"cost_type": "points",
+									"cost_adj": "5",
 									"features": [
 										{
 											"type": "skill_bonus",
@@ -2512,7 +2387,7 @@
 							"id": "tn1FnlA5UytpAfu7m",
 							"name": "Lecherousness",
 							"reference": "B142",
-							"notes": "Make a self-control roll whenever you have more than the briefest contact with an appealing member of the sex you find attractive, at -5 if this person is Handsome/Beautiful, or at -10 if Very Handsome/Very Beautiful. If you fail, you must make a “pass” using whatever wiles and skills you can bring to bear.",
+							"local_notes": "Make a self-control roll whenever you have more than the briefest contact with an appealing member of the sex you find attractive, at -5 if this person is Handsome/Beautiful, or at -10 if Very Handsome/Very Beautiful. If you fail, you must make a “pass” using whatever wiles and skills you can bring to bear.",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -2536,47 +2411,41 @@
 									"id": "mvHJNjuZlI3g07mRB",
 									"name": "Friends and Companions",
 									"reference": "B153",
-									"cost": -5,
-									"cost_type": "points",
+									"cost_adj": "-5",
 									"disabled": true
 								},
 								{
 									"id": "mIwlQzs026XabmuNe",
 									"name": "Teammates",
 									"reference": "B153",
-									"cost": -5,
-									"cost_type": "points"
+									"cost_adj": "-5"
 								},
 								{
 									"id": "m0LbgRDq6YTrcjo8r",
 									"name": "@Individual@",
 									"reference": "B153",
-									"cost": -2,
-									"cost_type": "points",
+									"cost_adj": "-2",
 									"disabled": true
 								},
 								{
 									"id": "mAmsPF4b45E-BEMVA",
 									"name": "@Large Group@",
 									"reference": "B153",
-									"cost": -10,
-									"cost_type": "points",
+									"cost_adj": "-10",
 									"disabled": true
 								},
 								{
 									"id": "mLfWZWgS6TBew1jYh",
 									"name": "@Entire Race@",
 									"reference": "B153",
-									"cost": -15,
-									"cost_type": "points",
+									"cost_adj": "-15",
 									"disabled": true
 								},
 								{
 									"id": "mjyeMBYz9w2uIMXn1",
 									"name": "Every Living Being",
 									"reference": "B153",
-									"cost": -20,
-									"cost_type": "points",
+									"cost_adj": "-20",
 									"disabled": true
 								}
 							],
@@ -2588,7 +2457,7 @@
 							"id": "thVHHEtedVv1-4QfD",
 							"name": "Trickster",
 							"reference": "B159",
-							"notes": "Make a self-control roll each day. If you fail, you must try to trick a dangerous subject: a skilled warrior, a dangerous monster, a whole group of reasonably competent opponents, etc. If you resist, you get a cumulative -1 per day to your self-control roll until you finally fail a roll!",
+							"local_notes": "Make a self-control roll each day. If you fail, you must try to trick a dangerous subject: a skilled warrior, a dangerous monster, a whole group of reasonably competent opponents, etc. If you resist, you get a cumulative -1 per day to your self-control roll until you finally fail a roll!",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -2612,23 +2481,20 @@
 									"id": "mfGDAK2LG8TTLGHbU",
 									"name": "Minor",
 									"reference": "B161",
-									"cost": -5,
-									"cost_type": "points",
+									"cost_adj": "-5",
 									"disabled": true
 								},
 								{
 									"id": "mEBeNye5WKmuEug85",
 									"name": "Major",
 									"reference": "B161",
-									"cost": -10,
-									"cost_type": "points"
+									"cost_adj": "-10"
 								},
 								{
 									"id": "m4bJTEafonXCqQtVl",
 									"name": "Great",
 									"reference": "B161",
-									"cost": -15,
-									"cost_type": "points",
+									"cost_adj": "-15",
 									"disabled": true
 								}
 							],
@@ -2650,70 +2516,62 @@
 									"id": "m1nxdGNtBbKDdXw-k",
 									"name": "Dead Broke",
 									"reference": "B25",
-									"notes": "Starting wealth is $0",
-									"cost": -25,
-									"cost_type": "points",
+									"local_notes": "Starting wealth is $0",
+									"cost_adj": "-25",
 									"disabled": true
 								},
 								{
 									"id": "mWGMcs85PqcexlRE3",
 									"name": "Poor",
 									"reference": "B25",
-									"notes": "Starting wealth is 1/5 average",
-									"cost": -15,
-									"cost_type": "points",
+									"local_notes": "Starting wealth is 1/5 average",
+									"cost_adj": "-15",
 									"disabled": true
 								},
 								{
 									"id": "mWULqCy6xMPNyNktO",
 									"name": "Struggling",
 									"reference": "B25",
-									"notes": "Starting wealth is 1/2 average",
-									"cost": -10,
-									"cost_type": "points",
+									"local_notes": "Starting wealth is 1/2 average",
+									"cost_adj": "-10",
 									"disabled": true
 								},
 								{
 									"id": "mcUjdmV9s6zFu4gg7",
 									"name": "Average",
 									"reference": "B25",
-									"cost_type": "points",
 									"disabled": true
 								},
 								{
 									"id": "m0YoWzl3m-0oTauZq",
 									"name": "Comfortable",
 									"reference": "B25",
-									"notes": "Starting wealth is 2x average",
-									"cost": 10,
-									"cost_type": "points",
+									"local_notes": "Starting wealth is 2x average",
+									"cost_adj": "10",
 									"disabled": true
 								},
 								{
 									"id": "mSGzSsypehYZeBX1a",
 									"name": "Wealthy",
 									"reference": "B25",
-									"notes": "Starting wealth is 5x average",
-									"cost": 20,
-									"cost_type": "points",
+									"local_notes": "Starting wealth is 5x average",
+									"cost_adj": "20",
 									"disabled": true
 								},
 								{
 									"id": "mbQ7y7-Q15zamknEg",
 									"name": "Very Wealthy",
 									"reference": "B25",
-									"notes": "Starting wealth is 20x average",
-									"cost": 30,
-									"cost_type": "points",
+									"local_notes": "Starting wealth is 20x average",
+									"cost_adj": "30",
 									"disabled": true
 								},
 								{
 									"id": "mhdPucjbv2qbSzWD9",
 									"name": "Filthy Rich",
 									"reference": "B25",
-									"notes": "Starting wealth is 100x average",
-									"cost": 50,
-									"cost_type": "points",
+									"local_notes": "Starting wealth is 100x average",
+									"cost_adj": "50",
 									"disabled": true
 								}
 							],
@@ -2743,8 +2601,7 @@
 									"id": "myPK7o05dVxI_13s1",
 									"name": "Illegal",
 									"reference": "B122",
-									"cost": -5,
-									"cost_type": "points",
+									"cost_adj": "-5",
 									"disabled": true
 								}
 							],
@@ -2757,7 +2614,7 @@
 							"id": "tO0AkJAFffEILW9cO",
 							"name": "Callous",
 							"reference": "B125",
-							"notes": "+1 to Interrogation and Intimidation rolls when you use threats or torture",
+							"local_notes": "+1 to Interrogation and Intimidation rolls when you use threats or torture",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -2796,7 +2653,7 @@
 							"id": "tZpUZFF7xgMXJtllc",
 							"name": "Impulsiveness",
 							"reference": "B139",
-							"notes": "Make a self-control roll whenever it would be wise to wait and ponder. If you fail, you must act",
+							"local_notes": "Make a self-control roll whenever it would be wise to wait and ponder. If you fail, you must act",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -2818,21 +2675,18 @@
 							"modifiers": [
 								{
 									"id": "meyPE5anDt0hnrNxu",
-									"name": "Minor",
-									"cost_type": "points"
+									"name": "Minor"
 								},
 								{
 									"id": "moE02_BJP8Y4MSOSM",
 									"name": "Major",
-									"cost": -5,
-									"cost_type": "points",
+									"cost_adj": "-5",
 									"disabled": true
 								},
 								{
 									"id": "mzizkI_kroPoP66FY",
 									"name": "Severe",
-									"cost": -10,
-									"cost_type": "points",
+									"cost_adj": "-10",
 									"disabled": true
 								}
 							],
@@ -2846,7 +2700,7 @@
 							"id": "tgVNetJ0JxboQWpbn",
 							"name": "Kleptomania",
 							"reference": "B141",
-							"notes": "Make a self-control roll whenever you are presented with a chance to steal, at up to -3 if the item is especially interesting to you (not necessarily valuable, unless you are poor or have Greed). If you fail, you must try to steal it. You may keep or sell stolen items, but you may not return or discard them.",
+							"local_notes": "Make a self-control roll whenever you are presented with a chance to steal, at up to -3 if the item is especially interesting to you (not necessarily valuable, unless you are poor or have Greed). If you fail, you must try to steal it. You may keep or sell stolen items, but you may not return or discard them.",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -2876,7 +2730,7 @@
 							"id": "tpWO6cuZRX3HuMm_4",
 							"name": "Selfish",
 							"reference": "B153",
-							"notes": "Make a self-control roll whenever you experience a clear social slight or “snub.” On a failure, you lash out at the offending party just as if you had Bad Temper.",
+							"local_notes": "Make a self-control roll whenever you experience a clear social slight or “snub.” On a failure, you lash out at the offending party just as if you had Bad Temper.",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -2898,7 +2752,7 @@
 							"id": "t5zblpxaaLt2Y793p",
 							"name": "Post-Combat Shakes",
 							"reference": "B150",
-							"notes": "Make a self-control roll at the end of any battle. If you fail, roll 3d, add the amount by which you failed your self-control roll, and look up the result on the Fright Check Table.",
+							"local_notes": "Make a self-control roll at the end of any battle. If you fail, roll 3d, add the amount by which you failed your self-control roll, and look up the result on the Fright Check Table.",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -2913,7 +2767,7 @@
 							"id": "tCLVeoHayT6YhYpcL",
 							"name": "Overconfidence",
 							"reference": "B148",
-							"notes": "You must make a self-control roll any time the GM feels you show an unreasonable degree of caution. If you fail, you must go ahead as though you were able to handle the situation!",
+							"local_notes": "You must make a self-control roll any time the GM feels you show an unreasonable degree of caution. If you fail, you must go ahead as though you were able to handle the situation!",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -2940,7 +2794,7 @@
 							"id": "tzAMGz2lAGqjcQ0gR",
 							"name": "Curious",
 							"reference": "B129",
-							"notes": "Make a self-control roll when presented with an interesting item or situation",
+							"local_notes": "Make a self-control roll when presented with an interesting item or situation",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -3433,12 +3287,12 @@
 					"id": "S6kWBMp7PpmtvDke4",
 					"name": "Know Thy Enemy",
 					"reference": "MH1:16",
-					"notes": "4 points",
+					"local_notes": "4 points",
 					"children": [
 						{
 							"id": "SjF2gnswCi0yesLUC",
 							"name": "Cryptids",
-							"notes": "chupacabras, yeti, etc",
+							"local_notes": "chupacabras, yeti, etc",
 							"children": [
 								{
 									"id": "su-XBDQY6rHfxdkAH",
@@ -3567,7 +3421,7 @@
 						{
 							"id": "SnJh68EktQMChxr38",
 							"name": "Free-Willed Spirits",
-							"notes": "fae, in-betweeners, etc",
+							"local_notes": "fae, in-betweeners, etc",
 							"children": [
 								{
 									"id": "sKgQTL7U0RR6qW4U3",
@@ -4090,7 +3944,7 @@
 						{
 							"id": "SmEptSYI4rw7GXaMd",
 							"name": "Zombies",
-							"notes": "and Skeletons etc.",
+							"local_notes": "and Skeletons etc.",
 							"children": [
 								{
 									"id": "sfM6OdpXFgfEnCNCl",

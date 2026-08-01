@@ -34,7 +34,7 @@
 						{
 							"id": "mPViu0cAVN-xPIEvI",
 							"name": "No Fine Manipulators",
-							"cost": -40,
+							"cost_adj": "-40%",
 							"disabled": true
 						}
 					],
@@ -50,7 +50,8 @@
 					"can_level": true,
 					"levels": 1,
 					"calc": {
-						"points": 20
+						"points": 20,
+						"current_level": 1
 					}
 				},
 				{
@@ -66,7 +67,8 @@
 					"can_level": true,
 					"levels": 1,
 					"calc": {
-						"points": 1
+						"points": 1,
+						"current_level": 1
 					}
 				},
 				{
@@ -82,7 +84,8 @@
 					"can_level": true,
 					"levels": 3,
 					"calc": {
-						"points": 15
+						"points": 15,
+						"current_level": 3
 					}
 				},
 				{
@@ -98,69 +101,61 @@
 							"id": "mc4uCRu2Gmyyc2KfS",
 							"name": "People Affected",
 							"reference": "B27",
-							"notes": "Almost everyone",
-							"cost": 1,
-							"cost_type": "multiplier",
+							"local_notes": "Almost everyone",
+							"cost_adj": "x1",
 							"disabled": true
 						},
 						{
 							"id": "muDcaWsP0rn701mF8",
 							"name": "People Affected",
 							"reference": "B27",
-							"notes": "Almost everyone except @large class of people@",
-							"cost": 0.67,
-							"cost_type": "multiplier",
+							"local_notes": "Almost everyone except @large class of people@",
+							"cost_adj": "x2/3",
 							"disabled": true
 						},
 						{
 							"id": "mlPjPefM3xUjulWd9",
 							"name": "People Affected",
 							"reference": "B27",
-							"notes": "@Large class of people@",
-							"cost": 0.5,
-							"cost_type": "multiplier",
+							"local_notes": "@Large class of people@",
+							"cost_adj": "x0.5",
 							"disabled": true
 						},
 						{
 							"id": "mXL07e7T9dr_iMbx9",
 							"name": "People Affected",
 							"reference": "B27",
-							"notes": "Water Elementals",
-							"cost": 0.33,
-							"cost_type": "multiplier"
+							"local_notes": "Water Elementals",
+							"cost_adj": "x1/3"
 						},
 						{
 							"id": "mBQsqvPItNn5nBiwF",
 							"name": "Recognized all the time",
 							"reference": "B28",
-							"cost": 1,
-							"cost_type": "multiplier"
+							"cost_adj": "x1"
 						},
 						{
 							"id": "mBSkcvnj1Vt4nyOqO",
 							"name": "Recognized sometimes",
 							"reference": "B28",
-							"notes": "10-",
-							"cost": 0.5,
-							"cost_type": "multiplier",
+							"local_notes": "10-",
+							"cost_adj": "x0.5",
 							"disabled": true
 						},
 						{
 							"id": "mlr-Hk059XD8CJPQ2",
 							"name": "Recognized occasionally",
 							"reference": "B28",
-							"notes": "7-",
-							"cost": 0.33,
-							"cost_type": "multiplier",
+							"local_notes": "7-",
+							"cost_adj": "x1/3",
 							"disabled": true
 						},
 						{
 							"id": "mkCPOgT82PtHUcWVK",
 							"name": "Recognized occasionally",
 							"reference": "B28",
-							"notes": "7-",
-							"cost": 0.33,
-							"cost_type": "multiplier",
+							"local_notes": "7-",
+							"cost_adj": "x1/3",
 							"disabled": true
 						}
 					],
@@ -168,14 +163,15 @@
 					"can_level": true,
 					"levels": 3,
 					"calc": {
-						"points": 5
+						"points": 5,
+						"current_level": 3
 					}
 				},
 				{
 					"id": "tHpHLxptweJxhbhE5",
 					"name": "Unnatural Features",
 					"reference": "B22",
-					"notes": "Damp footsteps. Swirling turquoise eyes. Hair looks like water.",
+					"local_notes": "Damp footsteps. Swirling turquoise eyes. Hair looks like water.",
 					"tags": [
 						"Disadvantage",
 						"Physical"
@@ -206,7 +202,8 @@
 					"can_level": true,
 					"levels": 2,
 					"calc": {
-						"points": -2
+						"points": -2,
+						"current_level": 2
 					}
 				},
 				{
@@ -221,8 +218,8 @@
 							"id": "mR320iqA8U8T-vraJ",
 							"name": "Power Modifier",
 							"reference": "P27",
-							"notes": "Magical",
-							"cost": -10
+							"local_notes": "Magical",
+							"cost_adj": "-10%"
 						}
 					],
 					"children": [
@@ -254,68 +251,68 @@
 									"id": "m4E8xI_jDx8wOuq8M",
 									"name": "Ablative",
 									"reference": "B47",
-									"cost": -80,
+									"cost_adj": "-80%",
 									"disabled": true
 								},
 								{
 									"id": "mb0JE10KfPB5q5ED_",
 									"name": "Absorption",
 									"reference": "B46",
-									"notes": "Enhances @Trait@",
-									"cost": 80,
+									"local_notes": "Enhances @Trait@",
+									"cost_adj": "80%",
 									"disabled": true
 								},
 								{
 									"id": "mDK-Lo5jH-UPoJKCv",
 									"name": "Absorption",
 									"reference": "B46",
-									"notes": "Enhances any trait",
-									"cost": 100,
+									"local_notes": "Enhances any trait",
+									"cost_adj": "100%",
 									"disabled": true
 								},
 								{
 									"id": "mgLbbApXY9ItTJ0Vp",
 									"name": "Absorption",
 									"reference": "B46",
-									"notes": "Healing only",
-									"cost": 80,
+									"local_notes": "Healing only",
+									"cost_adj": "80%",
 									"disabled": true
 								},
 								{
 									"id": "m107vXCQKCWMMLOt2",
 									"name": "Can't wear armor",
 									"reference": "B47",
-									"cost": -40,
+									"cost_adj": "-40%",
 									"disabled": true
 								},
 								{
 									"id": "m14rXOlXkyNb6v_cp",
 									"name": "Directional",
 									"reference": "B47",
-									"notes": "@Direction: Back, Right, Left, Top or Underside@",
-									"cost": -40,
+									"local_notes": "@Direction: Back, Right, Left, Top or Underside@",
+									"cost_adj": "-40%",
 									"disabled": true
 								},
 								{
 									"id": "mXnAzeD8Ya6e-R70Y",
 									"name": "Directional",
 									"reference": "B47",
-									"notes": "Front",
-									"cost": -20,
+									"local_notes": "Front",
+									"cost_adj": "-20%",
 									"disabled": true
 								},
 								{
 									"id": "mpvWEXxZ98TxQTiqR",
 									"name": "Flexible",
 									"reference": "B47",
-									"cost": -20,
+									"cost_adj": "-20%",
 									"disabled": true
 								},
 								{
 									"id": "mP2KV-ZBU4jiPhLGJ",
 									"name": "Hardened",
 									"reference": "B47",
-									"cost": 20,
+									"cost_adj": "20%",
 									"levels": 1,
 									"disabled": true
 								},
@@ -323,52 +320,52 @@
 									"id": "m9HYOSrQIr0Fri97E",
 									"name": "Limited",
 									"reference": "B46",
-									"notes": "Dehydration and Water",
-									"cost": -40
+									"local_notes": "Dehydration and Water",
+									"cost_adj": "-40%"
 								},
 								{
 									"id": "m7OYfuZnt0yODD70G",
 									"name": "Limited",
 									"reference": "B46",
-									"notes": "@Occasional Attack Form@",
-									"cost": -60,
+									"local_notes": "@Occasional Attack Form@",
+									"cost_adj": "-60%",
 									"disabled": true
 								},
 								{
 									"id": "mxxkd2IJ6sxXVTP1v",
 									"name": "Limited",
 									"reference": "B46",
-									"notes": "@Rare Attack Form@",
-									"cost": -80,
+									"local_notes": "@Rare Attack Form@",
+									"cost_adj": "-80%",
 									"disabled": true
 								},
 								{
 									"id": "m_oSVRkf6ZtkxXvLA",
 									"name": "Limited",
 									"reference": "B46",
-									"notes": "@Very Common Attack Form@",
-									"cost": -20,
+									"local_notes": "@Very Common Attack Form@",
+									"cost_adj": "-20%",
 									"disabled": true
 								},
 								{
 									"id": "mpw9I6kjw8qluaQf7",
 									"name": "Reflection",
 									"reference": "B47",
-									"cost": 100,
+									"cost_adj": "100%",
 									"disabled": true
 								},
 								{
 									"id": "mVtvrG6-H9fmK2t39",
 									"name": "Semi-Ablative",
 									"reference": "B47",
-									"cost": -20,
+									"cost_adj": "-20%",
 									"disabled": true
 								},
 								{
 									"id": "mNLWGEyRbTh34eFIu",
 									"name": "Tough Skin",
 									"reference": "B47",
-									"cost": -40,
+									"cost_adj": "-40%",
 									"disabled": true
 								}
 							],
@@ -490,7 +487,8 @@
 							"can_level": true,
 							"levels": 5,
 							"calc": {
-								"points": 13
+								"points": 13,
+								"current_level": 5
 							}
 						},
 						{
@@ -507,69 +505,68 @@
 									"id": "mpTN7HdEhdhwbMCLH",
 									"name": "Gills",
 									"reference": "B49",
-									"cost": -50,
+									"cost_adj": "-50%",
 									"disabled": true
 								},
 								{
 									"id": "mcRsWWZiwVqVMvRG5",
 									"name": "Gills",
 									"reference": "B49",
-									"notes": "Suffocates in air",
-									"cost": -20,
-									"cost_type": "points",
+									"local_notes": "Suffocates in air",
+									"cost_adj": "-20",
 									"disabled": true
 								},
 								{
 									"id": "mmP3k0NkK3PBKOhr3",
 									"name": "Oxygen Absorption",
 									"reference": "B49",
-									"cost": -25
+									"cost_adj": "-25%"
 								},
 								{
 									"id": "mMk2wRRZNpkUIKkao",
 									"name": "Oxygen Storage",
 									"reference": "B49",
-									"notes": "Can hold breath 25 times as long as normal",
-									"cost": -50,
+									"local_notes": "Can hold breath 25 times as long as normal",
+									"cost_adj": "-50%",
 									"disabled": true
 								},
 								{
 									"id": "m6rprNnOdRmu9hIbz",
 									"name": "Oxygen Storage",
 									"reference": "B49",
-									"notes": "Can hold breath 50 times as long as normal",
-									"cost": -40,
+									"local_notes": "Can hold breath 50 times as long as normal",
+									"cost_adj": "-40%",
 									"disabled": true
 								},
 								{
 									"id": "m-6jKpuV7i87mfb_Q",
 									"name": "Oxygen Storage",
 									"reference": "B49",
-									"notes": "Can hold breath 100 times as long as normal",
-									"cost": -30,
+									"local_notes": "Can hold breath 100 times as long as normal",
+									"cost_adj": "-30%",
 									"disabled": true
 								},
 								{
 									"id": "mfe16fBtCPfyJZaNu",
 									"name": "Oxygen Storage",
 									"reference": "B49",
-									"notes": "Can hold breath 200 times as long as normal",
-									"cost": -20,
+									"local_notes": "Can hold breath 200 times as long as normal",
+									"cost_adj": "-20%",
 									"disabled": true
 								},
 								{
 									"id": "mz8sI1K1fQNKJcNXe",
 									"name": "Oxygen Storage",
 									"reference": "B49",
-									"notes": "Can hold breath 300 times as long as normal",
-									"cost": -10,
+									"local_notes": "Can hold breath 300 times as long as normal",
+									"cost_adj": "-10%",
 									"disabled": true
 								},
 								{
 									"id": "mz7qihy1KBNCETW2V",
 									"name": "Oxygen Combustion",
 									"reference": "B49",
-									"cost": -50,
+									"cost_adj": "-50%",
 									"disabled": true
 								}
 							],

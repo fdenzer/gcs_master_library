@@ -67,8 +67,7 @@
 					"id": "mMavYCb2Bufh6otX7",
 					"name": "Scope: Common",
 					"reference": "B140",
-					"cost": -5,
-					"cost_type": "points"
+					"cost_adj": "-5"
 				}
 			],
 			"calc": {
@@ -110,9 +109,8 @@
 					"id": "m9bmwY8GLCW_1phcy",
 					"name": "People Affected",
 					"reference": "B27",
-					"notes": "Police",
-					"cost": 0.5,
-					"cost_type": "multiplier"
+					"local_notes": "Police",
+					"cost_adj": "x0.5"
 				}
 			],
 			"points_per_level": -5,
@@ -120,7 +118,8 @@
 			"can_level": true,
 			"levels": 2,
 			"calc": {
-				"points": -5
+				"points": -5,
+				"current_level": 2
 			}
 		},
 		{
@@ -136,34 +135,30 @@
 					"id": "mkgwgPxk7-_dcuESK",
 					"name": "People Affected",
 					"reference": "B27",
-					"notes": "Law Enforcement",
-					"cost": 0.5,
-					"cost_type": "multiplier"
+					"local_notes": "Law Enforcement",
+					"cost_adj": "x0.5"
 				},
 				{
 					"id": "mzUAlWl9B3Wc2hiw7",
 					"name": "Recognized all the time",
 					"reference": "B28",
-					"cost": 1,
-					"cost_type": "multiplier",
+					"cost_adj": "x1",
 					"disabled": true
 				},
 				{
 					"id": "mmXZ64_kw878YTRlR",
 					"name": "Recognized sometimes",
 					"reference": "B28",
-					"notes": "10-",
-					"cost": 0.5,
-					"cost_type": "multiplier",
+					"local_notes": "10-",
+					"cost_adj": "x0.5",
 					"disabled": true
 				},
 				{
 					"id": "mFz28AsYbFcgmOfNr",
 					"name": "Recognized occasionally",
 					"reference": "B28",
-					"notes": "7-",
-					"cost": 0.33,
-					"cost_type": "multiplier",
+					"local_notes": "7-",
+					"cost_adj": "x1/3",
 					"disabled": true
 				}
 			],
@@ -172,14 +167,15 @@
 			"can_level": true,
 			"levels": 1,
 			"calc": {
-				"points": 2
+				"points": 2,
+				"current_level": 1
 			}
 		},
 		{
 			"id": "tAR-BxCfCLKhZZFLc",
 			"name": "Reputation (Pinkerton Agent)",
 			"reference": "MYST108",
-			"notes": "Late 19th to early 20th centuries",
+			"local_notes": "Late 19th to early 20th centuries",
 			"tags": [
 				"Disadvantage",
 				"Social"
@@ -189,34 +185,30 @@
 					"id": "m_QQFwptFhq0nop-C",
 					"name": "People Affected",
 					"reference": "B27",
-					"notes": "Socialists and union members",
-					"cost": 0.33,
-					"cost_type": "multiplier"
+					"local_notes": "Socialists and union members",
+					"cost_adj": "x1/3"
 				},
 				{
 					"id": "m0L0P0AmDPAAJgPoN",
 					"name": "Recognized all the time",
 					"reference": "B28",
-					"cost": 1,
-					"cost_type": "multiplier",
+					"cost_adj": "x1",
 					"disabled": true
 				},
 				{
 					"id": "m6DblIZlnh8ka731u",
 					"name": "Recognized sometimes",
 					"reference": "B28",
-					"notes": "10-",
-					"cost": 0.5,
-					"cost_type": "multiplier",
+					"local_notes": "10-",
+					"cost_adj": "x0.5",
 					"disabled": true
 				},
 				{
 					"id": "meSF-JdPh-34uD_mC",
 					"name": "Recognized occasionally",
 					"reference": "B28",
-					"notes": "7-",
-					"cost": 0.33,
-					"cost_type": "multiplier",
+					"local_notes": "7-",
+					"cost_adj": "x1/3",
 					"disabled": true
 				}
 			],
@@ -225,7 +217,8 @@
 			"can_level": true,
 			"levels": 1,
 			"calc": {
-				"points": -2
+				"points": -2,
+				"current_level": 1
 			}
 		},
 		{
@@ -241,15 +234,13 @@
 					"id": "mFbg-3eXdGWzqxPGD",
 					"name": "Clients",
 					"reference": "MYST110",
-					"cost": -5,
-					"cost_type": "points"
+					"cost_adj": "-5"
 				},
 				{
 					"id": "mlbT-Ks3duBJtsyJJ",
 					"name": "Will commit illegal acts",
 					"reference": "MYST110",
-					"cost": -5,
-					"cost_type": "points",
+					"cost_adj": "-5",
 					"disabled": true
 				}
 			],
@@ -270,45 +261,40 @@
 					"id": "m-3w7gLAri-d7gXtn",
 					"name": "Appears constantly",
 					"reference": "B36",
-					"notes": "No roll required",
-					"cost": 4,
-					"cost_type": "multiplier",
+					"local_notes": "No roll required",
+					"cost_adj": "x4",
 					"disabled": true
 				},
 				{
 					"id": "m5evuoDLzpgysermy",
 					"name": "Appears almost all the time",
 					"reference": "B36",
-					"notes": "15-",
-					"cost": 3,
-					"cost_type": "multiplier",
+					"local_notes": "15-",
+					"cost_adj": "x3",
 					"disabled": true
 				},
 				{
 					"id": "mgHlIoH5cX5XXN1Kp",
 					"name": "Appears quite often",
 					"reference": "B36",
-					"notes": "12-",
-					"cost": 2,
-					"cost_type": "multiplier",
+					"local_notes": "12-",
+					"cost_adj": "x2",
 					"disabled": true
 				},
 				{
 					"id": "mxvCnoY6f7rXLXtOq",
 					"name": "Appears fairly often",
 					"reference": "B36",
-					"notes": "9-",
-					"cost": 1,
-					"cost_type": "multiplier",
+					"local_notes": "9-",
+					"cost_adj": "x1",
 					"disabled": true
 				},
 				{
 					"id": "movfn-qR08a3I6Ziy",
 					"name": "Appears quite rarely",
 					"reference": "B36",
-					"notes": "6-",
-					"cost": 0.5,
-					"cost_type": "multiplier",
+					"local_notes": "6-",
+					"cost_adj": "x0.5",
 					"disabled": true
 				}
 			],
@@ -331,7 +317,7 @@
 					"id": "mTGCz7ymw3QNkc7oU",
 					"name": "Reaction Bonus",
 					"reference": "MYST108",
-					"notes": "Clients and other investigators"
+					"local_notes": "Clients and other investigators"
 				}
 			],
 			"base_points": 5,
@@ -390,7 +376,8 @@
 			"can_level": true,
 			"levels": 1,
 			"calc": {
-				"points": 5
+				"points": 5,
+				"current_level": 1
 			}
 		},
 		{
@@ -407,7 +394,7 @@
 					"id": "mRNCFUpymb0rJPsiO",
 					"name": "Reaction Bonus",
 					"reference": "MYST108",
-					"notes": "Police, detectives, bouncers, gangsters, street-thugs"
+					"local_notes": "Police, detectives, bouncers, gangsters, street-thugs"
 				}
 			],
 			"base_points": 5,
@@ -466,7 +453,8 @@
 			"can_level": true,
 			"levels": 1,
 			"calc": {
-				"points": 5
+				"points": 5,
+				"current_level": 1
 			}
 		},
 		{
@@ -483,7 +471,7 @@
 					"id": "m9hNIF0S6IIQPiVaj",
 					"name": "Reaction Bonus",
 					"reference": "MYST108",
-					"notes": "Crime lab employers and detectives."
+					"local_notes": "Crime lab employers and detectives."
 				}
 			],
 			"base_points": 5,
@@ -552,7 +540,8 @@
 			"can_level": true,
 			"levels": 1,
 			"calc": {
-				"points": 5
+				"points": 5,
+				"current_level": 1
 			}
 		}
 	]

@@ -42,7 +42,8 @@
 											"can_level": true,
 											"levels": 1,
 											"calc": {
-												"points": 2
+												"points": 2,
+												"current_level": 1
 											}
 										},
 										{
@@ -65,7 +66,8 @@
 											"can_level": true,
 											"levels": 1,
 											"calc": {
-												"points": 2
+												"points": 2,
+												"current_level": 1
 											}
 										},
 										{
@@ -88,7 +90,8 @@
 											"can_level": true,
 											"levels": 1,
 											"calc": {
-												"points": 2
+												"points": 2,
+												"current_level": 1
 											}
 										},
 										{
@@ -111,7 +114,8 @@
 											"can_level": true,
 											"levels": 1,
 											"calc": {
-												"points": 2
+												"points": 2,
+												"current_level": 1
 											}
 										}
 									],
@@ -149,7 +153,7 @@
 												{
 													"id": "mr_D3svM4r_0M0UiB",
 													"name": "No Fine Manipulators",
-													"cost": -40,
+													"cost_adj": "-40%",
 													"disabled": true
 												}
 											],
@@ -165,7 +169,8 @@
 											"can_level": true,
 											"levels": 1,
 											"calc": {
-												"points": 20
+												"points": 20,
+												"current_level": 1
 											}
 										},
 										{
@@ -189,7 +194,8 @@
 											"can_level": true,
 											"levels": 1,
 											"calc": {
-												"points": 10
+												"points": 10,
+												"current_level": 1
 											}
 										},
 										{
@@ -213,7 +219,8 @@
 											"can_level": true,
 											"levels": 1,
 											"calc": {
-												"points": 20
+												"points": 20,
+												"current_level": 1
 											}
 										},
 										{
@@ -230,14 +237,14 @@
 													"id": "mdL4V36yXbPYG4G66",
 													"name": "No Fine Manipulators",
 													"reference": "B15",
-													"cost": -40,
+													"cost_adj": "-40%",
 													"disabled": true
 												},
 												{
 													"id": "mW8mfyEOv-YZ-zidJ",
 													"name": "Size",
 													"reference": "B15",
-													"cost": -10,
+													"cost_adj": "-10%",
 													"levels": 1,
 													"disabled": true
 												},
@@ -245,7 +252,7 @@
 													"id": "mHxzFax8HHs8qxM1B",
 													"name": "Super-Effort",
 													"reference": "SU24",
-													"cost": 300,
+													"cost_adj": "300%",
 													"disabled": true
 												}
 											],
@@ -261,7 +268,8 @@
 											"can_level": true,
 											"levels": 1,
 											"calc": {
-												"points": 10
+												"points": 10,
+												"current_level": 1
 											}
 										}
 									],
@@ -273,7 +281,7 @@
 									"id": "tbBZ29DA2LzFjCMdf",
 									"name": "Combat Reflexes",
 									"reference": "B43",
-									"notes": "Never freeze; +6 on all IQ rolls to wake up or to recover from surprise or mental stun; Your side gets +1 to initiative rolls (+2 if you're the leader)",
+									"local_notes": "Never freeze; +6 on all IQ rolls to wake up or to recover from surprise or mental stun; Your side gets +1 to initiative rolls (+2 if you're the leader)",
 									"tags": [
 										"Advantage",
 										"Mental"
@@ -361,25 +369,59 @@
 									}
 								},
 								{
-									"id": "tkV170eRgW9tES2A_",
+									"id": "tTPG9nfY3B57ggfXB",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Action/Action Traits.adq",
+										"id": "ttT45g2kaW4REzovx"
+									},
 									"name": "Enhanced Parry (@Melee weapon skill@)",
-									"reference": "B51",
+									"reference": "B51,ACT3:13",
+									"local_notes": "Max level 3.",
 									"tags": [
 										"Advantage",
 										"Mental"
 									],
+									"prereqs": {
+										"type": "prereq_list",
+										"all": false,
+										"prereqs": [
+											{
+												"type": "trait_prereq",
+												"has": true,
+												"name": {
+													"compare": "is",
+													"qualifier": "Trained by a Master"
+												}
+											},
+											{
+												"type": "trait_prereq",
+												"has": true,
+												"name": {
+													"compare": "is",
+													"qualifier": "Weapon Master"
+												}
+											}
+										]
+									},
 									"points_per_level": 5,
 									"features": [
 										{
-											"type": "attribute_bonus",
-											"attribute": "parry",
-											"amount": 1
+											"type": "weapon_parry_bonus",
+											"selection_type": "weapons_with_required_skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "@Melee weapon skill@"
+											},
+											"amount": 1,
+											"leveled": true
 										}
 									],
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 5
+										"points": 5,
+										"current_level": 1
 									}
 								},
 								{
@@ -401,7 +443,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 10
+										"points": 10,
+										"current_level": 1
 									}
 								},
 								{
@@ -417,15 +460,15 @@
 											"id": "m_Ca-wUDqYM93wcJ0",
 											"name": "Multi-Strike",
 											"reference": "P49",
-											"cost": 20,
+											"cost_adj": "20%",
 											"disabled": true
 										},
 										{
 											"id": "mqZqJh0EMPGwV6Wyt",
 											"name": "Single Skill",
 											"reference": "P49",
-											"notes": "@Skill@",
-											"cost": -20,
+											"local_notes": "@Skill@",
+											"cost_adj": "-20%",
 											"disabled": true
 										}
 									],
@@ -433,7 +476,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 25
+										"points": 25,
+										"current_level": 1
 									}
 								},
 								{
@@ -448,7 +492,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 5
+										"points": 5,
+										"current_level": 1
 									}
 								},
 								{
@@ -472,113 +517,98 @@
 														{
 															"id": "mVsrMldVx6knol_y1",
 															"name": "Effective skill",
-															"notes": "12",
-															"cost": 1,
-															"cost_type": "points",
+															"local_notes": "12",
+															"cost_adj": "1",
 															"disabled": true
 														},
 														{
 															"id": "mS0HHfCRaw1_ylnSW",
 															"name": "Effective skill",
-															"notes": "15",
-															"cost": 2,
-															"cost_type": "points",
+															"local_notes": "15",
+															"cost_adj": "2",
 															"disabled": true
 														},
 														{
 															"id": "mc4xRm1TShPSJ2N35",
 															"name": "Effective skill",
-															"notes": "18",
-															"cost": 3,
-															"cost_type": "points",
+															"local_notes": "18",
+															"cost_adj": "3",
 															"disabled": true
 														},
 														{
 															"id": "mq8tOKDrEnr9Qzqxi",
 															"name": "Effective skill",
-															"notes": "21",
-															"cost": 4,
-															"cost_type": "points",
+															"local_notes": "21",
+															"cost_adj": "4",
 															"disabled": true
 														},
 														{
 															"id": "mJK9gcF4QQnag7TLx",
 															"name": "Can obtain information using supernatural talents",
-															"cost": 1,
-															"cost_type": "points",
+															"cost_adj": "1",
 															"disabled": true
 														},
 														{
 															"id": "m7iuXZQJSs5skqufv",
 															"name": "Group",
-															"cost": 5,
-															"cost_type": "multiplier",
+															"cost_adj": "x5",
 															"disabled": true
 														},
 														{
 															"id": "mGBDxJ3VHnUDVsL_n",
 															"name": "Appears almost all the time",
-															"notes": "15-",
-															"cost": 3,
-															"cost_type": "multiplier",
+															"local_notes": "15-",
+															"cost_adj": "x3",
 															"disabled": true
 														},
 														{
 															"id": "mUBFHPXPEZ2V4IJo2",
 															"name": "Appears quite often",
-															"notes": "12-",
-															"cost": 2,
-															"cost_type": "multiplier",
+															"local_notes": "12-",
+															"cost_adj": "x2",
 															"disabled": true
 														},
 														{
 															"id": "mlB8I6HykPskoaoMN",
 															"name": "Appears fairly often",
-															"notes": "9-",
-															"cost": 1,
-															"cost_type": "multiplier"
+															"local_notes": "9-",
+															"cost_adj": "x1"
 														},
 														{
 															"id": "m3Dqx1K7p79v2dS95",
 															"name": "Appears quite rarely",
-															"notes": "6-",
-															"cost": 0.5,
-															"cost_type": "multiplier",
+															"local_notes": "6-",
+															"cost_adj": "x0.5",
 															"disabled": true
 														},
 														{
 															"id": "mnwC6aRGtrlxL5iBm",
 															"name": "Completely reliable",
-															"cost": 3,
-															"cost_type": "multiplier",
+															"cost_adj": "x3",
 															"disabled": true
 														},
 														{
 															"id": "mLSEQNrn7f_QfVUhh",
 															"name": "Usually reliable",
-															"cost": 2,
-															"cost_type": "multiplier",
+															"cost_adj": "x2",
 															"disabled": true
 														},
 														{
 															"id": "mjh-ctrFcbSlXGaLl",
 															"name": "Somewhat reliable",
-															"cost": 1,
-															"cost_type": "multiplier"
+															"cost_adj": "x1"
 														},
 														{
 															"id": "mfJg8OnkDbCSQ5GeI",
 															"name": "Unreliable",
-															"cost": 0.5,
-															"cost_type": "multiplier",
+															"cost_adj": "x0.5",
 															"disabled": true
 														},
 														{
 															"id": "mJGgaesdjXiNUfZ_Z",
 															"name": "Favor",
 															"reference": "B55",
-															"cost": 0.2,
-															"cost_type": "multiplier",
+															"cost_adj": "x0.2",
 															"disabled": true
 														}
 													],
@@ -598,112 +628,97 @@
 														{
 															"id": "mDN7NOJdokPiqQ9Xs",
 															"name": "Effective skill",
-															"notes": "12",
-															"cost": 1,
-															"cost_type": "points",
+															"local_notes": "12",
+															"cost_adj": "1",
 															"disabled": true
 														},
 														{
 															"id": "mv8f6tBG548Qlk2OZ",
 															"name": "Effective skill",
-															"notes": "15",
-															"cost": 2,
-															"cost_type": "points",
+															"local_notes": "15",
+															"cost_adj": "2",
 															"disabled": true
 														},
 														{
 															"id": "maR2hM7-wxGJI-1LI",
 															"name": "Effective skill",
-															"notes": "18",
-															"cost": 3,
-															"cost_type": "points",
+															"local_notes": "18",
+															"cost_adj": "3",
 															"disabled": true
 														},
 														{
 															"id": "m6CkSm8y7PqGPTDom",
 															"name": "Effective skill",
-															"notes": "21",
-															"cost": 4,
-															"cost_type": "points",
+															"local_notes": "21",
+															"cost_adj": "4",
 															"disabled": true
 														},
 														{
 															"id": "mAG1xWugIcm1jf6P0",
 															"name": "Can obtain information using supernatural talents",
-															"cost": 1,
-															"cost_type": "points",
+															"cost_adj": "1",
 															"disabled": true
 														},
 														{
 															"id": "mAzLZgohFNWRzGFqW",
 															"name": "Group",
-															"cost": 5,
-															"cost_type": "multiplier"
+															"cost_adj": "x5"
 														},
 														{
 															"id": "mEvzA5l1n7QrmcNyw",
 															"name": "Appears almost all the time",
-															"notes": "15-",
-															"cost": 3,
-															"cost_type": "multiplier",
+															"local_notes": "15-",
+															"cost_adj": "x3",
 															"disabled": true
 														},
 														{
 															"id": "mcVT6HVr2FD4bYxul",
 															"name": "Appears quite often",
-															"notes": "12-",
-															"cost": 2,
-															"cost_type": "multiplier",
+															"local_notes": "12-",
+															"cost_adj": "x2",
 															"disabled": true
 														},
 														{
 															"id": "m90fpEAUDYqS2T9rC",
 															"name": "Appears fairly often",
-															"notes": "9-",
-															"cost": 1,
-															"cost_type": "multiplier"
+															"local_notes": "9-",
+															"cost_adj": "x1"
 														},
 														{
 															"id": "mIwSZ8ky9DvozfJDH",
 															"name": "Appears quite rarely",
-															"notes": "6-",
-															"cost": 0.5,
-															"cost_type": "multiplier",
+															"local_notes": "6-",
+															"cost_adj": "x0.5",
 															"disabled": true
 														},
 														{
 															"id": "mu9BJxZBWlAMrZNFS",
 															"name": "Completely reliable",
-															"cost": 3,
-															"cost_type": "multiplier",
+															"cost_adj": "x3",
 															"disabled": true
 														},
 														{
 															"id": "mZZuXAdIBpjvtFjtd",
 															"name": "Usually reliable",
-															"cost": 2,
-															"cost_type": "multiplier",
+															"cost_adj": "x2",
 															"disabled": true
 														},
 														{
 															"id": "mAL8frTuKNGKeKJeA",
 															"name": "Somewhat reliable",
-															"cost": 1,
-															"cost_type": "multiplier"
+															"cost_adj": "x1"
 														},
 														{
 															"id": "m6mTPukWxpf_qFkwz",
 															"name": "Unreliable",
-															"cost": 0.5,
-															"cost_type": "multiplier",
+															"cost_adj": "x0.5",
 															"disabled": true
 														},
 														{
 															"id": "mHFkvuI4e4-zfFE7I",
 															"name": "Favor",
 															"reference": "B55",
-															"cost": 0.2,
-															"cost_type": "multiplier",
+															"cost_adj": "x0.2",
 															"disabled": true
 														}
 													],
@@ -748,7 +763,7 @@
 													"id": "tTKdU26RLS-OSQcJc",
 													"name": "Rank",
 													"reference": "B29",
-													"notes": "Intelligence: @Title@",
+													"local_notes": "Intelligence: @Title@",
 													"tags": [
 														"Advantage",
 														"Physical"
@@ -758,8 +773,7 @@
 															"id": "ml4UKQgT3FMHZKFQm",
 															"name": "Replaces Status",
 															"reference": "B29",
-															"cost": 5,
-															"cost_type": "points",
+															"cost_adj": "5",
 															"affects": "levels_only",
 															"disabled": true
 														},
@@ -767,8 +781,7 @@
 															"id": "m1LXTRZP2DsvZfFxK",
 															"name": "Courtesy",
 															"reference": "B29",
-															"cost": -4,
-															"cost_type": "points",
+															"cost_adj": "-4",
 															"affects": "levels_only",
 															"disabled": true
 														}
@@ -777,7 +790,8 @@
 													"can_level": true,
 													"levels": 4,
 													"calc": {
-														"points": 20
+														"points": 20,
+														"current_level": 4
 													}
 												}
 											],
@@ -843,7 +857,7 @@
 													"id": "t6m5w4Ubok6lsbyhI",
 													"name": "Rank",
 													"reference": "B29",
-													"notes": "Police: @Title@",
+													"local_notes": "Police: @Title@",
 													"tags": [
 														"Advantage",
 														"Physical"
@@ -853,8 +867,7 @@
 															"id": "mPo02fOF6MwhMw2gy",
 															"name": "Replaces Status",
 															"reference": "B29",
-															"cost": 5,
-															"cost_type": "points",
+															"cost_adj": "5",
 															"affects": "levels_only",
 															"disabled": true
 														},
@@ -862,8 +875,7 @@
 															"id": "mSGc3icJU9LDZF7w7",
 															"name": "Courtesy",
 															"reference": "B29",
-															"cost": -4,
-															"cost_type": "points",
+															"cost_adj": "-4",
 															"affects": "levels_only",
 															"disabled": true
 														}
@@ -872,7 +884,8 @@
 													"can_level": true,
 													"levels": 4,
 													"calc": {
-														"points": 20
+														"points": 20,
+														"current_level": 4
 													}
 												}
 											],
@@ -912,7 +925,7 @@
 													"id": "tgTcaFO-NwkWomDpX",
 													"name": "Rank",
 													"reference": "B29",
-													"notes": "Military: @Title@",
+													"local_notes": "Military: @Title@",
 													"tags": [
 														"Advantage",
 														"Physical"
@@ -922,8 +935,7 @@
 															"id": "mxEyrRhEwHMi6xOcN",
 															"name": "Replaces Status",
 															"reference": "B29",
-															"cost": 5,
-															"cost_type": "points",
+															"cost_adj": "5",
 															"affects": "levels_only",
 															"disabled": true
 														},
@@ -931,8 +943,7 @@
 															"id": "m7TOhYPm-aETvnR4d",
 															"name": "Courtesy",
 															"reference": "B29",
-															"cost": -4,
-															"cost_type": "points",
+															"cost_adj": "-4",
 															"affects": "levels_only",
 															"disabled": true
 														}
@@ -940,7 +951,8 @@
 													"points_per_level": 5,
 													"can_level": true,
 													"calc": {
-														"points": 0
+														"points": 0,
+														"current_level": 0
 													}
 												}
 											],
@@ -969,7 +981,7 @@
 													"id": "tVm4J_Oat3XvW4n8q",
 													"name": "Rank",
 													"reference": "B29",
-													"notes": "Security: @Title@",
+													"local_notes": "Security: @Title@",
 													"tags": [
 														"Advantage",
 														"Physical"
@@ -979,8 +991,7 @@
 															"id": "mci-MPyxGchrWVc4Y",
 															"name": "Replaces Status",
 															"reference": "B29",
-															"cost": 5,
-															"cost_type": "points",
+															"cost_adj": "5",
 															"affects": "levels_only",
 															"disabled": true
 														},
@@ -988,8 +999,7 @@
 															"id": "mb-r5bkctaHmtP_gu",
 															"name": "Courtesy",
 															"reference": "B29",
-															"cost": -4,
-															"cost_type": "points",
+															"cost_adj": "-4",
 															"affects": "levels_only",
 															"disabled": true
 														}
@@ -998,7 +1008,8 @@
 													"can_level": true,
 													"levels": 4,
 													"calc": {
-														"points": 20
+														"points": 20,
+														"current_level": 4
 													}
 												}
 											],
@@ -1010,7 +1021,7 @@
 											"id": "TbO6v9r952KDMFKwC",
 											"name": "Wise Master",
 											"reference": "ACT3:4",
-											"notes": "Choose 20 points. You can add your template's IQ-, Will-, or Per-based skills.",
+											"local_notes": "Choose 20 points. You can add your template's IQ-, Will-, or Per-based skills.",
 											"tags": [
 												"Lens"
 											],
@@ -1036,7 +1047,8 @@
 													"can_level": true,
 													"levels": 1,
 													"calc": {
-														"points": 20
+														"points": 20,
+														"current_level": 1
 													}
 												},
 												{
@@ -1061,7 +1073,8 @@
 													"can_level": true,
 													"levels": 1,
 													"calc": {
-														"points": 5
+														"points": 5,
+														"current_level": 1
 													}
 												},
 												{
@@ -1085,7 +1098,8 @@
 													"can_level": true,
 													"levels": 1,
 													"calc": {
-														"points": 5
+														"points": 5,
+														"current_level": 1
 													}
 												}
 											],
@@ -1102,7 +1116,7 @@
 									"id": "ttE_vBsmW85txGNdO",
 									"name": "Luck, Extraordinary",
 									"reference": "B66",
-									"notes": "Usable once per 30 minutes of play",
+									"local_notes": "Usable once per 30 minutes of play",
 									"tags": [
 										"Advantage",
 										"Mental"
@@ -1126,29 +1140,29 @@
 											"id": "mz4Z-ssQr1XhOlTCd",
 											"name": "Active",
 											"reference": "B66",
-											"cost": -40,
+											"cost_adj": "-40%",
 											"disabled": true
 										},
 										{
 											"id": "m-oM5g957Itaro7ij",
 											"name": "Aspected",
 											"reference": "B66",
-											"notes": "@Aspect@",
-											"cost": -20,
+											"local_notes": "@Aspect@",
+											"cost_adj": "-20%",
 											"disabled": true
 										},
 										{
 											"id": "mdI1XCHDg2Gw_9Qh1",
 											"name": "Defensive",
 											"reference": "B66",
-											"cost": -20,
+											"cost_adj": "-20%",
 											"disabled": true
 										},
 										{
 											"id": "mZvjO1vKcnAMLz7OZ",
 											"name": "Wishing",
 											"reference": "P59",
-											"cost": 100,
+											"cost_adj": "100%",
 											"disabled": true
 										}
 									],
@@ -1169,7 +1183,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 1
+										"points": 1,
+										"current_level": 1
 									}
 								},
 								{
@@ -1227,8 +1242,8 @@
 											"id": "msSOzh6orf6XK9J2A",
 											"name": "Easy to Hit",
 											"reference": "B75",
-											"notes": "Others can target your eyes at only -6 to hit",
-											"cost": -20,
+											"local_notes": "Others can target your eyes at only -6 to hit",
+											"cost_adj": "-20%",
 											"disabled": true
 										}
 									],
@@ -1262,7 +1277,8 @@
 											"can_level": true,
 											"levels": 1,
 											"calc": {
-												"points": 5
+												"points": 5,
+												"current_level": 1
 											}
 										},
 										{
@@ -1286,7 +1302,8 @@
 											"can_level": true,
 											"levels": 1,
 											"calc": {
-												"points": 5
+												"points": 5,
+												"current_level": 1
 											}
 										},
 										{
@@ -1311,7 +1328,8 @@
 											"can_level": true,
 											"levels": 1,
 											"calc": {
-												"points": 5
+												"points": 5,
+												"current_level": 1
 											}
 										}
 									],
@@ -1332,14 +1350,14 @@
 											"id": "mjqX3lkDxxCvSw8nA",
 											"name": "Wishing",
 											"reference": "P73",
-											"cost": 100,
+											"cost_adj": "100%",
 											"disabled": true
 										},
 										{
 											"id": "mVjyAPuMo_8d787ea",
 											"name": "Wishing",
 											"reference": "P73",
-											"notes": "For others only",
+											"local_notes": "For others only",
 											"disabled": true
 										}
 									],
@@ -1347,14 +1365,15 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 15
+										"points": 15,
+										"current_level": 1
 									}
 								},
 								{
 									"id": "tEUrNUwPXCU4-fLPG",
 									"name": "Signature Gear",
 									"reference": "B85",
-									"notes": "Gear is worth (starting wealth)/10 per level",
+									"local_notes": "Gear is worth (starting wealth)/10 per level",
 									"tags": [
 										"Advantage",
 										"Social"
@@ -1363,7 +1382,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 1
+										"points": 1,
+										"current_level": 1
 									}
 								},
 								{
@@ -1401,13 +1421,13 @@
 										{
 											"id": "mmiFlSYKDKTkqPD0y",
 											"name": "No Fine Manipulators",
-											"cost": -40,
+											"cost_adj": "-40%",
 											"disabled": true
 										},
 										{
 											"id": "mK0Y4CTGu2W9cdp2y",
 											"name": "Size",
-											"cost": -10,
+											"cost_adj": "-10%",
 											"levels": 1,
 											"disabled": true
 										},
@@ -1415,29 +1435,29 @@
 											"id": "mzBN_X3CnPUeuvEA5",
 											"name": "Super Effort",
 											"reference": "SU24",
-											"cost": 400,
+											"cost_adj": "400%",
 											"disabled": true
 										},
 										{
 											"id": "mdnQzjeVTy_hvap54",
 											"name": "One Attack Only",
 											"reference": "P79",
-											"notes": "@Attack@",
-											"cost": -60,
+											"local_notes": "@Attack@",
+											"cost_adj": "-60%",
 											"disabled": true
 										},
 										{
 											"id": "myaWYswJZKX8L_4v6",
 											"name": "Basic",
-											"notes": "Max level 2",
+											"local_notes": "Max level 2",
 											"disabled": true
 										},
 										{
 											"id": "maRLM4D3Xz_Q2C5ci",
 											"name": "Assassination",
 											"reference": "ACT3:14",
-											"notes": "Max level 5; surprise attacks only",
-											"cost": -60
+											"local_notes": "Max level 5; surprise attacks only",
+											"cost_adj": "-60%"
 										}
 									],
 									"points_per_level": 5,
@@ -1453,7 +1473,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 2
+										"points": 2,
+										"current_level": 1
 									}
 								},
 								{
@@ -1520,7 +1541,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 5
+										"points": 5,
+										"current_level": 1
 									}
 								},
 								{
@@ -1588,7 +1610,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 5
+										"points": 5,
+										"current_level": 1
 									}
 								},
 								{
@@ -1605,36 +1628,36 @@
 											"id": "mtUwMw62H8Qr-1gxw",
 											"name": "Retention",
 											"reference": "B99",
-											"cost": 25,
+											"cost_adj": "25%",
 											"disabled": true
 										},
 										{
 											"id": "msvp8G7h1WHrvmUoJ",
 											"name": "Emergencies Only",
 											"reference": "B100",
-											"cost": -30,
+											"cost_adj": "-30%",
 											"disabled": true
 										},
 										{
 											"id": "muAA3ZIbStpSHAppu",
 											"name": "Focused",
 											"reference": "B99",
-											"notes": "@Type: Mental, Physical, Magical or Chi@",
-											"cost": -20,
+											"local_notes": "@Type: Mental, Physical, Magical or Chi@",
+											"cost_adj": "-20%",
 											"disabled": true
 										},
 										{
 											"id": "m2dTIGVg65Q-cb9V-",
 											"name": "Wild Ability",
 											"reference": "P90",
-											"cost": 50,
+											"cost_adj": "50%",
 											"disabled": true
 										},
 										{
 											"id": "mu6lIM36g1sy_IR6h",
 											"name": "External",
 											"reference": "P90",
-											"cost": -20,
+											"cost_adj": "-20%",
 											"disabled": true
 										}
 									],
@@ -1642,7 +1665,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 20
+										"points": 20,
+										"current_level": 1
 									}
 								},
 								{
@@ -1702,7 +1726,7 @@
 							"id": "tks0xEWm-BymYzY1w",
 							"name": "Luck",
 							"reference": "B66",
-							"notes": "Usable once per hour of play",
+							"local_notes": "Usable once per hour of play",
 							"tags": [
 								"Advantage",
 								"Mental"
@@ -1726,29 +1750,29 @@
 									"id": "mrVN_reEimIrYpK6o",
 									"name": "Active",
 									"reference": "B66",
-									"cost": -40,
+									"cost_adj": "-40%",
 									"disabled": true
 								},
 								{
 									"id": "mY5szO2fthovW0iyZ",
 									"name": "Aspected",
 									"reference": "B66",
-									"notes": "@Aspect@",
-									"cost": -20,
+									"local_notes": "@Aspect@",
+									"cost_adj": "-20%",
 									"disabled": true
 								},
 								{
 									"id": "mGXrGeSwsn2i2Ppr9",
 									"name": "Defensive",
 									"reference": "B66",
-									"cost": -20,
+									"cost_adj": "-20%",
 									"disabled": true
 								},
 								{
 									"id": "m9--c6WZWYkWPEQb9",
 									"name": "Wishing",
 									"reference": "P59",
-									"cost": 100,
+									"cost_adj": "100%",
 									"disabled": true
 								}
 							],
@@ -1821,14 +1845,15 @@
 							"can_level": true,
 							"levels": 2,
 							"calc": {
-								"points": 10
+								"points": 10,
+								"current_level": 2
 							}
 						},
 						{
 							"id": "t-CRkGgES4PPw_Bf1",
 							"name": "Weapon Master (Ninja Weapons)",
 							"reference": "B99,ACT3:14",
-							"notes": "Anything with an Asian name or Holdout 0 to -2.",
+							"local_notes": "Anything with an Asian name or Holdout 0 to -2.",
 							"tags": [
 								"Advantage",
 								"Mental"
@@ -1838,39 +1863,34 @@
 									"id": "mjG3YG-2CqoVDwl7V",
 									"name": "One weapon",
 									"reference": "B99",
-									"cost": 20,
-									"cost_type": "points",
+									"cost_adj": "20",
 									"disabled": true
 								},
 								{
 									"id": "m0C7AU5GsQOE6tyhS",
 									"name": "Two weapons",
 									"reference": "B99",
-									"cost": 25,
-									"cost_type": "points",
+									"cost_adj": "25",
 									"disabled": true
 								},
 								{
 									"id": "maqdHILPB0CPUBGNZ",
 									"name": "Small class",
 									"reference": "B99",
-									"cost": 30,
-									"cost_type": "points",
+									"cost_adj": "30",
 									"disabled": true
 								},
 								{
 									"id": "mu-SzupU2ZsMbh5bB",
 									"name": "Medium class",
 									"reference": "B99",
-									"cost": 35,
-									"cost_type": "points"
+									"cost_adj": "35"
 								},
 								{
 									"id": "mq3S6XLfcDKLD8ulh",
 									"name": "Large class",
 									"reference": "B99",
-									"cost": 40,
-									"cost_type": "points",
+									"cost_adj": "40",
 									"disabled": true
 								}
 							],
@@ -1900,7 +1920,7 @@
 								{
 									"id": "m89qXfl0OdFJyGlp2",
 									"name": "No Fine Manipulators",
-									"cost": -40,
+									"cost_adj": "-40%",
 									"disabled": true
 								}
 							],
@@ -1916,7 +1936,8 @@
 							"can_level": true,
 							"levels": 5,
 							"calc": {
-								"points": 100
+								"points": 100,
+								"current_level": 5
 							}
 						},
 						{
@@ -1940,7 +1961,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 10
+								"points": 10,
+								"current_level": 1
 							}
 						},
 						{
@@ -1964,7 +1986,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 20
+								"points": 20,
+								"current_level": 1
 							}
 						},
 						{
@@ -1981,14 +2004,14 @@
 									"id": "ml35X7y2r9OQ8d2lk",
 									"name": "No Fine Manipulators",
 									"reference": "B15",
-									"cost": -40,
+									"cost_adj": "-40%",
 									"disabled": true
 								},
 								{
 									"id": "mERWG9V5wn6RGKAis",
 									"name": "Size",
 									"reference": "B15",
-									"cost": -10,
+									"cost_adj": "-10%",
 									"levels": 1,
 									"disabled": true
 								},
@@ -1996,7 +2019,7 @@
 									"id": "mfsYgqGyfv2ibBa_9",
 									"name": "Super-Effort",
 									"reference": "SU24",
-									"cost": 300,
+									"cost_adj": "300%",
 									"disabled": true
 								}
 							],
@@ -2012,7 +2035,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 10
+								"points": 10,
+								"current_level": 1
 							}
 						}
 					],
@@ -2066,49 +2090,42 @@
 										{
 											"id": "m1J-JL1vdCYLT_Nuk",
 											"name": "FR: 6",
-											"cost": -2,
-											"cost_type": "points",
+											"cost_adj": "-2",
 											"disabled": true
 										},
 										{
 											"id": "mZI-wS4-cocGuNePu",
 											"name": "FR: 9",
-											"cost": -5,
-											"cost_type": "points",
+											"cost_adj": "-5",
 											"disabled": true
 										},
 										{
 											"id": "mNpTdObEzUK7xZb_u",
 											"name": "FR: 12",
-											"cost": -10,
-											"cost_type": "points",
+											"cost_adj": "-10",
 											"disabled": true
 										},
 										{
 											"id": "m1OorE_IKRJ7SSMe-",
 											"name": "FR: 15",
-											"cost": -15,
-											"cost_type": "points",
+											"cost_adj": "-15",
 											"disabled": true
 										},
 										{
 											"id": "mm_jG1nOWXjMGlg-f",
 											"name": "Extremely Hazardous",
-											"cost": -5,
-											"cost_type": "points"
+											"cost_adj": "-5"
 										},
 										{
 											"id": "m24ZLnNP9g7E7c5JW",
 											"name": "Involuntary",
-											"cost": -5,
-											"cost_type": "points",
+											"cost_adj": "-5",
 											"disabled": true
 										},
 										{
 											"id": "mhpHHhe5Woks8U_kL",
 											"name": "Nonhazardous",
-											"cost": 5,
-											"cost_type": "points",
+											"cost_adj": "5",
 											"disabled": true
 										}
 									],
@@ -2150,31 +2167,27 @@
 											"id": "m7zskU3eMbWsDwjZs",
 											"name": "Scope: Common",
 											"reference": "B140",
-											"cost": -5,
-											"cost_type": "points"
+											"cost_adj": "-5"
 										},
 										{
 											"id": "mmn2Y5rhRAf_g_RaL",
 											"name": "Scope: Occasional",
 											"reference": "B140",
-											"cost": -2,
-											"cost_type": "points",
+											"cost_adj": "-2",
 											"disabled": true
 										},
 										{
 											"id": "mt0c2NZ9HtAVf1_oj",
 											"name": "Scope: Rare",
 											"reference": "B140",
-											"cost": -1,
-											"cost_type": "points",
+											"cost_adj": "-1",
 											"disabled": true
 										},
 										{
 											"id": "mJUamrPc02_e6wdzB",
 											"name": "Scope: Anyone unlike you",
 											"reference": "B140",
-											"cost": -10,
-											"cost_type": "points",
+											"cost_adj": "-10",
 											"disabled": true
 										}
 									],
@@ -2246,35 +2259,31 @@
 													"id": "mqo4ZeZbE61II4Cqw",
 													"name": "Minor: @Belief@",
 													"reference": "B130",
-													"notes": "Reaction -1",
-													"cost": -5,
-													"cost_type": "points",
+													"local_notes": "Reaction -1",
+													"cost_adj": "-5",
 													"disabled": true
 												},
 												{
 													"id": "myozoy3XzMObtW1Xm",
 													"name": "Major: @Belief@",
 													"reference": "B130",
-													"notes": "Reaction -2",
-													"cost": -10,
-													"cost_type": "points",
+													"local_notes": "Reaction -2",
+													"cost_adj": "-10",
 													"disabled": true
 												},
 												{
 													"id": "m4uU5XWpfk87HGKzR",
 													"name": "Severe: @Belief@",
 													"reference": "B130",
-													"notes": "Reaction -3",
-													"cost": -15,
-													"cost_type": "points",
+													"local_notes": "Reaction -3",
+													"cost_adj": "-15",
 													"disabled": true
 												},
 												{
 													"id": "msM_GbEbL7H6q2Lvw",
 													"name": "\"Guns are no match for ninjutsu!\"",
 													"reference": "ACT3:8",
-													"cost": -5,
-													"cost_type": "points"
+													"cost_adj": "-5"
 												}
 											],
 											"calc": {
@@ -2285,7 +2294,7 @@
 											"id": "tHeH0ffIAj1BJTfka",
 											"name": "Insomniac (Mild)",
 											"reference": "B140",
-											"notes": "GM secretly rolls 3d for the number of days between episodes",
+											"local_notes": "GM secretly rolls 3d for the number of days between episodes",
 											"tags": [
 												"Disadvantage",
 												"Physical"
@@ -2299,7 +2308,7 @@
 											"id": "tqd5qgTcZCUH3BOFZ",
 											"name": "Insomniac (Severe)",
 											"reference": "B140",
-											"notes": "GM secretly rolls 2d-1 for the number of days between episodes",
+											"local_notes": "GM secretly rolls 2d-1 for the number of days between episodes",
 											"tags": [
 												"Disadvantage",
 												"Physical"
@@ -2327,7 +2336,7 @@
 											"id": "ty_AyZfxqz-kbpwXg",
 											"name": "No Sense of Humor",
 											"reference": "B146",
-											"notes": "-2 Reaction",
+											"local_notes": "-2 Reaction",
 											"tags": [
 												"Disadvantage",
 												"Physical"
@@ -2412,7 +2421,7 @@
 									"id": "tpTpJwTktWv4j4H0A",
 									"name": "Obsession",
 									"reference": "B146,ACT3:7",
-									"notes": "@Assassinate a particular target@",
+									"local_notes": "@Assassinate a particular target@",
 									"tags": [
 										"Disadvantage",
 										"Physical"
@@ -2435,31 +2444,27 @@
 											"id": "m2-vZbHC-2dh94dN9",
 											"name": "Serious Embarrassment",
 											"reference": "B152",
-											"cost": -5,
-											"cost_type": "points",
+											"cost_adj": "-5",
 											"disabled": true
 										},
 										{
 											"id": "mkpqexv5pCg-VN_I3",
 											"name": "Utter Rejection",
 											"reference": "B152",
-											"cost": -10,
-											"cost_type": "points",
+											"cost_adj": "-10",
 											"disabled": true
 										},
 										{
 											"id": "m5qbIz3gXtrHjjKhL",
 											"name": "Imprisonment",
 											"reference": "B152",
-											"cost": -20,
-											"cost_type": "points"
+											"cost_adj": "-20"
 										},
 										{
 											"id": "mDUBwHO1-ZdvR9a3P",
 											"name": "Possible Death",
 											"reference": "B152",
-											"cost": -30,
-											"cost_type": "points",
+											"cost_adj": "-30",
 											"disabled": true
 										}
 									],
@@ -2480,55 +2485,48 @@
 											"id": "mHpzWeuCAhR1ufMgp",
 											"name": "Friends and Companions",
 											"reference": "B153",
-											"cost": -5,
-											"cost_type": "points",
+											"cost_adj": "-5",
 											"disabled": true
 										},
 										{
 											"id": "md5lh5SYkLhrHAF1V",
 											"name": "@Small Group@",
 											"reference": "B153",
-											"cost": -5,
-											"cost_type": "points",
+											"cost_adj": "-5",
 											"disabled": true
 										},
 										{
 											"id": "m2GOM1qLbUERCIHqu",
 											"name": "@Individual@",
 											"reference": "B153",
-											"cost": -2,
-											"cost_type": "points",
+											"cost_adj": "-2",
 											"disabled": true
 										},
 										{
 											"id": "mmnEEWfXV5rxBb-rz",
 											"name": "@Large Group@",
 											"reference": "B153",
-											"cost": -10,
-											"cost_type": "points",
+											"cost_adj": "-10",
 											"disabled": true
 										},
 										{
 											"id": "mSzQggtCXGsyf7PnQ",
 											"name": "@Entire Race@",
 											"reference": "B153",
-											"cost": -15,
-											"cost_type": "points",
+											"cost_adj": "-15",
 											"disabled": true
 										},
 										{
 											"id": "m-pPqWYZgauSkKpAl",
 											"name": "Every Living Being",
 											"reference": "B153",
-											"cost": -20,
-											"cost_type": "points",
+											"cost_adj": "-20",
 											"disabled": true
 										},
 										{
 											"id": "m9y4n05NJ730EBkV8",
 											"name": "Team",
-											"cost": -5,
-											"cost_type": "points"
+											"cost_adj": "-5"
 										}
 									],
 									"calc": {
@@ -2539,7 +2537,7 @@
 									"id": "t_g5NerHIQQQbLUEE",
 									"name": "Social Stigma (Criminal Record)",
 									"reference": "B155",
-									"notes": "-1 Reaction, -2 for cops \u0026 judges",
+									"local_notes": "-1 Reaction, -2 for cops \u0026 judges",
 									"tags": [
 										"Disadvantage",
 										"Social"
@@ -2618,7 +2616,7 @@
 				{
 					"id": "TQ1fBok7k2QlWQRXe",
 					"name": "Martial Arts Perks",
-					"notes": "Distribute 10 points between these and Martial Arts Skills.",
+					"local_notes": "Distribute 10 points between these and Martial Arts Skills.",
 					"children": [
 						{
 							"id": "thDEt0dL4xZ_Mchaj",
@@ -2649,7 +2647,7 @@
 							"id": "trbXdUmFMa5sWL4bx",
 							"name": "Deadly Pose",
 							"reference": "ACT3:15",
-							"notes": "Free Intimidation attempt upon takedown. -5 in combat. +2 for knockout. +5 for fatality.",
+							"local_notes": "Free Intimidation attempt upon takedown. -5 in combat. +2 for knockout. +5 for fatality.",
 							"tags": [
 								"Perk",
 								"Physical"
@@ -2663,7 +2661,7 @@
 							"id": "tIQOV0I3Hj5rT2SS5",
 							"name": "Dirty Fighting",
 							"reference": "ACT3:15",
-							"notes": "Max level 3.",
+							"local_notes": "Max level 3.",
 							"tags": [
 								"Perk",
 								"Physical"
@@ -2672,14 +2670,15 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 1
+								"points": 1,
+								"current_level": 1
 							}
 						},
 						{
 							"id": "tPlW7a0XkIVYcKuR0",
 							"name": "Finishing Move (@Attack@)",
 							"reference": "ACT3:15",
-							"notes": "+1 per die of damage, but only upon disabled foes.",
+							"local_notes": "+1 per die of damage, but only upon disabled foes.",
 							"tags": [
 								"Perk",
 								"Physical"
@@ -2733,7 +2732,7 @@
 							"id": "tlO42X_EYYOwe2PUe",
 							"name": "Off-Hand Weapon Training (@Weapon@)",
 							"reference": "MA50",
-							"notes": "Replaces equal-named technique on p. B232",
+							"local_notes": "Replaces equal-named technique on p. B232",
 							"tags": [
 								"Mental",
 								"Perk"
@@ -2747,7 +2746,7 @@
 							"id": "tCvuS4WgOVivojfiW",
 							"name": "Trademark Move",
 							"reference": "ACT3:15",
-							"notes": "+1 to @One turn of detailed combat actions@",
+							"local_notes": "+1 to @One turn of detailed combat actions@",
 							"tags": [
 								"Perk",
 								"Physical"
@@ -2787,7 +2786,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 5
+								"points": 5,
+								"current_level": 1
 							}
 						}
 					],
@@ -2826,7 +2826,7 @@
 										{
 											"id": "S2jedkRwF5Yj27Krp",
 											"name": "Choose 18 points",
-											"notes": "Either two or six points may be used to level-up one of these skills.",
+											"local_notes": "Either two or six points may be used to level-up one of these skills.",
 											"children": [
 												{
 													"id": "sTbS6_1PgEQKJ_lCQ",
@@ -3153,7 +3153,7 @@
 								{
 									"id": "Salv5nnetmF9c6UzY",
 									"name": "Intelligence",
-									"notes": "Choose 20 points. Either two or six of these points may be used to raise one of these skills by one or two levels.",
+									"local_notes": "Choose 20 points. Either two or six of these points may be used to raise one of these skills by one or two levels.",
 									"children": [
 										{
 											"id": "sl6-flVGoJm_dopt8",
@@ -3988,7 +3988,7 @@
 										{
 											"id": "SeCbfhTBq8ySmwFYN",
 											"name": "Choose 16 points",
-											"notes": "Either two or six of those points may be used to increase one of these skills by one or two levels.",
+											"local_notes": "Either two or six of those points may be used to increase one of these skills by one or two levels.",
 											"children": [
 												{
 													"id": "sSj48Jd9E1wHrWaTZ",
@@ -4725,7 +4725,7 @@
 										{
 											"id": "SpIA-KHEsiPW7caUU",
 											"name": "Choose 18 points",
-											"notes": "Either two or six of these points may be used to raise one of these skills by one or two levels.",
+											"local_notes": "Either two or six of these points may be used to raise one of these skills by one or two levels.",
 											"children": [
 												{
 													"id": "SmtK3U_Rz-Yc4ZnJH",
@@ -6975,7 +6975,7 @@
 								{
 									"id": "SMaDvaZbbWVVe68Bk",
 									"name": "Security",
-									"notes": "Choose 20 points. Either two or six of these points may be used to raise one of these skills by one or two levels.",
+									"local_notes": "Choose 20 points. Either two or six of these points may be used to raise one of these skills by one or two levels.",
 									"children": [
 										{
 											"id": "s1G3PvkNcotDV11Nd",
@@ -7597,7 +7597,7 @@
 									"id": "SMEoB3f3IFrwCaVLc",
 									"name": "Wise Master",
 									"reference": "ACT3:4",
-									"notes": "20 points in your template's IQ-, Will-, or Per-based skills."
+									"local_notes": "20 points in your template's IQ-, Will-, or Per-based skills."
 								}
 							]
 						}
@@ -7606,7 +7606,7 @@
 				{
 					"id": "SzXGWUI7CPnfrpQwz",
 					"name": "Martial Arts Skills",
-					"notes": "Distribute 10 points between these and Martial Arts Perks.",
+					"local_notes": "Distribute 10 points between these and Martial Arts Perks.",
 					"children": [
 						{
 							"id": "SLqyxY7et6s8YGANZ",
@@ -8605,7 +8605,7 @@
 						{
 							"id": "StDd8aDASBeLO803Q",
 							"name": "Choose six",
-							"notes": "Or five, and raise one (or Stealth) by a level.",
+							"local_notes": "Or five, and raise one (or Stealth) by a level.",
 							"children": [
 								{
 									"id": "sUFKyC_IK8NtPPYjF",
@@ -9190,7 +9190,7 @@
 							"id": "s9VIA6ujuDUFeGB-h",
 							"name": "Judo",
 							"reference": "B203",
-							"notes": "Allows parrying two different attacks per turn, one with each hand.",
+							"local_notes": "Allows parrying two different attacks per turn, one with each hand.",
 							"tags": [
 								"Combat",
 								"Melee Combat",
@@ -9291,7 +9291,7 @@
 						{
 							"id": "SmXmv-JW8C3Dxyxbs",
 							"name": "Choose six",
-							"notes": "Or five, and raise one (or Holdout, Jumping, or Shadowing) by a level.",
+							"local_notes": "Or five, and raise one (or Holdout, Jumping, or Shadowing) by a level.",
 							"children": [
 								{
 									"id": "sNHFmkQD6cJBxICHk",

@@ -32,7 +32,8 @@
 							"can_level": true,
 							"levels": 5,
 							"calc": {
-								"points": 100
+								"points": 100,
+								"current_level": 5
 							}
 						},
 						{
@@ -56,7 +57,8 @@
 							"can_level": true,
 							"levels": 3,
 							"calc": {
-								"points": 30
+								"points": 30,
+								"current_level": 3
 							}
 						},
 						{
@@ -80,7 +82,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 10
+								"points": 10,
+								"current_level": 1
 							}
 						}
 					],
@@ -96,7 +99,7 @@
 							"id": "tntQvO45KulDHKYE4",
 							"name": "Combat Reflexes",
 							"reference": "DFA48",
-							"notes": "Never freeze",
+							"local_notes": "Never freeze",
 							"tags": [
 								"Advantage",
 								"Mental"
@@ -162,32 +165,46 @@
 							}
 						},
 						{
-							"id": "tKqUF_yLpqmLV5Osq",
-							"name": "Enhanced Parry (@weapon of choice@)",
+							"id": "tRwnR97XMW3Ih00ij",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Traits.adq",
+								"id": "tfE1xvUa4a3Ppo5aq"
+							},
+							"name": "Enhanced Parry (@Melee weapon skill Or Unarmed@)",
 							"reference": "DFA49",
 							"tags": [
 								"Advantage",
 								"Mental"
 							],
+							"replacements": {
+								"Melee weapon skill Or Unarmed": "@weapon of choice@"
+							},
 							"points_per_level": 5,
 							"features": [
 								{
-									"type": "attribute_bonus",
-									"attribute": "parry",
-									"amount": 1
+									"type": "weapon_parry_bonus",
+									"selection_type": "weapons_with_required_skill",
+									"name": {
+										"compare": "is",
+										"qualifier": "@Melee weapon skill Or Unarmed@"
+									},
+									"amount": 1,
+									"leveled": true
 								}
 							],
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 5
+								"points": 5,
+								"current_level": 1
 							}
 						},
 						{
 							"id": "tFUFcYNsO1D_TtOIl",
 							"name": "Luck",
 							"reference": "DFA51",
-							"notes": "Usable once per hour of play",
+							"local_notes": "Usable once per hour of play",
 							"tags": [
 								"Advantage",
 								"Mental"
@@ -248,8 +265,7 @@
 									"id": "mjhDteRHQUaAz-AUN",
 									"name": "All weapons!",
 									"reference": "DFA54",
-									"cost": 45,
-									"cost_type": "points",
+									"cost_adj": "45",
 									"features": [
 										{
 											"type": "weapon_bonus",
@@ -1042,8 +1058,7 @@
 									"id": "m5oC9wRibeSL_y0IV",
 									"name": "One weapon (@Weapon@)",
 									"reference": "DFA54",
-									"cost": 20,
-									"cost_type": "points",
+									"cost_adj": "20",
 									"features": [
 										{
 											"type": "weapon_bonus",
@@ -1079,8 +1094,7 @@
 									"id": "mshs9FssD8IIaI6m3",
 									"name": "Two weapons (@First Weapon@ \u0026 @Second Weapon@)",
 									"reference": "DFA54",
-									"cost": 25,
-									"cost_type": "points",
+									"cost_adj": "25",
 									"features": [
 										{
 											"type": "weapon_bonus",
@@ -1145,8 +1159,7 @@
 									"id": "mBcp66hhorB-agbFp",
 									"name": "Fencing Weapons",
 									"reference": "DFA54",
-									"cost": 30,
-									"cost_type": "points",
+									"cost_adj": "30",
 									"features": [
 										{
 											"type": "weapon_bonus",
@@ -1267,8 +1280,7 @@
 									"id": "mrOesn95mwyuB-qbu",
 									"name": "Kinghtly Weapons",
 									"reference": "DFA54",
-									"cost": 30,
-									"cost_type": "points",
+									"cost_adj": "30",
 									"features": [
 										{
 											"type": "weapon_bonus",
@@ -1389,8 +1401,7 @@
 									"id": "mkCka8LARKu4uC3bZ",
 									"name": "Bow",
 									"reference": "DFA54",
-									"cost": 20,
-									"cost_type": "points",
+									"cost_adj": "20",
 									"features": [
 										{
 											"type": "weapon_bonus",
@@ -1427,8 +1438,7 @@
 									"id": "mW4GjDzgmpowoWVA-",
 									"name": "Knives",
 									"reference": "DFA54",
-									"cost": 20,
-									"cost_type": "points",
+									"cost_adj": "20",
 									"features": [
 										{
 											"type": "weapon_bonus",
@@ -1493,8 +1503,7 @@
 									"id": "mheYPyz4QSOFlAeh3",
 									"name": "Swords",
 									"reference": "DFA54",
-									"cost": 35,
-									"cost_type": "points",
+									"cost_adj": "35",
 									"features": [
 										{
 											"type": "weapon_bonus",
@@ -1764,96 +1773,82 @@
 										{
 											"id": "myWebWZykF3-XjL7V",
 											"name": "Androgynous",
-											"cost_type": "points",
 											"disabled": true
 										},
 										{
 											"id": "mgUkztmpzK9UcfaeF",
 											"name": "Impressive",
-											"cost_type": "points",
 											"disabled": true
 										},
 										{
 											"id": "mt1DdoFmdAvYcizgV",
 											"name": "Attractive",
-											"cost": 4,
-											"cost_type": "points",
+											"cost_adj": "4",
 											"disabled": true
 										},
 										{
 											"id": "mhkVrxtcMf9Wk5uKa",
 											"name": "Average",
-											"cost_type": "points",
 											"disabled": true
 										},
 										{
 											"id": "mnveedvF7m3xwuEYq",
 											"name": "Horrific",
-											"cost": -24,
-											"cost_type": "points",
+											"cost_adj": "-24",
 											"disabled": true
 										},
 										{
 											"id": "mROxSukJ8yZM9Apqi",
 											"name": "Monstrous",
-											"cost": -20,
-											"cost_type": "points",
+											"cost_adj": "-20",
 											"disabled": true
 										},
 										{
 											"id": "mOTNrkCDutDKBtJC7",
 											"name": "Hideous",
-											"cost": -16,
-											"cost_type": "points",
+											"cost_adj": "-16",
 											"disabled": true
 										},
 										{
 											"id": "mT-0ZCpmIQhdWeDaq",
 											"name": "Ugly",
-											"cost": -8,
-											"cost_type": "points",
+											"cost_adj": "-8",
 											"disabled": true
 										},
 										{
 											"id": "m-Ug_My32qYcKT2Iq",
 											"name": "Unattractive",
-											"cost": -4,
-											"cost_type": "points",
+											"cost_adj": "-4",
 											"disabled": true
 										},
 										{
 											"id": "mOY0UAhDYo082wKdQ",
 											"name": "Handsome",
-											"cost": 12,
-											"cost_type": "points",
+											"cost_adj": "12",
 											"disabled": true
 										},
 										{
 											"id": "mhnDZyXGorOINpJGi",
 											"name": "Beautiful",
-											"cost": 12,
-											"cost_type": "points",
+											"cost_adj": "12",
 											"disabled": true
 										},
 										{
 											"id": "mau1o5gcwbg2G-6_9",
 											"name": "Very Handsome",
-											"cost": 16,
-											"cost_type": "points",
+											"cost_adj": "16",
 											"disabled": true
 										},
 										{
 											"id": "mu55xBMSqt1BZpmWa",
 											"name": "Very Beautiful",
-											"cost": 16,
-											"cost_type": "points",
+											"cost_adj": "16",
 											"disabled": true
 										},
 										{
 											"id": "m4-HxPIlvkVjh-PeI",
 											"name": "Transcendent",
-											"cost": 20,
-											"cost_type": "points",
+											"cost_adj": "20",
 											"disabled": true
 										}
 									],
@@ -1865,7 +1860,7 @@
 									"id": "t4OT5N94SIDkOGVoJ",
 									"name": "Armor Familiarity (@Skill@)",
 									"reference": "DFA37",
-									"notes": "Let you ignore one encumbrance level",
+									"local_notes": "Let you ignore one encumbrance level",
 									"tags": [
 										"Mental",
 										"Perk"
@@ -1874,7 +1869,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 1
+										"points": 1,
+										"current_level": 1
 									}
 								},
 								{
@@ -1937,7 +1933,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 5
+										"points": 5,
+										"current_level": 1
 									}
 								},
 								{
@@ -1973,7 +1970,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 5
+										"points": 5,
+										"current_level": 1
 									}
 								},
 								{
@@ -1996,7 +1994,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 5
+										"points": 5,
+										"current_level": 1
 									}
 								},
 								{
@@ -2019,36 +2018,51 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 15
+										"points": 15,
+										"current_level": 1
 									}
 								},
 								{
-									"id": "tndbi7ushP42oW6xv",
-									"name": "Enhanced Parry (@Same as original@)",
+									"id": "txiCEbLl2nh0lgzvO",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Traits.adq",
+										"id": "tfE1xvUa4a3Ppo5aq"
+									},
+									"name": "Enhanced Parry (@Melee weapon skill Or Unarmed@)",
 									"reference": "DFA49",
 									"tags": [
 										"Advantage",
 										"Mental"
 									],
+									"replacements": {
+										"Melee weapon skill Or Unarmed": "@Same as original@"
+									},
 									"points_per_level": 5,
 									"features": [
 										{
-											"type": "attribute_bonus",
-											"attribute": "parry",
-											"amount": 1
+											"type": "weapon_parry_bonus",
+											"selection_type": "weapons_with_required_skill",
+											"name": {
+												"compare": "is",
+												"qualifier": "@Melee weapon skill Or Unarmed@"
+											},
+											"amount": 1,
+											"leveled": true
 										}
 									],
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 5
+										"points": 5,
+										"current_level": 1
 									}
 								},
 								{
 									"id": "tqt26ekO7dgrZc_hk",
 									"name": "Enhanced Time Sense",
 									"reference": "DFA37",
-									"notes": "You immediately act in combat before those without Enhanced Time Sense; Never freeze; +6 on all IQ rolls to wake up or to recover from surprise or mental stun; Your side gets +1 to initiative rolls (+2 if you're the leader)",
+									"local_notes": "You immediately act in combat before those without Enhanced Time Sense; Never freeze; +6 on all IQ rolls to wake up or to recover from surprise or mental stun; Your side gets +1 to initiative rolls (+2 if you're the leader)",
 									"tags": [
 										"Advantage",
 										"Exotic",
@@ -2129,7 +2143,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 25
+										"points": 25,
+										"current_level": 1
 									}
 								},
 								{
@@ -2166,7 +2181,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 5
+										"points": 5,
+										"current_level": 1
 									}
 								},
 								{
@@ -2190,7 +2206,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 5
+										"points": 5,
+										"current_level": 1
 									}
 								},
 								{
@@ -2214,7 +2231,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 20
+										"points": 20,
+										"current_level": 1
 									}
 								},
 								{
@@ -2238,14 +2256,15 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 10
+										"points": 10,
+										"current_level": 1
 									}
 								},
 								{
 									"id": "tRr5ruS_Y8CGDd4HH",
 									"name": "Luck, Extraordinary",
 									"reference": "DFA51",
-									"notes": "Usable once per 30 minutes of play",
+									"local_notes": "Usable once per 30 minutes of play",
 									"tags": [
 										"Advantage",
 										"Mental"
@@ -2273,7 +2292,7 @@
 									"id": "tkIzcRke7kc_OzlKx",
 									"name": "Luck, Ridiculous",
 									"reference": "DFA51",
-									"notes": "Usable once per 10 minutes of play",
+									"local_notes": "Usable once per 10 minutes of play",
 									"tags": [
 										"Advantage",
 										"Mental"
@@ -2402,14 +2421,15 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 5
+										"points": 5,
+										"current_level": 1
 									}
 								},
 								{
 									"id": "tX5z3wfSq3Pq5gr0v",
 									"name": "Trademark Move",
 									"reference": "DFA53",
-									"notes": "@One turn of detailed combat actions@",
+									"local_notes": "@One turn of detailed combat actions@",
 									"tags": [
 										"Perk",
 										"Physical"
@@ -2430,7 +2450,7 @@
 									"id": "tJ--ZJX-zBfOUPxDq",
 									"name": "Weapon Master",
 									"reference": "DFA54",
-									"notes": "Upgrade to two weapons, all fencing weapons, or all swords",
+									"local_notes": "Upgrade to two weapons, all fencing weapons, or all swords",
 									"tags": [
 										"Advantage",
 										"Mental"
@@ -2440,8 +2460,7 @@
 											"id": "mS1ipSmckDJ601TEJ",
 											"name": "All weapons!",
 											"reference": "DFA54",
-											"cost": 45,
-											"cost_type": "points",
+											"cost_adj": "45",
 											"features": [
 												{
 													"type": "weapon_bonus",
@@ -3234,8 +3253,7 @@
 											"id": "mxF-FdVMyNl28YEzt",
 											"name": "One weapon (@Weapon@)",
 											"reference": "DFA54",
-											"cost": 20,
-											"cost_type": "points",
+											"cost_adj": "20",
 											"features": [
 												{
 													"type": "weapon_bonus",
@@ -3272,8 +3290,7 @@
 											"id": "mOvdqB1I4cZbFQGcs",
 											"name": "Two weapons (@First Weapon@ \u0026 @Second Weapon@)",
 											"reference": "DFA54",
-											"cost": 25,
-											"cost_type": "points",
+											"cost_adj": "25",
 											"features": [
 												{
 													"type": "weapon_bonus",
@@ -3338,8 +3355,7 @@
 											"id": "masFPxbQth0Bbmuo6",
 											"name": "Fencing Weapons",
 											"reference": "DFA54",
-											"cost": 30,
-											"cost_type": "points",
+											"cost_adj": "30",
 											"features": [
 												{
 													"type": "weapon_bonus",
@@ -3460,8 +3476,7 @@
 											"id": "mPRYye4GC_0ISAWUl",
 											"name": "Kinghtly Weapons",
 											"reference": "DFA54",
-											"cost": 30,
-											"cost_type": "points",
+											"cost_adj": "30",
 											"features": [
 												{
 													"type": "weapon_bonus",
@@ -3582,8 +3597,7 @@
 											"id": "mINg-khyzhFuLUFEO",
 											"name": "Bow",
 											"reference": "DFA54",
-											"cost": 20,
-											"cost_type": "points",
+											"cost_adj": "20",
 											"features": [
 												{
 													"type": "weapon_bonus",
@@ -3620,8 +3634,7 @@
 											"id": "mYFPRYCYPsJt7CvIf",
 											"name": "Knives",
 											"reference": "DFA54",
-											"cost": 20,
-											"cost_type": "points",
+											"cost_adj": "20",
 											"features": [
 												{
 													"type": "weapon_bonus",
@@ -3686,8 +3699,7 @@
 											"id": "mul4ukDZ2Q2mF4XU8",
 											"name": "Swords",
 											"reference": "DFA54",
-											"cost": 35,
-											"cost_type": "points",
+											"cost_adj": "35",
 											"features": [
 												{
 													"type": "weapon_bonus",
@@ -3976,7 +3988,7 @@
 									"id": "tB_UNvNwUoDfFLI_7",
 									"name": "Obsession",
 									"reference": "DFA63",
-									"notes": "Become the best swordsman in the world!",
+									"local_notes": "Become the best swordsman in the world!",
 									"tags": [
 										"Disadvantage",
 										"Physical"
@@ -3986,16 +3998,14 @@
 											"id": "m2s53j45l0mv7ypY0",
 											"name": "Short term",
 											"reference": "B146",
-											"cost": -5,
-											"cost_type": "points",
+											"cost_adj": "-5",
 											"disabled": true
 										},
 										{
 											"id": "mHwceAwE_7CBPlVUW",
 											"name": "Long term",
 											"reference": "B146",
-											"cost": -10,
-											"cost_type": "points"
+											"cost_adj": "-10"
 										}
 									],
 									"calc": {
@@ -4015,24 +4025,21 @@
 											"id": "mb7WLhtCo-jlGUbN3",
 											"name": "Minor",
 											"reference": "B161",
-											"cost": -5,
-											"cost_type": "points",
+											"cost_adj": "-5",
 											"disabled": true
 										},
 										{
 											"id": "mJ19D855GaxyzUWXs",
 											"name": "Major",
 											"reference": "B161",
-											"cost": -10,
-											"cost_type": "points",
+											"cost_adj": "-10",
 											"disabled": true
 										},
 										{
 											"id": "mxO-nvXCuYLn4pfWH",
 											"name": "Great",
 											"reference": "B161",
-											"cost": -15,
-											"cost_type": "points"
+											"cost_adj": "-15"
 										}
 									],
 									"calc": {
@@ -4052,23 +4059,20 @@
 											"id": "mGcmMAKQRU6BUt-fS",
 											"name": "Minor",
 											"reference": "B161",
-											"cost": -5,
-											"cost_type": "points",
+											"cost_adj": "-5",
 											"disabled": true
 										},
 										{
 											"id": "mpVEhaaWnk08MTK03",
 											"name": "Major",
 											"reference": "B161",
-											"cost": -10,
-											"cost_type": "points"
+											"cost_adj": "-10"
 										},
 										{
 											"id": "mKBPXaqkhY2rLI6ko",
 											"name": "Great",
 											"reference": "B161",
-											"cost": -15,
-											"cost_type": "points",
+											"cost_adj": "-15",
 											"disabled": true
 										}
 									],
@@ -4089,24 +4093,21 @@
 											"id": "mpaEsiVe3RyFZ12_h",
 											"name": "Minor",
 											"reference": "B161",
-											"cost": -5,
-											"cost_type": "points",
+											"cost_adj": "-5",
 											"disabled": true
 										},
 										{
 											"id": "mlhHYxm6072FKY7Tb",
 											"name": "Major",
 											"reference": "B161",
-											"cost": -10,
-											"cost_type": "points",
+											"cost_adj": "-10",
 											"disabled": true
 										},
 										{
 											"id": "mHfQEfis8Bnp5qMpz",
 											"name": "Great",
 											"reference": "B161",
-											"cost": -15,
-											"cost_type": "points"
+											"cost_adj": "-15"
 										}
 									],
 									"calc": {
@@ -4126,23 +4127,20 @@
 											"id": "mtZ_NuXGoc1d_6hBd",
 											"name": "Minor",
 											"reference": "B161",
-											"cost": -5,
-											"cost_type": "points"
+											"cost_adj": "-5"
 										},
 										{
 											"id": "mD1YUU_9cCGBvwAC6",
 											"name": "Major",
 											"reference": "B161",
-											"cost": -10,
-											"cost_type": "points",
+											"cost_adj": "-10",
 											"disabled": true
 										},
 										{
 											"id": "mmBjDIzXh5a-qX6rZ",
 											"name": "Great",
 											"reference": "B161",
-											"cost": -15,
-											"cost_type": "points",
+											"cost_adj": "-15",
 											"disabled": true
 										}
 									],
@@ -4158,7 +4156,7 @@
 						{
 							"id": "Tc6CPfZDdV9rHabxs",
 							"name": "-35 Points chosen from:",
-							"notes": "May choose others from the other category",
+							"local_notes": "May choose others from the other category",
 							"template_picker": {
 								"type": "points",
 								"qualifier": {
@@ -4349,39 +4347,34 @@
 											"id": "muPNc8nK379KthXkV",
 											"name": "Adventuring Companions",
 											"reference": "DFA65",
-											"cost": -5,
-											"cost_type": "points"
+											"cost_adj": "-5"
 										},
 										{
 											"id": "mfkWPXHU-TTrMJ9Un",
 											"name": "Nation",
 											"reference": "DFA65",
-											"cost": -10,
-											"cost_type": "points",
+											"cost_adj": "-10",
 											"disabled": true
 										},
 										{
 											"id": "mldTCZ0A7iTFbdpA_",
 											"name": "Coreligionists",
 											"reference": "DFA65",
-											"cost": -10,
-											"cost_type": "points",
+											"cost_adj": "-10",
 											"disabled": true
 										},
 										{
 											"id": "mTG0AF2Aw-oqG5i5I",
 											"name": "Good Entities",
 											"reference": "DFA65",
-											"cost": -10,
-											"cost_type": "points",
+											"cost_adj": "-10",
 											"disabled": true
 										},
 										{
 											"id": "mUmbFYvlz-hvhbvoL",
 											"name": "Nature",
 											"reference": "DFA66",
-											"cost": -15,
-											"cost_type": "points",
+											"cost_adj": "-15",
 											"disabled": true
 										}
 									],
@@ -4460,7 +4453,7 @@
 									"id": "tJ2kryN6Nz1Q_wTrx",
 									"name": "Obsession",
 									"reference": "DFA63",
-									"notes": "Become the best swordsman in the world!",
+									"local_notes": "Become the best swordsman in the world!",
 									"tags": [
 										"Disadvantage",
 										"Physical"
@@ -4470,16 +4463,14 @@
 											"id": "mCbi2QlvwGMtc4MjO",
 											"name": "Short term",
 											"reference": "B146",
-											"cost": -5,
-											"cost_type": "points",
+											"cost_adj": "-5",
 											"disabled": true
 										},
 										{
 											"id": "meDbtHC0LR8giJy31",
 											"name": "Long term",
 											"reference": "B146",
-											"cost": -10,
-											"cost_type": "points"
+											"cost_adj": "-10"
 										}
 									],
 									"calc": {
@@ -4499,24 +4490,21 @@
 											"id": "mvVJacePczlWM5uGg",
 											"name": "Minor",
 											"reference": "B161",
-											"cost": -5,
-											"cost_type": "points",
+											"cost_adj": "-5",
 											"disabled": true
 										},
 										{
 											"id": "mITatfH-OB3Uc20vX",
 											"name": "Major",
 											"reference": "B161",
-											"cost": -10,
-											"cost_type": "points",
+											"cost_adj": "-10",
 											"disabled": true
 										},
 										{
 											"id": "mrC3JrjnEoM_C2TI0",
 											"name": "Great",
 											"reference": "B161",
-											"cost": -15,
-											"cost_type": "points"
+											"cost_adj": "-15"
 										}
 									],
 									"calc": {
@@ -4536,23 +4524,20 @@
 											"id": "mAUR-pCHKXFwivwiy",
 											"name": "Minor",
 											"reference": "B161",
-											"cost": -5,
-											"cost_type": "points",
+											"cost_adj": "-5",
 											"disabled": true
 										},
 										{
 											"id": "mxSD-X6CLXeF0gwDE",
 											"name": "Major",
 											"reference": "B161",
-											"cost": -10,
-											"cost_type": "points"
+											"cost_adj": "-10"
 										},
 										{
 											"id": "mvVvijuG7o2F1LzC_",
 											"name": "Great",
 											"reference": "B161",
-											"cost": -15,
-											"cost_type": "points",
+											"cost_adj": "-15",
 											"disabled": true
 										}
 									],
@@ -4573,24 +4558,21 @@
 											"id": "mmK0kv___NFJzlo2z",
 											"name": "Minor",
 											"reference": "B161",
-											"cost": -5,
-											"cost_type": "points",
+											"cost_adj": "-5",
 											"disabled": true
 										},
 										{
 											"id": "mk2B587I4c91VTSjs",
 											"name": "Major",
 											"reference": "B161",
-											"cost": -10,
-											"cost_type": "points",
+											"cost_adj": "-10",
 											"disabled": true
 										},
 										{
 											"id": "m3OdVl2tGSZXafg2O",
 											"name": "Great",
 											"reference": "B161",
-											"cost": -15,
-											"cost_type": "points"
+											"cost_adj": "-15"
 										}
 									],
 									"calc": {
@@ -4610,23 +4592,20 @@
 											"id": "mviZLHT6alji6t_oh",
 											"name": "Minor",
 											"reference": "B161",
-											"cost": -5,
-											"cost_type": "points"
+											"cost_adj": "-5"
 										},
 										{
 											"id": "mWF9sKLhXNP0hDBWt",
 											"name": "Major",
 											"reference": "B161",
-											"cost": -10,
-											"cost_type": "points",
+											"cost_adj": "-10",
 											"disabled": true
 										},
 										{
 											"id": "mhkujdOIEwWMjmNP8",
 											"name": "Great",
 											"reference": "B161",
-											"cost": -15,
-											"cost_type": "points",
+											"cost_adj": "-15",
 											"disabled": true
 										}
 									],
@@ -4658,7 +4637,7 @@
 				{
 					"id": "ScLAlImFjwZ5TI0Yk",
 					"name": "Choose 1",
-					"notes": "2 points",
+					"local_notes": "2 points",
 					"template_picker": {
 						"type": "count",
 						"qualifier": {
@@ -5114,7 +5093,7 @@
 				{
 					"id": "Stypsh9r1HNDmEYtl",
 					"name": "Choose one of the three",
-					"notes": "Total 20 points",
+					"local_notes": "Total 20 points",
 					"template_picker": {
 						"type": "count",
 						"qualifier": {
@@ -5126,7 +5105,7 @@
 						{
 							"id": "S4FKjXdbq7K6Ez0Mm",
 							"name": "Sword and Dagger",
-							"notes": "Take one sword skill and Main-Gauche",
+							"local_notes": "Take one sword skill and Main-Gauche",
 							"children": [
 								{
 									"id": "s4vHwDnC2HNky0cTN",
@@ -5397,7 +5376,7 @@
 						{
 							"id": "S5N8LVzOQztihhCm6",
 							"name": "Sword and Shield",
-							"notes": "Take one sword skill and Shield or Cloak",
+							"local_notes": "Take one sword skill and Shield or Cloak",
 							"children": [
 								{
 									"id": "S0B_u98w-o_xMMu1l",
@@ -5693,7 +5672,7 @@
 						{
 							"id": "SMMYI0X0PBPzHrR5T",
 							"name": "Sword!",
-							"notes": "Choose 1",
+							"local_notes": "Choose 1",
 							"template_picker": {
 								"type": "count",
 								"qualifier": {

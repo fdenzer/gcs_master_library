@@ -54,7 +54,8 @@
 					"can_level": true,
 					"levels": 4,
 					"calc": {
-						"points": 40
+						"points": 40,
+						"current_level": 4
 					}
 				},
 				{
@@ -78,7 +79,8 @@
 					"can_level": true,
 					"levels": 1,
 					"calc": {
-						"points": 20
+						"points": 20,
+						"current_level": 1
 					}
 				},
 				{
@@ -102,7 +104,8 @@
 					"can_level": true,
 					"levels": 1,
 					"calc": {
-						"points": 10
+						"points": 10,
+						"current_level": 1
 					}
 				},
 				{
@@ -126,7 +129,8 @@
 					"can_level": true,
 					"levels": 1,
 					"calc": {
-						"points": 5
+						"points": 5,
+						"current_level": 1
 					}
 				},
 				{
@@ -151,7 +155,8 @@
 					"can_level": true,
 					"levels": 2,
 					"calc": {
-						"points": 10
+						"points": 10,
+						"current_level": 2
 					}
 				},
 				{
@@ -295,47 +300,47 @@
 									"id": "mVnNJ7V7zT5yxJASK",
 									"name": "Remote",
 									"reference": "P48",
-									"cost": 50,
+									"cost_adj": "50%",
 									"disabled": true
 								},
 								{
 									"id": "mw9FDPbvev30pEEZn",
 									"name": "Specialized",
 									"reference": "B87",
-									"notes": "All aquatic animals",
-									"cost": -40,
+									"local_notes": "All aquatic animals",
+									"cost_adj": "-40%",
 									"disabled": true
 								},
 								{
 									"id": "mGF9F0wg6Dn17FG4S",
 									"name": "Specialized",
 									"reference": "B87",
-									"notes": "All land animals",
-									"cost": -40,
+									"local_notes": "All land animals",
+									"cost_adj": "-40%",
 									"disabled": true
 								},
 								{
 									"id": "mzWHOBeJbyEVG0z0p",
 									"name": "Specialized",
 									"reference": "B87",
-									"notes": "@One class: Mammals, Birds, etc.@",
-									"cost": -50,
+									"local_notes": "@One class: Mammals, Birds, etc.@",
+									"cost_adj": "-50%",
 									"disabled": true
 								},
 								{
 									"id": "mls3mupsT8Ioh9QWK",
 									"name": "Specialized",
 									"reference": "B87",
-									"notes": "@One family: Felines, Parrots, etc.@",
-									"cost": -60,
+									"local_notes": "@One family: Felines, Parrots, etc.@",
+									"cost_adj": "-60%",
 									"disabled": true
 								},
 								{
 									"id": "mpiPJ1SIpIs--Osia",
 									"name": "Specialized",
 									"reference": "B87",
-									"notes": "@One species: House Cats, Macaws, etc.@",
-									"cost": -80,
+									"local_notes": "@One species: House Cats, Macaws, etc.@",
+									"cost_adj": "-80%",
 									"disabled": true
 								}
 							],
@@ -425,7 +430,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 5
+								"points": 5,
+								"current_level": 1
 							}
 						},
 						{
@@ -440,8 +446,8 @@
 								{
 									"id": "m1MI4Ku6N202pVuGi",
 									"name": "Universal",
-									"notes": "Reaction modifier applies regardless of race",
-									"cost": 25,
+									"local_notes": "Reaction modifier applies regardless of race",
+									"cost_adj": "25%",
 									"disabled": true
 								}
 							],
@@ -469,36 +475,31 @@
 								{
 									"id": "mVCrgAJ35g9vMlKDo",
 									"name": "@Friend with crash space@ (crash space)",
-									"cost": 1,
-									"cost_type": "points",
+									"cost_adj": "1",
 									"disabled": true
 								},
 								{
 									"id": "mxDHp10rxHldaxx38",
 									"name": "@Group@ - @Services@",
-									"cost": 1,
-									"cost_type": "points",
+									"cost_adj": "1",
 									"disabled": true
 								},
 								{
 									"id": "mMKrOv3qAFuNt4XXG",
 									"name": "@Group@ - Has @Resources@",
-									"cost": 2,
-									"cost_type": "points",
+									"cost_adj": "2",
 									"disabled": true
 								},
 								{
 									"id": "mJ0L4cnlWN_FoI42_",
 									"name": "@Large Group@ - Has @Lots of Services@",
-									"cost": 5,
-									"cost_type": "points",
+									"cost_adj": "5",
 									"disabled": true
 								},
 								{
 									"id": "miOrOV0yNcEvf3czH",
 									"name": "@Vast Group@ - @Complete Services@",
-									"cost": 10,
-									"cost_type": "points",
+									"cost_adj": "10",
 									"disabled": true
 								}
 							],
@@ -540,14 +541,15 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 2
+								"points": 2,
+								"current_level": 1
 							}
 						},
 						{
 							"id": "t2sATE3V0FdwLwd3U",
 							"name": "Fit",
 							"reference": "B55",
-							"notes": "Recover FP at twice the normal rate (but not FP spent for spells or psi powers)",
+							"local_notes": "Recover FP at twice the normal rate (but not FP spent for spells or psi powers)",
 							"tags": [
 								"Advantage",
 								"Physical"
@@ -568,7 +570,7 @@
 							"id": "tCRdGh6BtPmqb_u6H",
 							"name": "Very Fit",
 							"reference": "B55",
-							"notes": "Recover FP at twice the normal rate; lose FP at half the normal rate (in both cases, not FP spent for spells or psi powers)",
+							"local_notes": "Recover FP at twice the normal rate; lose FP at half the normal rate (in both cases, not FP spent for spells or psi powers)",
 							"tags": [
 								"Advantage",
 								"Physical"
@@ -589,7 +591,7 @@
 							"id": "ti4j2CVHF8N70rEGT",
 							"name": "Indomitable",
 							"reference": "B60",
-							"notes": "Impossible to influence through ordinary words or actions",
+							"local_notes": "Impossible to influence through ordinary words or actions",
 							"tags": [
 								"Advantage",
 								"Mental"
@@ -612,14 +614,13 @@
 								{
 									"id": "mf-569R_lnJA6nJL4",
 									"name": "Alternate Benefit",
-									"notes": "Bonus to HT rolls to avoid harm from failure of covered skills",
+									"local_notes": "Bonus to HT rolls to avoid harm from failure of covered skills",
 									"disabled": true
 								},
 								{
 									"id": "mAHJ7FLNzs4x-TDs_",
 									"name": "Alternative Cost",
-									"cost": -3,
-									"cost_type": "points",
+									"cost_adj": "-3",
 									"affects": "levels_only",
 									"disabled": true
 								}
@@ -706,7 +707,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 10
+								"points": 10,
+								"current_level": 1
 							}
 						},
 						{
@@ -776,7 +778,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 1
+								"points": 1,
+								"current_level": 1
 							}
 						},
 						{
@@ -800,7 +803,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 10
+								"points": 10,
+								"current_level": 1
 							}
 						},
 						{
@@ -824,7 +828,8 @@
 							"can_level": true,
 							"levels": 2,
 							"calc": {
-								"points": 20
+								"points": 20,
+								"current_level": 2
 							}
 						},
 						{
@@ -848,7 +853,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 20
+								"points": 20,
+								"current_level": 1
 							}
 						},
 						{
@@ -872,7 +878,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 10
+								"points": 10,
+								"current_level": 1
 							}
 						},
 						{
@@ -896,7 +903,8 @@
 							"can_level": true,
 							"levels": 2,
 							"calc": {
-								"points": 20
+								"points": 20,
+								"current_level": 2
 							}
 						},
 						{
@@ -920,7 +928,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 2
+								"points": 2,
+								"current_level": 1
 							}
 						},
 						{
@@ -944,7 +953,8 @@
 							"can_level": true,
 							"levels": 2,
 							"calc": {
-								"points": 4
+								"points": 4,
+								"current_level": 2
 							}
 						},
 						{
@@ -968,7 +978,8 @@
 							"can_level": true,
 							"levels": 3,
 							"calc": {
-								"points": 6
+								"points": 6,
+								"current_level": 3
 							}
 						},
 						{
@@ -992,7 +1003,8 @@
 							"can_level": true,
 							"levels": 4,
 							"calc": {
-								"points": 8
+								"points": 8,
+								"current_level": 4
 							}
 						},
 						{
@@ -1017,7 +1029,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 5
+								"points": 5,
+								"current_level": 1
 							}
 						},
 						{
@@ -1042,7 +1055,8 @@
 							"can_level": true,
 							"levels": 2,
 							"calc": {
-								"points": 10
+								"points": 10,
+								"current_level": 2
 							}
 						},
 						{
@@ -1065,7 +1079,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 2
+								"points": 2,
+								"current_level": 1
 							}
 						},
 						{
@@ -1088,14 +1103,15 @@
 							"can_level": true,
 							"levels": 2,
 							"calc": {
-								"points": 4
+								"points": 4,
+								"current_level": 2
 							}
 						},
 						{
 							"id": "tyEbsSzFvsS8HYXU9",
 							"name": "Combat Reflexes",
 							"reference": "B43",
-							"notes": "Never freeze",
+							"local_notes": "Never freeze",
 							"tags": [
 								"Advantage",
 								"Mental"
@@ -1173,7 +1189,7 @@
 									"id": "mySfneA6tWlvvTglo",
 									"name": "Concious",
 									"reference": "P45",
-									"cost": 50,
+									"cost_adj": "50%",
 									"disabled": true
 								}
 							],
@@ -1186,7 +1202,7 @@
 							"id": "t5lX6YoIngAWloT_p",
 							"name": "Cultural Familiarity (@Culture@)",
 							"reference": "B23",
-							"notes": "Do not suffer the normal -3 penalty for unfamiliarity",
+							"local_notes": "Do not suffer the normal -3 penalty for unfamiliarity",
 							"tags": [
 								"Advantage",
 								"Mental"
@@ -1195,15 +1211,13 @@
 								{
 									"id": "mwv7HcaPbdzbQJijq",
 									"name": "Alien",
-									"cost": 1,
-									"cost_type": "points",
+									"cost_adj": "1",
 									"disabled": true
 								},
 								{
 									"id": "mJKPu_iqzp7rLPzZU",
 									"name": "Native",
-									"cost": -1,
-									"cost_type": "points",
+									"cost_adj": "-1",
 									"disabled": true
 								}
 							],
@@ -1259,7 +1273,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 2
+								"points": 2,
+								"current_level": 1
 							}
 						},
 						{
@@ -1296,7 +1311,8 @@
 							"can_level": true,
 							"levels": 2,
 							"calc": {
-								"points": 4
+								"points": 4,
+								"current_level": 2
 							}
 						},
 						{
@@ -1319,7 +1335,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 2
+								"points": 2,
+								"current_level": 1
 							}
 						},
 						{
@@ -1342,14 +1359,15 @@
 							"can_level": true,
 							"levels": 2,
 							"calc": {
-								"points": 4
+								"points": 4,
+								"current_level": 2
 							}
 						},
 						{
 							"id": "tbhNKUZpIt_fj52SK",
 							"name": "High Pain Threshold",
 							"reference": "B59",
-							"notes": "Never suffer shock penalties when injured",
+							"local_notes": "Never suffer shock penalties when injured",
 							"tags": [
 								"Advantage",
 								"Physical"
@@ -1385,76 +1403,67 @@
 									"id": "mkGhgdj3Jmwh5Zg3v",
 									"name": "Native",
 									"reference": "B23",
-									"cost": -6,
-									"cost_type": "points",
+									"cost_adj": "-6",
 									"disabled": true
 								},
 								{
 									"id": "me4V1wOjkoePtVCdr",
 									"name": "Spoken",
 									"reference": "B24",
-									"notes": "None",
-									"cost_type": "points",
+									"local_notes": "None",
 									"disabled": true
 								},
 								{
 									"id": "meAAFGsuU6EHJ0zce",
 									"name": "Spoken",
 									"reference": "B24",
-									"notes": "Broken",
-									"cost": 1,
-									"cost_type": "points"
+									"local_notes": "Broken",
+									"cost_adj": "1"
 								},
 								{
 									"id": "m25e7JSaGZiq--HR6",
 									"name": "Spoken",
 									"reference": "B24",
-									"notes": "Accented",
-									"cost": 2,
-									"cost_type": "points",
+									"local_notes": "Accented",
+									"cost_adj": "2",
 									"disabled": true
 								},
 								{
 									"id": "mBLPct3r2nL_AT66b",
 									"name": "Spoken",
 									"reference": "B24",
-									"notes": "Native",
-									"cost": 3,
-									"cost_type": "points",
+									"local_notes": "Native",
+									"cost_adj": "3",
 									"disabled": true
 								},
 								{
 									"id": "m2ALL1ImwZvjWvwHb",
 									"name": "Written",
 									"reference": "B24",
-									"notes": "None",
-									"cost_type": "points",
+									"local_notes": "None",
 									"disabled": true
 								},
 								{
 									"id": "mSFw_ch9Sj9IppQEb",
 									"name": "Written",
 									"reference": "B24",
-									"notes": "Broken",
-									"cost": 1,
-									"cost_type": "points"
+									"local_notes": "Broken",
+									"cost_adj": "1"
 								},
 								{
 									"id": "mIE-wRhLZT2BaIZnV",
 									"name": "Written",
 									"reference": "B24",
-									"notes": "Accented",
-									"cost": 2,
-									"cost_type": "points",
+									"local_notes": "Accented",
+									"cost_adj": "2",
 									"disabled": true
 								},
 								{
 									"id": "m5s1NEFsGmApuAgHv",
 									"name": "Written",
 									"reference": "B24",
-									"notes": "Native",
-									"cost": 3,
-									"cost_type": "points",
+									"local_notes": "Native",
+									"cost_adj": "3",
 									"disabled": true
 								}
 							],
@@ -1476,76 +1485,67 @@
 									"id": "mefcRRUWoE9NVHr5k",
 									"name": "Native",
 									"reference": "B23",
-									"cost": -6,
-									"cost_type": "points",
+									"cost_adj": "-6",
 									"disabled": true
 								},
 								{
 									"id": "muemhNNT9_TWbWncq",
 									"name": "Spoken",
 									"reference": "B24",
-									"notes": "None",
-									"cost_type": "points",
+									"local_notes": "None",
 									"disabled": true
 								},
 								{
 									"id": "mzi_hmYnV2LKV_MBE",
 									"name": "Spoken",
 									"reference": "B24",
-									"notes": "Broken",
-									"cost": 1,
-									"cost_type": "points",
+									"local_notes": "Broken",
+									"cost_adj": "1",
 									"disabled": true
 								},
 								{
 									"id": "mJRclzC4cL-ekauMx",
 									"name": "Spoken",
 									"reference": "B24",
-									"notes": "Accented",
-									"cost": 2,
-									"cost_type": "points"
+									"local_notes": "Accented",
+									"cost_adj": "2"
 								},
 								{
 									"id": "mjR9OFUgZA3aC0-M7",
 									"name": "Spoken",
 									"reference": "B24",
-									"notes": "Native",
-									"cost": 3,
-									"cost_type": "points",
+									"local_notes": "Native",
+									"cost_adj": "3",
 									"disabled": true
 								},
 								{
 									"id": "mJZbLGlLhAJglR1Lo",
 									"name": "Written",
 									"reference": "B24",
-									"notes": "None",
-									"cost_type": "points",
+									"local_notes": "None",
 									"disabled": true
 								},
 								{
 									"id": "mXlLt3DleCPjna5rz",
 									"name": "Written",
 									"reference": "B24",
-									"notes": "Broken",
-									"cost": 1,
-									"cost_type": "points",
+									"local_notes": "Broken",
+									"cost_adj": "1",
 									"disabled": true
 								},
 								{
 									"id": "mhs-Bgw87AYcQB8Eb",
 									"name": "Written",
 									"reference": "B24",
-									"notes": "Accented",
-									"cost": 2,
-									"cost_type": "points"
+									"local_notes": "Accented",
+									"cost_adj": "2"
 								},
 								{
 									"id": "mmk9JHkxzJzKPKmMl",
 									"name": "Written",
 									"reference": "B24",
-									"notes": "Native",
-									"cost": 3,
-									"cost_type": "points",
+									"local_notes": "Native",
+									"cost_adj": "3",
 									"disabled": true
 								}
 							],
@@ -1567,77 +1567,68 @@
 									"id": "mT698fdkFiuqaxvFV",
 									"name": "Native",
 									"reference": "B23",
-									"cost": -6,
-									"cost_type": "points",
+									"cost_adj": "-6",
 									"disabled": true
 								},
 								{
 									"id": "mEnUcNA3n-s0Z3HUh",
 									"name": "Spoken",
 									"reference": "B24",
-									"notes": "None",
-									"cost_type": "points",
+									"local_notes": "None",
 									"disabled": true
 								},
 								{
 									"id": "m5DZZ7nhBza09HiHG",
 									"name": "Spoken",
 									"reference": "B24",
-									"notes": "Broken",
-									"cost": 1,
-									"cost_type": "points",
+									"local_notes": "Broken",
+									"cost_adj": "1",
 									"disabled": true
 								},
 								{
 									"id": "mhIDEmRwQdBF3mo_X",
 									"name": "Spoken",
 									"reference": "B24",
-									"notes": "Accented",
-									"cost": 2,
-									"cost_type": "points",
+									"local_notes": "Accented",
+									"cost_adj": "2",
 									"disabled": true
 								},
 								{
 									"id": "mWWst2oHPlWW6J5dN",
 									"name": "Spoken",
 									"reference": "B24",
-									"notes": "Native",
-									"cost": 3,
-									"cost_type": "points"
+									"local_notes": "Native",
+									"cost_adj": "3"
 								},
 								{
 									"id": "mTvFpf_7BQZaAsowj",
 									"name": "Written",
 									"reference": "B24",
-									"notes": "None",
-									"cost_type": "points",
+									"local_notes": "None",
 									"disabled": true
 								},
 								{
 									"id": "mkOq9ZpmjJdNPN5Yn",
 									"name": "Written",
 									"reference": "B24",
-									"notes": "Broken",
-									"cost": 1,
-									"cost_type": "points",
+									"local_notes": "Broken",
+									"cost_adj": "1",
 									"disabled": true
 								},
 								{
 									"id": "mH2CrXudCHicdSJa6",
 									"name": "Written",
 									"reference": "B24",
-									"notes": "Accented",
-									"cost": 2,
-									"cost_type": "points",
+									"local_notes": "Accented",
+									"cost_adj": "2",
 									"disabled": true
 								},
 								{
 									"id": "mZ3srKdsTZYXZZFW2",
 									"name": "Written",
 									"reference": "B24",
-									"notes": "Native",
-									"cost": 3,
-									"cost_type": "points"
+									"local_notes": "Native",
+									"cost_adj": "3"
 								}
 							],
 							"calc": {
@@ -1648,7 +1639,7 @@
 							"id": "tNZFAUWwCCWnVltoj",
 							"name": "Luck",
 							"reference": "B66,P59",
-							"notes": "Usable once per hour of play",
+							"local_notes": "Usable once per hour of play",
 							"tags": [
 								"Advantage",
 								"Mental"
@@ -1658,29 +1649,29 @@
 									"id": "mbvu6HAnR9MZ4RdbS",
 									"name": "Active",
 									"reference": "B66",
-									"cost": -40,
+									"cost_adj": "-40%",
 									"disabled": true
 								},
 								{
 									"id": "m10nzfv7u105u-ST8",
 									"name": "Aspected",
 									"reference": "B66",
-									"notes": "@Aspect@",
-									"cost": -20,
+									"local_notes": "@Aspect@",
+									"cost_adj": "-20%",
 									"disabled": true
 								},
 								{
 									"id": "mS9BCkfWsu-njdr1Z",
 									"name": "Defensive",
 									"reference": "B66",
-									"cost": -20,
+									"cost_adj": "-20%",
 									"disabled": true
 								},
 								{
 									"id": "mhcCwZWepDGMM09pF",
 									"name": "Wishing",
 									"reference": "P59",
-									"cost": 100,
+									"cost_adj": "100%",
 									"disabled": true
 								}
 							],
@@ -1702,8 +1693,7 @@
 									"id": "mBvrk4aONIjgKwga9",
 									"name": "Replaces Status",
 									"reference": "B29",
-									"cost": 5,
-									"cost_type": "points",
+									"cost_adj": "5",
 									"affects": "levels_only",
 									"disabled": true
 								},
@@ -1711,8 +1701,7 @@
 									"id": "m7r87us7Nds6MkBaL",
 									"name": "Courtesy",
 									"reference": "B29",
-									"cost": -4,
-									"cost_type": "points",
+									"cost_adj": "-4",
 									"affects": "levels_only",
 									"disabled": true
 								}
@@ -1721,7 +1710,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 5
+								"points": 5,
+								"current_level": 1
 							}
 						},
 						{
@@ -1737,8 +1727,7 @@
 									"id": "mK9GDEpnokJX0_kBr",
 									"name": "Replaces Status",
 									"reference": "B29",
-									"cost": 5,
-									"cost_type": "points",
+									"cost_adj": "5",
 									"affects": "levels_only",
 									"disabled": true
 								},
@@ -1746,8 +1735,7 @@
 									"id": "mTQ9K6kMBasfhI0zD",
 									"name": "Courtesy",
 									"reference": "B29",
-									"cost": -4,
-									"cost_type": "points",
+									"cost_adj": "-4",
 									"affects": "levels_only",
 									"disabled": true
 								}
@@ -1756,14 +1744,15 @@
 							"can_level": true,
 							"levels": 2,
 							"calc": {
-								"points": 10
+								"points": 10,
+								"current_level": 2
 							}
 						},
 						{
 							"id": "taRTU-2YWWR026ylj",
 							"name": "Style Familiarity (Al Onwicos)",
 							"reference": "MA49",
-							"notes": "The Way of the Hammer-Axe",
+							"local_notes": "The Way of the Hammer-Axe",
 							"tags": [
 								"Mental",
 								"Perk"
@@ -1777,7 +1766,7 @@
 							"id": "tsz1a_6fYnSBv7c4g",
 							"name": "Comfortable Wealth",
 							"reference": "B25",
-							"notes": "Starting wealth is twice normal",
+							"local_notes": "Starting wealth is twice normal",
 							"tags": [
 								"Advantage",
 								"Social",
@@ -1828,7 +1817,7 @@
 							"id": "tq_colZmKRpqhY0zJ",
 							"name": "Claustrophobia (Enclosed Spaces)",
 							"reference": "B149",
-							"notes": "You are uncomfortable any time you can’t see the sky – or at least a very high ceiling. In a small room or vehicle, you feel the walls closing in on you... You need air! This is a dangerous fear for someone who plans to go underground.",
+							"local_notes": "You are uncomfortable any time you can’t see the sky – or at least a very high ceiling. In a small room or vehicle, you feel the walls closing in on you... You need air! This is a dangerous fear for someone who plans to go underground.",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -1945,7 +1934,7 @@
 							"id": "tcMk5n2DVESyCcf8J",
 							"name": "Overconfidence",
 							"reference": "B148",
-							"notes": "You must make a self-control roll any time the GM feels you show an unreasonable degree of caution. If you fail, you must go ahead as though you were able to handle the situation!",
+							"local_notes": "You must make a self-control roll any time the GM feels you show an unreasonable degree of caution. If you fail, you must go ahead as though you were able to handle the situation!",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -1972,7 +1961,7 @@
 							"id": "tg2Vk1jbJsj9iPqV5",
 							"name": "Selfish",
 							"reference": "B153",
-							"notes": "Make a self-control roll whenever you experience a clear social slight or “snub.” On a failure, you lash out at the offending party just as if you had Bad Temper.",
+							"local_notes": "Make a self-control roll whenever you experience a clear social slight or “snub.” On a failure, you lash out at the offending party just as if you had Bad Temper.",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -1994,7 +1983,7 @@
 							"id": "t-jYT6iqQqQwcV-ti",
 							"name": "Social Stigma (Minority Group)",
 							"reference": "B155",
-							"notes": "You are a member of a minority that the dominant culture around you regards as “barbarians” or “inferior.”",
+							"local_notes": "You are a member of a minority that the dominant culture around you regards as “barbarians” or “inferior.”",
 							"tags": [
 								"Disadvantage",
 								"Social"
@@ -2034,7 +2023,7 @@
 							"id": "tcBeMF50zRqpd0ceM",
 							"name": "Bloodlust",
 							"reference": "B125",
-							"notes": "You must make a self-control roll whenever you need to accept a surrender, evade a sentry, take a prisoner, etc.",
+							"local_notes": "You must make a self-control roll whenever you need to accept a surrender, evade a sentry, take a prisoner, etc.",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -2106,7 +2095,7 @@
 							"id": "tAzrny-mkEOm67g-y",
 							"name": "Greed",
 							"reference": "B137",
-							"notes": "Make a self-control roll any time riches are offered – as payment for fair work, gains from adventure, spoils of crime, or just bait. If you fail, you do whatever it takes to get the payoff.",
+							"local_notes": "Make a self-control roll any time riches are offered – as payment for fair work, gains from adventure, spoils of crime, or just bait. If you fail, you do whatever it takes to get the payoff.",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -2121,7 +2110,7 @@
 							"id": "tjXnzV45yhIG_kDrT",
 							"name": "Loner",
 							"reference": "B142",
-							"notes": "Make a self-control roll whenever anyone lingers nearby, watches over your shoulder, etc. If you fail, you lash out at that person just as if you had Bad Temper.",
+							"local_notes": "Make a self-control roll whenever anyone lingers nearby, watches over your shoulder, etc. If you fail, you lash out at that person just as if you had Bad Temper.",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -2137,7 +2126,7 @@
 							"id": "tq1EFDfE019COyU4x",
 							"name": "Overconfidence",
 							"reference": "B148",
-							"notes": "You must make a self-control roll any time the GM feels you show an unreasonable degree of caution. If you fail, you must go ahead as though you were able to handle the situation!",
+							"local_notes": "You must make a self-control roll any time the GM feels you show an unreasonable degree of caution. If you fail, you must go ahead as though you were able to handle the situation!",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -2164,7 +2153,7 @@
 							"id": "tcbaXukqIJsPiiSG6",
 							"name": "Sense of Duty",
 							"reference": "B153",
-							"notes": "Mercenary Band",
+							"local_notes": "Mercenary Band",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -2198,7 +2187,7 @@
 							"id": "t38yOZaYAyPpfKPg5",
 							"name": "Struggling",
 							"reference": "B25",
-							"notes": "Starting wealth is ½ normal",
+							"local_notes": "Starting wealth is ½ normal",
 							"tags": [
 								"Disadvantage",
 								"Social",

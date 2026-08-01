@@ -44,7 +44,8 @@
 					"can_level": true,
 					"levels": 4,
 					"calc": {
-						"points": -40
+						"points": -40,
+						"current_level": 4
 					}
 				},
 				{
@@ -61,109 +62,97 @@
 							"id": "mIYrWHpvCwPnJmTl1",
 							"name": "Rarity: Rare",
 							"reference": "B130",
-							"cost": -30,
-							"cost_type": "points",
+							"cost_adj": "-30",
 							"disabled": true
 						},
 						{
 							"id": "mrsGeVAH28bK9kcV1",
 							"name": "Rarity: Occasional",
 							"reference": "B130",
-							"cost": -20,
-							"cost_type": "points",
+							"cost_adj": "-20",
 							"disabled": true
 						},
 						{
 							"id": "mX3UTyCoBPwthZhjY",
 							"name": "Rarity: Common",
 							"reference": "B130",
-							"cost": -10,
-							"cost_type": "points",
+							"cost_adj": "-10",
 							"disabled": true
 						},
 						{
 							"id": "mAhkZynPpwGp6sY0s",
 							"name": "Rarity: Very Common",
 							"reference": "B130",
-							"cost": -5,
-							"cost_type": "points"
+							"cost_adj": "-5"
 						},
 						{
 							"id": "mSQfq7G9zuQqO9khu",
 							"name": "Illegal",
 							"reference": "B130",
-							"cost": -5,
-							"cost_type": "points",
+							"cost_adj": "-5",
 							"disabled": true
 						},
 						{
 							"id": "mTZg5bi9TeWN58OEX",
 							"name": "Frequency: Constantly",
 							"reference": "B130",
-							"notes": "Lose 1 HP per minute without it",
-							"cost": 5,
-							"cost_type": "multiplier"
+							"local_notes": "Lose 1 HP per minute without it",
+							"cost_adj": "x5"
 						},
 						{
 							"id": "mIn3FODuGDWKLQSDb",
 							"name": "Frequency: Hourly",
 							"reference": "B130",
-							"notes": "Lose 1 HP per 10 minutes after missing a hourly dose",
-							"cost": 4,
-							"cost_type": "multiplier",
+							"local_notes": "Lose 1 HP per 10 minutes after missing a hourly dose",
+							"cost_adj": "x4",
 							"disabled": true
 						},
 						{
 							"id": "mru1bBKijNty_oF-p",
 							"name": "Frequency: Daily",
 							"reference": "B130",
-							"notes": "Lose 1 HP per hour after missing a daily dose",
-							"cost": 3,
-							"cost_type": "multiplier",
+							"local_notes": "Lose 1 HP per hour after missing a daily dose",
+							"cost_adj": "x3",
 							"disabled": true
 						},
 						{
 							"id": "mkOBVlN1TqeH_A_y1",
 							"name": "Frequency: Weekly",
 							"reference": "B130",
-							"notes": "Lose 1 HP per six hours after missing a weekly dose",
-							"cost": 2,
-							"cost_type": "multiplier",
+							"local_notes": "Lose 1 HP per six hours after missing a weekly dose",
+							"cost_adj": "x2",
 							"disabled": true
 						},
 						{
 							"id": "mV_dsQhJ-JviyPGd5",
 							"name": "Frequency: Monthly",
 							"reference": "B130",
-							"notes": "Lose 1 HP per day after missing a monthly dose",
-							"cost": 1,
-							"cost_type": "multiplier",
+							"local_notes": "Lose 1 HP per day after missing a monthly dose",
+							"cost_adj": "x1",
 							"disabled": true
 						},
 						{
 							"id": "mxmCcVgp6_t4Wgpky",
 							"name": "Frequency: Seasonally",
 							"reference": "B130",
-							"notes": "Lose 1 HP per 3 days after missing a seasonal dose",
-							"cost": 0.3333,
-							"cost_type": "multiplier",
+							"local_notes": "Lose 1 HP per 3 days after missing a seasonal dose",
+							"cost_adj": "x1/3",
 							"disabled": true
 						},
 						{
 							"id": "mnMpPRJMkBLwAF8MO",
 							"name": "Frequency: Yearly",
 							"reference": "B130",
-							"notes": "Lose 1 HP per 2 weeks after missing a yearly dose",
-							"cost": 0.1,
-							"cost_type": "multiplier",
+							"local_notes": "Lose 1 HP per 2 weeks after missing a yearly dose",
+							"cost_adj": "x0.1",
 							"disabled": true
 						},
 						{
 							"id": "mmHtGglXvmYp7GnMH",
 							"name": "Aging",
 							"reference": "B130",
-							"notes": "Age 2 years for each HP lost due to this dependency",
-							"cost": 30,
+							"local_notes": "Age 2 years for each HP lost due to this dependency",
+							"cost_adj": "30%",
 							"disabled": true
 						}
 					],
@@ -192,7 +181,8 @@
 					"can_level": true,
 					"levels": 2,
 					"calc": {
-						"points": -4
+						"points": -4,
+						"current_level": 2
 					}
 				},
 				{
@@ -208,7 +198,7 @@
 						{
 							"id": "moAs2PmeQjfkOSzBw",
 							"name": "No Fine Manipulators",
-							"cost": -40,
+							"cost_adj": "-40%",
 							"disabled": true
 						}
 					],
@@ -224,7 +214,8 @@
 					"can_level": true,
 					"levels": 2,
 					"calc": {
-						"points": 40
+						"points": 40,
+						"current_level": 2
 					}
 				},
 				{
@@ -267,7 +258,7 @@
 					"id": "tDIrUSsNsnlElgUq7",
 					"name": "Luck, Ridiculous",
 					"reference": "B66",
-					"notes": "Usable once per 10 minutes of play",
+					"local_notes": "Usable once per 10 minutes of play",
 					"tags": [
 						"Advantage",
 						"Mental"
@@ -277,29 +268,29 @@
 							"id": "mqOLU9WDWcv-pm4PW",
 							"name": "Active",
 							"reference": "B66",
-							"cost": -40,
+							"cost_adj": "-40%",
 							"disabled": true
 						},
 						{
 							"id": "mC4eJkbS-TbdbthFR",
 							"name": "Aspected",
 							"reference": "B66",
-							"notes": "@Aspect@",
-							"cost": -20,
+							"local_notes": "@Aspect@",
+							"cost_adj": "-20%",
 							"disabled": true
 						},
 						{
 							"id": "m4k4Vy7xgnXzUOke4",
 							"name": "Defensive",
 							"reference": "B66",
-							"cost": -20,
+							"cost_adj": "-20%",
 							"disabled": true
 						},
 						{
 							"id": "m1_-RxLkKsaucglmp",
 							"name": "Wishing",
 							"reference": "P59",
-							"cost": 100,
+							"cost_adj": "100%",
 							"disabled": true
 						}
 					],
@@ -321,57 +312,57 @@
 						{
 							"id": "mOpxJOJ4xaGgxxjfX",
 							"name": "Dance",
-							"cost": -40,
+							"cost_adj": "-40%",
 							"affects": "levels_only",
 							"disabled": true
 						},
 						{
 							"id": "maerIOwirlaXr27YJ",
 							"name": "Dark-Aspected",
-							"cost": -50,
+							"cost_adj": "-50%",
 							"affects": "levels_only",
 							"disabled": true
 						},
 						{
 							"id": "m8kG4V9USM-wJ6pY9",
 							"name": "Day-Aspected",
-							"cost": -40,
+							"cost_adj": "-40%",
 							"affects": "levels_only",
 							"disabled": true
 						},
 						{
 							"id": "mMHt0b1LynwcTP9C0",
 							"name": "Musical",
-							"cost": -50,
+							"cost_adj": "-50%",
 							"affects": "levels_only",
 							"disabled": true
 						},
 						{
 							"id": "mFmbetP_zOBzBwOgw",
 							"name": "Night-Aspected",
-							"cost": -40,
+							"cost_adj": "-40%",
 							"affects": "levels_only",
 							"disabled": true
 						},
 						{
 							"id": "mfH7noNiQPw7Mh_cQ",
 							"name": "One College",
-							"notes": "@College@",
-							"cost": -40,
+							"local_notes": "@College@",
+							"cost_adj": "-40%",
 							"affects": "levels_only",
 							"disabled": true
 						},
 						{
 							"id": "m8eEFU1rvkTQgUDH0",
 							"name": "Solitary",
-							"cost": -40,
+							"cost_adj": "-40%",
 							"affects": "levels_only",
 							"disabled": true
 						},
 						{
 							"id": "mvU4Zh9QnDGerQ4X2",
 							"name": "Song",
-							"cost": -40,
+							"cost_adj": "-40%",
 							"affects": "levels_only",
 							"disabled": true
 						}
@@ -428,14 +419,15 @@
 					],
 					"can_level": true,
 					"calc": {
-						"points": 5
+						"points": 5,
+						"current_level": 0
 					}
 				},
 				{
 					"id": "t-GOUe8amuqmrVv10",
 					"name": "Reduced Consumption",
 					"reference": "B80",
-					"notes": "Cost per level should be 2 but the template in DF3 gives it as 3.  Erratum submited to SJG.",
+					"local_notes": "Cost per level should be 2 but the template in DF3 gives it as 3.  Erratum submited to SJG.",
 					"tags": [
 						"Advantage",
 						"Physical"
@@ -445,21 +437,21 @@
 							"id": "mp0RBi9tyAgmdAxcX",
 							"name": "Cast-Iron Stomach",
 							"reference": "B80",
-							"cost": -50,
+							"cost_adj": "-50%",
 							"disabled": true
 						},
 						{
 							"id": "mpDgng5UHDFLgjD5U",
 							"name": "Food Only",
 							"reference": "B80",
-							"cost": -50,
+							"cost_adj": "-50%",
 							"disabled": true
 						},
 						{
 							"id": "mAeevVhNDVSHGumVv",
 							"name": "Water Only",
 							"reference": "B80",
-							"cost": -50,
+							"cost_adj": "-50%",
 							"disabled": true
 						}
 					],
@@ -467,7 +459,8 @@
 					"can_level": true,
 					"levels": 2,
 					"calc": {
-						"points": 6
+						"points": 6,
+						"current_level": 2
 					}
 				},
 				{
@@ -487,14 +480,15 @@
 					"can_level": true,
 					"levels": 4,
 					"calc": {
-						"points": 0
+						"points": 0,
+						"current_level": 4
 					}
 				},
 				{
 					"id": "tPeucWaojulOp192T",
 					"name": "Sense of Duty",
 					"reference": "DF3:6",
-					"notes": "Nature",
+					"local_notes": "Nature",
 					"tags": [
 						"Disadvantage",
 						"Mental"

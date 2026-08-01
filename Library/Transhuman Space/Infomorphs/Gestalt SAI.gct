@@ -6,7 +6,7 @@
 			"id": "T-aot0kCvMFui53xB",
 			"name": "Sapient AI (Gestalt)",
 			"reference": "THS120",
-			"notes": "2066; $50,000; Complexity 7",
+			"local_notes": "2066; $50,000; Complexity 7",
 			"tags": [
 				"Infomorph"
 			],
@@ -29,7 +29,8 @@
 					"can_level": true,
 					"levels": 1,
 					"calc": {
-						"points": -20
+						"points": -20,
+						"current_level": 1
 					}
 				},
 				{
@@ -121,7 +122,7 @@
 					"id": "t9SKK9fZafZMH0u6Z",
 					"name": "Enhanced Time Sense",
 					"reference": "B52",
-					"notes": "You immediately act in combat before those without Enhanced Time Sense; Never freeze; +6 on all IQ rolls to wake up or to recover from surprise or mental stun; Your side gets +1 to initiative rolls (+2 if you're the leader)",
+					"local_notes": "You immediately act in combat before those without Enhanced Time Sense; Never freeze; +6 on all IQ rolls to wake up or to recover from surprise or mental stun; Your side gets +1 to initiative rolls (+2 if you're the leader)",
 					"tags": [
 						"Advantage",
 						"Exotic",
@@ -191,27 +192,27 @@
 							"id": "mouzwE2OC1cNW2205",
 							"name": "Copy",
 							"reference": "B55",
-							"cost": -20
+							"cost_adj": "-20%"
 						},
 						{
 							"id": "mNozaan-6HVkGGmfP",
 							"name": "Requires Body",
 							"reference": "B55",
-							"cost": -20
+							"cost_adj": "-20%"
 						},
 						{
 							"id": "mW1YHoNP24fR2gl_5",
 							"name": "Requires Body",
 							"reference": "B55",
-							"notes": "@Illegal, rare or expensive body@",
-							"cost": -40,
+							"local_notes": "@Illegal, rare or expensive body@",
+							"cost_adj": "-40%",
 							"disabled": true
 						},
 						{
 							"id": "mHjcT1sf6FzI9awOl",
 							"name": "Brain Pod",
 							"reference": "RSWL19",
-							"cost": -20,
+							"cost_adj": "-20%",
 							"disabled": true
 						}
 					],
@@ -219,7 +220,8 @@
 					"can_level": true,
 					"levels": 1,
 					"calc": {
-						"points": 15
+						"points": 15,
+						"current_level": 1
 					}
 				},
 				{
@@ -234,7 +236,8 @@
 					"can_level": true,
 					"levels": 1,
 					"calc": {
-						"points": 2
+						"points": 2,
+						"current_level": 1
 					}
 				},
 				{
@@ -251,128 +254,122 @@
 							"id": "mCcPXpk3MWi1DBuph",
 							"name": "Single person",
 							"reference": "B70",
-							"notes": "@Who@",
-							"cost": 5,
-							"cost_type": "points",
+							"local_notes": "@Who@",
+							"cost_adj": "5",
 							"disabled": true
 						},
 						{
 							"id": "mY1JtuREdLe3fe2Y7",
 							"name": "2-9 people",
 							"reference": "B70",
-							"notes": "@Who@",
-							"cost": 10,
-							"cost_type": "points",
+							"local_notes": "@Who@",
+							"cost_adj": "10",
 							"disabled": true
 						},
 						{
 							"id": "mlEVfU95dsPH65y0N",
 							"name": "10-99 people",
 							"reference": "B70",
-							"notes": "Gestalt AIs",
-							"cost": 20,
-							"cost_type": "points"
+							"local_notes": "Gestalt AIs",
+							"cost_adj": "20"
 						},
 						{
 							"id": "mb2rnVwn_3D2XkaVz",
 							"name": "100-999 people",
 							"reference": "B70",
-							"notes": "@Who@",
-							"cost": 30,
-							"cost_type": "points",
+							"local_notes": "@Who@",
+							"cost_adj": "30",
 							"disabled": true
 						},
 						{
 							"id": "mFoVEaCkt1zj40xP5",
 							"name": "1000-9999 people",
 							"reference": "B70",
-							"notes": "@Who@",
-							"cost": 40,
-							"cost_type": "points",
+							"local_notes": "@Who@",
+							"cost_adj": "40",
 							"disabled": true
 						},
 						{
 							"id": "mhLgXROxeMP2ci130",
 							"name": "10000-99999 people",
 							"reference": "B70",
-							"notes": "@Who@",
-							"cost": 50,
-							"cost_type": "points",
+							"local_notes": "@Who@",
+							"cost_adj": "50",
 							"disabled": true
 						},
 						{
 							"id": "mY6y-TNOEKJg3HF5I",
 							"name": "Broadcast",
 							"reference": "B91",
-							"cost": 50,
+							"cost_adj": "50%",
 							"disabled": true
 						},
 						{
 							"id": "m4rGzzQjro7Sc-nyQ",
 							"name": "Cybernetic",
 							"reference": "B69",
-							"cost": 50,
+							"cost_adj": "50%",
 							"disabled": true
 						},
 						{
 							"id": "mmatlZE8rOhHRoLhG",
 							"name": "Sensory",
 							"reference": "B69",
-							"cost": 20
+							"cost_adj": "20%"
 						},
 						{
 							"id": "m2dn4-WlWbmKM8M9m",
 							"name": "Universal",
 							"reference": "B69",
-							"cost": 50,
+							"cost_adj": "50%",
 							"disabled": true
 						},
 						{
 							"id": "m2chE7dZeo5eHPL7w",
 							"name": "Video",
 							"reference": "B91",
-							"cost": 40,
+							"cost_adj": "40%",
 							"disabled": true
 						},
 						{
 							"id": "mG3o42qMEmdWwcMDb",
 							"name": "Cybernetic Only",
 							"reference": "B70",
-							"cost": -50
+							"cost_adj": "-50%"
 						},
 						{
 							"id": "m7Wukz3TOdbXOJAYS",
 							"name": "Racial",
 							"reference": "B70",
-							"notes": "@Race@",
-							"cost": -20,
+							"local_notes": "@Race@",
+							"cost_adj": "-20%",
 							"disabled": true
 						},
 						{
 							"id": "m_FTkCppNrGq2SIuk",
 							"name": "Sensory Only",
 							"reference": "B70",
-							"cost": -20,
+							"cost_adj": "-20%",
 							"disabled": true
 						},
 						{
 							"id": "mf3JpaXawSKiVe683",
 							"name": "Telecommunication",
 							"reference": "B70",
-							"cost": -20
+							"cost_adj": "-20%"
 						},
 						{
 							"id": "mnHu9PnMDOTfeAu0H",
 							"name": "Vague",
 							"reference": "B91",
-							"cost": -50,
+							"cost_adj": "-50%",
 							"disabled": true
 						},
 						{
 							"id": "mM020MV0ZL3AWpi80",
 							"name": "Sensie",
 							"reference": "THSC41",
-							"cost": 80
+							"cost_adj": "80%"
 						}
 					],
 					"calc": {
@@ -392,18 +389,17 @@
 						{
 							"id": "mOIDrAyL1nnzW3aZD",
 							"name": "Reaction Bonus",
-							"notes": "Memeticists"
+							"local_notes": "Memeticists"
 						},
 						{
 							"id": "mcAA_sFf0ISG4Plbz",
 							"name": "Alternate Benefit",
-							"notes": "@Alternate Benefit@",
+							"local_notes": "@Alternate Benefit@",
 							"disabled": true
 						},
 						{
 							"id": "mHmBmn2k5eBnrsUZx",
 							"name": "Alternative Cost",
-							"cost_type": "points",
 							"affects": "levels_only",
 							"disabled": true
 						}
@@ -529,7 +525,8 @@
 					"can_level": true,
 					"levels": 1,
 					"calc": {
-						"points": 10
+						"points": 10,
+						"current_level": 1
 					}
 				},
 				{
@@ -546,137 +543,137 @@
 							"id": "mqc8I43irmEynb1EI",
 							"name": "Assimilation",
 							"reference": "B76",
-							"cost": 10,
+							"cost_adj": "10%",
 							"disabled": true
 						},
 						{
 							"id": "mA067FUKT7Yht0HAV",
 							"name": "Chronic",
 							"reference": "B76",
-							"cost": 20,
+							"cost_adj": "20%",
 							"disabled": true
 						},
 						{
 							"id": "mKoDhFTpy6H6FXiUN",
 							"name": "Mind Swap",
 							"reference": "B76",
-							"cost": 10,
+							"cost_adj": "10%",
 							"disabled": true
 						},
 						{
 							"id": "mylIkt1ZtoqAHU1wc",
 							"name": "Telecontrol",
 							"reference": "B76",
-							"cost": 50,
+							"cost_adj": "50%",
 							"disabled": true
 						},
 						{
 							"id": "mYPdtX4gYxwTs75vz",
 							"name": "Digital",
 							"reference": "B76",
-							"cost": -40
+							"cost_adj": "-40%"
 						},
 						{
 							"id": "mYBGEG51NvWAnJ6Vw",
 							"name": "Magical",
 							"reference": "B76",
-							"cost": -10,
+							"cost_adj": "-10%",
 							"disabled": true
 						},
 						{
 							"id": "mKXIPZFRwnkKfQaW0",
 							"name": "Mindlink Required",
 							"reference": "B76",
-							"cost": -40,
+							"cost_adj": "-40%",
 							"disabled": true
 						},
 						{
 							"id": "mmOVxy4zTkHtw7pRK",
 							"name": "No Memory Access",
 							"reference": "B76",
-							"cost": -10,
+							"cost_adj": "-10%",
 							"disabled": true
 						},
 						{
 							"id": "mAqfuZbs4vMzK_Wj9",
 							"name": "Parasitic",
 							"reference": "B76",
-							"cost": -60,
+							"cost_adj": "-60%",
 							"disabled": true
 						},
 						{
 							"id": "m6CZh0T17RVwoM6qY",
 							"name": "Puppet Only",
 							"reference": "B76",
-							"cost": -30,
+							"cost_adj": "-30%",
 							"disabled": true
 						},
 						{
 							"id": "mO3ZPY6wFm5CNMOel",
 							"name": "Spiritual",
 							"reference": "B76",
-							"cost": -20,
+							"cost_adj": "-20%",
 							"disabled": true
 						},
 						{
 							"id": "mwY3TQoEltj3vyv_5",
 							"name": "Full Memory Access",
 							"reference": "P67",
-							"cost": 10,
+							"cost_adj": "10%",
 							"disabled": true
 						},
 						{
 							"id": "mCaeSTVdvBXP274s1",
 							"name": "Telecontrol 2",
 							"reference": "P67",
-							"cost": 100,
+							"cost_adj": "100%",
 							"disabled": true
 						},
 						{
 							"id": "mkCaU-Kz18YbDH0Es",
 							"name": "Specialized",
 							"reference": "P67",
-							"notes": "@Basis: Carbon Based@",
-							"cost": -10,
+							"local_notes": "@Basis: Carbon Based@",
+							"cost_adj": "-10%",
 							"disabled": true
 						},
 						{
 							"id": "ma9XHVlyrP0q3pVsG",
 							"name": "Specialized",
 							"reference": "P67",
-							"notes": "@Planet of Origin: Terran@",
-							"cost": -20,
+							"local_notes": "@Planet of Origin: Terran@",
+							"cost_adj": "-20%",
 							"disabled": true
 						},
 						{
 							"id": "mKMf5_6tV4JNq4jtN",
 							"name": "Specialized",
 							"reference": "P67",
-							"notes": "@Kingdom: Animalia@",
-							"cost": -25,
+							"local_notes": "@Kingdom: Animalia@",
+							"cost_adj": "-25%",
 							"disabled": true
 						},
 						{
 							"id": "maDMp_LXoTgpIa0Va",
 							"name": "Specialized",
 							"reference": "P67",
-							"notes": "@Class: Mammalia@",
-							"cost": -30,
+							"local_notes": "@Class: Mammalia@",
+							"cost_adj": "-30%",
 							"disabled": true
 						},
 						{
 							"id": "mormKTTZIjnwdDwLq",
 							"name": "Specialized",
 							"reference": "P67",
-							"notes": "@Species: Canis Lupus@",
-							"cost": -40,
+							"local_notes": "@Species: Canis Lupus@",
+							"cost_adj": "-40%",
 							"disabled": true
 						},
 						{
 							"id": "mhWlDPeBrNA2HwI8J",
 							"name": "Specialized",
-							"notes": "@Family: Canidae@",
-							"cost": -35,
+							"local_notes": "@Family: Canidae@",
+							"cost_adj": "-35%",
 							"disabled": true
 						}
 					],
@@ -699,14 +696,14 @@
 							"id": "mR-AQt7GSn3xI3Y0F",
 							"name": "Age Control",
 							"reference": "B95",
-							"cost": 20,
+							"cost_adj": "20%",
 							"disabled": true
 						},
 						{
 							"id": "mKl54AEb4zJSFhKeG",
 							"name": "IQ Only",
 							"reference": "RSWL24",
-							"cost": -75
+							"cost_adj": "-75%"
 						}
 					],
 					"base_points": 15,
@@ -728,27 +725,27 @@
 							"id": "mAyZL-K9SG-0uy9vT",
 							"name": "Blessing",
 							"reference": "P87",
-							"cost": 100,
+							"cost_adj": "100%",
 							"disabled": true
 						},
 						{
 							"id": "m9_lhzkoIyAEcJ5Od",
 							"name": "Blessing",
 							"reference": "P87",
-							"notes": "Others Only",
+							"local_notes": "Others Only",
 							"disabled": true
 						},
 						{
 							"id": "mkmkJ49iA0W-_1lQS",
 							"name": "Cursing",
 							"reference": "P87",
-							"cost": 100,
+							"cost_adj": "100%",
 							"disabled": true
 						},
 						{
 							"id": "m_NCpPe42i3xXlQYy",
 							"name": "Reliable",
-							"cost": 5,
+							"cost_adj": "5%",
 							"levels": 4
 						}
 					],
@@ -793,7 +790,8 @@
 					"can_level": true,
 					"levels": 4,
 					"calc": {
-						"points": 8
+						"points": 8,
+						"current_level": 4
 					}
 				},
 				{
@@ -812,7 +810,7 @@
 				{
 					"id": "tpQCsJ620-_NG1kjv",
 					"name": "Program",
-					"notes": "Complexity 7",
+					"local_notes": "Complexity 7",
 					"tags": [
 						"Physical"
 					],

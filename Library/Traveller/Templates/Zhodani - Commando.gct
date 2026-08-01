@@ -26,7 +26,7 @@
 								{
 									"id": "mCHtFl0E5_YvpATqw",
 									"name": "No Fine Manipulators",
-									"cost": -40,
+									"cost_adj": "-40%",
 									"disabled": true
 								}
 							],
@@ -42,7 +42,8 @@
 							"can_level": true,
 							"levels": 2,
 							"calc": {
-								"points": 40
+								"points": 40,
+								"current_level": 2
 							}
 						},
 						{
@@ -66,7 +67,8 @@
 							"can_level": true,
 							"levels": 3,
 							"calc": {
-								"points": 60
+								"points": 60,
+								"current_level": 3
 							}
 						}
 					],
@@ -81,7 +83,7 @@
 						{
 							"id": "TbzsAOztbtyq7ar0i",
 							"name": "Additional Advantages",
-							"notes": "Choose 15 points worth",
+							"local_notes": "Choose 15 points worth",
 							"children": [
 								{
 									"id": "t6eqVKa27LcfIWgh0",
@@ -148,14 +150,15 @@
 									],
 									"can_level": true,
 									"calc": {
-										"points": 0
+										"points": 0,
+										"current_level": 0
 									}
 								},
 								{
 									"id": "tBdEPe02BJF7gZvIP",
 									"name": "Combat Reflexes (base 15)",
 									"reference": "B43",
-									"notes": "Never freeze; +6 on all IQ rolls to wake up or to recover from surprise or mental stun; Your side gets +1 to initiative rolls (+2 if you're the leader)",
+									"local_notes": "Never freeze; +6 on all IQ rolls to wake up or to recover from surprise or mental stun; Your side gets +1 to initiative rolls (+2 if you're the leader)",
 									"tags": [
 										"Advantage",
 										"Mental"
@@ -571,7 +574,8 @@
 									],
 									"can_level": true,
 									"calc": {
-										"points": 0
+										"points": 0,
+										"current_level": 0
 									}
 								},
 								{
@@ -607,14 +611,15 @@
 									],
 									"can_level": true,
 									"calc": {
-										"points": 0
+										"points": 0,
+										"current_level": 0
 									}
 								},
 								{
 									"id": "tE5y8liCPh1mFmwkn",
 									"name": "Fit (base 5)",
 									"reference": "B55",
-									"notes": "+1 to all HT rolls to stay conscious, avoid death, resist disease, resist poison; recover FP at twice the normal rate (but not FP spent for spells or psi powers)",
+									"local_notes": "+1 to all HT rolls to stay conscious, avoid death, resist disease, resist poison; recover FP at twice the normal rate (but not FP spent for spells or psi powers)",
 									"tags": [
 										"Advantage",
 										"Physical"
@@ -634,14 +639,15 @@
 									"points_per_level": 1,
 									"can_level": true,
 									"calc": {
-										"points": 0
+										"points": 0,
+										"current_level": 0
 									}
 								},
 								{
 									"id": "tUr7aEaUmJk5US-DL",
 									"name": "High Pain Threshold (base 10)",
 									"reference": "B59",
-									"notes": "Never suffer shock penalties when injured; +3 on all HT rolls to avoid knockdown and stunning; +3 to resist torture",
+									"local_notes": "Never suffer shock penalties when injured; +3 on all HT rolls to avoid knockdown and stunning; +3 to resist torture",
 									"tags": [
 										"Advantage",
 										"Physical"
@@ -672,7 +678,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 5
+										"points": 5,
+										"current_level": 1
 									}
 								},
 								{
@@ -688,8 +695,7 @@
 											"id": "msFm-KdLbFnBUlB3H",
 											"name": "Replaces Status",
 											"reference": "B29",
-											"cost": 5,
-											"cost_type": "points",
+											"cost_adj": "5",
 											"affects": "levels_only",
 											"disabled": true
 										},
@@ -697,8 +703,7 @@
 											"id": "msQLpFNJ8RhAr3ncc",
 											"name": "Courtesy",
 											"reference": "B29",
-											"cost": -4,
-											"cost_type": "points",
+											"cost_adj": "-4",
 											"affects": "levels_only",
 											"disabled": true
 										}
@@ -706,14 +711,15 @@
 									"points_per_level": 5,
 									"can_level": true,
 									"calc": {
-										"points": 0
+										"points": 0,
+										"current_level": 0
 									}
 								},
 								{
 									"id": "tU4OUFxuicNjm6YM-",
 									"name": "Mind Shield",
 									"reference": "PSI66",
-									"notes": "Sense and defense ability.You have a mental shield protecting you. ",
+									"local_notes": "Sense and defense ability.You have a mental shield protecting you. ",
 									"tags": [
 										"Mental",
 										"Psionics",
@@ -725,14 +731,15 @@
 											"id": "mPNTJQK_WgwymMf5A",
 											"name": "Feedback",
 											"reference": "PSI67",
-											"cost": -25,
+											"cost_adj": "-25%",
 											"disabled": true
 										}
 									],
 									"points_per_level": 4,
 									"can_level": true,
 									"calc": {
-										"points": 0
+										"points": 0,
+										"current_level": 0
 									}
 								},
 								{
@@ -1169,7 +1176,8 @@
 									],
 									"can_level": true,
 									"calc": {
-										"points": 0
+										"points": 0,
+										"current_level": 0
 									}
 								},
 								{
@@ -1185,8 +1193,7 @@
 											"id": "m70YAgYolPrD8_k68",
 											"name": "Replaces Status",
 											"reference": "B29",
-											"cost": 5,
-											"cost_type": "points",
+											"cost_adj": "5",
 											"affects": "levels_only",
 											"disabled": true
 										},
@@ -1194,15 +1201,15 @@
 											"id": "mnAcIRfig3973V7ty",
 											"name": "Courtesy",
 											"reference": "B29",
-											"cost": -4,
-											"cost_type": "points",
+											"cost_adj": "-4",
 											"affects": "levels_only"
 										}
 									],
 									"points_per_level": 5,
 									"can_level": true,
 									"calc": {
-										"points": 0
+										"points": 0,
+										"current_level": 0
 									}
 								},
 								{
@@ -1218,62 +1225,55 @@
 											"id": "m1WQyfFHjNPiaTko7",
 											"name": "People Affected",
 											"reference": "B27",
-											"notes": "Almost everyone",
-											"cost": 1,
-											"cost_type": "multiplier",
+											"local_notes": "Almost everyone",
+											"cost_adj": "x1",
 											"disabled": true
 										},
 										{
 											"id": "mkkRVJIJRA0i85PJL",
 											"name": "People Affected",
 											"reference": "B27",
-											"notes": "Almost everyone except @large class of people@",
-											"cost": 0.67,
-											"cost_type": "multiplier",
+											"local_notes": "Almost everyone except @large class of people@",
+											"cost_adj": "x0.67",
 											"disabled": true
 										},
 										{
 											"id": "mYBk6vlSasbNSyEhA",
 											"name": "People Affected",
 											"reference": "B27",
-											"notes": "@Large class of people@",
-											"cost": 0.5,
-											"cost_type": "multiplier",
+											"local_notes": "@Large class of people@",
+											"cost_adj": "x0.5",
 											"disabled": true
 										},
 										{
 											"id": "mR2gHOUtfP9aeat25",
 											"name": "People Affected",
 											"reference": "B27",
-											"notes": "@Small class of people@",
-											"cost": 0.33,
-											"cost_type": "multiplier",
+											"local_notes": "@Small class of people@",
+											"cost_adj": "x0.33",
 											"disabled": true
 										},
 										{
 											"id": "mBE7zqJBu9MBcjsno",
 											"name": "Recognized all the time",
 											"reference": "B28",
-											"cost": 1,
-											"cost_type": "multiplier",
+											"cost_adj": "x1",
 											"disabled": true
 										},
 										{
 											"id": "mSZBlzd_lHLPfx3Rz",
 											"name": "Recognized sometimes",
 											"reference": "B28",
-											"notes": "10-",
-											"cost": 0.5,
-											"cost_type": "multiplier",
+											"local_notes": "10-",
+											"cost_adj": "x0.5",
 											"disabled": true
 										},
 										{
 											"id": "m21SZuY1rdtcR2i3g",
 											"name": "Recognized occasionally",
 											"reference": "B28",
-											"notes": "7-",
-											"cost": 0.33,
-											"cost_type": "multiplier",
+											"local_notes": "7-",
+											"cost_adj": "x0.33",
 											"disabled": true
 										}
 									],
@@ -1281,7 +1281,8 @@
 									"round_down": true,
 									"can_level": true,
 									"calc": {
-										"points": 0
+										"points": 0,
+										"current_level": 0
 									}
 								},
 								{
@@ -1295,7 +1296,8 @@
 									"points_per_level": 5,
 									"can_level": true,
 									"calc": {
-										"points": 0
+										"points": 0,
+										"current_level": 0
 									}
 								},
 								{
@@ -1714,7 +1716,8 @@
 									],
 									"can_level": true,
 									"calc": {
-										"points": 0
+										"points": 0,
+										"current_level": 0
 									}
 								},
 								{
@@ -2133,7 +2136,8 @@
 									],
 									"can_level": true,
 									"calc": {
-										"points": 0
+										"points": 0,
+										"current_level": 0
 									}
 								},
 								{
@@ -2288,7 +2292,8 @@
 									],
 									"can_level": true,
 									"calc": {
-										"points": 0
+										"points": 0,
+										"current_level": 0
 									}
 								}
 							],
@@ -2310,76 +2315,67 @@
 									"id": "mgBWfWWarCg1H-GNI",
 									"name": "Native",
 									"reference": "B23",
-									"cost": -6,
-									"cost_type": "points",
+									"cost_adj": "-6",
 									"disabled": true
 								},
 								{
 									"id": "mgRtRkvb4uCGUsiWH",
 									"name": "Spoken",
 									"reference": "B24",
-									"notes": "None",
-									"cost_type": "points",
+									"local_notes": "None",
 									"disabled": true
 								},
 								{
 									"id": "mO3fFChQzA_5T9I1j",
 									"name": "Spoken",
 									"reference": "B24",
-									"notes": "Broken",
-									"cost": 1,
-									"cost_type": "points",
+									"local_notes": "Broken",
+									"cost_adj": "1",
 									"disabled": true
 								},
 								{
 									"id": "mFnPfuvN4h1aaKpeF",
 									"name": "Spoken",
 									"reference": "B24",
-									"notes": "Accented",
-									"cost": 2,
-									"cost_type": "points"
+									"local_notes": "Accented",
+									"cost_adj": "2"
 								},
 								{
 									"id": "mK5xWPr9gl1bQrUOA",
 									"name": "Spoken",
 									"reference": "B24",
-									"notes": "Native",
-									"cost": 3,
-									"cost_type": "points",
+									"local_notes": "Native",
+									"cost_adj": "3",
 									"disabled": true
 								},
 								{
 									"id": "mzTlKkphJt2dNEe9J",
 									"name": "Written",
 									"reference": "B24",
-									"notes": "None",
-									"cost_type": "points",
+									"local_notes": "None",
 									"disabled": true
 								},
 								{
 									"id": "mmeb26wJNDY6K_NLI",
 									"name": "Written",
 									"reference": "B24",
-									"notes": "Broken",
-									"cost": 1,
-									"cost_type": "points",
+									"local_notes": "Broken",
+									"cost_adj": "1",
 									"disabled": true
 								},
 								{
 									"id": "mzxLAP5vNpy8ie2qY",
 									"name": "Written",
 									"reference": "B24",
-									"notes": "Accented",
-									"cost": 2,
-									"cost_type": "points"
+									"local_notes": "Accented",
+									"cost_adj": "2"
 								},
 								{
 									"id": "mdqscl6gZB5_hTg3_",
 									"name": "Written",
 									"reference": "B24",
-									"notes": "Native",
-									"cost": 3,
-									"cost_type": "points",
+									"local_notes": "Native",
+									"cost_adj": "3",
 									"disabled": true
 								}
 							],
@@ -2400,8 +2396,7 @@
 									"id": "m95Hd7hHkOHfQEqTg",
 									"name": "Replaces Status",
 									"reference": "B29",
-									"cost": 5,
-									"cost_type": "points",
+									"cost_adj": "5",
 									"affects": "levels_only",
 									"disabled": true
 								},
@@ -2409,8 +2404,7 @@
 									"id": "m-Qi9S9DoRV1eddNe",
 									"name": "Courtesy",
 									"reference": "B29",
-									"cost": -4,
-									"cost_type": "points",
+									"cost_adj": "-4",
 									"affects": "levels_only"
 								}
 							],
@@ -2418,7 +2412,8 @@
 							"can_level": true,
 							"levels": 2,
 							"calc": {
-								"points": 2
+								"points": 2,
+								"current_level": 2
 							}
 						},
 						{
@@ -2433,7 +2428,8 @@
 							"can_level": true,
 							"levels": 2,
 							"calc": {
-								"points": 10
+								"points": 10,
+								"current_level": 2
 							}
 						}
 					],
@@ -2449,7 +2445,7 @@
 							"id": "tqQAgTLdbXr_WU7Fm",
 							"name": "Callous",
 							"reference": "B125",
-							"notes": "+1 to Interrogation and Intimidation rolls when you use threats or torture",
+							"local_notes": "+1 to Interrogation and Intimidation rolls when you use threats or torture",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -2488,7 +2484,7 @@
 							"id": "ttMdvHsIh8SLYeXbh",
 							"name": "Chummy",
 							"reference": "B126",
-							"notes": "-1 to IQ-based skills when alone",
+							"local_notes": "-1 to IQ-based skills when alone",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -2509,7 +2505,7 @@
 							"id": "tvQMgn52BxPXVYsIO",
 							"name": "Code of Honor (Soldier's)",
 							"reference": "B127",
-							"notes": "An officer should be tough but fair, lead from the front, and look out for his men; an enlisted man should look out for his buddies and take care of his kit. Every soldier should be willing to fight and die for the honor of his unit, service, and country; follow orders; obey the “rules of war”; treat an honorable enemy with respect (a dishonorable enemy deserves a bullet); and wear the uniform with pride.",
+							"local_notes": "An officer should be tough but fair, lead from the front, and look out for his men; an enlisted man should look out for his buddies and take care of his kit. Every soldier should be willing to fight and die for the honor of his unit, service, and country; follow orders; obey the “rules of war”; treat an honorable enemy with respect (a dishonorable enemy deserves a bullet); and wear the uniform with pride.",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -2522,7 +2518,7 @@
 						{
 							"id": "TMolu9DeYdYNT1OiJ",
 							"name": "Disdvantage Option",
-							"notes": "Choose one",
+							"local_notes": "Choose one",
 							"children": [
 								{
 									"id": "t5cUlam0MkVgxEy4u",
@@ -2537,47 +2533,41 @@
 											"id": "mzyUx4huvdL8d7rCW",
 											"name": "Friends and Companions",
 											"reference": "B153",
-											"cost": -5,
-											"cost_type": "points",
+											"cost_adj": "-5",
 											"disabled": true
 										},
 										{
 											"id": "mMnynpmgsd8OEzILj",
 											"name": "@Small Group@",
 											"reference": "B153",
-											"cost": -5,
-											"cost_type": "points",
+											"cost_adj": "-5",
 											"disabled": true
 										},
 										{
 											"id": "mys2D1q2X8yluiKWH",
 											"name": "@Individual@",
 											"reference": "B153",
-											"cost": -2,
-											"cost_type": "points",
+											"cost_adj": "-2",
 											"disabled": true
 										},
 										{
 											"id": "mXGlwzsLwBpF0qBQw",
 											"name": "@Large Group@",
 											"reference": "B153",
-											"cost": -10,
-											"cost_type": "points",
+											"cost_adj": "-10",
 											"disabled": true
 										},
 										{
 											"id": "mLefLeyJ_6PQ1kBdU",
 											"name": "Military",
 											"reference": "B153",
-											"cost": -15,
-											"cost_type": "points"
+											"cost_adj": "-15"
 										},
 										{
 											"id": "mpgJsXktHIUXLiJT2",
 											"name": "Every Living Being",
 											"reference": "B153",
-											"cost": -20,
-											"cost_type": "points",
+											"cost_adj": "-20",
 											"disabled": true
 										}
 									],
@@ -2598,47 +2588,41 @@
 											"id": "mMLZX2LJIvoKcF6is",
 											"name": "Friends and Companions",
 											"reference": "B153",
-											"cost": -5,
-											"cost_type": "points",
+											"cost_adj": "-5",
 											"disabled": true
 										},
 										{
 											"id": "msLV1HYax_QTZuYsu",
 											"name": "@Small Group@",
 											"reference": "B153",
-											"cost": -5,
-											"cost_type": "points",
+											"cost_adj": "-5",
 											"disabled": true
 										},
 										{
 											"id": "m5dtC0eBl_HUsgyyn",
 											"name": "@Individual@",
 											"reference": "B153",
-											"cost": -2,
-											"cost_type": "points",
+											"cost_adj": "-2",
 											"disabled": true
 										},
 										{
 											"id": "mn3VwMhg6pXnLX3qU",
 											"name": "@Large Group@",
 											"reference": "B153",
-											"cost": -10,
-											"cost_type": "points",
+											"cost_adj": "-10",
 											"disabled": true
 										},
 										{
 											"id": "mOBWeZZzHSJvbCZkn",
 											"name": "Reactivation",
 											"reference": "B153",
-											"cost": -2,
-											"cost_type": "points"
+											"cost_adj": "-2"
 										},
 										{
 											"id": "m9_1vsY9ci7zcIwzL",
 											"name": "Every Living Being",
 											"reference": "B153",
-											"cost": -20,
-											"cost_type": "points",
+											"cost_adj": "-20",
 											"disabled": true
 										}
 									],
@@ -2676,7 +2660,7 @@
 							"id": "tdVPC0usj_Cj9nPmw",
 							"name": "Honesty",
 							"reference": "B138",
-							"notes": "Make a self-control roll when faced with the “need” to break unreasonable laws; if you fail, you must obey the law, whatever the consequences. If you manage to resist your urges and break the law, make a second self-control roll afterward. If you fail, you must turn yourself in to the authorities!",
+							"local_notes": "Make a self-control roll when faced with the “need” to break unreasonable laws; if you fail, you must obey the law, whatever the consequences. If you manage to resist your urges and break the law, make a second self-control roll afterward. If you fail, you must turn yourself in to the authorities!",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -2700,31 +2684,27 @@
 									"id": "mWt8T_uPuilRoLG8Y",
 									"name": "Scope: Common",
 									"reference": "B140",
-									"cost": -5,
-									"cost_type": "points"
+									"cost_adj": "-5"
 								},
 								{
 									"id": "mDQ9s0XKc1ACcBl0x",
 									"name": "Scope: Occasional",
 									"reference": "B140",
-									"cost": -2,
-									"cost_type": "points",
+									"cost_adj": "-2",
 									"disabled": true
 								},
 								{
 									"id": "mxaWczNhH9j0Q_DVZ",
 									"name": "Scope: Rare",
 									"reference": "B140",
-									"cost": -1,
-									"cost_type": "points",
+									"cost_adj": "-1",
 									"disabled": true
 								},
 								{
 									"id": "mk7sccAoEzffhAzRf",
 									"name": "Scope: Anyone unlike you",
 									"reference": "B140",
-									"cost": -10,
-									"cost_type": "points",
+									"cost_adj": "-10",
 									"disabled": true
 								}
 							],
@@ -2743,7 +2723,7 @@
 							"id": "tGaL-4DZgSDa5U2Wf",
 							"name": "Overconfidence",
 							"reference": "B148",
-							"notes": "You must make a self-control roll any time the GM feels you show an unreasonable degree of caution. If you fail, you must go ahead as though you were able to handle the situation!",
+							"local_notes": "You must make a self-control roll any time the GM feels you show an unreasonable degree of caution. If you fail, you must go ahead as though you were able to handle the situation!",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -2779,47 +2759,41 @@
 									"id": "mf-mWosdFTuypDQ7i",
 									"name": "Friends and Companions",
 									"reference": "B153",
-									"cost": -5,
-									"cost_type": "points",
+									"cost_adj": "-5",
 									"disabled": true
 								},
 								{
 									"id": "mrm6RnVvcHbaLaehg",
 									"name": "@Small Group@",
 									"reference": "B153",
-									"cost": -5,
-									"cost_type": "points",
+									"cost_adj": "-5",
 									"disabled": true
 								},
 								{
 									"id": "mLeGWf7UoE_NqeBGB",
 									"name": "@Individual@",
 									"reference": "B153",
-									"cost": -2,
-									"cost_type": "points",
+									"cost_adj": "-2",
 									"disabled": true
 								},
 								{
 									"id": "mUv9GqwQfXLPonyss",
 									"name": "@Large Group@",
 									"reference": "B153",
-									"cost": -10,
-									"cost_type": "points",
+									"cost_adj": "-10",
 									"disabled": true
 								},
 								{
 									"id": "m3kKr1o-ttqVivrOX",
 									"name": "His commamd of comrades",
 									"reference": "B153",
-									"cost": -15,
-									"cost_type": "points"
+									"cost_adj": "-15"
 								},
 								{
 									"id": "mRU9itK5YBVQxDFAL",
 									"name": "Every Living Being",
 									"reference": "B153",
-									"cost": -20,
-									"cost_type": "points",
+									"cost_adj": "-20",
 									"disabled": true
 								}
 							],
@@ -2851,7 +2825,7 @@
 							"id": "tTd9lkO_rb86M33hZ",
 							"name": "Truthfulness",
 							"reference": "B159",
-							"notes": "Make a self-control roll whenever you must keep silent about an uncomfortable truth (lying by omission). Roll at -5 if you actually have to tell a falsehood! If you fail, you blurt out the truth, or stumble so much that your lie is obvious.",
+							"local_notes": "Make a self-control roll whenever you must keep silent about an uncomfortable truth (lying by omission). Roll at -5 if you actually have to tell a falsehood! If you fail, you blurt out the truth, or stumble so much that your lie is obvious.",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -2894,7 +2868,7 @@
 				{
 					"id": "TFvSrbHp3vThZiCiS",
 					"name": "Psionic Advantages",
-					"notes": "Choose 1 Speciality",
+					"local_notes": "Choose 1 Speciality",
 					"children": [
 						{
 							"id": "TZgHJikjnSCJqPuuv",
@@ -2904,7 +2878,7 @@
 									"id": "t73q4fUTe_t8S6ohA",
 									"name": "Mind Shield",
 									"reference": "PSI66",
-									"notes": "Sense and defense ability.You have a mental shield protecting you. ",
+									"local_notes": "Sense and defense ability.You have a mental shield protecting you. ",
 									"tags": [
 										"Mental",
 										"Psionics",
@@ -2916,7 +2890,7 @@
 											"id": "mNZR3CxhBNeUG8YVo",
 											"name": "Feedback",
 											"reference": "PSI67",
-											"cost": -25,
+											"cost_adj": "-25%",
 											"disabled": true
 										}
 									],
@@ -2924,7 +2898,8 @@
 									"can_level": true,
 									"levels": 10,
 									"calc": {
-										"points": 40
+										"points": 40,
+										"current_level": 10
 									}
 								},
 								{
@@ -3344,7 +3319,8 @@
 									"can_level": true,
 									"levels": 5,
 									"calc": {
-										"points": 25
+										"points": 25,
+										"current_level": 5
 									}
 								},
 								{
@@ -3500,7 +3476,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 5
+										"points": 5,
+										"current_level": 1
 									}
 								}
 							],
@@ -3874,7 +3851,8 @@
 									"can_level": true,
 									"levels": 15,
 									"calc": {
-										"points": 75
+										"points": 75,
+										"current_level": 15
 									}
 								},
 								{
@@ -4294,7 +4272,8 @@
 									"can_level": true,
 									"levels": 6,
 									"calc": {
-										"points": 30
+										"points": 30,
+										"current_level": 6
 									}
 								}
 							],
@@ -4668,7 +4647,8 @@
 									"can_level": true,
 									"levels": 20,
 									"calc": {
-										"points": 100
+										"points": 100,
+										"current_level": 20
 									}
 								},
 								{
@@ -5088,7 +5068,8 @@
 									"can_level": true,
 									"levels": 3,
 									"calc": {
-										"points": 15
+										"points": 15,
+										"current_level": 3
 									}
 								}
 							],
@@ -5104,7 +5085,7 @@
 									"id": "tnB9vs0cecL7hyMol",
 									"name": "Mind Shield",
 									"reference": "PSI66",
-									"notes": "Sense and defense ability.You have a mental shield protecting you. ",
+									"local_notes": "Sense and defense ability.You have a mental shield protecting you. ",
 									"tags": [
 										"Mental",
 										"Psionics",
@@ -5116,7 +5097,7 @@
 											"id": "m08rHmJkbi47Dg9_k",
 											"name": "Feedback",
 											"reference": "PSI67",
-											"cost": -25,
+											"cost_adj": "-25%",
 											"disabled": true
 										}
 									],
@@ -5124,7 +5105,8 @@
 									"can_level": true,
 									"levels": 10,
 									"calc": {
-										"points": 40
+										"points": 40,
+										"current_level": 10
 									}
 								},
 								{
@@ -5562,7 +5544,8 @@
 									"can_level": true,
 									"levels": 13,
 									"calc": {
-										"points": 65
+										"points": 65,
+										"current_level": 13
 									}
 								},
 								{
@@ -5982,7 +5965,8 @@
 									"can_level": true,
 									"levels": 5,
 									"calc": {
-										"points": 25
+										"points": 25,
+										"current_level": 5
 									}
 								}
 							],
@@ -5999,7 +5983,7 @@
 					"id": "tiNTSSg0ArAUDKYnF",
 					"name": "Mind Shield",
 					"reference": "PSI66",
-					"notes": "Sense and defense ability.You have a mental shield protecting you. ",
+					"local_notes": "Sense and defense ability.You have a mental shield protecting you. ",
 					"tags": [
 						"Mental",
 						"Psionics",
@@ -6011,7 +5995,7 @@
 							"id": "mw80eIQRkxn7dpy0F",
 							"name": "Feedback",
 							"reference": "PSI67",
-							"cost": -25,
+							"cost_adj": "-25%",
 							"disabled": true
 						}
 					],
@@ -6019,7 +6003,8 @@
 					"can_level": true,
 					"levels": 1,
 					"calc": {
-						"points": 4
+						"points": 4,
+						"current_level": 1
 					}
 				}
 			],
@@ -6078,7 +6063,7 @@
 				{
 					"id": "SmRoUOjoiM7BSCdRJ",
 					"name": "Background Skills",
-					"notes": "Spend 2 points",
+					"local_notes": "Spend 2 points",
 					"children": [
 						{
 							"id": "siVTZJfpm5-GuZeL-",
@@ -6392,7 +6377,7 @@
 						{
 							"id": "SKMRbcTcgoC2BP4sC",
 							"name": "Specialist Skills",
-							"notes": "Choose one, remove the others",
+							"local_notes": "Choose one, remove the others",
 							"children": [
 								{
 									"id": "SrNwwgYLT-8lH_3ug",
@@ -6805,7 +6790,12 @@
 											"points": 2
 										},
 										{
-											"id": "sRBkwSPnobG98t4Pg",
+											"id": "s9vwyFuRvLa46q3Og",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Psionics/Psionics Skills.skl",
+												"id": "sgGi8eYfH712r-OTz"
+											},
 											"name": "Telekinetic Control",
 											"reference": "PSI54",
 											"tags": [
@@ -6829,11 +6819,19 @@
 														"has": true,
 														"name": {
 															"compare": "is",
-															"qualifier": "Telekinetic Control"
+															"qualifier": "Telekinesis"
 														},
 														"level": {
 															"compare": "at_least",
 															"qualifier": 1
+														}
+													},
+													{
+														"type": "trait_prereq",
+														"has": true,
+														"name": {
+															"compare": "is",
+															"qualifier": "Telekinetic Control"
 														}
 													}
 												]
@@ -6964,7 +6962,7 @@
 							"id": "s0Y_GcNJ9zMuuVokt",
 							"name": "Judo",
 							"reference": "B203",
-							"notes": "Allows parrying two different attacks per turn, one with each hand.",
+							"local_notes": "Allows parrying two different attacks per turn, one with each hand.",
 							"tags": [
 								"Combat",
 								"Melee Combat",
@@ -7010,7 +7008,7 @@
 						{
 							"id": "S7vU__ZISQ1hZqdiV",
 							"name": "Officer Skills",
-							"notes": "Remove if not Rank +3",
+							"local_notes": "Remove if not Rank +3",
 							"children": [
 								{
 									"id": "sxrInH2wlcQmBkzx5",
@@ -7124,7 +7122,7 @@
 						{
 							"id": "StVmZ45bU4ZxzxIda",
 							"name": "Additional Weapon Skill",
-							"notes": "Choose one",
+							"local_notes": "Choose one",
 							"children": [
 								{
 									"id": "smScho5OeY6mF49L5",

@@ -15,13 +15,13 @@
 					"id": "m78lmARySNkbOrGBn",
 					"name": "Reduced Threshold",
 					"reference": "Th:79",
-					"notes": "Decreases your Threshold by 20%/lvl (default: Thr 30 -6/lvl)",
+					"local_notes": "Decreases your Threshold by 20%/lvl (default: Thr 30 -6/lvl)",
 					"tags": [
 						"Limitation",
 						"Mental",
 						"Supernatural"
 					],
-					"cost": -10,
+					"cost_adj": "-10%",
 					"affects": "levels_only",
 					"features": [
 						{
@@ -37,13 +37,13 @@
 					"id": "mmH1aQHfMKXgLcZEX",
 					"name": "Seriously Calamity-Prone",
 					"reference": "Th:79",
-					"notes": "Each level reduces the number of Excess Points (default: 5) which give a +1 bonus on Calamity rolls by 1.",
+					"local_notes": "Each level reduces the number of Excess Points (default: 5) which give a +1 bonus on Calamity rolls by 1.",
 					"tags": [
 						"Limitation",
 						"Mental",
 						"Supernatural"
 					],
-					"cost": -10,
+					"cost_adj": "-10%",
 					"affects": "levels_only",
 					"features": [
 						{
@@ -60,13 +60,13 @@
 					"id": "mb0jA-T1C3Ihh1bah",
 					"name": "Slower Magical Recovery",
 					"reference": "Th:79",
-					"notes": "Each level subtracts -25% from your Recharge Rate (default: 8 -2/lvl).",
+					"local_notes": "Each level subtracts -25% from your Recharge Rate (default: 8 -2/lvl).",
 					"tags": [
 						"Limitation",
 						"Mental",
 						"Supernatural"
 					],
-					"cost": -10,
+					"cost_adj": "-10%",
 					"affects": "levels_only",
 					"features": [
 						{
@@ -82,7 +82,7 @@
 				{
 					"id": "m_e0CTcaBARpBB0e8",
 					"name": "Dance",
-					"cost": -40,
+					"cost_adj": "-40%",
 					"affects": "levels_only",
 					"disabled": true
 				},
@@ -90,55 +90,55 @@
 					"id": "m-mtZOR5dZTA5MoUy",
 					"name": "Threshold-based magic",
 					"reference": "Th:76",
-					"notes": "Needs Threshold Magic Attributes File!"
+					"local_notes": "Needs Threshold Magic Attributes File!"
 				},
 				{
 					"id": "m8Az6Mf4qHU7hmBYd",
 					"name": "Dark-Aspected",
-					"cost": -50,
+					"cost_adj": "-50%",
 					"affects": "levels_only",
 					"disabled": true
 				},
 				{
 					"id": "m-tBfWTEwYFIc77-j",
 					"name": "Day-Aspected",
-					"cost": -40,
+					"cost_adj": "-40%",
 					"affects": "levels_only",
 					"disabled": true
 				},
 				{
 					"id": "mYv62-PLe2_7x2xTg",
 					"name": "Musical",
-					"cost": -50,
+					"cost_adj": "-50%",
 					"affects": "levels_only",
 					"disabled": true
 				},
 				{
 					"id": "mZsB_Fe0TlmnSt92U",
 					"name": "Night-Aspected",
-					"cost": -40,
+					"cost_adj": "-40%",
 					"affects": "levels_only",
 					"disabled": true
 				},
 				{
 					"id": "mv-Mu1ZExPW9mdpFa",
 					"name": "One College",
-					"notes": "@College@",
-					"cost": -40,
+					"local_notes": "@College@",
+					"cost_adj": "-40%",
 					"affects": "levels_only",
 					"disabled": true
 				},
 				{
 					"id": "mv6FIXI1oEtqNrOIr",
 					"name": "Solitary",
-					"cost": -40,
+					"cost_adj": "-40%",
 					"affects": "levels_only",
 					"disabled": true
 				},
 				{
 					"id": "m3N4_tdIj2UbuM6cG",
 					"name": "Song",
-					"cost": -40,
+					"cost_adj": "-40%",
 					"affects": "levels_only",
 					"disabled": true
 				}
@@ -170,14 +170,15 @@
 			"can_level": true,
 			"levels": 1,
 			"calc": {
-				"points": 15
+				"points": 15,
+				"current_level": 1
 			}
 		},
 		{
 			"id": "ttGdit43dTrdpaXVl",
 			"name": "Increased Threshold",
 			"reference": "T78",
-			"notes": "You can cast longer without needing to roll for Calamity. Increases Thresh by 20%/lvl (default: Thr 30 +6/lv)",
+			"local_notes": "You can cast longer without needing to roll for Calamity. Increases Thresh by 20%/lvl (default: Thr 30 +6/lv)",
 			"tags": [
 				"Advantage",
 				"Mental",
@@ -231,14 +232,15 @@
 			"can_level": true,
 			"levels": 1,
 			"calc": {
-				"points": 5
+				"points": 5,
+				"current_level": 1
 			}
 		},
 		{
 			"id": "tl5nTCtBP0k2LZalR",
 			"name": "Safer Magical Excess",
 			"reference": "T79",
-			"notes": "You tend to produce less severe calamities. Each level doubles the number of excess Tally Points (default: 5) that will give +1 to Calamity rolls.",
+			"local_notes": "You tend to produce less severe calamities. Each level doubles the number of excess Tally Points (default: 5) that will give +1 to Calamity rolls.",
 			"tags": [
 				"Advantage",
 				"Mental",
@@ -292,14 +294,15 @@
 			"can_level": true,
 			"levels": 1,
 			"calc": {
-				"points": 10
+				"points": 10,
+				"current_level": 1
 			}
 		},
 		{
 			"id": "t_6ZOa0TmmSuW2AwK",
 			"name": "Rapid Magical Recovery",
 			"reference": "T79",
-			"notes": "You recover faster from spellcasting. Each level adds +25% to your Recharge Rate (default: RR 8 +2/lvl).",
+			"local_notes": "You recover faster from spellcasting. Each level adds +25% to your Recharge Rate (default: RR 8 +2/lvl).",
 			"tags": [
 				"Advantage",
 				"Mental",
@@ -353,7 +356,8 @@
 			"can_level": true,
 			"levels": 1,
 			"calc": {
-				"points": 5
+				"points": 5,
+				"current_level": 1
 			}
 		}
 	]

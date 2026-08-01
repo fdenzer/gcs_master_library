@@ -15,7 +15,7 @@
 							"id": "tFUhnOH7pKsdk2ANH",
 							"name": "Increased Dexterity",
 							"reference": "B15",
-							"notes": "Up to 2",
+							"local_notes": "Up to 2",
 							"tags": [
 								"Advantage",
 								"Attribute",
@@ -25,7 +25,7 @@
 								{
 									"id": "m8i0AZ9iwpJ2iFjDt",
 									"name": "No Fine Manipulators",
-									"cost": -40,
+									"cost_adj": "-40%",
 									"disabled": true
 								}
 							],
@@ -41,14 +41,15 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 20
+								"points": 20,
+								"current_level": 1
 							}
 						},
 						{
 							"id": "t3DQe-mjKriVrLDtM",
 							"name": "Increased Basic Speed",
 							"reference": "B17",
-							"notes": "Up to 8",
+							"local_notes": "Up to 8",
 							"tags": [
 								"Advantage",
 								"Attribute",
@@ -66,14 +67,15 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 5
+								"points": 5,
+								"current_level": 1
 							}
 						},
 						{
 							"id": "t5Vh0f4xryj4xF4qU",
 							"name": "Increased Basic Move",
 							"reference": "B17",
-							"notes": "Up to 2",
+							"local_notes": "Up to 2",
 							"tags": [
 								"Advantage",
 								"Attribute",
@@ -91,14 +93,15 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 5
+								"points": 5,
+								"current_level": 1
 							}
 						},
 						{
 							"id": "thlysuni6Q0dznZ87",
 							"name": "Combat Reflexes",
 							"reference": "B43",
-							"notes": "Never freeze; +6 on all IQ rolls to wake up or to recover from surprise or mental stun; Your side gets +1 to initiative rolls (+2 if you're the leader)",
+							"local_notes": "Never freeze; +6 on all IQ rolls to wake up or to recover from surprise or mental stun; Your side gets +1 to initiative rolls (+2 if you're the leader)",
 							"tags": [
 								"Advantage",
 								"Mental"
@@ -187,9 +190,14 @@
 							}
 						},
 						{
-							"id": "tTepJC4BPN99KQhzZ",
+							"id": "tTfHKRgJ1NTvzNI49",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tDw6GZRxayNGMc8wW"
+							},
 							"name": "Enhanced Parry (@Melee weapon skill@)",
-							"reference": "B51",
+							"reference": "B51,MA43",
 							"tags": [
 								"Advantage",
 								"Mental"
@@ -197,15 +205,21 @@
 							"points_per_level": 5,
 							"features": [
 								{
-									"type": "attribute_bonus",
-									"attribute": "parry",
-									"amount": 1
+									"type": "weapon_parry_bonus",
+									"selection_type": "weapons_with_required_skill",
+									"name": {
+										"compare": "is",
+										"qualifier": "@Melee weapon skill@"
+									},
+									"amount": 1,
+									"leveled": true
 								}
 							],
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 5
+								"points": 5,
+								"current_level": 1
 							}
 						},
 						{
@@ -227,7 +241,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 10
+								"points": 10,
+								"current_level": 1
 							}
 						},
 						{
@@ -249,7 +264,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 5
+								"points": 5,
+								"current_level": 1
 							}
 						},
 						{
@@ -265,15 +281,15 @@
 									"id": "mgfWogrAFWr2I8hRr",
 									"name": "Multi-Strike",
 									"reference": "P49",
-									"cost": 20,
+									"cost_adj": "20%",
 									"disabled": true
 								},
 								{
 									"id": "mRQOvQySvVmmZi1Kg",
 									"name": "Single Skill",
 									"reference": "P49",
-									"notes": "@Skill@",
-									"cost": -20,
+									"local_notes": "@Skill@",
+									"cost_adj": "-20%",
 									"disabled": true
 								}
 							],
@@ -281,7 +297,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 25
+								"points": 25,
+								"current_level": 1
 							}
 						},
 						{
@@ -297,14 +314,14 @@
 									"id": "mUyigLnZ1q6hqS0Wz",
 									"name": "Multi-Strike",
 									"reference": "P49",
-									"cost": 20
+									"cost_adj": "20%"
 								},
 								{
 									"id": "mdsvxZb8jISL5_0vN",
 									"name": "Single Skill",
 									"reference": "P49",
-									"notes": "@Skill@",
-									"cost": -20,
+									"local_notes": "@Skill@",
+									"cost_adj": "-20%",
 									"disabled": true
 								}
 							],
@@ -312,7 +329,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 30
+								"points": 30,
+								"current_level": 1
 							}
 						}
 					],

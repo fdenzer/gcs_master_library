@@ -38,7 +38,7 @@
 				"type": "integer",
 				"name": "ST",
 				"full_name": "Strength",
-				"attribute_base": "10",
+				"base": "10",
 				"cost_per_point": 10,
 				"cost_adj_percent_per_sm": 10
 			},
@@ -47,7 +47,7 @@
 				"type": "integer",
 				"name": "DX",
 				"full_name": "Dexterity",
-				"attribute_base": "10",
+				"base": "10",
 				"cost_per_point": 20
 			},
 			{
@@ -55,7 +55,7 @@
 				"type": "integer",
 				"name": "IQ",
 				"full_name": "Intelligence",
-				"attribute_base": "10",
+				"base": "10",
 				"cost_per_point": 20
 			},
 			{
@@ -63,21 +63,21 @@
 				"type": "integer",
 				"name": "HT",
 				"full_name": "Health",
-				"attribute_base": "10",
+				"base": "10",
 				"cost_per_point": 10
 			},
 			{
 				"id": "will",
 				"type": "integer",
 				"name": "Will",
-				"attribute_base": "$iq",
+				"base": "$iq",
 				"cost_per_point": 5
 			},
 			{
 				"id": "fright_check",
 				"type": "integer",
 				"name": "Fright Check",
-				"attribute_base": "$will",
+				"base": "$will",
 				"cost_per_point": 2
 			},
 			{
@@ -85,49 +85,49 @@
 				"type": "integer",
 				"name": "Per",
 				"full_name": "Perception",
-				"attribute_base": "$iq",
+				"base": "$iq",
 				"cost_per_point": 5
 			},
 			{
 				"id": "vision",
 				"type": "integer",
 				"name": "Vision",
-				"attribute_base": "$per",
+				"base": "$per",
 				"cost_per_point": 2
 			},
 			{
 				"id": "hearing",
 				"type": "integer",
 				"name": "Hearing",
-				"attribute_base": "$per",
+				"base": "$per",
 				"cost_per_point": 2
 			},
 			{
 				"id": "taste_smell",
 				"type": "integer",
 				"name": "Taste \u0026 Smell",
-				"attribute_base": "$per",
+				"base": "$per",
 				"cost_per_point": 2
 			},
 			{
 				"id": "touch",
 				"type": "integer",
 				"name": "Touch",
-				"attribute_base": "$per",
+				"base": "$per",
 				"cost_per_point": 2
 			},
 			{
 				"id": "basic_speed",
 				"type": "decimal",
 				"name": "Basic Speed",
-				"attribute_base": "($dx+$ht)/4",
+				"base": "($dx + $ht) / 4",
 				"cost_per_point": 20
 			},
 			{
 				"id": "basic_move",
 				"type": "integer",
 				"name": "Basic Move",
-				"attribute_base": "floor($basic_speed)",
+				"base": "Math.floor($basic_speed)",
 				"cost_per_point": 5
 			},
 			{
@@ -135,12 +135,12 @@
 				"type": "pool",
 				"name": "FP",
 				"full_name": "Fatigue Points",
-				"attribute_base": "$ht",
+				"base": "$ht",
 				"cost_per_point": 3,
 				"thresholds": [
 					{
 						"state": "Unconscious",
-						"expression": "-$fp",
+						"value": "-$fp",
 						"ops": [
 							"halve_move",
 							"halve_dodge",
@@ -149,7 +149,7 @@
 					},
 					{
 						"state": "Collapse",
-						"expression": "0",
+						"value": "0",
 						"explanation": "\u003chtml\u003e\u003cbody\u003e\n\u003cb\u003eRoll vs. Will\u003c/b\u003e to do anything besides talk or rest; failure causes unconsciousness\u003cbr\u003e\nEach FP you lose below 0 also causes 1 HP of injury\u003cbr\u003e\nMove, Dodge and ST are halved (B426)\n\u003c/body\u003e\u003c/html\u003e",
 						"ops": [
 							"halve_move",
@@ -159,7 +159,7 @@
 					},
 					{
 						"state": "Tired",
-						"expression": "round($fp/3)",
+						"value": "Math.round($fp / 3)",
 						"explanation": "Move, Dodge and ST are halved (B426)",
 						"ops": [
 							"halve_move",
@@ -169,11 +169,11 @@
 					},
 					{
 						"state": "Tiring",
-						"expression": "$fp-1"
+						"value": "$fp - 1"
 					},
 					{
 						"state": "Rested",
-						"expression": "$fp"
+						"value": "$fp"
 					}
 				]
 			},
@@ -182,13 +182,13 @@
 				"type": "pool",
 				"name": "HP",
 				"full_name": "Hit Points",
-				"attribute_base": "$st",
+				"base": "$st",
 				"cost_per_point": 2,
 				"cost_adj_percent_per_sm": 10,
 				"thresholds": [
 					{
 						"state": "Dead",
-						"expression": "round(-$hp*5)",
+						"value": "Math.round(-$hp * 5)",
 						"ops": [
 							"halve_move",
 							"halve_dodge"
@@ -196,7 +196,7 @@
 					},
 					{
 						"state": "Dying #4",
-						"expression": "round(-$hp*4)",
+						"value": "Math.round(-$hp * 4)",
 						"explanation": "\u003chtml\u003e\u003cbody\u003e\n\u003cb\u003eRoll vs. HT\u003c/b\u003e to avoid death\u003cbr\u003e\n\u003cb\u003eRoll vs. HT-4\u003c/b\u003e every second to avoid falling unconscious\u003cbr\u003e\nMove and Dodge are halved (B419)\n\u003c/body\u003e\u003c/html\u003e",
 						"ops": [
 							"halve_move",
@@ -205,7 +205,7 @@
 					},
 					{
 						"state": "Dying #3",
-						"expression": "round(-$hp*3)",
+						"value": "Math.round(-$hp * 3)",
 						"explanation": "\u003chtml\u003e\u003cbody\u003e\n\u003cb\u003eRoll vs. HT\u003c/b\u003e to avoid death\u003cbr\u003e\n\u003cb\u003eRoll vs. HT-3\u003c/b\u003e every second to avoid falling unconscious\u003cbr\u003e\nMove and Dodge are halved (B419)\n\u003c/body\u003e\u003c/html\u003e",
 						"ops": [
 							"halve_move",
@@ -214,7 +214,7 @@
 					},
 					{
 						"state": "Dying #2",
-						"expression": "round(-$hp*2)",
+						"value": "Math.round(-$hp * 2)",
 						"explanation": "\u003chtml\u003e\u003cbody\u003e\n\u003cb\u003eRoll vs. HT\u003c/b\u003e to avoid death\u003cbr\u003e\n\u003cb\u003eRoll vs. HT-2\u003c/b\u003e every second to avoid falling unconscious\u003cbr\u003e\nMove and Dodge are halved (B419)\n\u003c/body\u003e\u003c/html\u003e",
 						"ops": [
 							"halve_move",
@@ -223,7 +223,7 @@
 					},
 					{
 						"state": "Dying #1",
-						"expression": "-$hp",
+						"value": "-$hp",
 						"explanation": "\u003chtml\u003e\u003cbody\u003e\n\u003cb\u003eRoll vs. HT\u003c/b\u003e to avoid death\u003cbr\u003e\n\u003cb\u003eRoll vs. HT-1\u003c/b\u003e every second to avoid falling unconscious\u003cbr\u003e\nMove and Dodge are halved (B419)\n\u003c/body\u003e\u003c/html\u003e",
 						"ops": [
 							"halve_move",
@@ -232,7 +232,7 @@
 					},
 					{
 						"state": "Collapse",
-						"expression": "0",
+						"value": "0",
 						"explanation": "\u003chtml\u003e\u003cbody\u003e\n\u003cb\u003eRoll vs. HT\u003c/b\u003e every second to avoid falling unconscious\u003cbr\u003e\nMove and Dodge are halved (B419)\n\u003c/body\u003e\u003c/html\u003e",
 						"ops": [
 							"halve_move",
@@ -241,7 +241,7 @@
 					},
 					{
 						"state": "Reeling",
-						"expression": "round($hp/3)",
+						"value": "Math.round($hp / 3)",
 						"explanation": "Move and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -250,11 +250,11 @@
 					},
 					{
 						"state": "Wounded",
-						"expression": "$hp-1"
+						"value": "$hp - 1"
 					},
 					{
 						"state": "Healthy",
-						"expression": "$hp"
+						"value": "$hp"
 					}
 				]
 			}
@@ -451,8 +451,7 @@
 		"modifiers_display": "inline",
 		"notes_display": "inline",
 		"skill_level_adj_display": "tooltip",
-		"show_spell_adj": true,
-		"exclude_unspent_points_from_total": false
+		"show_spell_adj": true
 	},
 	"attributes": [
 		{
@@ -602,6 +601,7 @@
 			"weapons": [
 				{
 					"id": "wL8Ai5HdlOQj2xvsB",
+					"sv": 1,
 					"damage": {
 						"type": "cr",
 						"st": "thr",
@@ -625,6 +625,7 @@
 				},
 				{
 					"id": "w4hWOyl_I3OW74MEe",
+					"sv": 1,
 					"damage": {
 						"type": "cr",
 						"st": "thr",
@@ -653,11 +654,12 @@
 					"calc": {
 						"level": 18,
 						"damage": "1d+1 cr",
-						"parry": "14"
+						"parry": "13"
 					}
 				},
 				{
 					"id": "wW7LYHVMQ-I2yjQm7",
+					"sv": 1,
 					"damage": {
 						"type": "cr",
 						"st": "thr"
@@ -707,7 +709,7 @@
 			"id": "toye1LOECybHvDHgu",
 			"name": "Combat Reflexes",
 			"reference": "B43",
-			"notes": "Never freeze",
+			"local_notes": "Never freeze",
 			"tags": [
 				"Advantage",
 				"Mental"
@@ -776,7 +778,7 @@
 			"id": "tOn8B-ThkEVhzV64P",
 			"name": "Compulsive Behavior",
 			"reference": "B128",
-			"notes": "Duel swordsmen to the death",
+			"local_notes": "Duel swordsmen to the death",
 			"tags": [
 				"Disadvantage",
 				"Mental"
@@ -883,32 +885,46 @@
 			}
 		},
 		{
-			"id": "tojjRqwWBOWNwkmiU",
-			"name": "Enhanced Parry (Broadsword)",
-			"reference": "B51",
+			"id": "tw40zC92gQLFRWiXH",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Traits.adq",
+				"id": "tDw6GZRxayNGMc8wW"
+			},
+			"name": "Enhanced Parry (@Melee weapon skill@)",
+			"reference": "B51,MA43",
 			"tags": [
 				"Advantage",
 				"Mental"
 			],
+			"replacements": {
+				"Melee weapon skill": "Broadsword"
+			},
 			"points_per_level": 5,
 			"features": [
 				{
-					"type": "attribute_bonus",
-					"attribute": "parry",
-					"amount": 1
+					"type": "weapon_parry_bonus",
+					"selection_type": "weapons_with_required_skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "@Melee weapon skill@"
+					},
+					"amount": 1,
+					"leveled": true
 				}
 			],
 			"can_level": true,
 			"levels": 2,
 			"calc": {
-				"points": 10
+				"points": 10,
+				"current_level": 2
 			}
 		},
 		{
 			"id": "tAw9YbVlFcPrNxRPS",
 			"name": "Higher Purpose",
 			"reference": "B59",
-			"notes": "Kill Cheaters",
+			"local_notes": "Kill Cheaters",
 			"tags": [
 				"Advantage",
 				"Exotic",
@@ -932,13 +948,13 @@
 				{
 					"id": "mZ0joiUjqywQ45Kcr",
 					"name": "No Fine Manipulators",
-					"cost": -40,
+					"cost_adj": "-40%",
 					"disabled": true
 				},
 				{
 					"id": "m5EGW9Fp1Eljk-z5S",
 					"name": "Size",
-					"cost": -10,
+					"cost_adj": "-10%",
 					"levels": 1,
 					"disabled": true
 				},
@@ -946,23 +962,22 @@
 					"id": "mBefW_qy3IUmy5HKb",
 					"name": "Super Effort",
 					"reference": "SU24",
-					"cost": 400,
+					"cost_adj": "400%",
 					"disabled": true
 				},
 				{
 					"id": "mOEuAKoGlfTvokyps",
 					"name": "One Attack Only",
 					"reference": "P79",
-					"notes": "@Attack@",
-					"cost": -60,
+					"local_notes": "@Attack@",
+					"cost_adj": "-60%",
 					"disabled": true
 				},
 				{
 					"id": "mDsvuDV3jxlMEIbRA",
 					"name": "Know Your Own Strength Pricing Variant",
 					"reference": "PY83:18",
-					"cost": -4,
-					"cost_type": "points",
+					"cost_adj": "-4",
 					"affects": "levels_only",
 					"disabled": true
 				}
@@ -980,7 +995,8 @@
 			"can_level": true,
 			"levels": 2,
 			"calc": {
-				"points": 10
+				"points": 10,
+				"current_level": 2
 			}
 		},
 		{
@@ -995,80 +1011,80 @@
 			"modifiers": [
 				{
 					"id": "mJLJxgNAKrjHNgeDB",
-					"name": "Achilles' Heal",
+					"name": "Achilles' Heel",
 					"reference": "B95",
-					"notes": "@Rare Achilles' Heal@",
-					"cost": -10,
+					"local_notes": "@Rare Achilles' Heel@",
+					"cost_adj": "-10%",
 					"disabled": true
 				},
 				{
 					"id": "mqVgNiDYZKSWLiiFS",
-					"name": "Achilles' Heal",
+					"name": "Achilles' Heel",
 					"reference": "B95",
-					"notes": "@Occasional Achilles' Heal@",
-					"cost": -30,
+					"local_notes": "@Occasional Achilles' Heel@",
+					"cost_adj": "-30%",
 					"disabled": true
 				},
 				{
 					"id": "mhH8XycvbHDSo2BLK",
-					"name": "Achilles' Heal",
+					"name": "Achilles' Heel",
 					"reference": "B95",
-					"notes": "Sword Blow",
-					"cost": -50
+					"local_notes": "Sword Blow",
+					"cost_adj": "-50%"
 				},
 				{
 					"id": "mTua3rfSGzTn0rggi",
 					"name": "Hindrance",
 					"reference": "B95",
-					"notes": "@Rare Hindrance@",
-					"cost": -5,
+					"local_notes": "@Rare Hindrance@",
+					"cost_adj": "-5%",
 					"disabled": true
 				},
 				{
 					"id": "mGNCc_l3mAe_bgUR4",
 					"name": "Hindrance",
 					"reference": "B95",
-					"notes": "@Occasional Hindrance@",
-					"cost": -15,
+					"local_notes": "@Occasional Hindrance@",
+					"cost_adj": "-15%",
 					"disabled": true
 				},
 				{
 					"id": "mmShFz3tdPW1mR521",
 					"name": "Hindrance",
 					"reference": "B95",
-					"notes": "@Common Hindrance@",
-					"cost": -25,
+					"local_notes": "@Common Hindrance@",
+					"cost_adj": "-25%",
 					"disabled": true
 				},
 				{
 					"id": "mbeeRUzcdmIxnFh0_",
 					"name": "Reincarnation",
 					"reference": "B95",
-					"cost": -20,
+					"cost_adj": "-20%",
 					"disabled": true
 				},
 				{
 					"id": "mlnEgnWondc8WIsb4",
 					"name": "Trigger",
 					"reference": "B95",
-					"notes": "@Rare Trigger@",
-					"cost": -25,
+					"local_notes": "@Rare Trigger@",
+					"cost_adj": "-25%",
 					"disabled": true
 				},
 				{
 					"id": "mQIy5KlXJm0ZrOSIi",
 					"name": "Trigger",
 					"reference": "B95",
-					"notes": "@Occasional Trigger@",
-					"cost": -15,
+					"local_notes": "@Occasional Trigger@",
+					"cost_adj": "-15%",
 					"disabled": true
 				},
 				{
 					"id": "mCtZM4zg43YCANbOL",
 					"name": "Trigger",
 					"reference": "B95",
-					"notes": "@Common Trigger@",
-					"cost": -5,
+					"local_notes": "@Common Trigger@",
+					"cost_adj": "-5%",
 					"disabled": true
 				}
 			],
@@ -1076,7 +1092,8 @@
 			"can_level": true,
 			"levels": 1,
 			"calc": {
-				"points": 25
+				"points": 25,
+				"current_level": 1
 			}
 		},
 		{
@@ -1116,39 +1133,34 @@
 					"id": "mNmjjFEpl1ym-SFAN",
 					"name": "One weapon",
 					"reference": "B99",
-					"cost": 20,
-					"cost_type": "points"
+					"cost_adj": "20"
 				},
 				{
 					"id": "mNFh839Za0pdAPwnB",
 					"name": "Two weapons",
 					"reference": "B99",
-					"cost": 25,
-					"cost_type": "points",
+					"cost_adj": "25",
 					"disabled": true
 				},
 				{
 					"id": "myxhFYBlV81nSP9ag",
 					"name": "Small class",
 					"reference": "B99",
-					"cost": 30,
-					"cost_type": "points",
+					"cost_adj": "30",
 					"disabled": true
 				},
 				{
 					"id": "mGQw9FjoKJWCPHZhz",
 					"name": "Medium class",
 					"reference": "B99",
-					"cost": 35,
-					"cost_type": "points",
+					"cost_adj": "35",
 					"disabled": true
 				},
 				{
 					"id": "mETWTgHOUf2QSgzNz",
 					"name": "Large class",
 					"reference": "B99",
-					"cost": 40,
-					"cost_type": "points",
+					"cost_adj": "40",
 					"disabled": true
 				}
 			],
@@ -1331,13 +1343,13 @@
 			"id": "eKGy3J81pt7n35bEO",
 			"description": "Boots",
 			"reference": "B284",
-			"notes": "Flexible; Concealable",
+			"local_notes": "Flexible; Concealable",
 			"tech_level": "2",
 			"tags": [
 				"Footwear"
 			],
-			"value": 80,
-			"weight": "3 lb",
+			"base_value": "80",
+			"base_weight": "3 lb",
 			"features": [
 				{
 					"type": "dr_bonus",
@@ -1359,7 +1371,9 @@
 			"quantity": 1,
 			"equipped": true,
 			"calc": {
+				"value": 80,
 				"extended_value": 80,
+				"weight": "3 lb",
 				"extended_weight": "3 lb"
 			}
 		},
@@ -1371,8 +1385,8 @@
 			"tags": [
 				"Body Armor"
 			],
-			"value": 100,
-			"weight": "10 lb",
+			"base_value": "100",
+			"base_weight": "10 lb",
 			"features": [
 				{
 					"type": "dr_bonus",
@@ -1399,7 +1413,9 @@
 			"quantity": 1,
 			"equipped": true,
 			"calc": {
+				"value": 100,
 				"extended_value": 100,
+				"weight": "10 lb",
 				"extended_weight": "10 lb"
 			}
 		},
@@ -1411,7 +1427,7 @@
 			"tags": [
 				"Gloves"
 			],
-			"value": 30,
+			"base_value": "30",
 			"features": [
 				{
 					"type": "dr_bonus",
@@ -1424,7 +1440,9 @@
 			"quantity": 1,
 			"equipped": true,
 			"calc": {
+				"value": 30,
 				"extended_value": 30,
+				"weight": "0 lb",
 				"extended_weight": "0 lb"
 			}
 		},
@@ -1436,8 +1454,8 @@
 			"tags": [
 				"Limb Armor"
 			],
-			"value": 40,
-			"weight": "2 lb",
+			"base_value": "40",
+			"base_weight": "2 lb",
 			"features": [
 				{
 					"type": "dr_bonus",
@@ -1450,7 +1468,9 @@
 			"quantity": 1,
 			"equipped": true,
 			"calc": {
+				"value": 40,
 				"extended_value": 40,
+				"weight": "2 lb",
 				"extended_weight": "2 lb"
 			}
 		},
@@ -1458,16 +1478,17 @@
 			"id": "eYBqNQ8OMaST4hppo",
 			"description": "Sword Spirit's Broadsword",
 			"reference": "B271",
-			"notes": "Thrusting Broadsword",
+			"local_notes": "Thrusting Broadsword",
 			"tech_level": "2",
 			"tags": [
 				"Melee Weapon"
 			],
-			"value": 600,
-			"weight": "3 lb",
+			"base_value": "600",
+			"base_weight": "3 lb",
 			"weapons": [
 				{
 					"id": "w1VFBzh5ZZHK5R0NS",
+					"sv": 1,
 					"damage": {
 						"type": "cut",
 						"st": "sw",
@@ -1519,11 +1540,12 @@
 					"calc": {
 						"level": 23,
 						"damage": "2d+7 cut",
-						"parry": "16"
+						"parry": "17"
 					}
 				},
 				{
 					"id": "wnQihddsUCncwF_Mu",
+					"sv": 1,
 					"damage": {
 						"type": "imp",
 						"st": "thr",
@@ -1575,7 +1597,7 @@
 					"calc": {
 						"level": 23,
 						"damage": "1d+6 imp",
-						"parry": "16"
+						"parry": "17"
 					}
 				}
 			],
@@ -1584,7 +1606,7 @@
 					"id": "frz2ZG8ouiOti9hVR",
 					"name": "Fine Quality",
 					"reference": "B274",
-					"notes": "-1 to break; for blades that do cutting and impaling damage",
+					"local_notes": "-1 to break; for blades that do cutting and impaling damage",
 					"features": [
 						{
 							"type": "weapon_bonus",
@@ -1597,7 +1619,9 @@
 			"quantity": 1,
 			"equipped": true,
 			"calc": {
+				"value": 600,
 				"extended_value": 600,
+				"weight": "3 lb",
 				"extended_weight": "3 lb"
 			}
 		}
@@ -1605,19 +1629,19 @@
 	"notes": [
 		{
 			"id": "nRCrSkgzgB7ds_L_Z",
-			"text": "This spirit is a broadsword master, but similar spirits exist for every variety of sword. Some spirits have higher skill. Most wear armor; this one has leather armor (DR 2), but superior and/or magical armor is possible. Every sword spirit possesses an exceptional, sometimes magical blade; thus, a sword spirit is useful when the GM feels like giving out a nifty magical sword but wants the future owner to bleed for it! Sword spirits can negotiate, but are only interested in dueling master swordsmen.",
+			"markdown": "This spirit is a broadsword master, but similar spirits exist for every variety of sword. Some spirits have higher skill. Most wear armor; this one has leather armor (DR 2), but superior and/or magical armor is possible. Every sword spirit possesses an exceptional, sometimes magical blade; thus, a sword spirit is useful when the GM feels like giving out a nifty magical sword but wants the future owner to bleed for it! Sword spirits can negotiate, but are only interested in dueling master swordsmen.",
 			"reference": "DFM1:29"
 		}
 	],
 	"created_date": "2021-10-17T20:14:00-07:00",
-	"modified_date": "2021-10-17T21:36:00-07:00",
+	"modified_date": "2025-08-30T21:04:24+01:00",
 	"calc": {
 		"swing": "2d+1",
 		"thrust": "1d+1",
 		"basic_lift": "34 lb",
 		"striking_st_bonus": 2,
 		"dodge_bonus": 1,
-		"parry_bonus": 2,
+		"parry_bonus": 1,
 		"block_bonus": 1,
 		"move": [
 			8,

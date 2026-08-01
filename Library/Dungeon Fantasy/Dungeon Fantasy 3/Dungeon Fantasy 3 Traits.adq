@@ -44,7 +44,8 @@
 			"can_level": true,
 			"levels": 1,
 			"calc": {
-				"points": 5
+				"points": 5,
+				"current_level": 1
 			}
 		},
 		{
@@ -122,7 +123,8 @@
 			"can_level": true,
 			"levels": 1,
 			"calc": {
-				"points": 11
+				"points": 11,
+				"current_level": 1
 			}
 		},
 		{
@@ -137,7 +139,8 @@
 			"can_level": true,
 			"levels": 1,
 			"calc": {
-				"points": 1
+				"points": 1,
+				"current_level": 1
 			}
 		},
 		{
@@ -164,7 +167,8 @@
 			"can_level": true,
 			"levels": 1,
 			"calc": {
-				"points": 10
+				"points": 10,
+				"current_level": 1
 			}
 		},
 		{
@@ -194,7 +198,8 @@
 			"can_level": true,
 			"levels": 1,
 			"calc": {
-				"points": 5
+				"points": 5,
+				"current_level": 1
 			}
 		},
 		{
@@ -210,8 +215,8 @@
 					"id": "mA0fXltnrQp5xVNSS",
 					"name": "Power Modifier",
 					"reference": "P28",
-					"notes": "Psionic",
-					"cost": -10
+					"local_notes": "Psionic",
+					"cost_adj": "-10%"
 				}
 			],
 			"calc": {
@@ -222,7 +227,7 @@
 			"id": "tf9MZif1M4Y8Z2fLT",
 			"name": "Social Stigma (Half-Breed)",
 			"reference": "DF3:11",
-			"notes": "-1 Reaction; -2 to social skills with @Parent Races@",
+			"local_notes": "-1 Reaction; -2 to social skills with @Parent Races@",
 			"tags": [
 				"Disadvantage",
 				"Social"
@@ -236,7 +241,7 @@
 			"id": "tixaDtxmlMlj-MGSA",
 			"name": "Social Stigma (Infernal)",
 			"reference": "DF3:11",
-			"notes": "-2 Reaction; -2 to social skills; -3 to helpful clerical spells",
+			"local_notes": "-2 Reaction; -2 to social skills; -3 to helpful clerical spells",
 			"tags": [
 				"Disadvantage",
 				"Social"
@@ -261,7 +266,7 @@
 			"id": "tgAqCI7HqhE5fY1qM",
 			"name": "Social Stigma (Monster)",
 			"reference": "DF3:11",
-			"notes": "-3 reaction; -6 to skills; Denied entry to town on 9 or less",
+			"local_notes": "-3 reaction; -6 to skills; Denied entry to town on 9 or less",
 			"tags": [
 				"Disadvantage",
 				"Social"
@@ -286,7 +291,7 @@
 			"id": "tK25SI9oh35llvvwR",
 			"name": "Social Stigma (Savage)",
 			"reference": "DF3:11",
-			"notes": "-2 reaction; -4 to skills; Denied entry to town on 6 or less",
+			"local_notes": "-2 reaction; -4 to skills; Denied entry to town on 6 or less",
 			"tags": [
 				"Disadvantage",
 				"Social"
@@ -311,7 +316,7 @@
 				{
 					"id": "mD6k-xQj3BtsUQJ5M",
 					"name": "Reaction Bonus",
-					"notes": "Elder Things"
+					"local_notes": "Elder Things"
 				}
 			],
 			"points_per_level": 5,
@@ -360,13 +365,19 @@
 			"can_level": true,
 			"levels": 1,
 			"calc": {
-				"points": 5
+				"points": 5,
+				"current_level": 1
 			}
 		},
 		{
-			"id": "tDrM1fX01NlflUKWr",
+			"id": "tT9ckY0h-olve8kmh",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Power Ups/Power Ups Traits.adq",
+				"id": "tmcxLSlmTsms7d0wG"
+			},
 			"name": "Talent (Forest Guardian)",
-			"reference": "DF3:7,PU3:10",
+			"reference": "PU3:10, DF3:7, DFA44, FFE18",
 			"tags": [
 				"Advantage",
 				"Exotic",
@@ -390,15 +401,37 @@
 			},
 			"modifiers": [
 				{
-					"id": "mncPQe75ezfH7beny",
-					"name": "Reaction Bonus",
-					"notes": "Druids, Faeries, and bunnies"
-				},
-				{
-					"id": "mmSSC5VNbT-kqfB73",
-					"name": "Alternate Benefit",
-					"notes": "Bonus to notice intruders, etc in woodland where you've lived from 6-level months.",
-					"disabled": true
+					"id": "M4K5ZA4s_lJbakUWX",
+					"name": "Benefits",
+					"children": [
+						{
+							"id": "mwPopG-wjDB0eTgpt",
+							"name": "Reaction Bonus",
+							"use_level_from_trait": true,
+							"features": [
+								{
+									"type": "reaction_bonus",
+									"situation": "From druids, Faeries, and bunnies.",
+									"amount": 1,
+									"per_level": true
+								}
+							]
+						},
+						{
+							"id": "m7z3Uf58pSK-xlX-r",
+							"name": "Alternative Benefit",
+							"use_level_from_trait": true,
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "Bonus to notice intruders, etc in woodland where you've lived from 6-level months.",
+									"amount": 1,
+									"per_level": true
+								}
+							],
+							"disabled": true
+						}
+					]
 				}
 			],
 			"points_per_level": 5,
@@ -430,6 +463,10 @@
 						"compare": "is",
 						"qualifier": "Fast-Draw"
 					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Arrow"
+					},
 					"amount": 1,
 					"per_level": true
 				},
@@ -450,6 +487,10 @@
 						"compare": "is",
 						"qualifier": "Survival"
 					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Woodlands"
+					},
 					"amount": 1,
 					"per_level": true
 				}
@@ -457,7 +498,8 @@
 			"can_level": true,
 			"levels": 1,
 			"calc": {
-				"points": 5
+				"points": 5,
+				"current_level": 1
 			}
 		},
 		{
@@ -488,18 +530,17 @@
 				{
 					"id": "mXHokhfMryNeDJeEu",
 					"name": "Reaction Bonus",
-					"notes": "Miners"
+					"local_notes": "Miners"
 				},
 				{
 					"id": "mQl0FcZf80ZfFJNKI",
 					"name": "Alternate Benefit",
-					"notes": "Bonus to will for Extra Effort when digging, HT on failure at such, and all rolls to avoid disasters in mines",
+					"local_notes": "Bonus to will for Extra Effort when digging, HT on failure at such, and all rolls to avoid disasters in mines",
 					"disabled": true
 				},
 				{
 					"id": "mk4E8YN_kJxdR8vRS",
 					"name": "Alternative Cost",
-					"cost_type": "points",
 					"affects": "levels_only",
 					"disabled": true
 				}
@@ -560,7 +601,8 @@
 			"can_level": true,
 			"levels": 1,
 			"calc": {
-				"points": 5
+				"points": 5,
+				"current_level": 1
 			}
 		},
 		{
@@ -591,12 +633,12 @@
 				{
 					"id": "mSAP79JsXiMNpV-pi",
 					"name": "Reaction Bonus",
-					"notes": "Those who benefit directly from your skills"
+					"local_notes": "Those who benefit directly from your skills"
 				},
 				{
 					"id": "meVmj7u9taZxAcE9u",
 					"name": "Alternate Benefit",
-					"notes": "Success at an appropriate covered skill lets you scround equipment for another skill and eliminates level of the penalty for improvised equipment. Shift rolls by level to avoid harm from tampering with mundane mechanisms.",
+					"local_notes": "Success at an appropriate covered skill lets you scround equipment for another skill and eliminates level of the penalty for improvised equipment. Shift rolls by level to avoid harm from tampering with mundane mechanisms.",
 					"disabled": true
 				}
 			],
@@ -656,7 +698,8 @@
 			"can_level": true,
 			"levels": 1,
 			"calc": {
-				"points": 5
+				"points": 5,
+				"current_level": 1
 			}
 		},
 		{
@@ -671,7 +714,8 @@
 			"can_level": true,
 			"levels": 1,
 			"calc": {
-				"points": 5
+				"points": 5,
+				"current_level": 1
 			}
 		},
 		{
@@ -686,8 +730,8 @@
 					"id": "mSXe6kAv6CMljWb7E",
 					"name": "Power Modifier",
 					"reference": "DF1:22",
-					"notes": "Unholy",
-					"cost": -10
+					"local_notes": "Unholy",
+					"cost_adj": "-10%"
 				}
 			],
 			"calc": {

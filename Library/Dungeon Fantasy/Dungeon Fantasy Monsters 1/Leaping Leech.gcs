@@ -39,7 +39,7 @@
 				"type": "integer",
 				"name": "ST",
 				"full_name": "Strength",
-				"attribute_base": "10",
+				"base": "10",
 				"cost_per_point": 10,
 				"cost_adj_percent_per_sm": 10
 			},
@@ -48,7 +48,7 @@
 				"type": "integer",
 				"name": "DX",
 				"full_name": "Dexterity",
-				"attribute_base": "10",
+				"base": "10",
 				"cost_per_point": 20
 			},
 			{
@@ -56,7 +56,7 @@
 				"type": "integer",
 				"name": "IQ",
 				"full_name": "Intelligence",
-				"attribute_base": "10",
+				"base": "10",
 				"cost_per_point": 20
 			},
 			{
@@ -64,21 +64,21 @@
 				"type": "integer",
 				"name": "HT",
 				"full_name": "Health",
-				"attribute_base": "10",
+				"base": "10",
 				"cost_per_point": 10
 			},
 			{
 				"id": "will",
 				"type": "integer",
 				"name": "Will",
-				"attribute_base": "$iq",
+				"base": "$iq",
 				"cost_per_point": 5
 			},
 			{
 				"id": "fright_check",
 				"type": "integer",
 				"name": "Fright Check",
-				"attribute_base": "$will",
+				"base": "$will",
 				"cost_per_point": 2
 			},
 			{
@@ -86,49 +86,49 @@
 				"type": "integer",
 				"name": "Per",
 				"full_name": "Perception",
-				"attribute_base": "$iq",
+				"base": "$iq",
 				"cost_per_point": 5
 			},
 			{
 				"id": "vision",
 				"type": "integer",
 				"name": "Vision",
-				"attribute_base": "$per",
+				"base": "$per",
 				"cost_per_point": 2
 			},
 			{
 				"id": "hearing",
 				"type": "integer",
 				"name": "Hearing",
-				"attribute_base": "$per",
+				"base": "$per",
 				"cost_per_point": 2
 			},
 			{
 				"id": "taste_smell",
 				"type": "integer",
 				"name": "Taste \u0026 Smell",
-				"attribute_base": "$per",
+				"base": "$per",
 				"cost_per_point": 2
 			},
 			{
 				"id": "touch",
 				"type": "integer",
 				"name": "Touch",
-				"attribute_base": "$per",
+				"base": "$per",
 				"cost_per_point": 2
 			},
 			{
 				"id": "basic_speed",
 				"type": "decimal",
 				"name": "Basic Speed",
-				"attribute_base": "($dx+$ht)/4",
+				"base": "($dx + $ht) / 4",
 				"cost_per_point": 20
 			},
 			{
 				"id": "basic_move",
 				"type": "integer",
 				"name": "Basic Move",
-				"attribute_base": "floor($basic_speed)",
+				"base": "Math.floor($basic_speed)",
 				"cost_per_point": 5
 			},
 			{
@@ -136,12 +136,12 @@
 				"type": "pool",
 				"name": "FP",
 				"full_name": "Fatigue Points",
-				"attribute_base": "$ht",
+				"base": "$ht",
 				"cost_per_point": 3,
 				"thresholds": [
 					{
 						"state": "Unconscious",
-						"expression": "-$fp",
+						"value": "-$fp",
 						"ops": [
 							"halve_move",
 							"halve_dodge",
@@ -150,7 +150,7 @@
 					},
 					{
 						"state": "Collapse",
-						"expression": "0",
+						"value": "0",
 						"explanation": "\u003chtml\u003e\u003cbody\u003e\n\u003cb\u003eRoll vs. Will\u003c/b\u003e to do anything besides talk or rest; failure causes unconsciousness\u003cbr\u003e\nEach FP you lose below 0 also causes 1 HP of injury\u003cbr\u003e\nMove, Dodge and ST are halved (B426)\n\u003c/body\u003e\u003c/html\u003e",
 						"ops": [
 							"halve_move",
@@ -160,7 +160,7 @@
 					},
 					{
 						"state": "Tired",
-						"expression": "round($fp/3)",
+						"value": "Math.round($fp / 3)",
 						"explanation": "Move, Dodge and ST are halved (B426)",
 						"ops": [
 							"halve_move",
@@ -170,11 +170,11 @@
 					},
 					{
 						"state": "Tiring",
-						"expression": "$fp-1"
+						"value": "$fp - 1"
 					},
 					{
 						"state": "Rested",
-						"expression": "$fp"
+						"value": "$fp"
 					}
 				]
 			},
@@ -183,13 +183,13 @@
 				"type": "pool",
 				"name": "HP",
 				"full_name": "Hit Points",
-				"attribute_base": "$st",
+				"base": "$st",
 				"cost_per_point": 2,
 				"cost_adj_percent_per_sm": 10,
 				"thresholds": [
 					{
 						"state": "Dead",
-						"expression": "round(-$hp*5)",
+						"value": "Math.round(-$hp * 5)",
 						"ops": [
 							"halve_move",
 							"halve_dodge"
@@ -197,7 +197,7 @@
 					},
 					{
 						"state": "Dying #4",
-						"expression": "round(-$hp*4)",
+						"value": "Math.round(-$hp * 4)",
 						"explanation": "\u003chtml\u003e\u003cbody\u003e\n\u003cb\u003eRoll vs. HT\u003c/b\u003e to avoid death\u003cbr\u003e\n\u003cb\u003eRoll vs. HT-4\u003c/b\u003e every second to avoid falling unconscious\u003cbr\u003e\nMove and Dodge are halved (B419)\n\u003c/body\u003e\u003c/html\u003e",
 						"ops": [
 							"halve_move",
@@ -206,7 +206,7 @@
 					},
 					{
 						"state": "Dying #3",
-						"expression": "round(-$hp*3)",
+						"value": "Math.round(-$hp * 3)",
 						"explanation": "\u003chtml\u003e\u003cbody\u003e\n\u003cb\u003eRoll vs. HT\u003c/b\u003e to avoid death\u003cbr\u003e\n\u003cb\u003eRoll vs. HT-3\u003c/b\u003e every second to avoid falling unconscious\u003cbr\u003e\nMove and Dodge are halved (B419)\n\u003c/body\u003e\u003c/html\u003e",
 						"ops": [
 							"halve_move",
@@ -215,7 +215,7 @@
 					},
 					{
 						"state": "Dying #2",
-						"expression": "round(-$hp*2)",
+						"value": "Math.round(-$hp * 2)",
 						"explanation": "\u003chtml\u003e\u003cbody\u003e\n\u003cb\u003eRoll vs. HT\u003c/b\u003e to avoid death\u003cbr\u003e\n\u003cb\u003eRoll vs. HT-2\u003c/b\u003e every second to avoid falling unconscious\u003cbr\u003e\nMove and Dodge are halved (B419)\n\u003c/body\u003e\u003c/html\u003e",
 						"ops": [
 							"halve_move",
@@ -224,7 +224,7 @@
 					},
 					{
 						"state": "Dying #1",
-						"expression": "-$hp",
+						"value": "-$hp",
 						"explanation": "\u003chtml\u003e\u003cbody\u003e\n\u003cb\u003eRoll vs. HT\u003c/b\u003e to avoid death\u003cbr\u003e\n\u003cb\u003eRoll vs. HT-1\u003c/b\u003e every second to avoid falling unconscious\u003cbr\u003e\nMove and Dodge are halved (B419)\n\u003c/body\u003e\u003c/html\u003e",
 						"ops": [
 							"halve_move",
@@ -233,7 +233,7 @@
 					},
 					{
 						"state": "Collapse",
-						"expression": "0",
+						"value": "0",
 						"explanation": "\u003chtml\u003e\u003cbody\u003e\n\u003cb\u003eRoll vs. HT\u003c/b\u003e every second to avoid falling unconscious\u003cbr\u003e\nMove and Dodge are halved (B419)\n\u003c/body\u003e\u003c/html\u003e",
 						"ops": [
 							"halve_move",
@@ -242,7 +242,7 @@
 					},
 					{
 						"state": "Reeling",
-						"expression": "round($hp/3)",
+						"value": "Math.round($hp / 3)",
 						"explanation": "Move and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -251,11 +251,11 @@
 					},
 					{
 						"state": "Wounded",
-						"expression": "$hp-1"
+						"value": "$hp - 1"
 					},
 					{
 						"state": "Healthy",
-						"expression": "$hp"
+						"value": "$hp"
 					}
 				]
 			}
@@ -354,8 +354,7 @@
 		"modifiers_display": "inline",
 		"notes_display": "inline",
 		"skill_level_adj_display": "tooltip",
-		"show_spell_adj": true,
-		"exclude_unspent_points_from_total": false
+		"show_spell_adj": true
 	},
 	"attributes": [
 		{
@@ -510,69 +509,68 @@
 					"id": "miquowv8pRLjID7Ky",
 					"name": "Gills",
 					"reference": "B49",
-					"cost": -50
+					"cost_adj": "-50%"
 				},
 				{
 					"id": "mZem3H4OTs9uXdhc6",
 					"name": "Gills",
 					"reference": "B49",
-					"notes": "Suffocates in air",
-					"cost": -20,
-					"cost_type": "points",
+					"local_notes": "Suffocates in air",
+					"cost_adj": "-20",
 					"disabled": true
 				},
 				{
 					"id": "mMZWVRgrCIcZ66SIw",
 					"name": "Oxygen Absorption",
 					"reference": "B49",
-					"cost": -25,
+					"cost_adj": "-25%",
 					"disabled": true
 				},
 				{
 					"id": "m2nkJrgeHAMvZZfVc",
 					"name": "Oxygen Storage",
 					"reference": "B49",
-					"notes": "Can hold breath 25 times as long as normal",
-					"cost": -50,
+					"local_notes": "Can hold breath 25 times as long as normal",
+					"cost_adj": "-50%",
 					"disabled": true
 				},
 				{
 					"id": "mY5st-EKj6Rg6z-Rl",
 					"name": "Oxygen Storage",
 					"reference": "B49",
-					"notes": "Can hold breath 50 times as long as normal",
-					"cost": -40,
+					"local_notes": "Can hold breath 50 times as long as normal",
+					"cost_adj": "-40%",
 					"disabled": true
 				},
 				{
 					"id": "mJQzSvlxWAVnU_yDg",
 					"name": "Oxygen Storage",
 					"reference": "B49",
-					"notes": "Can hold breath 100 times as long as normal",
-					"cost": -30,
+					"local_notes": "Can hold breath 100 times as long as normal",
+					"cost_adj": "-30%",
 					"disabled": true
 				},
 				{
 					"id": "mI8c49Tn3CTLcCxY_",
 					"name": "Oxygen Storage",
 					"reference": "B49",
-					"notes": "Can hold breath 200 times as long as normal",
-					"cost": -20,
+					"local_notes": "Can hold breath 200 times as long as normal",
+					"cost_adj": "-20%",
 					"disabled": true
 				},
 				{
 					"id": "mvxCSm97Ki5s4dCwt",
 					"name": "Oxygen Storage",
 					"reference": "B49",
-					"notes": "Can hold breath 300 times as long as normal",
-					"cost": -10,
+					"local_notes": "Can hold breath 300 times as long as normal",
+					"cost_adj": "-10%",
 					"disabled": true
 				},
 				{
 					"id": "mZR-yf3dANKWYCcl9",
 					"name": "Oxygen Combustion",
 					"reference": "B49",
-					"cost": -50,
+					"cost_adj": "-50%",
 					"disabled": true
 				}
 			],
@@ -591,7 +589,7 @@
 					"id": "tmIKMUTEPfbp-bpGj",
 					"name": "Flexibility (Double-Jointed)",
 					"reference": "B56",
-					"notes": "May ignore up to -5 in penalties for close quarters",
+					"local_notes": "May ignore up to -5 in penalties for close quarters",
 					"tags": [
 						"Physical"
 					],
@@ -723,7 +721,7 @@
 					"id": "tyduriDXZUw0OkXCV",
 					"name": "Hidebound",
 					"reference": "B138",
-					"notes": "-2 penalty on any task that requires creativity or invention, including most rolls against Artist skill, all Engineer rolls for new inventions, and all skill rolls made to use the Gadgeteer advantage.",
+					"local_notes": "-2 penalty on any task that requires creativity or invention, including most rolls against Artist skill, all Engineer rolls for new inventions, and all skill rolls made to use the Gadgeteer advantage.",
 					"tags": [
 						"Disadvantage",
 						"Mental"
@@ -763,8 +761,8 @@
 					"id": "mr5qfBF77JnIWPwXW",
 					"name": "Cyclic",
 					"reference": "B103",
-					"notes": "1 sec",
-					"cost": 100,
+					"local_notes": "1 sec",
+					"cost_adj": "100%",
 					"levels": 1,
 					"disabled": true
 				},
@@ -772,8 +770,8 @@
 					"id": "mui-l2wQ98vC2HvYw",
 					"name": "Cyclic",
 					"reference": "B103",
-					"notes": "10 sec",
-					"cost": 50,
+					"local_notes": "10 sec",
+					"cost_adj": "50%",
 					"levels": 1,
 					"disabled": true
 				},
@@ -781,8 +779,8 @@
 					"id": "mSHfcWM7-mDOuK71k",
 					"name": "Cyclic",
 					"reference": "B103",
-					"notes": "1 min",
-					"cost": 40,
+					"local_notes": "1 min",
+					"cost_adj": "40%",
 					"levels": 1,
 					"disabled": true
 				},
@@ -790,8 +788,8 @@
 					"id": "mXdL7iqfiH5Cfj6tE",
 					"name": "Cyclic",
 					"reference": "B103",
-					"notes": "1 hr",
-					"cost": 20,
+					"local_notes": "1 hr",
+					"cost_adj": "20%",
 					"levels": 1,
 					"disabled": true
 				},
@@ -799,8 +797,8 @@
 					"id": "mYAe4wJjoe18xXW2x",
 					"name": "Cyclic",
 					"reference": "B103",
-					"notes": "1 day",
-					"cost": 10,
+					"local_notes": "1 day",
+					"cost_adj": "10%",
 					"levels": 1,
 					"disabled": true
 				},
@@ -808,8 +806,8 @@
 					"id": "mkTDuBxj9phf0dTbA",
 					"name": "Cyclic",
 					"reference": "B103",
-					"notes": "1 sec; Resistible",
-					"cost": 50,
+					"local_notes": "1 sec; Resistible",
+					"cost_adj": "50%",
 					"levels": 1,
 					"disabled": true
 				},
@@ -817,8 +815,8 @@
 					"id": "m7xRqJozWHxKbwBtq",
 					"name": "Cyclic",
 					"reference": "B103",
-					"notes": "10 sec; Resistible",
-					"cost": 25,
+					"local_notes": "10 sec; Resistible",
+					"cost_adj": "25%",
 					"levels": 1,
 					"disabled": true
 				},
@@ -826,8 +824,8 @@
 					"id": "mfbOCbT7MasXPYtP8",
 					"name": "Cyclic",
 					"reference": "B103",
-					"notes": "1 min; Resistible",
-					"cost": 20,
+					"local_notes": "1 min; Resistible",
+					"cost_adj": "20%",
 					"levels": 1,
 					"disabled": true
 				},
@@ -835,8 +833,8 @@
 					"id": "mm79dAjN6OWuj0Wp6",
 					"name": "Cyclic",
 					"reference": "B103",
-					"notes": "1 hr; Resistible",
-					"cost": 10,
+					"local_notes": "1 hr; Resistible",
+					"cost_adj": "10%",
 					"levels": 1,
 					"disabled": true
 				},
@@ -844,8 +842,8 @@
 					"id": "mg51jiXaz6BGE5skj",
 					"name": "Cyclic",
 					"reference": "B103",
-					"notes": "1 day; Resistible",
-					"cost": 5,
+					"local_notes": "1 day; Resistible",
+					"cost_adj": "5%",
 					"levels": 1,
 					"disabled": true
 				},
@@ -853,31 +851,31 @@
 					"id": "mqdEDqFtQYCXlo73W",
 					"name": "Contagious",
 					"reference": "B103",
-					"notes": "Mildly",
-					"cost": 20,
+					"local_notes": "Mildly",
+					"cost_adj": "20%",
 					"disabled": true
 				},
 				{
 					"id": "mFWPZHlKEXPaRt5JR",
 					"name": "Contagious",
 					"reference": "B103",
-					"notes": "Highly",
-					"cost": 50,
+					"local_notes": "Highly",
+					"cost_adj": "50%",
 					"disabled": true
 				},
 				{
 					"id": "mrlDrvNO-9DC4IC8W",
 					"name": "Double Blunt Trauma",
 					"reference": "B104",
-					"notes": "1HP per 10 dmg",
-					"cost": 20,
+					"local_notes": "1HP per 10 dmg",
+					"cost_adj": "20%",
 					"disabled": true
 				},
 				{
 					"id": "mmoRcKrfvppUA1fb6",
 					"name": "Explosion",
 					"reference": "B104",
-					"cost": 50,
+					"cost_adj": "50%",
 					"levels": 1,
 					"disabled": true
 				},
@@ -885,7 +883,7 @@
 					"id": "mqXJ92KHP9_ebWbIM",
 					"name": "Fragmentation",
 					"reference": "B104",
-					"cost": 15,
+					"cost_adj": "15%",
 					"levels": 1,
 					"disabled": true
 				},
@@ -893,8 +891,8 @@
 					"id": "mTYsR53rHr3QxBSqt",
 					"name": "Fragmentation",
 					"reference": "B104",
-					"notes": "Hot",
-					"cost": 15,
+					"local_notes": "Hot",
+					"cost_adj": "15%",
 					"levels": 1,
 					"disabled": true
 				},
@@ -902,115 +900,116 @@
 					"id": "mY7KEEO2z1Gzzvg0b",
 					"name": "Radiation",
 					"reference": "B104",
-					"cost": 100,
+					"cost_adj": "100%",
 					"disabled": true
 				},
 				{
 					"id": "m5vTLACtv8iEAYnql",
 					"name": "Surge",
 					"reference": "B104",
-					"cost": 20,
+					"cost_adj": "20%",
 					"disabled": true
 				},
 				{
 					"id": "m5nt4I1Ee05zJMLcb",
 					"name": "Armor Divisor",
 					"reference": "B102",
-					"notes": "2",
-					"cost": 50,
+					"local_notes": "2",
+					"cost_adj": "50%",
 					"disabled": true
 				},
 				{
 					"id": "mTPwwYWIELkNjwpzU",
 					"name": "Armor Divisor",
 					"reference": "B102",
-					"notes": "3",
-					"cost": 100,
+					"local_notes": "3",
+					"cost_adj": "100%",
 					"disabled": true
 				},
 				{
 					"id": "mH8IOxNJdC47C_p5R",
 					"name": "Armor Divisor",
 					"reference": "B102",
-					"notes": "5",
-					"cost": 150,
+					"local_notes": "5",
+					"cost_adj": "150%",
 					"disabled": true
 				},
 				{
 					"id": "m-zAk2YaKM10Xys3a",
 					"name": "Armor Divisor",
 					"reference": "B102",
-					"notes": "10",
-					"cost": 200,
+					"local_notes": "10",
+					"cost_adj": "200%",
 					"disabled": true
 				},
 				{
 					"id": "mOmP7-UelShDLbTfV",
 					"name": "Side Effect",
 					"reference": "B109",
-					"notes": "@Effect@",
+					"local_notes": "@Effect@",
 					"disabled": true
 				},
 				{
 					"id": "me3d4mlyRf5Hor7Sc",
 					"name": "Symptoms",
 					"reference": "B109",
-					"notes": "@Effect@",
+					"local_notes": "@Effect@",
 					"disabled": true
 				},
 				{
 					"id": "mrHpZRitRGzev8tB9",
 					"name": "Armor Divisor",
 					"reference": "B110",
-					"notes": "0.5",
-					"cost": -30,
+					"local_notes": "0.5",
+					"cost_adj": "-30%",
 					"disabled": true
 				},
 				{
 					"id": "mOdaq5gt9MlA1wBH4",
 					"name": "Armor Divisor",
 					"reference": "B110",
-					"notes": "0.2",
-					"cost": -50,
+					"local_notes": "0.2",
+					"cost_adj": "-50%",
 					"disabled": true
 				},
 				{
 					"id": "my5gjpqfzLt8qy9OB",
 					"name": "Armor Divisor",
 					"reference": "B110",
-					"notes": "0.1",
-					"cost": -70,
+					"local_notes": "0.1",
+					"cost_adj": "-70%",
 					"disabled": true
 				},
 				{
 					"id": "mthLl7-CvSran7rPd",
 					"name": "No Wounding",
 					"reference": "B111",
-					"cost": -50,
+					"cost_adj": "-50%",
 					"disabled": true
 				},
 				{
 					"id": "mRMDJJa16KXBb1rtR",
 					"name": "Incendiary",
 					"reference": "B104",
-					"cost": 10,
+					"cost_adj": "10%",
 					"disabled": true
 				},
 				{
 					"id": "mtx89tbL8u-aMQZDi",
 					"name": "Melee Attack",
 					"reference": "B112",
-					"notes": "Reach 1-4, No Parry",
-					"cost": -20
+					"local_notes": "Reach 1-4, No Parry",
+					"cost_adj": "-20%"
 				}
 			],
 			"points_per_level": 4,
 			"weapons": [
 				{
 					"id": "w8H2R0fyi9V9AJ0o0",
+					"sv": 1,
 					"damage": {
 						"type": "HP",
-						"base": "1"
+						"base_leveled": "1"
 					},
 					"usage": "Leaping",
 					"usage_notes": "Maximum duration 1d-2 seconds",
@@ -1031,6 +1030,7 @@
 				},
 				{
 					"id": "wDzt4LCKR9vDzo4n0",
+					"sv": 1,
 					"damage": {
 						"type": ""
 					},
@@ -1040,7 +1040,8 @@
 			"can_level": true,
 			"levels": 1,
 			"calc": {
-				"points": 4
+				"points": 4,
+				"current_level": 1
 			}
 		}
 	],
@@ -1093,7 +1094,7 @@
 	"notes": [
 		{
 			"id": "nOvF_oVmpwTgg-qOz",
-			"text": "A leech that steals 2 HP or more has +1 to SM – and if such a distended leech is killed, it bursts, showering everything nearby with gore. Anyone (except other leeches!) within one yard must roll vs. HT to avoid being blinded for 1d-3 seconds (minimum 1). A safer option is to pick it off, but leeches are slimy and difficult to remove. Grabbing a leech in one second requires a DX roll, at -9 for SM; carefully doing so takes two seconds but requires no roll. Then roll vs. ST at -3 to pull it off; this inflicts 1 HP of injury. Even 1 point of flame damage will make the leech let go.",
+			"markdown": "A leech that steals 2 HP or more has +1 to SM – and if such a distended leech is killed, it bursts, showering everything nearby with gore. Anyone (except other leeches!) within one yard must roll vs. HT to avoid being blinded for 1d-3 seconds (minimum 1). A safer option is to pick it off, but leeches are slimy and difficult to remove. Grabbing a leech in one second requires a DX roll, at -9 for SM; carefully doing so takes two seconds but requires no roll. Then roll vs. ST at -3 to pull it off; this inflicts 1 HP of injury. Even 1 point of flame damage will make the leech let go.",
 			"reference": "DF1:22"
 		}
 	],

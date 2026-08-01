@@ -6,7 +6,7 @@
 			"id": "TrBJcAs42jnIschB5",
 			"name": "Male Troll",
 			"reference": "F111",
-			"notes": "Features: Night Vision 8 (visually impaired by day)",
+			"local_notes": "Features: Night Vision 8 (visually impaired by day)",
 			"ancestry": "Human",
 			"container_type": "ancestry",
 			"children": [
@@ -35,7 +35,8 @@
 							"can_level": true,
 							"levels": 2,
 							"calc": {
-								"points": -40
+								"points": -40,
+								"current_level": 2
 							}
 						},
 						{
@@ -59,7 +60,8 @@
 							"can_level": true,
 							"levels": 4,
 							"calc": {
-								"points": 40
+								"points": 40,
+								"current_level": 4
 							}
 						},
 						{
@@ -84,7 +86,8 @@
 							"can_level": true,
 							"levels": 2,
 							"calc": {
-								"points": 10
+								"points": 10,
+								"current_level": 2
 							}
 						},
 						{
@@ -101,21 +104,21 @@
 									"id": "m-mYfeXeFwXzy05z5",
 									"name": "No Fine Manipulators",
 									"reference": "B15",
-									"cost": -40,
+									"cost_adj": "-40%",
 									"disabled": true
 								},
 								{
 									"id": "m6ioK8leGUzQtLpSU",
 									"name": "Size",
 									"reference": "B15",
-									"cost": -10,
+									"cost_adj": "-10%",
 									"levels": 1
 								},
 								{
 									"id": "m6QWT-ZftVWomqqE4",
 									"name": "Super-Effort",
 									"reference": "SU24",
-									"cost": 300,
+									"cost_adj": "300%",
 									"disabled": true
 								}
 							],
@@ -131,7 +134,8 @@
 							"can_level": true,
 							"levels": 10,
 							"calc": {
-								"points": 90
+								"points": 90,
+								"current_level": 10
 							}
 						},
 						{
@@ -151,7 +155,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 0
+								"points": 0,
+								"current_level": 1
 							}
 						}
 					],
@@ -183,7 +188,8 @@
 							"can_level": true,
 							"levels": 2,
 							"calc": {
-								"points": 4
+								"points": 4,
+								"current_level": 2
 							}
 						},
 						{
@@ -213,14 +219,15 @@
 							"can_level": true,
 							"levels": 2,
 							"calc": {
-								"points": 4
+								"points": 4,
+								"current_level": 2
 							}
 						},
 						{
 							"id": "tbPs5gCTGi5SkOozm",
 							"name": "Combat Reflexes",
 							"reference": "B43",
-							"notes": "Never freeze; +6 on all IQ rolls to wake up or to recover from surprise or mental stun; Your side gets +1 to initiative rolls (+2 if you're the leader)",
+							"local_notes": "Never freeze; +6 on all IQ rolls to wake up or to recover from surprise or mental stun; Your side gets +1 to initiative rolls (+2 if you're the leader)",
 							"tags": [
 								"Advantage",
 								"Mental"
@@ -289,14 +296,14 @@
 									"id": "m_Hl49mLYhVC5udtS",
 									"name": "Force Field",
 									"reference": "B47",
-									"cost": 20,
+									"cost_adj": "20%",
 									"disabled": true
 								},
 								{
 									"id": "mRQ0QmiXX1sJ-9jYJ",
 									"name": "Hardened",
 									"reference": "B47",
-									"cost": 20,
+									"cost_adj": "20%",
 									"levels": 1,
 									"disabled": true
 								},
@@ -304,154 +311,153 @@
 									"id": "m4LOZ2beOQLI_3GDl",
 									"name": "Absorption",
 									"reference": "B46",
-									"notes": "Enhances @Trait@",
-									"cost": 80,
+									"local_notes": "Enhances @Trait@",
+									"cost_adj": "80%",
 									"disabled": true
 								},
 								{
 									"id": "moTBgw97WcQmtrXDR",
 									"name": "Absorption",
 									"reference": "B46",
-									"notes": "Healing only",
-									"cost": 80,
+									"local_notes": "Healing only",
+									"cost_adj": "80%",
 									"disabled": true
 								},
 								{
 									"id": "mO9gefNNSejV4WcD7",
 									"name": "Absorption",
 									"reference": "B46",
-									"notes": "Enhances any trait",
-									"cost": 100,
+									"local_notes": "Enhances any trait",
+									"cost_adj": "100%",
 									"disabled": true
 								},
 								{
 									"id": "ml6dA3NqcfP-E8yL4",
 									"name": "Reflection",
 									"reference": "B47",
-									"cost": 100,
+									"cost_adj": "100%",
 									"disabled": true
 								},
 								{
 									"id": "mahFOk6ITaXa_mRo_",
 									"name": "Bane",
 									"reference": "H14",
-									"notes": "@Rare@",
-									"cost": -1,
-									"cost_type": "points",
+									"local_notes": "@Rare@",
+									"cost_adj": "-1",
 									"disabled": true
 								},
 								{
 									"id": "mumNXoNjKLbCx-EMa",
 									"name": "Bane",
 									"reference": "H14",
-									"notes": "@Occasional@",
-									"cost": -5,
+									"local_notes": "@Occasional@",
+									"cost_adj": "-5%",
 									"disabled": true
 								},
 								{
 									"id": "mQUUIId0AsPi-6WSi",
 									"name": "Bane",
 									"reference": "H14",
-									"notes": "@Common@",
-									"cost": -10,
+									"local_notes": "@Common@",
+									"cost_adj": "-10%",
 									"disabled": true
 								},
 								{
 									"id": "mwA1PL9MRQ05OfUqO",
 									"name": "Bane",
 									"reference": "H14",
-									"notes": "@Very Common@",
-									"cost": -15,
+									"local_notes": "@Very Common@",
+									"cost_adj": "-15%",
 									"disabled": true
 								},
 								{
 									"id": "m63MUJvdkqSgW4P7v",
 									"name": "Directional",
 									"reference": "B47",
-									"notes": "Front",
-									"cost": -20,
+									"local_notes": "Front",
+									"cost_adj": "-20%",
 									"disabled": true
 								},
 								{
 									"id": "mleejEqlVZEsWGb4r",
 									"name": "Flexible",
 									"reference": "B47",
-									"cost": -20,
+									"cost_adj": "-20%",
 									"disabled": true
 								},
 								{
 									"id": "mpdJtOCtHuuozawIc",
 									"name": "Limited",
 									"reference": "B46",
-									"notes": "@Very Common Attack Form@",
-									"cost": -20,
+									"local_notes": "@Very Common Attack Form@",
+									"cost_adj": "-20%",
 									"disabled": true
 								},
 								{
 									"id": "m7_WZZR2STd9fS0Bl",
 									"name": "Semi-Ablative",
 									"reference": "B47",
-									"cost": -20,
+									"cost_adj": "-20%",
 									"disabled": true
 								},
 								{
 									"id": "mSmhKuGxDvlWmepWL",
 									"name": "Can't wear armor",
 									"reference": "B47",
-									"cost": -40,
+									"cost_adj": "-40%",
 									"disabled": true
 								},
 								{
 									"id": "mA5Ff9S2I08KhGDsn",
 									"name": "Directional",
 									"reference": "B47",
-									"notes": "@Direction: Back, Right, Left, Top or Underside@",
-									"cost": -40,
+									"local_notes": "@Direction: Back, Right, Left, Top or Underside@",
+									"cost_adj": "-40%",
 									"disabled": true
 								},
 								{
 									"id": "mtf62uxjPK5QkBmCj",
 									"name": "Limited",
 									"reference": "B46",
-									"notes": "@Common Attack Form@",
-									"cost": -40,
+									"local_notes": "@Common Attack Form@",
+									"cost_adj": "-40%",
 									"disabled": true
 								},
 								{
 									"id": "mKE8yKoiCNcz0w3sq",
 									"name": "Tough Skin",
-									"notes": "Effects that just require skin contact or a scratch ignore this DR",
-									"cost": -40,
+									"local_notes": "Effects that just require skin contact or a scratch ignore this DR",
+									"cost_adj": "-40%",
 									"disabled": true
 								},
 								{
 									"id": "m-ZGcSjwF-nYUi8eC",
 									"name": "Limited",
 									"reference": "B46",
-									"notes": "@Occasional Attack Form@",
-									"cost": -60,
+									"local_notes": "@Occasional Attack Form@",
+									"cost_adj": "-60%",
 									"disabled": true
 								},
 								{
 									"id": "muDEGFg2lPBml2ybO",
 									"name": "Ablative",
 									"reference": "B47",
-									"cost": -80,
+									"cost_adj": "-80%",
 									"disabled": true
 								},
 								{
 									"id": "m1P6g95DyvOOY1axV",
 									"name": "Limited",
 									"reference": "B46",
-									"notes": "@Rare Attack Form@",
-									"cost": -80,
+									"local_notes": "@Rare Attack Form@",
+									"cost_adj": "-80%",
 									"disabled": true
 								},
 								{
 									"id": "m3Db5nCuNCgrVt-u9",
 									"name": "Laminate",
 									"reference": "RSWL18",
-									"cost": 10,
+									"cost_adj": "10%",
 									"disabled": true
 								}
 							],
@@ -581,7 +587,8 @@
 							"can_level": true,
 							"levels": 4,
 							"calc": {
-								"points": 20
+								"points": 20,
+								"current_level": 4
 							}
 						},
 						{
@@ -598,14 +605,14 @@
 									"id": "mShd8nT4311YV6t1v",
 									"name": "Emotion Sense",
 									"reference": "B49",
-									"cost": 50,
+									"cost_adj": "50%",
 									"disabled": true
 								},
 								{
 									"id": "mooWeWcfUmGJ0dOJ4",
 									"name": "Profiling",
 									"reference": "P47",
-									"cost": 50,
+									"cost_adj": "50%",
 									"disabled": true
 								}
 							],
@@ -627,7 +634,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 2
+								"points": 2,
+								"current_level": 1
 							}
 						},
 						{
@@ -642,7 +650,8 @@
 							"can_level": true,
 							"levels": 4,
 							"calc": {
-								"points": 8
+								"points": 8,
+								"current_level": 4
 							}
 						},
 						{
@@ -658,13 +667,12 @@
 									"id": "m76NdtP1PrcuBXjnp",
 									"name": "Photographic",
 									"reference": "B51",
-									"cost": 5,
-									"cost_type": "points"
+									"cost_adj": "5"
 								},
 								{
 									"id": "mk0p-c8pXQjjWJUMk",
 									"name": "Preparation Required: 1 Hour",
-									"cost": -50
+									"cost_adj": "-50%"
 								}
 							],
 							"base_points": 5,
@@ -693,107 +701,93 @@
 								{
 									"id": "mHIZW94j-EZlpO9B-",
 									"name": "Universal",
-									"cost": 25,
+									"cost_adj": "25%",
 									"disabled": true
 								},
 								{
 									"id": "mrdiWR9D0NRj0kNIn",
 									"name": "Off-the-Shelf Looks",
-									"cost": -50,
+									"cost_adj": "-50%",
 									"disabled": true
 								},
 								{
 									"id": "m-bOE8HQL6b1ccXva",
 									"name": "Androgynous",
-									"cost_type": "points",
 									"disabled": true
 								},
 								{
 									"id": "mvYOScwCqKsuMVsh7",
 									"name": "Impressive",
-									"cost_type": "points",
 									"disabled": true
 								},
 								{
 									"id": "mmPCy96X4Q9PjNj0v",
 									"name": "Attractive",
-									"cost": 4,
-									"cost_type": "points",
+									"cost_adj": "4",
 									"disabled": true
 								},
 								{
 									"id": "mNqxgkK_68FShFfgj",
 									"name": "Average",
-									"cost_type": "points",
 									"disabled": true
 								},
 								{
 									"id": "mbZWh56_IXy2b60b4",
 									"name": "Horrific",
-									"cost": -24,
-									"cost_type": "points",
+									"cost_adj": "-24",
 									"disabled": true
 								},
 								{
 									"id": "mCTUdnuGOEUAk8-JW",
 									"name": "Monstrous",
-									"cost": -20,
-									"cost_type": "points",
+									"cost_adj": "-20",
 									"disabled": true
 								},
 								{
 									"id": "mlzitgT0AQwpANynG",
 									"name": "Hideous",
-									"cost": -16,
-									"cost_type": "points",
+									"cost_adj": "-16",
 									"disabled": true
 								},
 								{
 									"id": "mKTa5_Lc121MslwhR",
 									"name": "Ugly",
-									"cost": -8,
-									"cost_type": "points"
+									"cost_adj": "-8"
 								},
 								{
 									"id": "m9gxm4i0d8Nefamxy",
 									"name": "Unattractive",
-									"cost": -4,
-									"cost_type": "points",
+									"cost_adj": "-4",
 									"disabled": true
 								},
 								{
 									"id": "mMvyWMQdWFmvTVUEL",
 									"name": "Handsome",
-									"cost": 12,
-									"cost_type": "points",
+									"cost_adj": "12",
 									"disabled": true
 								},
 								{
 									"id": "m4h8a-bv-mKJPy6Zl",
 									"name": "Beautiful",
-									"cost": 12,
-									"cost_type": "points",
+									"cost_adj": "12",
 									"disabled": true
 								},
 								{
 									"id": "mDWWfUnmJfXc3mx_5",
 									"name": "Very Handsome",
-									"cost": 16,
-									"cost_type": "points",
+									"cost_adj": "16",
 									"disabled": true
 								},
 								{
 									"id": "mQub-yZ8sj9QE6yzr",
 									"name": "Very Beautiful",
-									"cost": 16,
-									"cost_type": "points",
+									"cost_adj": "16",
 									"disabled": true
 								},
 								{
 									"id": "mpzsuDj0D1uarN-ek",
 									"name": "Transcendent",
-									"cost": 20,
-									"cost_type": "points",
+									"cost_adj": "20",
 									"disabled": true
 								}
 							],
@@ -939,7 +933,7 @@
 									"id": "mn2fonTU82ihOqwp7",
 									"name": "Permanent Paralysis: Turn to Stone",
 									"reference": "B146",
-									"cost": 100
+									"cost_adj": "100%"
 								}
 							],
 							"base_points": -20,
@@ -951,7 +945,7 @@
 							"id": "t_chsNIxNRqJhC4N7",
 							"name": "Odious Racial Habit",
 							"reference": "B22",
-							"notes": "Eats sapient beings",
+							"local_notes": "Eats sapient beings",
 							"tags": [
 								"Disadvantage",
 								"Physical"
@@ -961,24 +955,21 @@
 									"id": "m2BouCEFKaQQmI_HN",
 									"name": "-1 Reaction",
 									"reference": "B22",
-									"cost": -5,
-									"cost_type": "points",
+									"cost_adj": "-5",
 									"disabled": true
 								},
 								{
 									"id": "mZxZgJHL98CWlcg4K",
 									"name": "-2 Reaction",
 									"reference": "B22",
-									"cost": -10,
-									"cost_type": "points",
+									"cost_adj": "-10",
 									"disabled": true
 								},
 								{
 									"id": "mhBaFTTDhwxQ14ORg",
 									"name": "-3 Reaction",
 									"reference": "B22",
-									"cost": -15,
-									"cost_type": "points"
+									"cost_adj": "-15"
 								}
 							],
 							"calc": {
@@ -989,7 +980,7 @@
 							"id": "txnPxve-a1Qq_SAsI",
 							"name": "Social Stigma (Monster)",
 							"reference": "B155",
-							"notes": "-3 Reaction",
+							"local_notes": "-3 Reaction",
 							"tags": [
 								"Disadvantage",
 								"Social"
@@ -1022,10 +1013,18 @@
 							}
 						},
 						{
-							"id": "twKGWZ5JSNPpdCEyL",
+							"id": "twzfM4R1Uh3HzSyNC",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tVKcKQGhh9NHMQOvi"
+							},
 							"name": "Uncongenial",
+							"reference": "B165, PU6:20",
 							"tags": [
-								"Physical"
+								"Mental",
+								"Quirk",
+								"Social"
 							],
 							"base_points": -1,
 							"calc": {
@@ -1046,7 +1045,7 @@
 			"id": "T7gWuBNLEYf3P57Ek",
 			"name": "Female Troll",
 			"reference": "F111",
-			"notes": "Features: Night Vision 8 (visually impaired by day)",
+			"local_notes": "Features: Night Vision 8 (visually impaired by day)",
 			"ancestry": "Human",
 			"container_type": "ancestry",
 			"children": [
@@ -1075,7 +1074,8 @@
 							"can_level": true,
 							"levels": 2,
 							"calc": {
-								"points": -40
+								"points": -40,
+								"current_level": 2
 							}
 						},
 						{
@@ -1099,7 +1099,8 @@
 							"can_level": true,
 							"levels": 4,
 							"calc": {
-								"points": 40
+								"points": 40,
+								"current_level": 4
 							}
 						},
 						{
@@ -1124,7 +1125,8 @@
 							"can_level": true,
 							"levels": 2,
 							"calc": {
-								"points": 10
+								"points": 10,
+								"current_level": 2
 							}
 						},
 						{
@@ -1141,21 +1143,21 @@
 									"id": "mQWks2NLhvc-3-5KT",
 									"name": "No Fine Manipulators",
 									"reference": "B15",
-									"cost": -40,
+									"cost_adj": "-40%",
 									"disabled": true
 								},
 								{
 									"id": "mRk_7uIHehyfXQn5k",
 									"name": "Size",
 									"reference": "B15",
-									"cost": -10,
+									"cost_adj": "-10%",
 									"levels": 1
 								},
 								{
 									"id": "mS58PN-KBC3MNTvqS",
 									"name": "Super-Effort",
 									"reference": "SU24",
-									"cost": 300,
+									"cost_adj": "300%",
 									"disabled": true
 								}
 							],
@@ -1171,7 +1173,8 @@
 							"can_level": true,
 							"levels": 5,
 							"calc": {
-								"points": 45
+								"points": 45,
+								"current_level": 5
 							}
 						},
 						{
@@ -1191,7 +1194,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 0
+								"points": 0,
+								"current_level": 1
 							}
 						}
 					],
@@ -1223,7 +1227,8 @@
 							"can_level": true,
 							"levels": 2,
 							"calc": {
-								"points": 4
+								"points": 4,
+								"current_level": 2
 							}
 						},
 						{
@@ -1253,7 +1258,8 @@
 							"can_level": true,
 							"levels": 2,
 							"calc": {
-								"points": 4
+								"points": 4,
+								"current_level": 2
 							}
 						},
 						{
@@ -1270,14 +1276,14 @@
 									"id": "m7GdGRCahbYC8eVMj",
 									"name": "Force Field",
 									"reference": "B47",
-									"cost": 20,
+									"cost_adj": "20%",
 									"disabled": true
 								},
 								{
 									"id": "mrWaLmqq_M6SQnNNa",
 									"name": "Hardened",
 									"reference": "B47",
-									"cost": 20,
+									"cost_adj": "20%",
 									"levels": 1,
 									"disabled": true
 								},
@@ -1285,154 +1291,153 @@
 									"id": "mtIm4qgjjFUYRO68-",
 									"name": "Absorption",
 									"reference": "B46",
-									"notes": "Enhances @Trait@",
-									"cost": 80,
+									"local_notes": "Enhances @Trait@",
+									"cost_adj": "80%",
 									"disabled": true
 								},
 								{
 									"id": "mIq2-5VUsz0mqwosy",
 									"name": "Absorption",
 									"reference": "B46",
-									"notes": "Healing only",
-									"cost": 80,
+									"local_notes": "Healing only",
+									"cost_adj": "80%",
 									"disabled": true
 								},
 								{
 									"id": "m1g_aSMnP8AG31j0v",
 									"name": "Absorption",
 									"reference": "B46",
-									"notes": "Enhances any trait",
-									"cost": 100,
+									"local_notes": "Enhances any trait",
+									"cost_adj": "100%",
 									"disabled": true
 								},
 								{
 									"id": "mXhKk1FTdPlCewldc",
 									"name": "Reflection",
 									"reference": "B47",
-									"cost": 100,
+									"cost_adj": "100%",
 									"disabled": true
 								},
 								{
 									"id": "m6nzc_Ek8nOkSvTbs",
 									"name": "Bane",
 									"reference": "H14",
-									"notes": "@Rare@",
-									"cost": -1,
-									"cost_type": "points",
+									"local_notes": "@Rare@",
+									"cost_adj": "-1",
 									"disabled": true
 								},
 								{
 									"id": "mQFuUuIx4CfJ0uCwI",
 									"name": "Bane",
 									"reference": "H14",
-									"notes": "@Occasional@",
-									"cost": -5,
+									"local_notes": "@Occasional@",
+									"cost_adj": "-5%",
 									"disabled": true
 								},
 								{
 									"id": "m3v2Y8peE6Rgbvj0M",
 									"name": "Bane",
 									"reference": "H14",
-									"notes": "@Common@",
-									"cost": -10,
+									"local_notes": "@Common@",
+									"cost_adj": "-10%",
 									"disabled": true
 								},
 								{
 									"id": "mvOuHDI5GprSKN-sJ",
 									"name": "Bane",
 									"reference": "H14",
-									"notes": "@Very Common@",
-									"cost": -15,
+									"local_notes": "@Very Common@",
+									"cost_adj": "-15%",
 									"disabled": true
 								},
 								{
 									"id": "mEY_YaSIOZIMOMA8L",
 									"name": "Directional",
 									"reference": "B47",
-									"notes": "Front",
-									"cost": -20,
+									"local_notes": "Front",
+									"cost_adj": "-20%",
 									"disabled": true
 								},
 								{
 									"id": "mRFfwi9aKZyBjlGa7",
 									"name": "Flexible",
 									"reference": "B47",
-									"cost": -20,
+									"cost_adj": "-20%",
 									"disabled": true
 								},
 								{
 									"id": "m19aG8EVTkS1DTahJ",
 									"name": "Limited",
 									"reference": "B46",
-									"notes": "@Very Common Attack Form@",
-									"cost": -20,
+									"local_notes": "@Very Common Attack Form@",
+									"cost_adj": "-20%",
 									"disabled": true
 								},
 								{
 									"id": "mGHHs3DH-2tiLxZGO",
 									"name": "Semi-Ablative",
 									"reference": "B47",
-									"cost": -20,
+									"cost_adj": "-20%",
 									"disabled": true
 								},
 								{
 									"id": "m-PkUH8VJJ4r4EbCB",
 									"name": "Can't wear armor",
 									"reference": "B47",
-									"cost": -40,
+									"cost_adj": "-40%",
 									"disabled": true
 								},
 								{
 									"id": "moTX4LEQ2OnGpdybw",
 									"name": "Directional",
 									"reference": "B47",
-									"notes": "@Direction: Back, Right, Left, Top or Underside@",
-									"cost": -40,
+									"local_notes": "@Direction: Back, Right, Left, Top or Underside@",
+									"cost_adj": "-40%",
 									"disabled": true
 								},
 								{
 									"id": "mhXYVJlfewVpVjhU9",
 									"name": "Limited",
 									"reference": "B46",
-									"notes": "@Common Attack Form@",
-									"cost": -40,
+									"local_notes": "@Common Attack Form@",
+									"cost_adj": "-40%",
 									"disabled": true
 								},
 								{
 									"id": "mbykuc2l1LczKZ7dW",
 									"name": "Tough Skin",
-									"notes": "Effects that just require skin contact or a scratch ignore this DR",
-									"cost": -40,
+									"local_notes": "Effects that just require skin contact or a scratch ignore this DR",
+									"cost_adj": "-40%",
 									"disabled": true
 								},
 								{
 									"id": "mB7wi9IqSu3nQtQ4K",
 									"name": "Limited",
 									"reference": "B46",
-									"notes": "@Occasional Attack Form@",
-									"cost": -60,
+									"local_notes": "@Occasional Attack Form@",
+									"cost_adj": "-60%",
 									"disabled": true
 								},
 								{
 									"id": "mAuv6ghGmV5W9UuX9",
 									"name": "Ablative",
 									"reference": "B47",
-									"cost": -80,
+									"cost_adj": "-80%",
 									"disabled": true
 								},
 								{
 									"id": "mPs8zh6P2DuTOhfB7",
 									"name": "Limited",
 									"reference": "B46",
-									"notes": "@Rare Attack Form@",
-									"cost": -80,
+									"local_notes": "@Rare Attack Form@",
+									"cost_adj": "-80%",
 									"disabled": true
 								},
 								{
 									"id": "mfX8NLHjLdk2Ypbtl",
 									"name": "Laminate",
 									"reference": "RSWL18",
-									"cost": 10,
+									"cost_adj": "10%",
 									"disabled": true
 								}
 							],
@@ -1562,7 +1567,8 @@
 							"can_level": true,
 							"levels": 2,
 							"calc": {
-								"points": 10
+								"points": 10,
+								"current_level": 2
 							}
 						},
 						{
@@ -1579,14 +1585,14 @@
 									"id": "mqPlm8xnnIadHl1RF",
 									"name": "Emotion Sense",
 									"reference": "B49",
-									"cost": 50,
+									"cost_adj": "50%",
 									"disabled": true
 								},
 								{
 									"id": "mHtDT2sbNv6C6lfUb",
 									"name": "Profiling",
 									"reference": "P47",
-									"cost": 50,
+									"cost_adj": "50%",
 									"disabled": true
 								}
 							],
@@ -1608,7 +1614,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 2
+								"points": 2,
+								"current_level": 1
 							}
 						},
 						{
@@ -1623,7 +1630,8 @@
 							"can_level": true,
 							"levels": 4,
 							"calc": {
-								"points": 8
+								"points": 8,
+								"current_level": 4
 							}
 						},
 						{
@@ -1639,57 +1647,57 @@
 								{
 									"id": "mcgEhXiXewUyOpVgF",
 									"name": "Dance",
-									"cost": -40,
+									"cost_adj": "-40%",
 									"affects": "levels_only",
 									"disabled": true
 								},
 								{
 									"id": "mcFH6P6HteJY7q88Z",
 									"name": "Dark-Aspected",
-									"cost": -50,
+									"cost_adj": "-50%",
 									"affects": "levels_only",
 									"disabled": true
 								},
 								{
 									"id": "mlyVyu_dfcOLA1tC-",
 									"name": "Day-Aspected",
-									"cost": -40,
+									"cost_adj": "-40%",
 									"affects": "levels_only",
 									"disabled": true
 								},
 								{
 									"id": "mPhn5PgYAOEeSqRPo",
 									"name": "Musical",
-									"cost": -50,
+									"cost_adj": "-50%",
 									"affects": "levels_only",
 									"disabled": true
 								},
 								{
 									"id": "mZ5lJgiM4gCr0-AFi",
 									"name": "Night-Aspected",
-									"cost": -40,
+									"cost_adj": "-40%",
 									"affects": "levels_only",
 									"disabled": true
 								},
 								{
 									"id": "mf6HYl8-Giwat78np",
 									"name": "One College",
-									"notes": "@College@",
-									"cost": -40,
+									"local_notes": "@College@",
+									"cost_adj": "-40%",
 									"affects": "levels_only",
 									"disabled": true
 								},
 								{
 									"id": "mRXYngSFnH4TpKnFH",
 									"name": "Solitary",
-									"cost": -40,
+									"cost_adj": "-40%",
 									"affects": "levels_only",
 									"disabled": true
 								},
 								{
 									"id": "mlVsvfu4IfF1yuGMs",
 									"name": "Song",
-									"cost": -40,
+									"cost_adj": "-40%",
 									"affects": "levels_only",
 									"disabled": true
 								}
@@ -1717,7 +1725,8 @@
 							"can_level": true,
 							"levels": 4,
 							"calc": {
-								"points": 45
+								"points": 45,
+								"current_level": 4
 							}
 						},
 						{
@@ -1733,13 +1742,12 @@
 									"id": "mE5t3yd1iRNWRUSDK",
 									"name": "Photographic",
 									"reference": "B51",
-									"cost": 5,
-									"cost_type": "points"
+									"cost_adj": "5"
 								},
 								{
 									"id": "m7E6yIy1mlrqx2MiQ",
 									"name": "Preparation Required: 1 Hour",
-									"cost": -50
+									"cost_adj": "-50%"
 								}
 							],
 							"base_points": 5,
@@ -1781,107 +1789,93 @@
 								{
 									"id": "mF2-DzcCmtC02fk8O",
 									"name": "Universal",
-									"cost": 25,
+									"cost_adj": "25%",
 									"disabled": true
 								},
 								{
 									"id": "mehPk_9kUC_QTWrk_",
 									"name": "Off-the-Shelf Looks",
-									"cost": -50,
+									"cost_adj": "-50%",
 									"disabled": true
 								},
 								{
 									"id": "mpdQVG0voMy04f0kF",
 									"name": "Androgynous",
-									"cost_type": "points",
 									"disabled": true
 								},
 								{
 									"id": "mCl110lOA528mehqP",
 									"name": "Impressive",
-									"cost_type": "points",
 									"disabled": true
 								},
 								{
 									"id": "mcsFwA4KHdq31OQKN",
 									"name": "Attractive",
-									"cost": 4,
-									"cost_type": "points",
+									"cost_adj": "4",
 									"disabled": true
 								},
 								{
 									"id": "mdEyOh8FsBqaJtuxP",
 									"name": "Average",
-									"cost_type": "points",
 									"disabled": true
 								},
 								{
 									"id": "mPSF65IjZO2oKKkKt",
 									"name": "Horrific",
-									"cost": -24,
-									"cost_type": "points",
+									"cost_adj": "-24",
 									"disabled": true
 								},
 								{
 									"id": "m6VWDsGGtEk6vow1r",
 									"name": "Monstrous",
-									"cost": -20,
-									"cost_type": "points",
+									"cost_adj": "-20",
 									"disabled": true
 								},
 								{
 									"id": "mjnIv76Y-a2PGjOnb",
 									"name": "Hideous",
-									"cost": -16,
-									"cost_type": "points",
+									"cost_adj": "-16",
 									"disabled": true
 								},
 								{
 									"id": "m1Qpb4ZW1exm5BNcv",
 									"name": "Ugly",
-									"cost": -8,
-									"cost_type": "points"
+									"cost_adj": "-8"
 								},
 								{
 									"id": "mpznDzVrkzrZDK9M0",
 									"name": "Unattractive",
-									"cost": -4,
-									"cost_type": "points",
+									"cost_adj": "-4",
 									"disabled": true
 								},
 								{
 									"id": "m5oZK8ngXSRLzNM-L",
 									"name": "Handsome",
-									"cost": 12,
-									"cost_type": "points",
+									"cost_adj": "12",
 									"disabled": true
 								},
 								{
 									"id": "m1wuaH-uDvO9YlDTd",
 									"name": "Beautiful",
-									"cost": 12,
-									"cost_type": "points",
+									"cost_adj": "12",
 									"disabled": true
 								},
 								{
 									"id": "mm0e4GDnBjSepKqtf",
 									"name": "Very Handsome",
-									"cost": 16,
-									"cost_type": "points",
+									"cost_adj": "16",
 									"disabled": true
 								},
 								{
 									"id": "mkdNqz-kdHJKll6_Q",
 									"name": "Very Beautiful",
-									"cost": 16,
-									"cost_type": "points",
+									"cost_adj": "16",
 									"disabled": true
 								},
 								{
 									"id": "mVuInB19WvKBe6MUN",
 									"name": "Transcendent",
-									"cost": 20,
-									"cost_type": "points",
+									"cost_adj": "20",
 									"disabled": true
 								}
 							],
@@ -1999,7 +1993,7 @@
 									"id": "mjoMm1-xQXOrSJEBZ",
 									"name": "Permanent Paralysis: Turn to Stone",
 									"reference": "B146",
-									"cost": 100
+									"cost_adj": "100%"
 								}
 							],
 							"base_points": -20,
@@ -2011,7 +2005,7 @@
 							"id": "thlaiFsazgGCS0nmi",
 							"name": "Odious Racial Habit",
 							"reference": "B22",
-							"notes": "Eats sapient beings",
+							"local_notes": "Eats sapient beings",
 							"tags": [
 								"Disadvantage",
 								"Physical"
@@ -2021,24 +2015,21 @@
 									"id": "mRBZW5LjItgwaD8V-",
 									"name": "-1 Reaction",
 									"reference": "B22",
-									"cost": -5,
-									"cost_type": "points",
+									"cost_adj": "-5",
 									"disabled": true
 								},
 								{
 									"id": "mDM3dJl27e7pw2kol",
 									"name": "-2 Reaction",
 									"reference": "B22",
-									"cost": -10,
-									"cost_type": "points",
+									"cost_adj": "-10",
 									"disabled": true
 								},
 								{
 									"id": "mVTMMI93mJL37kWxH",
 									"name": "-3 Reaction",
 									"reference": "B22",
-									"cost": -15,
-									"cost_type": "points"
+									"cost_adj": "-15"
 								}
 							],
 							"calc": {
@@ -2049,7 +2040,7 @@
 							"id": "tZ1qrrRe8tRWRtU49",
 							"name": "Social Stigma (Monster)",
 							"reference": "B155",
-							"notes": "-3 Reaction",
+							"local_notes": "-3 Reaction",
 							"tags": [
 								"Disadvantage",
 								"Social"
@@ -2082,10 +2073,18 @@
 							}
 						},
 						{
-							"id": "tMv0gvvO5bTQsoBqQ",
+							"id": "tZ1xJb2HxTevXv-W2",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tVKcKQGhh9NHMQOvi"
+							},
 							"name": "Uncongenial",
+							"reference": "B165, PU6:20",
 							"tags": [
-								"Physical"
+								"Mental",
+								"Quirk",
+								"Social"
 							],
 							"base_points": -1,
 							"calc": {
@@ -2106,7 +2105,7 @@
 	"notes": [
 		{
 			"id": "nQeVnYIiw8LVzUidL",
-			"text": "Errata: Under both the Male Troll and Female Troll templates, replace \"Appearance (Ugly; Not to Own Kind, -25%) [-6]\" with \"Appearance (Ugly) [-8]\". Lower the Male Troll template to 68 points; lower the Female Troll template to 63 points."
+			"markdown": "Errata: Under both the Male Troll and Female Troll templates, replace \"Appearance (Ugly; Not to Own Kind, -25%) [-6]\" with \"Appearance (Ugly) [-8]\". Lower the Male Troll template to 68 points; lower the Female Troll template to 63 points."
 		}
 	]
 }

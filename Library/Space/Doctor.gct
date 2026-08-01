@@ -32,7 +32,8 @@
 							"can_level": true,
 							"levels": 3,
 							"calc": {
-								"points": 60
+								"points": 60,
+								"current_level": 3
 							}
 						}
 					],
@@ -52,7 +53,7 @@
 									"id": "tliCkeypQxvZHs-MN",
 									"name": "High Manual Dexterity",
 									"reference": "B59",
-									"notes": "Up to 2",
+									"local_notes": "Up to 2",
 									"tags": [
 										"Advantage",
 										"Physical"
@@ -173,7 +174,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 5
+										"points": 5,
+										"current_level": 1
 									}
 								},
 								{
@@ -189,7 +191,7 @@
 											"id": "mEulHO2I4IOtkDFK5",
 											"name": "Inspired",
 											"reference": "P56",
-											"cost": 100,
+											"cost_adj": "100%",
 											"disabled": true
 										}
 									],
@@ -202,7 +204,7 @@
 									"id": "tOc7S-Kv6lV95ngKb",
 									"name": "Status",
 									"reference": "B28",
-									"notes": "Up to 2",
+									"local_notes": "Up to 2",
 									"tags": [
 										"Advantage",
 										"Social"
@@ -211,14 +213,15 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 5
+										"points": 5,
+										"current_level": 1
 									}
 								},
 								{
 									"id": "t9mKR-kRTX_PBpF9z",
 									"name": "Talent (Healer)",
 									"reference": "B90,PU3:11",
-									"notes": "Modern",
+									"local_notes": "Modern",
 									"tags": [
 										"Advantage",
 										"Mental",
@@ -250,19 +253,18 @@
 										{
 											"id": "mfdZeP_Y-ygHsZ6_B",
 											"name": "Reaction Bonus",
-											"notes": "Patients"
+											"local_notes": "Patients"
 										},
 										{
 											"id": "mdzxDYv41p0b9nVMQ",
 											"name": "Alternate Benefit",
-											"notes": "Bonus to HT rolls for a specific patient and condition if treated full time.",
+											"local_notes": "Bonus to HT rolls for a specific patient and condition if treated full time.",
 											"disabled": true
 										},
 										{
 											"id": "m5Qb9VJr0GMLvUvah",
 											"name": "Alternative Cost",
-											"cost": 1,
-											"cost_type": "points",
+											"cost_adj": "1",
 											"affects": "levels_only",
 											"disabled": true
 										}
@@ -391,7 +393,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 10
+										"points": 10,
+										"current_level": 1
 									}
 								},
 								{
@@ -407,7 +410,7 @@
 											"id": "mrYSMQWtPFQZ-QGLh",
 											"name": "Familiar Horrors",
 											"reference": "H20",
-											"cost": 50,
+											"cost_adj": "50%",
 											"disabled": true
 										}
 									],
@@ -443,69 +446,61 @@
 											"id": "mjkeI-pFrlGKsxjKo",
 											"name": "Dead Broke",
 											"reference": "B25",
-											"notes": "Starting wealth is $0",
-											"cost": -25,
-											"cost_type": "points",
+											"local_notes": "Starting wealth is $0",
+											"cost_adj": "-25",
 											"disabled": true
 										},
 										{
 											"id": "mN7J87jr-15Hu8lg8",
 											"name": "Poor",
 											"reference": "B25",
-											"notes": "Starting wealth is 1/5 average",
-											"cost": -15,
-											"cost_type": "points",
+											"local_notes": "Starting wealth is 1/5 average",
+											"cost_adj": "-15",
 											"disabled": true
 										},
 										{
 											"id": "m6oZ-VRvyzg1WSzUq",
 											"name": "Struggling",
 											"reference": "B25",
-											"notes": "Starting wealth is 1/2 average",
-											"cost": -10,
-											"cost_type": "points",
+											"local_notes": "Starting wealth is 1/2 average",
+											"cost_adj": "-10",
 											"disabled": true
 										},
 										{
 											"id": "m10YJxi3DIQh2wfii",
 											"name": "Average",
 											"reference": "B25",
-											"cost_type": "points",
 											"disabled": true
 										},
 										{
 											"id": "mWcYljTc25-YESV9k",
 											"name": "Comfortable",
 											"reference": "B25",
-											"notes": "Starting wealth is 2x average",
-											"cost": 10,
-											"cost_type": "points"
+											"local_notes": "Starting wealth is 2x average",
+											"cost_adj": "10"
 										},
 										{
 											"id": "moZyP-aSFGOvPxanV",
 											"name": "Wealthy",
 											"reference": "B25",
-											"notes": "Starting wealth is 5x average",
-											"cost": 20,
-											"cost_type": "points",
+											"local_notes": "Starting wealth is 5x average",
+											"cost_adj": "20",
 											"disabled": true
 										},
 										{
 											"id": "mmHgi9V3fgeAieCJ3",
 											"name": "Very Wealthy",
 											"reference": "B25",
-											"notes": "Starting wealth is 20x average",
-											"cost": 30,
-											"cost_type": "points",
+											"local_notes": "Starting wealth is 20x average",
+											"cost_adj": "30",
 											"disabled": true
 										},
 										{
 											"id": "mRjZ0bjpt-hwC8aK5",
 											"name": "Filthy Rich",
 											"reference": "B25",
-											"notes": "Starting wealth is 100x average",
-											"cost": 50,
-											"cost_type": "points",
+											"local_notes": "Starting wealth is 100x average",
+											"cost_adj": "50",
 											"disabled": true
 										}
 									],
@@ -583,49 +578,42 @@
 										{
 											"id": "mD8-Bgv8pWzSLFtH0",
 											"name": "FR: 6",
-											"cost": -2,
-											"cost_type": "points",
+											"cost_adj": "-2",
 											"disabled": true
 										},
 										{
 											"id": "mbn_vWHwMtQGWIIxC",
 											"name": "FR: 9",
-											"cost": -5,
-											"cost_type": "points",
+											"cost_adj": "-5",
 											"disabled": true
 										},
 										{
 											"id": "m5KH3Q4vWgvOVgrWW",
 											"name": "FR: 12",
-											"cost": -10,
-											"cost_type": "points"
+											"cost_adj": "-10"
 										},
 										{
 											"id": "mfzetjF7zG3P5lt55",
 											"name": "FR: 15",
-											"cost": -15,
-											"cost_type": "points",
+											"cost_adj": "-15",
 											"disabled": true
 										},
 										{
 											"id": "meM5h-Aio_WMytc29",
 											"name": "Extremely Hazardous",
-											"cost": -5,
-											"cost_type": "points",
+											"cost_adj": "-5",
 											"disabled": true
 										},
 										{
 											"id": "mYKSnqJcrpY-GPHYa",
 											"name": "Involuntary",
-											"cost": -5,
-											"cost_type": "points",
+											"cost_adj": "-5",
 											"disabled": true
 										},
 										{
 											"id": "mzldYE4Hm39O0Wa8v",
 											"name": "Nonhazardous",
-											"cost": 5,
-											"cost_type": "points"
+											"cost_adj": "5"
 										}
 									],
 									"calc": {
@@ -673,7 +661,7 @@
 											"id": "mmE41sSjcomGLfqXz",
 											"name": "Species-Specific",
 											"reference": "UT32",
-											"cost": -80,
+											"cost_adj": "-80%",
 											"disabled": true
 										}
 									],
@@ -695,7 +683,7 @@
 											"id": "mNsYB8iVgkPfvJxtL",
 											"name": "Species-Specific",
 											"reference": "UT32",
-											"cost": -80,
+											"cost_adj": "-80%",
 											"disabled": true
 										}
 									],
@@ -1251,7 +1239,7 @@
 					"id": "Sf-5_AxXTUlBa1evX",
 					"name": "Field Medic",
 					"reference": "S229",
-					"notes": "Choose any other templaet and add the following skills",
+					"local_notes": "Choose any other templaet and add the following skills",
 					"children": [
 						{
 							"id": "sKCGG4ozgg9y9f-ka",

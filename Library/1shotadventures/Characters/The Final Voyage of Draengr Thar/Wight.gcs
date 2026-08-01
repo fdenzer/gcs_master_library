@@ -41,7 +41,7 @@
 				"type": "integer",
 				"name": "ST",
 				"full_name": "Strength",
-				"attribute_base": "10",
+				"base": "10",
 				"cost_per_point": 10,
 				"cost_adj_percent_per_sm": 10
 			},
@@ -50,7 +50,7 @@
 				"type": "integer",
 				"name": "DX",
 				"full_name": "Dexterity",
-				"attribute_base": "10",
+				"base": "10",
 				"cost_per_point": 20
 			},
 			{
@@ -58,7 +58,7 @@
 				"type": "integer",
 				"name": "IQ",
 				"full_name": "Intelligence",
-				"attribute_base": "10",
+				"base": "10",
 				"cost_per_point": 20
 			},
 			{
@@ -66,21 +66,21 @@
 				"type": "integer",
 				"name": "HT",
 				"full_name": "Health",
-				"attribute_base": "10",
+				"base": "10",
 				"cost_per_point": 10
 			},
 			{
 				"id": "will",
 				"type": "integer",
 				"name": "Will",
-				"attribute_base": "$iq",
+				"base": "$iq",
 				"cost_per_point": 5
 			},
 			{
 				"id": "fright_check",
 				"type": "integer",
 				"name": "Fright Check",
-				"attribute_base": "$will",
+				"base": "$will",
 				"cost_per_point": 2
 			},
 			{
@@ -88,49 +88,49 @@
 				"type": "integer",
 				"name": "Per",
 				"full_name": "Perception",
-				"attribute_base": "$iq",
+				"base": "$iq",
 				"cost_per_point": 5
 			},
 			{
 				"id": "vision",
 				"type": "integer",
 				"name": "Vision",
-				"attribute_base": "$per",
+				"base": "$per",
 				"cost_per_point": 2
 			},
 			{
 				"id": "hearing",
 				"type": "integer",
 				"name": "Hearing",
-				"attribute_base": "$per",
+				"base": "$per",
 				"cost_per_point": 2
 			},
 			{
 				"id": "taste_smell",
 				"type": "integer",
 				"name": "Taste \u0026 Smell",
-				"attribute_base": "$per",
+				"base": "$per",
 				"cost_per_point": 2
 			},
 			{
 				"id": "touch",
 				"type": "integer",
 				"name": "Touch",
-				"attribute_base": "$per",
+				"base": "$per",
 				"cost_per_point": 2
 			},
 			{
 				"id": "basic_speed",
 				"type": "decimal",
 				"name": "Basic Speed",
-				"attribute_base": "($dx+$ht)/4",
+				"base": "($dx + $ht) / 4",
 				"cost_per_point": 20
 			},
 			{
 				"id": "basic_move",
 				"type": "integer",
 				"name": "Basic Move",
-				"attribute_base": "floor($basic_speed)",
+				"base": "Math.floor($basic_speed)",
 				"cost_per_point": 5
 			},
 			{
@@ -138,12 +138,12 @@
 				"type": "pool",
 				"name": "FP",
 				"full_name": "Fatigue Points",
-				"attribute_base": "$ht",
+				"base": "$ht",
 				"cost_per_point": 3,
 				"thresholds": [
 					{
 						"state": "Unconscious",
-						"expression": "-$fp",
+						"value": "-$fp",
 						"ops": [
 							"halve_move",
 							"halve_dodge",
@@ -152,7 +152,7 @@
 					},
 					{
 						"state": "Collapse",
-						"expression": "0",
+						"value": "0",
 						"explanation": "Roll vs. Will to do anything besides talk or rest; failure causes unconsciousness\nEach FP you lose below 0 also causes 1 HP of injury\nMove, Dodge and ST are halved (B426)",
 						"ops": [
 							"halve_move",
@@ -162,7 +162,7 @@
 					},
 					{
 						"state": "Tired",
-						"expression": "round($fp/3)",
+						"value": "Math.round($fp / 3)",
 						"explanation": "Move, Dodge and ST are halved (B426)",
 						"ops": [
 							"halve_move",
@@ -172,11 +172,11 @@
 					},
 					{
 						"state": "Tiring",
-						"expression": "$fp-1"
+						"value": "$fp - 1"
 					},
 					{
 						"state": "Rested",
-						"expression": "$fp"
+						"value": "$fp"
 					}
 				]
 			},
@@ -185,13 +185,13 @@
 				"type": "pool",
 				"name": "HP",
 				"full_name": "Hit Points",
-				"attribute_base": "$st",
+				"base": "$st",
 				"cost_per_point": 2,
 				"cost_adj_percent_per_sm": 10,
 				"thresholds": [
 					{
 						"state": "Dead",
-						"expression": "round(-$hp*5)",
+						"value": "Math.round(-$hp * 5)",
 						"ops": [
 							"halve_move",
 							"halve_dodge"
@@ -199,7 +199,7 @@
 					},
 					{
 						"state": "Dying #4",
-						"expression": "round(-$hp*4)",
+						"value": "Math.round(-$hp * 4)",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-4 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -208,7 +208,7 @@
 					},
 					{
 						"state": "Dying #3",
-						"expression": "round(-$hp*3)",
+						"value": "Math.round(-$hp * 3)",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-3 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -217,7 +217,7 @@
 					},
 					{
 						"state": "Dying #2",
-						"expression": "round(-$hp*2)",
+						"value": "Math.round(-$hp * 2)",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-2 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -226,7 +226,7 @@
 					},
 					{
 						"state": "Dying #1",
-						"expression": "-$hp",
+						"value": "-$hp",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-1 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -235,7 +235,7 @@
 					},
 					{
 						"state": "Collapse",
-						"expression": "0",
+						"value": "0",
 						"explanation": "Roll vs. HT every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -244,7 +244,7 @@
 					},
 					{
 						"state": "Reeling",
-						"expression": "round($hp/3)",
+						"value": "Math.round($hp / 3)",
 						"explanation": "Move and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -253,11 +253,11 @@
 					},
 					{
 						"state": "Wounded",
-						"expression": "$hp-1"
+						"value": "$hp - 1"
 					},
 					{
 						"state": "Healthy",
-						"expression": "$hp"
+						"value": "$hp"
 					}
 				]
 			}
@@ -454,8 +454,7 @@
 		"modifiers_display": "inline",
 		"notes_display": "inline",
 		"skill_level_adj_display": "tooltip",
-		"show_spell_adj": true,
-		"exclude_unspent_points_from_total": false
+		"show_spell_adj": true
 	},
 	"attributes": [
 		{
@@ -595,32 +594,28 @@
 					"id": "mqZkvabHvezZ_7ZTe",
 					"name": "Scope: Common",
 					"reference": "B140",
-					"cost": -5,
-					"cost_type": "points",
+					"cost_adj": "-5",
 					"disabled": true
 				},
 				{
 					"id": "mb40EAghyAIjtfqiP",
 					"name": "Scope: Occasional",
 					"reference": "B140",
-					"cost": -2,
-					"cost_type": "points",
+					"cost_adj": "-2",
 					"disabled": true
 				},
 				{
 					"id": "mgsflDtj_0QRr_AE3",
 					"name": "Scope: Rare",
 					"reference": "B140",
-					"cost": -1,
-					"cost_type": "points",
+					"cost_adj": "-1",
 					"disabled": true
 				},
 				{
 					"id": "mYnZj40_yZ8EHJeHZ",
 					"name": "Scope: Anyone unlike you",
 					"reference": "B140",
-					"cost": -10,
-					"cost_type": "points",
+					"cost_adj": "-10",
 					"disabled": true
 				}
 			],
@@ -645,6 +640,7 @@
 			"weapons": [
 				{
 					"id": "wOMWAJTkFtKbwa0SR",
+					"sv": 1,
 					"damage": {
 						"type": "cr",
 						"st": "thr",
@@ -668,6 +664,7 @@
 				},
 				{
 					"id": "wv5GvrLanq658EFsf",
+					"sv": 1,
 					"damage": {
 						"type": "cr",
 						"st": "thr",
@@ -701,6 +698,7 @@
 				},
 				{
 					"id": "wIh3RchXNEDsO_UQZ",
+					"sv": 1,
 					"damage": {
 						"type": "cr",
 						"st": "thr"
@@ -750,14 +748,14 @@
 				{
 					"id": "mMJvAntZej4a4ZrFT",
 					"name": "Can see colors in the dark",
-					"cost": 20,
+					"cost_adj": "20%",
 					"disabled": true
 				},
 				{
 					"id": "mbWZeRGqTtmReVpYu",
 					"name": "Hypersensory",
 					"reference": "P46",
-					"cost": 40,
+					"cost_adj": "40%",
 					"disabled": true
 				}
 			],
@@ -780,14 +778,14 @@
 					"id": "mK8R9fPMWHeGE4_6l",
 					"name": "Force Field",
 					"reference": "B47",
-					"cost": 20,
+					"cost_adj": "20%",
 					"disabled": true
 				},
 				{
 					"id": "mmUhqJsWUp_FZ60vW",
 					"name": "Hardened",
 					"reference": "B47",
-					"cost": 20,
+					"cost_adj": "20%",
 					"levels": 1,
 					"disabled": true
 				},
@@ -795,160 +793,159 @@
 					"id": "mFSUrS3AqfkgFf8G3",
 					"name": "Absorption",
 					"reference": "B46",
-					"notes": "Enhances @Trait@",
-					"cost": 80,
+					"local_notes": "Enhances @Trait@",
+					"cost_adj": "80%",
 					"disabled": true
 				},
 				{
 					"id": "ma6NjdcjoFpew8hK6",
 					"name": "Absorption",
 					"reference": "B46",
-					"notes": "Healing only",
-					"cost": 80,
+					"local_notes": "Healing only",
+					"cost_adj": "80%",
 					"disabled": true
 				},
 				{
 					"id": "mSrJmKhHcXiIehSWZ",
 					"name": "Absorption",
 					"reference": "B46",
-					"notes": "Enhances any trait",
-					"cost": 100,
+					"local_notes": "Enhances any trait",
+					"cost_adj": "100%",
 					"disabled": true
 				},
 				{
 					"id": "mevitrH63FHTVO359",
 					"name": "Reflection",
 					"reference": "B47",
-					"cost": 100,
+					"cost_adj": "100%",
 					"disabled": true
 				},
 				{
 					"id": "mKjCNXbk5LlPgiu5M",
 					"name": "Bane",
 					"reference": "H14",
-					"notes": "@Rare@",
-					"cost": -1,
-					"cost_type": "points",
+					"local_notes": "@Rare@",
+					"cost_adj": "-1",
 					"disabled": true
 				},
 				{
 					"id": "mpxDWuKYf9gSQw7ce",
 					"name": "Bane",
 					"reference": "H14",
-					"notes": "@Occasional@",
-					"cost": -5,
+					"local_notes": "@Occasional@",
+					"cost_adj": "-5%",
 					"disabled": true
 				},
 				{
 					"id": "mGkUlqMrJ9r32ud-G",
 					"name": "Bane",
 					"reference": "H14",
-					"notes": "@Common@",
-					"cost": -10,
+					"local_notes": "@Common@",
+					"cost_adj": "-10%",
 					"disabled": true
 				},
 				{
 					"id": "muHDNn_wqhHsq-1u1",
 					"name": "Bane",
 					"reference": "H14",
-					"notes": "@Very Common@",
-					"cost": -15,
+					"local_notes": "@Very Common@",
+					"cost_adj": "-15%",
 					"disabled": true
 				},
 				{
 					"id": "mHrF4ewZmggO25HUK",
 					"name": "Directional",
 					"reference": "B47",
-					"notes": "Front",
-					"cost": -20,
+					"local_notes": "Front",
+					"cost_adj": "-20%",
 					"disabled": true
 				},
 				{
 					"id": "mImEP8O7Hej3eC9qj",
 					"name": "Flexible",
 					"reference": "B47",
-					"cost": -20,
+					"cost_adj": "-20%",
 					"disabled": true
 				},
 				{
 					"id": "mAYNdpt121sOI3FrR",
 					"name": "Limited",
 					"reference": "B46",
-					"notes": "@Very Common Attack Form@",
-					"cost": -20,
+					"local_notes": "@Very Common Attack Form@",
+					"cost_adj": "-20%",
 					"disabled": true
 				},
 				{
 					"id": "m2zK79aAKpXYkfky_",
 					"name": "Semi-Ablative",
 					"reference": "B47",
-					"cost": -20,
+					"cost_adj": "-20%",
 					"disabled": true
 				},
 				{
 					"id": "m_f9TOBj99VBUZZBe",
 					"name": "Can't wear armor",
 					"reference": "B47",
-					"cost": -40,
+					"cost_adj": "-40%",
 					"disabled": true
 				},
 				{
 					"id": "mRy66k1Du8xvY1WIh",
 					"name": "Directional",
 					"reference": "B47",
-					"notes": "@Direction: Back, Right, Left, Top or Underside@",
-					"cost": -40,
+					"local_notes": "@Direction: Back, Right, Left, Top or Underside@",
+					"cost_adj": "-40%",
 					"disabled": true
 				},
 				{
 					"id": "mR8vhEf1rC_Dr7dqV",
 					"name": "Limited",
 					"reference": "B46",
-					"notes": "@Common Attack Form@",
-					"cost": -40,
+					"local_notes": "@Common Attack Form@",
+					"cost_adj": "-40%",
 					"disabled": true
 				},
 				{
 					"id": "mDCQhRVgCsjg1Rj6Y",
 					"name": "Tough Skin",
-					"notes": "Effects that just require skin contact or a scratch ignore this DR",
-					"cost": -40
+					"local_notes": "Effects that just require skin contact or a scratch ignore this DR",
+					"cost_adj": "-40%"
 				},
 				{
 					"id": "mVbhBoL_n8pdPTVKw",
 					"name": "Limited",
 					"reference": "B46",
-					"notes": "@Occasional Attack Form@",
-					"cost": -60,
+					"local_notes": "@Occasional Attack Form@",
+					"cost_adj": "-60%",
 					"disabled": true
 				},
 				{
 					"id": "m3d3QYNYoIovU7ag6",
 					"name": "Ablative",
 					"reference": "B47",
-					"cost": -80,
+					"cost_adj": "-80%",
 					"disabled": true
 				},
 				{
 					"id": "m7cOvt-02vuIIB_th",
 					"name": "Limited",
 					"reference": "B46",
-					"notes": "@Rare Attack Form@",
-					"cost": -80,
+					"local_notes": "@Rare Attack Form@",
+					"cost_adj": "-80%",
 					"disabled": true
 				},
 				{
 					"id": "msWMdYQPAODdlhru7",
 					"name": "Laminate",
 					"reference": "RSWL18",
-					"cost": 10,
+					"cost_adj": "10%",
 					"disabled": true
 				},
 				{
 					"id": "mpoa_IkfqS3JBZBoH",
 					"name": "Malediction-Proof",
 					"reference": "PSI14",
-					"cost": 50,
+					"cost_adj": "50%",
 					"disabled": true
 				},
 				{
@@ -961,7 +958,7 @@
 					"id": "mC1MFRhTHro9axnHL",
 					"name": "Partial (@Location, 1 level per -1 Per Hit Modifier, Torso is -10% thus level 1@)",
 					"reference": "B47",
-					"cost": -10,
+					"cost_adj": "-10%",
 					"disabled": true
 				}
 			],
@@ -1083,14 +1080,15 @@
 			"can_level": true,
 			"levels": 2,
 			"calc": {
-				"points": 6
+				"points": 6,
+				"current_level": 2
 			}
 		},
 		{
 			"id": "tKYOhMnGoRd8NxRQ2",
 			"name": "Silence",
 			"reference": "B85,P76",
-			"notes": "Bonuses help only when hearing is the only sense that can be used to detect you.",
+			"local_notes": "Bonuses help only when hearing is the only sense that can be used to detect you.",
 			"tags": [
 				"Advantage",
 				"Exotic",
@@ -1101,7 +1099,7 @@
 					"id": "mYEC7ADu9i8zPqyqe",
 					"name": "Dynamic",
 					"reference": "P76",
-					"cost": 40,
+					"cost_adj": "40%",
 					"disabled": true
 				}
 			],
@@ -1123,7 +1121,8 @@
 			"can_level": true,
 			"levels": 2,
 			"calc": {
-				"points": 10
+				"points": 10,
+				"current_level": 2
 			}
 		},
 		{
@@ -1139,8 +1138,7 @@
 					"id": "mFSMZNCOXfF5Sy6zl",
 					"name": "Attractive",
 					"reference": "B21",
-					"cost": 4,
-					"cost_type": "points",
+					"cost_adj": "4",
 					"features": [
 						{
 							"type": "reaction_bonus",
@@ -1154,15 +1152,13 @@
 					"id": "mIOld2c1w3EUU5wiu",
 					"name": "Average",
 					"reference": "B21",
-					"cost_type": "points",
 					"disabled": true
 				},
 				{
 					"id": "m2Qeulf9knS0j2Eft",
 					"name": "Beautiful",
 					"reference": "B21",
-					"cost": 12,
-					"cost_type": "points",
+					"cost_adj": "12",
 					"features": [
 						{
 							"type": "reaction_bonus",
@@ -1176,8 +1172,7 @@
 					"id": "mypUYR8GiTUco-Y4s",
 					"name": "Beautiful (Androgynous)",
 					"reference": "B21",
-					"cost": 12,
-					"cost_type": "points",
+					"cost_adj": "12",
 					"features": [
 						{
 							"type": "reaction_bonus",
@@ -1191,8 +1186,7 @@
 					"id": "mnod3hTaNHjQXSNBv",
 					"name": "Beautiful (Impressive)",
 					"reference": "B21",
-					"cost": 12,
-					"cost_type": "points",
+					"cost_adj": "12",
 					"features": [
 						{
 							"type": "reaction_bonus",
@@ -1206,8 +1200,7 @@
 					"id": "m6btwTB8ta9oCcAaS",
 					"name": "Handsome",
 					"reference": "B21",
-					"cost": 12,
-					"cost_type": "points",
+					"cost_adj": "12",
 					"features": [
 						{
 							"type": "reaction_bonus",
@@ -1221,8 +1214,7 @@
 					"id": "mrRzM-2YW05UP-pcL",
 					"name": "Handsome (Androgynous)",
 					"reference": "B21",
-					"cost": 12,
-					"cost_type": "points",
+					"cost_adj": "12",
 					"features": [
 						{
 							"type": "reaction_bonus",
@@ -1236,8 +1228,7 @@
 					"id": "mSEksEByZOwJOW6Yg",
 					"name": "Handsome (Impressive)",
 					"reference": "B21",
-					"cost": 12,
-					"cost_type": "points",
+					"cost_adj": "12",
 					"features": [
 						{
 							"type": "reaction_bonus",
@@ -1251,8 +1242,7 @@
 					"id": "mTnHn91UCOOrQB8mW",
 					"name": "Hideous",
 					"reference": "B21",
-					"cost": -16,
-					"cost_type": "points",
+					"cost_adj": "-16",
 					"features": [
 						{
 							"type": "reaction_bonus",
@@ -1266,8 +1256,7 @@
 					"id": "mnbaY4MlsyIoyqt9r",
 					"name": "Horrific",
 					"reference": "B21",
-					"cost": -24,
-					"cost_type": "points",
+					"cost_adj": "-24",
 					"features": [
 						{
 							"type": "reaction_bonus",
@@ -1281,15 +1270,13 @@
 					"id": "mh87bJlb8Vr0X8rj8",
 					"name": "Impressive",
 					"reference": "B21",
-					"cost_type": "points",
 					"disabled": true
 				},
 				{
 					"id": "m_NKVkUcUGj_CTjk7",
 					"name": "Monstrous",
 					"reference": "B21",
-					"cost": -20,
-					"cost_type": "points",
+					"cost_adj": "-20",
 					"features": [
 						{
 							"type": "reaction_bonus",
@@ -1303,16 +1290,15 @@
 					"id": "mVZRDLIJe6WT4-Szn",
 					"name": "Off-the-Shelf Looks",
 					"reference": "B21",
-					"notes": "Halves the usual reaction bonus - adjust manually",
-					"cost": -50,
+					"local_notes": "Halves the usual reaction bonus - adjust manually",
+					"cost_adj": "-50%",
 					"disabled": true
 				},
 				{
 					"id": "m2KeW37816wRhnzwM",
 					"name": "Transcendent",
 					"reference": "B21",
-					"cost": 20,
-					"cost_type": "points",
+					"cost_adj": "20",
 					"features": [
 						{
 							"type": "reaction_bonus",
@@ -1326,8 +1312,7 @@
 					"id": "mxMRUaDft6Axr7Duz",
 					"name": "Transcendent (Androgynous)",
 					"reference": "B21",
-					"cost": 20,
-					"cost_type": "points",
+					"cost_adj": "20",
 					"features": [
 						{
 							"type": "reaction_bonus",
@@ -1341,8 +1326,7 @@
 					"id": "mrpZzZy6gN2yi6iJD",
 					"name": "Transcendent (Impressive)",
 					"reference": "B21",
-					"cost": 20,
-					"cost_type": "points",
+					"cost_adj": "20",
 					"features": [
 						{
 							"type": "reaction_bonus",
@@ -1356,8 +1340,7 @@
 					"id": "m_51ScTpkYchSKV_K",
 					"name": "Ugly",
 					"reference": "B21",
-					"cost": -8,
-					"cost_type": "points",
+					"cost_adj": "-8",
 					"features": [
 						{
 							"type": "reaction_bonus",
@@ -1371,8 +1354,7 @@
 					"id": "mO1VZLJ3G47-J2FVZ",
 					"name": "Unattractive",
 					"reference": "B21",
-					"cost": -4,
-					"cost_type": "points",
+					"cost_adj": "-4",
 					"features": [
 						{
 							"type": "reaction_bonus",
@@ -1385,15 +1367,14 @@
 					"id": "mmQ31hYRideUD7SFG",
 					"name": "Universal",
 					"reference": "B21",
-					"cost": 25,
+					"cost_adj": "25%",
 					"disabled": true
 				},
 				{
 					"id": "mGjNzMx92aG1hewdA",
 					"name": "Very Beautiful",
 					"reference": "B21",
-					"cost": 16,
-					"cost_type": "points",
+					"cost_adj": "16",
 					"features": [
 						{
 							"type": "reaction_bonus",
@@ -1407,8 +1388,7 @@
 					"id": "ma-lrN289VC_1AlQD",
 					"name": "Very Beautiful (Androgynous)",
 					"reference": "B21",
-					"cost": 16,
-					"cost_type": "points",
+					"cost_adj": "16",
 					"features": [
 						{
 							"type": "reaction_bonus",
@@ -1422,8 +1402,7 @@
 					"id": "mY3VpWBR2WMO4cewg",
 					"name": "Very Beautiful (Impressive)",
 					"reference": "B21",
-					"cost": 16,
-					"cost_type": "points",
+					"cost_adj": "16",
 					"features": [
 						{
 							"type": "reaction_bonus",
@@ -1437,8 +1416,7 @@
 					"id": "mOenxL3fdpwUGe2aK",
 					"name": "Very Handsome",
 					"reference": "B21",
-					"cost": 16,
-					"cost_type": "points",
+					"cost_adj": "16",
 					"features": [
 						{
 							"type": "reaction_bonus",
@@ -1452,8 +1430,7 @@
 					"id": "mQck-uoshxu71niVm",
 					"name": "Very Handsome (Androgynous)",
 					"reference": "B21",
-					"cost": 16,
-					"cost_type": "points",
+					"cost_adj": "16",
 					"features": [
 						{
 							"type": "reaction_bonus",
@@ -1467,8 +1444,7 @@
 					"id": "mvsn4H04vux5XHeek",
 					"name": "Very Handsome (Impressive)",
 					"reference": "B21",
-					"cost": 16,
-					"cost_type": "points",
+					"cost_adj": "16",
 					"features": [
 						{
 							"type": "reaction_bonus",
@@ -1496,186 +1472,187 @@
 				{
 					"id": "mO_AKrVg93uQZlC_w",
 					"name": "Advantage; one point per level",
-					"cost": 10,
+					"cost_adj": "10%",
 					"levels": 1,
 					"disabled": true
 				},
 				{
 					"id": "mzIp5TNgmNz27IoEs",
 					"name": "Atribute Penalty; -1 to ST or HT per level",
-					"cost": 5,
+					"cost_adj": "5%",
 					"disabled": true
 				},
 				{
 					"id": "mrJBY_TRWCiDF7w8g",
 					"name": "Atribute Penalty; -1 to DX or IQ per level",
-					"cost": 10,
+					"cost_adj": "10%",
 					"disabled": true
 				},
 				{
 					"id": "mlD2AezlzWDQf0qxp",
 					"name": "Mortal Condition; Coma",
-					"cost": 250,
+					"cost_adj": "250%",
 					"disabled": true
 				},
 				{
 					"id": "mPs-0UA6LN838t7lz",
 					"name": "Mortal Condition; Heart Attack",
-					"cost": 300,
+					"cost_adj": "300%",
 					"disabled": true
 				},
 				{
 					"id": "mSHtFqg3zjvdU33eP",
 					"name": "Disadvantage; one point per level",
-					"cost": 1,
+					"cost_adj": "1%",
 					"disabled": true
 				},
 				{
 					"id": "mFn9Z_WIJYpLmhkzT",
 					"name": "Incapacitating Condition; Daze",
-					"cost": 50,
+					"cost_adj": "50%",
 					"disabled": true
 				},
 				{
 					"id": "mRYBCIYBz7Z6VEzHj",
 					"name": "Incapacitating Condition; Hallucination",
-					"cost": 50,
+					"cost_adj": "50%",
 					"disabled": true
 				},
 				{
 					"id": "mx3aGt-8v-sScaQOQ",
 					"name": "Incapacitating Condition; Retching",
-					"cost": 50,
+					"cost_adj": "50%",
 					"disabled": true
 				},
 				{
 					"id": "m_v7FnYDdap332rXv",
 					"name": "Incapacitating Condition; Agony",
-					"cost": 100,
+					"cost_adj": "100%",
 					"disabled": true
 				},
 				{
 					"id": "mcoVefIn2xxdOfydv",
 					"name": "Incapacitating Condition; Choking",
-					"cost": 100,
+					"cost_adj": "100%",
 					"disabled": true
 				},
 				{
 					"id": "mzb168kA1X4yrfi5c",
 					"name": "Incapacitating Condition; Ecstasy",
-					"cost": 100,
+					"cost_adj": "100%",
 					"disabled": true
 				},
 				{
 					"id": "mvEQaqxsgqt7WY57D",
 					"name": "Incapacitating Condition; Seizure",
-					"cost": 100
+					"cost_adj": "100%"
 				},
 				{
 					"id": "mDPoC9nPATdMvpZCp",
 					"name": "Incapacitating Condition; Paralysis",
-					"cost": 150,
+					"cost_adj": "150%",
 					"disabled": true
 				},
 				{
 					"id": "m9GXmxdv9YaCJlRTa",
 					"name": "Incapacitating Condition; Sleep",
-					"cost": 150,
+					"cost_adj": "150%",
 					"disabled": true
 				},
 				{
 					"id": "mBljIXNO8Oy9qT78p",
 					"name": "Incapacitating Condition; Unconsciousness",
-					"cost": 200,
+					"cost_adj": "200%",
 					"disabled": true
 				},
 				{
 					"id": "mKEdFPMBsEXxvsIR1",
 					"name": "Irritating Condition; Tipsy",
-					"cost": 10,
+					"cost_adj": "10%",
 					"disabled": true
 				},
 				{
 					"id": "mKnWeFAXyY-NggCNN",
 					"name": "Irritating Condition; Coughing",
-					"cost": 20,
+					"cost_adj": "20%",
 					"disabled": true
 				},
 				{
 					"id": "mbyPxwI4Y8LSV08Sm",
 					"name": "Irritating Condition; Drunk",
-					"cost": 20,
+					"cost_adj": "20%",
 					"disabled": true
 				},
 				{
 					"id": "mSxu2rT8X08AW7vkz",
 					"name": "Irritating Condition; Moderate Pain",
-					"cost": 20,
+					"cost_adj": "20%",
 					"disabled": true
 				},
 				{
 					"id": "mMgQsCS1Wilyw8Epx",
 					"name": "Irritating Condition; Euphoria",
-					"cost": 30,
+					"cost_adj": "30%",
 					"disabled": true
 				},
 				{
 					"id": "m4MTzwGqrq8lbzMTF",
 					"name": "Irritating Condition; Nauseated",
-					"cost": 30,
+					"cost_adj": "30%",
 					"disabled": true
 				},
 				{
 					"id": "m-7IDp7AoqH9C9YoI",
 					"name": "Irritating Condition; Severe Pain",
-					"cost": 40,
+					"cost_adj": "40%",
 					"disabled": true
 				},
 				{
 					"id": "mfTafOW9DmUrMF2XI",
 					"name": "Irritating Condition; Terrible Pain",
-					"cost": 60,
+					"cost_adj": "60%",
 					"disabled": true
 				},
 				{
 					"id": "m3hlpcEzTG47Nwi77",
 					"name": "Negated Advantage; one point per level",
-					"cost": 1,
+					"cost_adj": "1%",
 					"levels": 1,
 					"disabled": true
 				},
 				{
 					"id": "m51stEwSHDbidsIC6",
 					"name": "Stunning",
-					"cost": 10,
+					"cost_adj": "10%",
 					"disabled": true
 				},
 				{
 					"id": "m_tK1o6BbQ-JZ_UrK",
 					"name": "Cumulative",
-					"cost": 400,
+					"cost_adj": "400%",
 					"disabled": true
 				},
 				{
 					"id": "mLjIiRkTU1YBrxgUw",
 					"name": "Cancellation",
 					"reference": "PSI13",
-					"cost": 10,
+					"cost_adj": "10%",
 					"disabled": true
 				},
 				{
 					"id": "m6rjU_EvJNSocJon4",
 					"name": "Melee Attack",
 					"reference": "B112,P103",
-					"notes": "Reach C",
-					"cost": -30
+					"local_notes": "Reach C",
+					"cost_adj": "-30%"
 				}
 			],
 			"points_per_level": 10,
 			"can_level": true,
 			"levels": 1,
 			"calc": {
-				"points": 17
+				"points": 17,
+				"current_level": 1
 			}
 		},
 		{
@@ -1703,6 +1680,7 @@
 			"weapons": [
 				{
 					"id": "wfUBXgxx_M2yAUA4V",
+					"sv": 1,
 					"damage": {
 						"type": "cut",
 						"st": "thr",
@@ -1736,6 +1714,7 @@
 				},
 				{
 					"id": "w53rQczxjIF2a28dc",
+					"sv": 1,
 					"damage": {
 						"type": "cut",
 						"st": "thr"
@@ -1871,7 +1850,8 @@
 					"can_level": true,
 					"levels": 10,
 					"calc": {
-						"points": 10
+						"points": 10,
+						"current_level": 10
 					}
 				},
 				{
@@ -1912,14 +1892,15 @@
 			"can_level": true,
 			"levels": 2,
 			"calc": {
-				"points": 4
+				"points": 4,
+				"current_level": 2
 			}
 		},
 		{
 			"id": "teHsac8cq5V7Nyz7p",
 			"name": "Supernatural Durability",
 			"reference": "B89",
-			"notes": "Vulnerable to silver",
+			"local_notes": "Vulnerable to silver",
 			"tags": [
 				"Advantage",
 				"Physical",
@@ -2005,14 +1986,14 @@
 			"id": "es7FyIcRP2BqVUK6o",
 			"description": "Mail, Heavy Torso Armor",
 			"reference": "LTIA5",
-			"notes": "Don: 15 secs; Holdout: -3; Reaction Pen.-1; Flexible and susceptible to blunt trauma (p. B379); -2 DR vs. crushing.",
+			"local_notes": "Don: 15 secs; Holdout: -3; Reaction Pen.-1; Flexible and susceptible to blunt trauma (p. B379); -2 DR vs. crushing.",
 			"tech_level": "2",
 			"legality_class": "3",
 			"tags": [
 				"Body Armor"
 			],
-			"value": 1200,
-			"weight": "18 lb",
+			"base_value": "1200",
+			"base_weight": "18 lb",
 			"features": [
 				{
 					"type": "dr_bonus",
@@ -2039,7 +2020,9 @@
 			"quantity": 1,
 			"equipped": true,
 			"calc": {
+				"value": 1200,
 				"extended_value": 1200,
+				"weight": "18 lb",
 				"extended_weight": "18 lb"
 			}
 		}

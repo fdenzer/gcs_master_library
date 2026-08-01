@@ -30,7 +30,8 @@
 					"can_level": true,
 					"levels": 4,
 					"calc": {
-						"points": -40
+						"points": -40,
+						"current_level": 4
 					}
 				},
 				{
@@ -54,7 +55,8 @@
 					"can_level": true,
 					"levels": 1,
 					"calc": {
-						"points": 20
+						"points": 20,
+						"current_level": 1
 					}
 				},
 				{
@@ -78,7 +80,8 @@
 					"can_level": true,
 					"levels": 2,
 					"calc": {
-						"points": -40
+						"points": -40,
+						"current_level": 2
 					}
 				},
 				{
@@ -102,7 +105,8 @@
 					"can_level": true,
 					"levels": 1,
 					"calc": {
-						"points": 10
+						"points": 10,
+						"current_level": 1
 					}
 				},
 				{
@@ -132,7 +136,8 @@
 					"can_level": true,
 					"levels": 2,
 					"calc": {
-						"points": 0
+						"points": 0,
+						"current_level": 2
 					}
 				},
 				{
@@ -157,7 +162,8 @@
 					"can_level": true,
 					"levels": 3,
 					"calc": {
-						"points": 15
+						"points": 15,
+						"current_level": 3
 					}
 				},
 				{
@@ -181,7 +187,8 @@
 					"can_level": true,
 					"levels": 1,
 					"calc": {
-						"points": -3
+						"points": -3,
+						"current_level": 1
 					}
 				},
 				{
@@ -205,7 +212,8 @@
 					"can_level": true,
 					"levels": 2,
 					"calc": {
-						"points": 10
+						"points": 10,
+						"current_level": 2
 					}
 				},
 				{
@@ -229,7 +237,8 @@
 					"can_level": true,
 					"levels": 1,
 					"calc": {
-						"points": -5
+						"points": -5,
+						"current_level": 1
 					}
 				},
 				{
@@ -250,7 +259,7 @@
 					"id": "tEt7pPJ7fqOqEKEvp",
 					"name": "Reduced Consumption",
 					"reference": "B80",
-					"notes": "Cast-iron Stomach (-50%)",
+					"local_notes": "Cast-iron Stomach (-50%)",
 					"tags": [
 						"Advantage",
 						"Physical"
@@ -259,14 +268,15 @@
 					"can_level": true,
 					"levels": 2,
 					"calc": {
-						"points": 2
+						"points": 2,
+						"current_level": 2
 					}
 				},
 				{
 					"id": "tJjU20eqv5CRnnlS7",
 					"name": "Resistant",
 					"reference": "B81,P71,MA47",
-					"notes": "+3 to HT to resist ingested poisons and intestinal diseases",
+					"local_notes": "+3 to HT to resist ingested poisons and intestinal diseases",
 					"tags": [
 						"Advantage",
 						"Physical"
@@ -297,6 +307,7 @@
 					"weapons": [
 						{
 							"id": "wnW8YHHelytb1W8st",
+							"sv": 1,
 							"damage": {
 								"type": "cut",
 								"st": "thr",
@@ -443,7 +454,7 @@
 					"id": "t3zVqesjqrRozZIL7",
 					"name": "Social Stigma (Savage)",
 					"reference": "DF3:11",
-					"notes": "-2 reaction; -4 to skills; Denied entry to town on 6 or less",
+					"local_notes": "-2 reaction; -4 to skills; Denied entry to town on 6 or less",
 					"tags": [
 						"Disadvantage",
 						"Social"
@@ -487,23 +498,41 @@
 					}
 				},
 				{
-					"id": "tTv6W4z_xaBxIqmv4",
+					"id": "tbqew5QIdsXg2Z_cy",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Martial Arts/Martial Arts Traits.adq",
+						"id": "t1EQWxaQ-jHONu6CT"
+					},
 					"name": "Born Biter",
-					"reference": "FFK9",
-					"notes": "Can hold on and worry targets after a bite.  +3 for opponents to target your protruding snout.",
-					"tags": [
-						"Feature",
-						"Physical"
+					"reference": "MA115, DF3:15, DFRC2:53, FFK9, FUR15",
+					"local_notes": "Can hold on and worry targets after a bite (if not already permitted)",
+					"features": [
+						{
+							"type": "conditional_modifier",
+							"situation": "for attackers to hit your face, nose or jaw",
+							"amount": 1,
+							"per_level": true
+						},
+						{
+							"type": "conditional_modifier",
+							"situation": "to SM for determining what you can bite",
+							"amount": 1,
+							"per_level": true
+						}
 					],
+					"can_level": true,
+					"levels": 3,
 					"calc": {
-						"points": 0
+						"points": 0,
+						"current_level": 3
 					}
 				},
 				{
 					"id": "t1rfw5BY7XCoHDa4h",
 					"name": "Tail",
 					"reference": "FFK9",
-					"notes": "Not a manipulator or striker, requires armor modifications",
+					"local_notes": "Not a manipulator or striker, requires armor modifications",
 					"tags": [
 						"Feature",
 						"Physical"
@@ -516,10 +545,7 @@
 					"id": "ThzJdx6c86YtxhWKl",
 					"name": "Choose an optional lens",
 					"template_picker": {
-						"type": "count",
-						"qualifier": {
-							"qualifier": 1
-						}
+						"type": "count"
 					},
 					"children": [
 						{
@@ -547,14 +573,15 @@
 									"can_level": true,
 									"levels": 2,
 									"calc": {
-										"points": 10
+										"points": 10,
+										"current_level": 2
 									}
 								},
 								{
 									"id": "tHAu4eb90AOKrmv54",
 									"name": "Combat Reflexes",
 									"reference": "B43",
-									"notes": "Never freeze",
+									"local_notes": "Never freeze",
 									"tags": [
 										"Advantage",
 										"Mental"
@@ -639,7 +666,8 @@
 									"can_level": true,
 									"levels": 5,
 									"calc": {
-										"points": 10
+										"points": 10,
+										"current_level": 5
 									}
 								},
 								{
@@ -664,7 +692,8 @@
 									"can_level": true,
 									"levels": 5,
 									"calc": {
-										"points": 25
+										"points": 25,
+										"current_level": 5
 									}
 								},
 								{

@@ -6,7 +6,7 @@
 			"id": "Tuy2n__RS6ttylbCr",
 			"name": "Octosap II",
 			"reference": "THSUP102",
-			"notes": "2081; $35,000;160 lbs; 10 ft armspan; GenTech Pacifica",
+			"local_notes": "2081; $35,000;160 lbs; 10 ft armspan; GenTech Pacifica",
 			"tags": [
 				"Aquatic",
 				"Uplift"
@@ -32,7 +32,8 @@
 					"can_level": true,
 					"levels": 1,
 					"calc": {
-						"points": -10
+						"points": -10,
+						"current_level": 1
 					}
 				},
 				{
@@ -47,7 +48,7 @@
 						{
 							"id": "mdQGYTq574NpyaiNI",
 							"name": "No Fine Manipulators",
-							"cost": -40,
+							"cost_adj": "-40%",
 							"disabled": true
 						}
 					],
@@ -63,7 +64,8 @@
 					"can_level": true,
 					"levels": 4,
 					"calc": {
-						"points": 80
+						"points": 80,
+						"current_level": 4
 					}
 				},
 				{
@@ -86,7 +88,8 @@
 					"can_level": true,
 					"levels": 2,
 					"calc": {
-						"points": -40
+						"points": -40,
+						"current_level": 2
 					}
 				},
 				{
@@ -109,7 +112,8 @@
 					"can_level": true,
 					"levels": 2,
 					"calc": {
-						"points": 20
+						"points": 20,
+						"current_level": 2
 					}
 				},
 				{
@@ -134,7 +138,8 @@
 					"can_level": true,
 					"levels": 4,
 					"calc": {
-						"points": 20
+						"points": 20,
+						"current_level": 4
 					}
 				},
 				{
@@ -164,29 +169,29 @@
 							"id": "mk_Egu62C7p71p9qm",
 							"name": "Extended",
 							"reference": "B41",
-							"notes": "@Sense@",
-							"cost": 20,
+							"local_notes": "@Sense@",
+							"cost_adj": "20%",
 							"disabled": true
 						},
 						{
 							"id": "mmfzZDkizOXkAt1wG",
 							"name": "Always On",
 							"reference": "B41",
-							"cost": -10,
+							"cost_adj": "-10%",
 							"disabled": true
 						},
 						{
 							"id": "mZl9yVEl1z9HnT0Xo",
 							"name": "Controllable",
 							"reference": "P43",
-							"cost": 20,
+							"cost_adj": "20%",
 							"disabled": true
 						},
 						{
 							"id": "m-w7UKwErrFyt4LKe",
 							"name": "Dynamic",
 							"reference": "P43",
-							"cost": 40,
+							"cost_adj": "40%",
 							"disabled": true
 						}
 					],
@@ -194,7 +199,8 @@
 					"can_level": true,
 					"levels": 2,
 					"calc": {
-						"points": 10
+						"points": 10,
+						"current_level": 2
 					}
 				},
 				{
@@ -211,7 +217,7 @@
 							"id": "ma9g9boHHw69uobI7",
 							"name": "Engulfing",
 							"reference": "P45",
-							"cost": 60,
+							"cost_adj": "60%",
 							"disabled": true
 						}
 					],
@@ -234,14 +240,14 @@
 							"id": "mTyTRefZ9EXGnYpGC",
 							"name": "Force Field",
 							"reference": "B47",
-							"cost": 20,
+							"cost_adj": "20%",
 							"disabled": true
 						},
 						{
 							"id": "mevnRwdfL9l8BjPUL",
 							"name": "Hardened",
 							"reference": "B47",
-							"cost": 20,
+							"cost_adj": "20%",
 							"levels": 1,
 							"disabled": true
 						},
@@ -249,152 +255,151 @@
 							"id": "mBAWMeAxUJmgnC0WH",
 							"name": "Absorption",
 							"reference": "B46",
-							"notes": "Enhances @Trait@",
-							"cost": 80,
+							"local_notes": "Enhances @Trait@",
+							"cost_adj": "80%",
 							"disabled": true
 						},
 						{
 							"id": "mjMYzGw9dYXoZ8X_J",
 							"name": "Absorption",
 							"reference": "B46",
-							"notes": "Healing only",
-							"cost": 80,
+							"local_notes": "Healing only",
+							"cost_adj": "80%",
 							"disabled": true
 						},
 						{
 							"id": "m1iKrrBJYvc_0W63p",
 							"name": "Absorption",
 							"reference": "B46",
-							"notes": "Enhances any trait",
-							"cost": 100,
+							"local_notes": "Enhances any trait",
+							"cost_adj": "100%",
 							"disabled": true
 						},
 						{
 							"id": "m2IywxgcAs9D3EaP4",
 							"name": "Reflection",
 							"reference": "B47",
-							"cost": 100,
+							"cost_adj": "100%",
 							"disabled": true
 						},
 						{
 							"id": "mW-J163y9aKksvtHY",
 							"name": "Bane",
 							"reference": "H14",
-							"notes": "@Rare@",
-							"cost": -1,
-							"cost_type": "points",
+							"local_notes": "@Rare@",
+							"cost_adj": "-1",
 							"disabled": true
 						},
 						{
 							"id": "mAezMlcpe6J6xXeHL",
 							"name": "Bane",
 							"reference": "H14",
-							"notes": "@Occasional@",
-							"cost": -5,
+							"local_notes": "@Occasional@",
+							"cost_adj": "-5%",
 							"disabled": true
 						},
 						{
 							"id": "m0vJX9T9rfFAmSVY1",
 							"name": "Bane",
 							"reference": "H14",
-							"notes": "@Common@",
-							"cost": -10,
+							"local_notes": "@Common@",
+							"cost_adj": "-10%",
 							"disabled": true
 						},
 						{
 							"id": "mlx9YUiLhM-BYZWmE",
 							"name": "Bane",
 							"reference": "H14",
-							"notes": "@Very Common@",
-							"cost": -15,
+							"local_notes": "@Very Common@",
+							"cost_adj": "-15%",
 							"disabled": true
 						},
 						{
 							"id": "mXADjr3tsNviGwcBx",
 							"name": "Directional",
 							"reference": "B47",
-							"notes": "Front",
-							"cost": -20,
+							"local_notes": "Front",
+							"cost_adj": "-20%",
 							"disabled": true
 						},
 						{
 							"id": "m74pDSSBhNST8HKIb",
 							"name": "Flexible",
 							"reference": "B47",
-							"cost": -20
+							"cost_adj": "-20%"
 						},
 						{
 							"id": "mH0gBieaikK_VnBjV",
 							"name": "Limited",
 							"reference": "B46",
-							"notes": "@Very Common Attack Form@",
-							"cost": -20,
+							"local_notes": "@Very Common Attack Form@",
+							"cost_adj": "-20%",
 							"disabled": true
 						},
 						{
 							"id": "mFXyPrr2PK97Z6lB2",
 							"name": "Semi-Ablative",
 							"reference": "B47",
-							"cost": -20,
+							"cost_adj": "-20%",
 							"disabled": true
 						},
 						{
 							"id": "mCAB1v0BqmZ8QbmWb",
 							"name": "Can't wear armor",
 							"reference": "B47",
-							"cost": -40,
+							"cost_adj": "-40%",
 							"disabled": true
 						},
 						{
 							"id": "m8fbdjuvBdwt_ZRVq",
 							"name": "Directional",
 							"reference": "B47",
-							"notes": "@Direction: Back, Right, Left, Top or Underside@",
-							"cost": -40,
+							"local_notes": "@Direction: Back, Right, Left, Top or Underside@",
+							"cost_adj": "-40%",
 							"disabled": true
 						},
 						{
 							"id": "mv6tS_eL2Es0VXpJE",
 							"name": "Limited",
 							"reference": "B46",
-							"notes": "@Common Attack Form@",
-							"cost": -40,
+							"local_notes": "@Common Attack Form@",
+							"cost_adj": "-40%",
 							"disabled": true
 						},
 						{
 							"id": "m6sL0YQBE8ALHL1aq",
 							"name": "Tough Skin",
-							"notes": "Effects that just require skin contact or a scratch ignore this DR",
-							"cost": -40
+							"local_notes": "Effects that just require skin contact or a scratch ignore this DR",
+							"cost_adj": "-40%"
 						},
 						{
 							"id": "mNOSvjmQL3_I-K-hV",
 							"name": "Limited",
 							"reference": "B46",
-							"notes": "@Occasional Attack Form@",
-							"cost": -60,
+							"local_notes": "@Occasional Attack Form@",
+							"cost_adj": "-60%",
 							"disabled": true
 						},
 						{
 							"id": "meaRWieiPpJXpvtCC",
 							"name": "Ablative",
 							"reference": "B47",
-							"cost": -80,
+							"cost_adj": "-80%",
 							"disabled": true
 						},
 						{
 							"id": "mjJxdnMNrHJJTlYSy",
 							"name": "Limited",
 							"reference": "B46",
-							"notes": "@Rare Attack Form@",
-							"cost": -80,
+							"local_notes": "@Rare Attack Form@",
+							"cost_adj": "-80%",
 							"disabled": true
 						},
 						{
 							"id": "m6s0G9T95Oo7_pMdO",
 							"name": "Laminate",
 							"reference": "RSWL18",
-							"cost": 10,
+							"cost_adj": "10%",
 							"disabled": true
 						}
 					],
@@ -524,7 +529,8 @@
 					"can_level": true,
 					"levels": 2,
 					"calc": {
-						"points": 4
+						"points": 4,
+						"current_level": 2
 					}
 				},
 				{
@@ -541,7 +547,7 @@
 							"id": "mNj7qlc_3-A2jFRTW",
 							"name": "Handling Bonus",
 							"reference": "B52",
-							"cost": 5,
+							"cost_adj": "5%",
 							"levels": 1,
 							"disabled": true
 						},
@@ -549,7 +555,7 @@
 							"id": "mzniKJE6oeB9BxWGT",
 							"name": "Handling Penalty",
 							"reference": "B52",
-							"cost": -5,
+							"cost_adj": "-5%",
 							"levels": 1,
 							"disabled": true
 						},
@@ -557,37 +563,37 @@
 							"id": "mf3VGZfyF61uGKeb7",
 							"name": "Newtonian",
 							"reference": "B52",
-							"cost": -50,
+							"cost_adj": "-50%",
 							"disabled": true
 						},
 						{
 							"id": "mzNEEhmvcQ-kasOXi",
 							"name": "Road-Bound",
 							"reference": "B52",
-							"cost": -50,
+							"cost_adj": "-50%",
 							"disabled": true
 						},
 						{
 							"id": "mFr2f64ozCvd-Rph4",
 							"name": "All-Out",
 							"reference": "P49",
-							"cost": -20,
+							"cost_adj": "-20%",
 							"disabled": true
 						},
 						{
 							"id": "mImfPCoOARBsESf-X",
 							"name": "Cosmic",
 							"reference": "SU26",
-							"notes": "Instantaneous Acceleration",
-							"cost": 50,
+							"local_notes": "Instantaneous Acceleration",
+							"cost_adj": "50%",
 							"disabled": true
 						},
 						{
 							"id": "moXCTX5-k7RF5ajz_",
 							"name": "Cosmic",
 							"reference": "SU27",
-							"notes": "Complete Maneuverability",
-							"cost": 50,
+							"local_notes": "Complete Maneuverability",
+							"cost_adj": "50%",
 							"disabled": true
 						}
 					],
@@ -595,7 +601,8 @@
 					"can_level": true,
 					"levels": 0.5,
 					"calc": {
-						"points": 10
+						"points": 10,
+						"current_level": 0.5
 					}
 				},
 				{
@@ -612,13 +619,13 @@
 							"id": "mRU3L8Rxtro4NQtdM",
 							"name": "Extra-Flexible",
 							"reference": "B53",
-							"cost": 50
+							"cost_adj": "50%"
 						},
 						{
 							"id": "myKChDsWeRKQGXnos",
 							"name": "Long",
 							"reference": "B53",
-							"cost": 100,
+							"cost_adj": "100%",
 							"levels": 1,
 							"disabled": true
 						},
@@ -626,44 +633,44 @@
 							"id": "mXSEPecQg1B3g5fHB",
 							"name": "Foot Manipulators",
 							"reference": "B53",
-							"cost": -30,
+							"cost_adj": "-30%",
 							"disabled": true
 						},
 						{
 							"id": "m4GQE_Su6FqnPLNuO",
 							"name": "No Physical Attack",
 							"reference": "B53",
-							"cost": -50,
+							"cost_adj": "-50%",
 							"disabled": true
 						},
 						{
 							"id": "mcreulsnf-koA4hCn",
 							"name": "Short",
 							"reference": "B53",
-							"cost": -50,
+							"cost_adj": "-50%",
 							"disabled": true
 						},
 						{
 							"id": "mHLoxj0ZwThYy287n",
 							"name": "Weak",
 							"reference": "B53",
-							"notes": "Half body ST",
-							"cost": -25,
+							"local_notes": "Half body ST",
+							"cost_adj": "-25%",
 							"disabled": true
 						},
 						{
 							"id": "m5VQJjLuGOtk-vAuF",
 							"name": "Weak",
 							"reference": "B53",
-							"notes": "Quarter body ST",
-							"cost": -50,
+							"local_notes": "Quarter body ST",
+							"cost_adj": "-50%",
 							"disabled": true
 						},
 						{
 							"id": "m7Sznkq4b-z5CtFuG",
 							"name": "Weapon Mount",
 							"reference": "B53",
-							"cost": -80,
+							"cost_adj": "-80%",
 							"disabled": true
 						}
 					],
@@ -671,7 +678,8 @@
 					"can_level": true,
 					"levels": 6,
 					"calc": {
-						"points": 90
+						"points": 90,
+						"current_level": 6
 					}
 				},
 				{
@@ -685,7 +693,8 @@
 					"can_level": true,
 					"levels": 2,
 					"calc": {
-						"points": 10
+						"points": 10,
+						"current_level": 2
 					}
 				},
 				{
@@ -716,65 +725,66 @@
 							"id": "m5MxJbu32v-lHFFh2",
 							"name": "Defensive",
 							"reference": "B72",
-							"cost": 50,
+							"cost_adj": "50%",
 							"disabled": true
 						},
 						{
 							"id": "mBdSRagUWh8ZEG3d2",
 							"name": "Extended",
 							"reference": "B72",
-							"notes": "@Sense@",
-							"cost": 20,
+							"local_notes": "@Sense@",
+							"cost_adj": "20%",
 							"disabled": true
 						},
 						{
 							"id": "mU3yrIxNfJ6pCKbNm",
 							"name": "Ranged",
 							"reference": "B72",
-							"cost": 50,
+							"cost_adj": "50%",
 							"disabled": true
 						},
 						{
 							"id": "m9BtrWrokhsCBjrOq",
 							"name": "Stealthy",
 							"reference": "B72",
-							"cost": 100,
+							"cost_adj": "100%",
 							"disabled": true
 						},
 						{
 							"id": "mDjImh1u4HsWE4Lzc",
 							"name": "Always On",
 							"reference": "B72",
-							"cost": -50,
+							"cost_adj": "-50%",
 							"disabled": true
 						},
 						{
 							"id": "mLj_kV0zQa17kJ8vD",
 							"name": "Limited",
 							"reference": "P65",
-							"notes": "@Source@",
-							"cost": -20,
+							"local_notes": "@Source@",
+							"cost_adj": "-20%",
 							"disabled": true
 						},
 						{
 							"id": "muHVmg8ngi5SDKt-M",
 							"name": "Limited",
 							"reference": "P65",
-							"notes": "@Power@",
-							"cost": -40,
+							"local_notes": "@Power@",
+							"cost_adj": "-40%",
 							"disabled": true
 						},
 						{
 							"id": "ma6DtLNFJFRMEFGyG",
 							"name": "Underwater Only",
-							"cost": -50
+							"cost_adj": "-50%"
 						}
 					],
 					"points_per_level": 2,
 					"can_level": true,
 					"levels": 10,
 					"calc": {
-						"points": 10
+						"points": 10,
+						"current_level": 10
 					}
 				},
 				{
@@ -790,8 +800,8 @@
 							"id": "mCzw9Y6NHCP-LBGBM",
 							"name": "Easy to Hit",
 							"reference": "B75",
-							"notes": "Others can target your eyes at only -6 to hit",
-							"cost": -20,
+							"local_notes": "Others can target your eyes at only -6 to hit",
+							"cost_adj": "-20%",
 							"disabled": true
 						}
 					],
@@ -813,7 +823,8 @@
 					"can_level": true,
 					"levels": 1,
 					"calc": {
-						"points": 5
+						"points": 5,
+						"current_level": 1
 					}
 				},
 				{
@@ -829,6 +840,7 @@
 					"weapons": [
 						{
 							"id": "wK1mYws3KOc3c2CyF",
+							"sv": 1,
 							"damage": {
 								"type": "pi+",
 								"st": "thr",
@@ -880,14 +892,15 @@
 					"can_level": true,
 					"levels": 2,
 					"calc": {
-						"points": -10
+						"points": -10,
+						"current_level": 2
 					}
 				},
 				{
 					"id": "tp9JXfIFFTMcrNL27",
 					"name": "Bad Sight (Nearsighted)",
 					"reference": "B123",
-					"notes": " -6 to Vision rolls to spot items more than 1 yd away; -2 to all melee attacks; double actual distance to the target when calculating the range modifier for ranged attacks",
+					"local_notes": " -6 to Vision rolls to spot items more than 1 yd away; -2 to all melee attacks; double actual distance to the target when calculating the range modifier for ranged attacks",
 					"tags": [
 						"Disadvantage",
 						"Physical"
@@ -896,8 +909,8 @@
 						{
 							"id": "ml3fhK6htZ-tK4yYE",
 							"name": "Mitigator",
-							"notes": "Glasses",
-							"cost": -60,
+							"local_notes": "Glasses",
+							"cost_adj": "-60%",
 							"disabled": true
 						}
 					],
@@ -918,7 +931,7 @@
 						{
 							"id": "mAVMi9rH2VUrSs8Uu",
 							"name": "Mitigator: Computer interpreter",
-							"cost": -60
+							"cost_adj": "-60%"
 						}
 					],
 					"base_points": -25,
@@ -930,7 +943,7 @@
 					"id": "tlhnGM-1jaHn_8Ew2",
 					"name": "Cold-Blooded",
 					"reference": "B127",
-					"notes": "Under 50-degrees",
+					"local_notes": "Under 50-degrees",
 					"tags": [
 						"Disadvantage",
 						"Exotic",
@@ -1036,7 +1049,8 @@
 					"can_level": true,
 					"levels": 1,
 					"calc": {
-						"points": -2
+						"points": -2,
+						"current_level": 1
 					}
 				},
 				{
@@ -1179,16 +1193,14 @@
 							"id": "m5jk8U2wPJX8rhvD5",
 							"name": "Can't dive",
 							"reference": "B145",
-							"cost": -5,
-							"cost_type": "points",
+							"cost_adj": "-5",
 							"disabled": true
 						},
 						{
 							"id": "mA1Sn0AGdRK3ROzYl",
 							"name": "Can't armor @Fins/Masts/Sails/Paddles@",
 							"reference": "B145",
-							"cost": -5,
-							"cost_type": "points",
+							"cost_adj": "-5",
 							"disabled": true
 						}
 					],
@@ -1209,7 +1221,8 @@
 					"can_level": true,
 					"levels": 1,
 					"calc": {
-						"points": -10
+						"points": -10,
+						"current_level": 1
 					}
 				},
 				{
@@ -1226,23 +1239,20 @@
 							"id": "m74FXVmqkhfNDcgf4",
 							"name": "Mild",
 							"reference": "B156",
-							"cost": -10,
-							"cost_type": "points"
+							"cost_adj": "-10"
 						},
 						{
 							"id": "mN0sM_Qzf0nyGiHmj",
 							"name": "Moderate",
 							"reference": "B156",
-							"cost": -15,
-							"cost_type": "points",
+							"cost_adj": "-15",
 							"disabled": true
 						},
 						{
 							"id": "mWHpSdcb1DDPO9dV_",
 							"name": "Severe",
 							"reference": "B156",
-							"cost": -20,
-							"cost_type": "points",
+							"cost_adj": "-20",
 							"disabled": true
 						}
 					],

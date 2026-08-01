@@ -24,7 +24,7 @@
 								{
 									"id": "m-W-AS9WsGBWlXQgn",
 									"name": "No Fine Manipulators",
-									"cost": -40,
+									"cost_adj": "-40%",
 									"disabled": true
 								}
 							],
@@ -40,7 +40,8 @@
 							"can_level": true,
 							"levels": 3,
 							"calc": {
-								"points": 60
+								"points": 60,
+								"current_level": 3
 							}
 						},
 						{
@@ -64,7 +65,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 10
+								"points": 10,
+								"current_level": 1
 							}
 						},
 						{
@@ -81,14 +83,14 @@
 									"id": "mOQeJyPY3WlhWmvey",
 									"name": "No Fine Manipulators",
 									"reference": "B15",
-									"cost": -40,
+									"cost_adj": "-40%",
 									"disabled": true
 								},
 								{
 									"id": "m7fjY21n-_ocRKPXp",
 									"name": "Size",
 									"reference": "B15",
-									"cost": -10,
+									"cost_adj": "-10%",
 									"levels": 1,
 									"disabled": true
 								},
@@ -96,7 +98,7 @@
 									"id": "m4tXrHECdYSnADou4",
 									"name": "Super-Effort",
 									"reference": "SU24",
-									"cost": 300,
+									"cost_adj": "300%",
 									"disabled": true
 								}
 							],
@@ -112,7 +114,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 10
+								"points": 10,
+								"current_level": 1
 							}
 						}
 					],
@@ -127,6 +130,13 @@
 						{
 							"id": "T2p_kz59MQFQ6n6J4",
 							"name": "20 points chosen from",
+							"template_picker": {
+								"type": "points",
+								"qualifier": {
+									"compare": "is",
+									"qualifier": 20
+								}
+							},
 							"children": [
 								{
 									"id": "t7ZVEN5Z2effauP2q",
@@ -148,7 +158,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 2
+										"points": 2,
+										"current_level": 1
 									}
 								},
 								{
@@ -171,7 +182,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 2
+										"points": 2,
+										"current_level": 1
 									}
 								},
 								{
@@ -194,7 +206,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 2
+										"points": 2,
+										"current_level": 1
 									}
 								},
 								{
@@ -217,7 +230,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 2
+										"points": 2,
+										"current_level": 1
 									}
 								},
 								{
@@ -237,7 +251,7 @@
 									"id": "tI9kKNOUle3OAxRxz",
 									"name": "Combat Reflexes",
 									"reference": "B43",
-									"notes": "Never freeze; +6 on all IQ rolls to wake up or to recover from surprise or mental stun; Your side gets +1 to initiative rolls (+2 if you're the leader)",
+									"local_notes": "Never freeze; +6 on all IQ rolls to wake up or to recover from surprise or mental stun; Your side gets +1 to initiative rolls (+2 if you're the leader)",
 									"tags": [
 										"Advantage",
 										"Mental"
@@ -309,7 +323,7 @@
 									"id": "th2cv3sMLrui2B2GL",
 									"name": "Fit",
 									"reference": "B55",
-									"notes": "+1 to all HT rolls to stay conscious, avoid death, resist disease, resist poison; recover FP at twice the normal rate (but not FP spent for spells or psi powers)",
+									"local_notes": "+1 to all HT rolls to stay conscious, avoid death, resist disease, resist poison; recover FP at twice the normal rate (but not FP spent for spells or psi powers)",
 									"tags": [
 										"Advantage",
 										"Physical"
@@ -323,7 +337,7 @@
 									"id": "t4bQNZidd6QpJ8kCh",
 									"name": "Fit, Very",
 									"reference": "B55",
-									"notes": "+2 to all HT rolls to stay conscious, avoid death, resist disease, resist poison; recover FP at twice the normal rate; lose FP at half the normal rate (in both cases, not FP spent for spells or psi powers)",
+									"local_notes": "+2 to all HT rolls to stay conscious, avoid death, resist disease, resist poison; recover FP at twice the normal rate; lose FP at half the normal rate (in both cases, not FP spent for spells or psi powers)",
 									"tags": [
 										"Advantage",
 										"Physical"
@@ -421,7 +435,7 @@
 									"id": "t4ijL9vzG9f9tFsAY",
 									"name": "High Pain Threshold",
 									"reference": "B59",
-									"notes": "Never suffer shock penalties when injured; +3 on all HT rolls to avoid knockdown and stunning; +3 to resist torture",
+									"local_notes": "Never suffer shock penalties when injured; +3 on all HT rolls to avoid knockdown and stunning; +3 to resist torture",
 									"tags": [
 										"Advantage",
 										"Physical"
@@ -448,6 +462,13 @@
 						{
 							"id": "TiT3I4A-nqZmSCidB",
 							"name": "-20 points chosen from",
+							"template_picker": {
+								"type": "points",
+								"qualifier": {
+									"compare": "is",
+									"qualifier": -20
+								}
+							},
 							"children": [
 								{
 									"id": "tFrcBYupILzB3fGJR",
@@ -489,22 +510,19 @@
 										{
 											"id": "mNq3snNJ07jP5S4nh",
 											"name": "Minor",
-											"cost": -5,
-											"cost_type": "points",
+											"cost_adj": "-5",
 											"disabled": true
 										},
 										{
 											"id": "mUI89sJrAj7PI_-Qp",
 											"name": "Major",
-											"cost": -10,
-											"cost_type": "points",
+											"cost_adj": "-10",
 											"disabled": true
 										},
 										{
 											"id": "mczbWfHtrSRYNQ9hN",
 											"name": "Great",
-											"cost": -15,
-											"cost_type": "points",
+											"cost_adj": "-15",
 											"disabled": true
 										}
 									],
@@ -542,7 +560,7 @@
 									"id": "tSEzNejZC74tp7830",
 									"name": "Obsession",
 									"reference": "B146",
-									"notes": "Become a master",
+									"local_notes": "Become a master",
 									"tags": [
 										"Disadvantage",
 										"Physical"
@@ -552,16 +570,14 @@
 											"id": "m0pXrjk-R5b8txNZi",
 											"name": "Short term",
 											"reference": "B146",
-											"cost": -5,
-											"cost_type": "points",
+											"cost_adj": "-5",
 											"disabled": true
 										},
 										{
 											"id": "mee1FDR6rTsG9Pjay",
 											"name": "Long term",
 											"reference": "B146",
-											"cost": -10,
-											"cost_type": "points"
+											"cost_adj": "-10"
 										}
 									],
 									"calc": {
@@ -595,7 +611,7 @@
 											"id": "mR5uxrgyJY0w7Zbwl",
 											"name": "Species-Specific",
 											"reference": "UT32",
-											"cost": -80,
+											"cost_adj": "-80%",
 											"disabled": true
 										}
 									],
@@ -617,7 +633,7 @@
 											"id": "mWn-llUlcVyS9NaAg",
 											"name": "Species-Specific",
 											"reference": "UT32",
-											"cost": -80,
+											"cost_adj": "-80%",
 											"disabled": true
 										}
 									],
@@ -639,7 +655,7 @@
 											"id": "m9Npf4oRKbk71G-5s",
 											"name": "Species-Specific",
 											"reference": "UT32",
-											"cost": -80,
+											"cost_adj": "-80%",
 											"disabled": true
 										}
 									],
@@ -661,7 +677,7 @@
 											"id": "m9YJoFmxo5mkeC67S",
 											"name": "Species-Specific",
 											"reference": "UT32",
-											"cost": -80,
+											"cost_adj": "-80%",
 											"disabled": true
 										}
 									],
@@ -683,24 +699,21 @@
 											"id": "mEtePVExs4qvc43oU",
 											"name": "Minor",
 											"reference": "B161",
-											"cost": -5,
-											"cost_type": "points",
+											"cost_adj": "-5",
 											"disabled": true
 										},
 										{
 											"id": "muwUiNeEzuGwKruLo",
 											"name": "Major",
 											"reference": "B161",
-											"cost": -10,
-											"cost_type": "points",
+											"cost_adj": "-10",
 											"disabled": true
 										},
 										{
 											"id": "m7JVgmvXp9wZHwG46",
 											"name": "Great",
 											"reference": "B161",
-											"cost": -15,
-											"cost_type": "points"
+											"cost_adj": "-15"
 										}
 									],
 									"calc": {
@@ -737,7 +750,7 @@
 							"id": "sPsWE3ZIsYRkWXzxe",
 							"name": "Judo",
 							"reference": "B203",
-							"notes": "Allows parrying two different attacks per turn, one with each hand.",
+							"local_notes": "Allows parrying two different attacks per turn, one with each hand.",
 							"tags": [
 								"Combat",
 								"Melee Combat",
@@ -1092,6 +1105,13 @@
 						{
 							"id": "SEYVL9EBRTv6zon7i",
 							"name": "12 points chosen from",
+							"template_picker": {
+								"type": "points",
+								"qualifier": {
+									"compare": "is",
+									"qualifier": 12
+								}
+							},
 							"children": [
 								{
 									"id": "sOqTSwh8FAkYeUmzm",
@@ -1274,6 +1294,13 @@
 						{
 							"id": "SXKtbMfc00493rxY9",
 							"name": "4 points chosen from",
+							"template_picker": {
+								"type": "points",
+								"qualifier": {
+									"compare": "is",
+									"qualifier": 4
+								}
+							},
 							"children": [
 								{
 									"id": "syiqusiCs07UxLV5X",

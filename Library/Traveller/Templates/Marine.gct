@@ -24,7 +24,7 @@
 								{
 									"id": "mg2bsIQtXInciUfnf",
 									"name": "No Fine Manipulators",
-									"cost": -40,
+									"cost_adj": "-40%",
 									"disabled": true
 								}
 							],
@@ -40,7 +40,8 @@
 							"can_level": true,
 							"levels": 2,
 							"calc": {
-								"points": 40
+								"points": 40,
+								"current_level": 2
 							}
 						},
 						{
@@ -64,7 +65,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 20
+								"points": 20,
+								"current_level": 1
 							}
 						},
 						{
@@ -88,7 +90,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 10
+								"points": 10,
+								"current_level": 1
 							}
 						},
 						{
@@ -105,14 +108,14 @@
 									"id": "mPwkk1YNK9kik8vuw",
 									"name": "No Fine Manipulators",
 									"reference": "B15",
-									"cost": -40,
+									"cost_adj": "-40%",
 									"disabled": true
 								},
 								{
 									"id": "m7sasqpB4jHSYiTSt",
 									"name": "Size",
 									"reference": "B15",
-									"cost": -10,
+									"cost_adj": "-10%",
 									"levels": 1,
 									"disabled": true
 								},
@@ -120,7 +123,7 @@
 									"id": "mTxg2RUdGvthCHLUh",
 									"name": "Super-Effort",
 									"reference": "SU24",
-									"cost": 300,
+									"cost_adj": "300%",
 									"disabled": true
 								}
 							],
@@ -136,7 +139,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 10
+								"points": 10,
+								"current_level": 1
 							}
 						}
 					],
@@ -263,7 +267,7 @@
 							"id": "t8vh7mKCUIxNXR_Hc",
 							"name": "Combat Reflexes",
 							"reference": "B43",
-							"notes": "Never freeze",
+							"local_notes": "Never freeze",
 							"tags": [
 								"Advantage",
 								"Mental"
@@ -341,8 +345,7 @@
 									"id": "mVzacimKvgeCnpADP",
 									"name": "Replaces Status",
 									"reference": "B29",
-									"cost": 5,
-									"cost_type": "points",
+									"cost_adj": "5",
 									"affects": "levels_only",
 									"disabled": true
 								},
@@ -350,8 +353,7 @@
 									"id": "mClWnroQFmi5HNZrT",
 									"name": "Courtesy",
 									"reference": "B29",
-									"cost": -4,
-									"cost_type": "points",
+									"cost_adj": "-4",
 									"affects": "levels_only"
 								}
 							],
@@ -359,7 +361,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 1
+								"points": 1,
+								"current_level": 1
 							}
 						},
 						{
@@ -409,14 +412,15 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 2
+								"points": 2,
+								"current_level": 1
 							}
 						},
 						{
 							"id": "tEdz7Xw0uAdOUV5mH",
 							"name": "Fit",
 							"reference": "B55",
-							"notes": "Recover FP at twice the normal rate (but not FP spent for spells or psi powers)",
+							"local_notes": "Recover FP at twice the normal rate (but not FP spent for spells or psi powers)",
 							"tags": [
 								"Advantage",
 								"Physical"
@@ -437,7 +441,7 @@
 							"id": "t-ouhariIhNdbQd2e",
 							"name": "High Pain Threshold",
 							"reference": "B59",
-							"notes": "Never suffer shock penalties when injured",
+							"local_notes": "Never suffer shock penalties when injured",
 							"tags": [
 								"Advantage",
 								"Physical"
@@ -472,40 +476,35 @@
 									"id": "m-y_bAUoeYFuEF2V7",
 									"name": "0.3G",
 									"reference": "B60",
-									"cost": 5,
-									"cost_type": "points",
+									"cost_adj": "5",
 									"disabled": true
 								},
 								{
 									"id": "mkeQ5D3lZXfQRz-vB",
 									"name": "0.5G",
 									"reference": "B60",
-									"cost": 10,
-									"cost_type": "points",
+									"cost_adj": "10",
 									"disabled": true
 								},
 								{
 									"id": "ml3Gm4chyhMxP7d4g",
 									"name": "1G",
 									"reference": "B60",
-									"cost": 15,
-									"cost_type": "points",
+									"cost_adj": "15",
 									"disabled": true
 								},
 								{
 									"id": "m5gfizveF48y8Q3ob",
 									"name": "5G",
 									"reference": "B60",
-									"cost": 20,
-									"cost_type": "points",
+									"cost_adj": "20",
 									"disabled": true
 								},
 								{
 									"id": "mEzXWx17mMPuEHz_5",
 									"name": "10G",
 									"reference": "B60",
-									"cost": 25,
-									"cost_type": "points",
+									"cost_adj": "25",
 									"disabled": true
 								}
 							],
@@ -527,78 +526,69 @@
 									"id": "mv-X0fzxFX0PV2lgH",
 									"name": "Native",
 									"reference": "B23",
-									"cost": -6,
-									"cost_type": "points",
+									"cost_adj": "-6",
 									"disabled": true
 								},
 								{
 									"id": "mw6-xYPbJjCF5zlLC",
 									"name": "Spoken",
 									"reference": "B24",
-									"notes": "None",
-									"cost_type": "points",
+									"local_notes": "None",
 									"disabled": true
 								},
 								{
 									"id": "mhZwuxOsh9mEXsV1x",
 									"name": "Spoken",
 									"reference": "B24",
-									"notes": "Broken",
-									"cost": 1,
-									"cost_type": "points",
+									"local_notes": "Broken",
+									"cost_adj": "1",
 									"disabled": true
 								},
 								{
 									"id": "mSOU2WIn5k6DbFY2r",
 									"name": "Spoken",
 									"reference": "B24",
-									"notes": "Accented",
-									"cost": 2,
-									"cost_type": "points",
+									"local_notes": "Accented",
+									"cost_adj": "2",
 									"disabled": true
 								},
 								{
 									"id": "mdSbzfTQT4UTaj36v",
 									"name": "Spoken",
 									"reference": "B24",
-									"notes": "Native",
-									"cost": 3,
-									"cost_type": "points",
+									"local_notes": "Native",
+									"cost_adj": "3",
 									"disabled": true
 								},
 								{
 									"id": "mmb__JL0pmzQGdn5e",
 									"name": "Written",
 									"reference": "B24",
-									"notes": "None",
-									"cost_type": "points",
+									"local_notes": "None",
 									"disabled": true
 								},
 								{
 									"id": "mUY2qG6xX4fiwQvtN",
 									"name": "Written",
 									"reference": "B24",
-									"notes": "Broken",
-									"cost": 1,
-									"cost_type": "points",
+									"local_notes": "Broken",
+									"cost_adj": "1",
 									"disabled": true
 								},
 								{
 									"id": "mA7DWXY5WDC8O0e1W",
 									"name": "Written",
 									"reference": "B24",
-									"notes": "Accented",
-									"cost": 2,
-									"cost_type": "points",
+									"local_notes": "Accented",
+									"cost_adj": "2",
 									"disabled": true
 								},
 								{
 									"id": "mUFj6KIfD8HhaNWIv",
 									"name": "Written",
 									"reference": "B24",
-									"notes": "Native",
-									"cost": 3,
-									"cost_type": "points",
+									"local_notes": "Native",
+									"cost_adj": "3",
 									"disabled": true
 								}
 							],
@@ -619,8 +609,7 @@
 									"id": "mE970iSfTNu1Lsbf6",
 									"name": "Replaces Status",
 									"reference": "B29",
-									"cost": 5,
-									"cost_type": "points",
+									"cost_adj": "5",
 									"affects": "levels_only",
 									"disabled": true
 								},
@@ -628,8 +617,7 @@
 									"id": "mhMnjT7gW0z-y0PoT",
 									"name": "Courtesy",
 									"reference": "B29",
-									"cost": -4,
-									"cost_type": "points",
+									"cost_adj": "-4",
 									"affects": "levels_only",
 									"disabled": true
 								}
@@ -638,7 +626,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 5
+								"points": 5,
+								"current_level": 1
 							}
 						},
 						{
@@ -665,7 +654,7 @@
 							"id": "tzob2aukVC5WMUL8E",
 							"name": "Reputation",
 							"reference": "B26,MA54",
-							"notes": "variable",
+							"local_notes": "variable",
 							"tags": [
 								"Advantage",
 								"Social"
@@ -675,62 +664,55 @@
 									"id": "mBoxj4jI7bc8Uc9ii",
 									"name": "People Affected",
 									"reference": "B27",
-									"notes": "Almost everyone",
-									"cost": 1,
-									"cost_type": "multiplier",
+									"local_notes": "Almost everyone",
+									"cost_adj": "x1",
 									"disabled": true
 								},
 								{
 									"id": "m5P1ItRn307z2CqxS",
 									"name": "People Affected",
 									"reference": "B27",
-									"notes": "Almost everyone except @large class of people@",
-									"cost": 0.67,
-									"cost_type": "multiplier",
+									"local_notes": "Almost everyone except @large class of people@",
+									"cost_adj": "x0.67",
 									"disabled": true
 								},
 								{
 									"id": "mZHLcCoiB8oGIE5qm",
 									"name": "People Affected",
 									"reference": "B27",
-									"notes": "@Large class of people@",
-									"cost": 0.5,
-									"cost_type": "multiplier",
+									"local_notes": "@Large class of people@",
+									"cost_adj": "x0.5",
 									"disabled": true
 								},
 								{
 									"id": "mE0_x-D6njt-_Uyfy",
 									"name": "People Affected",
 									"reference": "B27",
-									"notes": "@Small class of people@",
-									"cost": 0.33,
-									"cost_type": "multiplier",
+									"local_notes": "@Small class of people@",
+									"cost_adj": "x0.33",
 									"disabled": true
 								},
 								{
 									"id": "mj_kiBQGygwo_9HHL",
 									"name": "Recognized all the time",
 									"reference": "B28",
-									"cost": 1,
-									"cost_type": "multiplier",
+									"cost_adj": "x1",
 									"disabled": true
 								},
 								{
 									"id": "m33HtkB9-myIjCcX_",
 									"name": "Recognized sometimes",
 									"reference": "B28",
-									"notes": "10-",
-									"cost": 0.5,
-									"cost_type": "multiplier",
+									"local_notes": "10-",
+									"cost_adj": "x0.5",
 									"disabled": true
 								},
 								{
 									"id": "msIp1k52LKDxs22lI",
 									"name": "Recognized occasionally",
 									"reference": "B28",
-									"notes": "7-",
-									"cost": 0.33,
-									"cost_type": "multiplier",
+									"local_notes": "7-",
+									"cost_adj": "x0.33",
 									"disabled": true
 								}
 							],
@@ -739,7 +721,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 5
+								"points": 5,
+								"current_level": 1
 							}
 						},
 						{
@@ -755,44 +738,39 @@
 									"id": "ml9dRtwoFBXezGPt8",
 									"name": "Narrow Clearance on a \"Need to Know\" Basis",
 									"reference": "B82",
-									"notes": "@What@",
-									"cost": 5,
-									"cost_type": "points",
+									"local_notes": "@What@",
+									"cost_adj": "5",
 									"disabled": true
 								},
 								{
 									"id": "moa8P5xdPjUeZYLRa",
 									"name": "Narrow Clearance with Free Access",
 									"reference": "B82",
-									"notes": "@What@",
-									"cost": 10,
-									"cost_type": "points",
+									"local_notes": "@What@",
+									"cost_adj": "10",
 									"disabled": true
 								},
 								{
 									"id": "mX15Z6EAB5Q7vuBxo",
 									"name": "Broad Clearance on a \"Need to Know\" Basis",
 									"reference": "B82",
-									"notes": "@What@",
-									"cost": 10,
-									"cost_type": "points",
+									"local_notes": "@What@",
+									"cost_adj": "10",
 									"disabled": true
 								},
 								{
 									"id": "mJrhPcuHqMfYAIApw",
 									"name": "Broad Clearance with Free Access",
 									"reference": "B82",
-									"notes": "@What@",
-									"cost": 15,
-									"cost_type": "points",
+									"local_notes": "@What@",
+									"cost_adj": "15",
 									"disabled": true
 								},
 								{
 									"id": "muPH8cmx7ocq2jDdq",
 									"name": "Minor Importance",
 									"reference": "B83",
-									"cost": 0.5,
-									"cost_type": "multiplier",
+									"cost_adj": "x0.5",
 									"disabled": true
 								}
 							],
@@ -804,7 +782,7 @@
 							"id": "tz8vjWHMzg4RUeT3_",
 							"name": "Very Fit",
 							"reference": "B55",
-							"notes": "Recover FP at twice the normal rate; lose FP at half the normal rate (in both cases, not FP spent for spells or psi powers)",
+							"local_notes": "Recover FP at twice the normal rate; lose FP at half the normal rate (in both cases, not FP spent for spells or psi powers)",
 							"tags": [
 								"Advantage",
 								"Physical"
@@ -841,7 +819,7 @@
 							"id": "tEzK0vYwJWQ6dBh_6",
 							"name": "Bloodlust",
 							"reference": "B125",
-							"notes": "You must make a self-control roll whenever you need to accept a surrender, evade a sentry, take a prisoner, etc.",
+							"local_notes": "You must make a self-control roll whenever you need to accept a surrender, evade a sentry, take a prisoner, etc.",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -924,7 +902,7 @@
 							"id": "tEexhIqQbXtwnTMPQ",
 							"name": "Code of Honor (Soldier's)",
 							"reference": "B127",
-							"notes": "An officer should be tough but fair, lead from the front, and look out for his men; an enlisted man should look out for his buddies and take care of his kit. Every soldier should be willing to fight and die for the honor of his unit, service, and country; follow orders; obey the “rules of war”; treat an honorable enemy with respect (a dishonorable enemy deserves a bullet); and wear the uniform with pride.",
+							"local_notes": "An officer should be tough but fair, lead from the front, and look out for his men; an enlisted man should look out for his buddies and take care of his kit. Every soldier should be willing to fight and die for the honor of his unit, service, and country; follow orders; obey the “rules of war”; treat an honorable enemy with respect (a dishonorable enemy deserves a bullet); and wear the uniform with pride.",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -946,50 +924,43 @@
 								{
 									"id": "mpF4Ud9TkVstIoS6l",
 									"name": "FR: 6",
-									"cost": -2,
-									"cost_type": "points",
+									"cost_adj": "-2",
 									"disabled": true
 								},
 								{
 									"id": "m_v3QDD16-H3RQ8mC",
 									"name": "FR: 9",
-									"cost": -5,
-									"cost_type": "points",
+									"cost_adj": "-5",
 									"disabled": true
 								},
 								{
 									"id": "mMThj7w3Zmlm7ZyM4",
 									"name": "FR: 12",
-									"cost": -10,
-									"cost_type": "points",
+									"cost_adj": "-10",
 									"disabled": true
 								},
 								{
 									"id": "mGMOyLhsm9SAU79T3",
 									"name": "FR: 15",
-									"cost": -15,
-									"cost_type": "points",
+									"cost_adj": "-15",
 									"disabled": true
 								},
 								{
 									"id": "mLcWv0ldb9WzjAImQ",
 									"name": "Extremely Hazardous",
-									"cost": -5,
-									"cost_type": "points",
+									"cost_adj": "-5",
 									"disabled": true
 								},
 								{
 									"id": "mKErKzuVlfjrOFHBw",
 									"name": "Involuntary",
-									"cost": -5,
-									"cost_type": "points",
+									"cost_adj": "-5",
 									"disabled": true
 								},
 								{
 									"id": "mEYrlh160ndsT8N3-",
 									"name": "Nonhazardous",
-									"cost": 5,
-									"cost_type": "points",
+									"cost_adj": "5",
 									"disabled": true
 								}
 							],
@@ -1010,152 +981,134 @@
 									"id": "mfSxZGbN3-6wkYf1u",
 									"name": "Weak Individual",
 									"reference": "B135",
-									"notes": "50% of your starting points",
-									"cost": -5,
-									"cost_type": "points",
+									"local_notes": "50% of your starting points",
+									"cost_adj": "-5",
 									"disabled": true
 								},
 								{
 									"id": "mz3DXbK9wGd0MGI2k",
 									"name": "Equal Individual",
 									"reference": "B135",
-									"notes": "100% of your starting points",
-									"cost": -10,
-									"cost_type": "points",
+									"local_notes": "100% of your starting points",
+									"cost_adj": "-10",
 									"disabled": true
 								},
 								{
 									"id": "mireMnkFLn3ltFyYT",
 									"name": "Powerful Individual",
 									"reference": "B135",
-									"notes": "\u003e150% of your starting points",
-									"cost": -20,
-									"cost_type": "points",
+									"local_notes": "\\\u003e150% of your starting points",
+									"cost_adj": "-20",
 									"disabled": true
 								},
 								{
 									"id": "mSh3A_AoiFgECwy98",
 									"name": "Weak Group",
 									"reference": "B135",
-									"cost": -10,
-									"cost_type": "points",
+									"cost_adj": "-10",
 									"disabled": true
 								},
 								{
 									"id": "mNTDyFLoPG8GYd-qQ",
 									"name": "Medium Group",
 									"reference": "B135",
-									"cost": -20,
-									"cost_type": "points",
+									"cost_adj": "-20",
 									"disabled": true
 								},
 								{
 									"id": "mku6jej-FeSdYn4de",
 									"name": "Appears almost all the time",
 									"reference": "B36",
-									"notes": "15-",
-									"cost": 3,
-									"cost_type": "multiplier",
+									"local_notes": "15-",
+									"cost_adj": "x3",
 									"disabled": true
 								},
 								{
 									"id": "mavOkFfTObXt6lDGP",
 									"name": "Appears quite often",
 									"reference": "B36",
-									"notes": "12-",
-									"cost": 2,
-									"cost_type": "multiplier",
+									"local_notes": "12-",
+									"cost_adj": "x2",
 									"disabled": true
 								},
 								{
 									"id": "m27kAQYzBVzJb7ZTn",
 									"name": "Appears fairly often",
 									"reference": "B36",
-									"notes": "9-",
-									"cost": 1,
-									"cost_type": "multiplier",
+									"local_notes": "9-",
+									"cost_adj": "x1",
 									"disabled": true
 								},
 								{
 									"id": "muNxP9HZ_TKDMxqAB",
 									"name": "Appears quite rarely",
 									"reference": "B36",
-									"notes": "6-",
-									"cost": 0.5,
-									"cost_type": "multiplier",
+									"local_notes": "6-",
+									"cost_adj": "x0.5",
 									"disabled": true
 								},
 								{
 									"id": "mEyd_zxixPH0AFeZz",
 									"name": "Large/Powerful Group",
 									"reference": "B135",
-									"cost": -30,
-									"cost_type": "points",
+									"cost_adj": "-30",
 									"disabled": true
 								},
 								{
 									"id": "mhxvjcbHO7WphWYGt",
 									"name": "Utterly Formidable Group",
 									"reference": "B135",
-									"cost": -40,
-									"cost_type": "points",
+									"cost_adj": "-40",
 									"disabled": true
 								},
 								{
 									"id": "mA4ZBzkKBtvQWYiVG",
 									"name": "Unknown",
 									"reference": "B135",
-									"cost": -5,
-									"cost_type": "points",
+									"cost_adj": "-5",
 									"disabled": true
 								},
 								{
 									"id": "mKGzfhp1Z-c-LZmkH",
 									"name": "Evil Twin",
 									"reference": "B135",
-									"cost_type": "points",
 									"disabled": true
 								},
 								{
 									"id": "mtLOb5JY_Z7f70caf",
 									"name": "Evil Twin",
 									"reference": "B135",
-									"notes": "More skilled or extra abilities",
-									"cost": -5,
-									"cost_type": "points",
+									"local_notes": "More skilled or extra abilities",
+									"cost_adj": "-5",
 									"disabled": true
 								},
 								{
 									"id": "meNST6eicF1B4iTZM",
 									"name": "Evil Twin",
 									"reference": "B135",
-									"notes": "More skilled and extra abilities",
-									"cost": -10,
-									"cost_type": "points",
+									"local_notes": "More skilled and extra abilities",
+									"cost_adj": "-10",
 									"disabled": true
 								},
 								{
 									"id": "mTbwrZ-VFU8SHcPK4",
 									"name": "Watcher",
 									"reference": "B135",
-									"cost": 0.25,
-									"cost_type": "multiplier",
+									"cost_adj": "x0.25",
 									"disabled": true
 								},
 								{
 									"id": "mcrHseA7as8_-71oY",
 									"name": "Rival",
 									"reference": "B135",
-									"cost": 0.5,
-									"cost_type": "multiplier",
+									"cost_adj": "x0.5",
 									"disabled": true
 								},
 								{
 									"id": "mJ9_ZMM766xcdqsWb",
 									"name": "Hunter",
 									"reference": "B135",
-									"cost": 1,
-									"cost_type": "multiplier",
+									"cost_adj": "x1",
 									"disabled": true
 								}
 							],
@@ -1188,7 +1141,7 @@
 							"id": "tNCcVfkJNEkJSZE0u",
 							"name": "Flashbacks",
 							"reference": "B136",
-							"notes": "In any situation that the GM feels is stressful, he will roll 3d. On a 6 or less, you have a flashback. The GM will roll whenever you miss a Fright Check or make the roll exactly, and whenever you fail a self-control roll for another stress-related disadvantage.",
+							"local_notes": "In any situation that the GM feels is stressful, he will roll 3d. On a 6 or less, you have a flashback. The GM will roll whenever you miss a Fright Check or make the roll exactly, and whenever you fail a self-control roll for another stress-related disadvantage.",
 							"tags": [
 								"Disadvantage",
 								"Physical"
@@ -1198,26 +1151,23 @@
 									"id": "mXOnolNYPxVuHxrUY",
 									"name": "Mild",
 									"reference": "B136",
-									"notes": "Duration: 2d seconds; -2 on all skill rolls",
-									"cost": -5,
-									"cost_type": "points",
+									"local_notes": "Duration: 2d seconds; -2 on all skill rolls",
+									"cost_adj": "-5",
 									"disabled": true
 								},
 								{
 									"id": "mM_eYZ8I3EdZkNHTq",
 									"name": "Severe",
 									"reference": "B136",
-									"notes": "Duration: 1d minutes; -5 on all skill rolls",
-									"cost": -10,
-									"cost_type": "points",
+									"local_notes": "Duration: 1d minutes; -5 on all skill rolls",
+									"cost_adj": "-10",
 									"disabled": true
 								},
 								{
 									"id": "m_EwSUMRnKDFWWkJ4",
 									"name": "Crippling",
-									"notes": "Duration: 3d minutes; Precludes all skill use",
-									"cost": -20,
-									"cost_type": "points",
+									"local_notes": "Duration: 3d minutes; Precludes all skill use",
+									"cost_adj": "-20",
 									"disabled": true
 								}
 							],
@@ -1229,7 +1179,7 @@
 							"id": "ty5-Jl5b48GSJv7j8",
 							"name": "Honesty",
 							"reference": "B138",
-							"notes": "Make a self-control roll when faced with the “need” to break unreasonable laws; if you fail, you must obey the law, whatever the consequences. If you manage to resist your urges and break the law, make a second self-control roll afterward. If you fail, you must turn yourself in to the authorities!",
+							"local_notes": "Make a self-control roll when faced with the “need” to break unreasonable laws; if you fail, you must obey the law, whatever the consequences. If you manage to resist your urges and break the law, make a second self-control roll afterward. If you fail, you must turn yourself in to the authorities!",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -1244,7 +1194,7 @@
 							"id": "t-LLX8dCYkN_REqrc",
 							"name": "Incurious",
 							"reference": "B140",
-							"notes": "Make a self-control roll when confronted with something strange. If you fail, you ignore it!",
+							"local_notes": "Make a self-control roll when confronted with something strange. If you fail, you ignore it!",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -1266,7 +1216,7 @@
 							"id": "t54EASk_h9YxKZhQs",
 							"name": "Intolerance",
 							"reference": "B140",
-							"notes": "variable",
+							"local_notes": "variable",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -1276,31 +1226,27 @@
 									"id": "ml6kU-7T0cppZ8jJo",
 									"name": "Scope: Common",
 									"reference": "B140",
-									"cost": -5,
-									"cost_type": "points"
+									"cost_adj": "-5"
 								},
 								{
 									"id": "mv6SKUR8-uczUc2yd",
 									"name": "Scope: Occasional",
 									"reference": "B140",
-									"cost": -2,
-									"cost_type": "points",
+									"cost_adj": "-2",
 									"disabled": true
 								},
 								{
 									"id": "mbYMgMheFra3qibIt",
 									"name": "Scope: Rare",
 									"reference": "B140",
-									"cost": -1,
-									"cost_type": "points",
+									"cost_adj": "-1",
 									"disabled": true
 								},
 								{
 									"id": "mEkflK1h7tQ61KbZs",
 									"name": "Scope: Anyone unlike you",
 									"reference": "B140",
-									"cost": -10,
-									"cost_type": "points",
+									"cost_adj": "-10",
 									"disabled": true
 								}
 							],
@@ -1339,7 +1285,7 @@
 							"id": "tYpX_du9FJy3MI5Ur",
 							"name": "Nightmares",
 							"reference": "B144",
-							"notes": "Make a self-control roll each morning upon awakening. If you fail, you suffered nightmares; this costs you 1 FP that you can only recover through sleep. On a roll of 17 or 18, you are left shaking, and are at -1 to all skill and Perception rolls for the entire day.",
+							"local_notes": "Make a self-control roll each morning upon awakening. If you fail, you suffered nightmares; this costs you 1 FP that you can only recover through sleep. On a roll of 17 or 18, you are left shaking, and are at -1 to all skill and Perception rolls for the entire day.",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -1383,48 +1329,42 @@
 									"id": "mkEt09jAi1XkZZSxc",
 									"name": "Friends and Companions",
 									"reference": "B153",
-									"cost": -5,
-									"cost_type": "points",
+									"cost_adj": "-5",
 									"disabled": true
 								},
 								{
 									"id": "mIzazx1eWjINqxwFR",
 									"name": "@Small Group@",
 									"reference": "B153",
-									"cost": -5,
-									"cost_type": "points",
+									"cost_adj": "-5",
 									"disabled": true
 								},
 								{
 									"id": "mnzCqKRDdWltEMfFO",
 									"name": "@Individual@",
 									"reference": "B153",
-									"cost": -2,
-									"cost_type": "points",
+									"cost_adj": "-2",
 									"disabled": true
 								},
 								{
 									"id": "mKll8nugqji8BSoRb",
 									"name": "@Large Group@",
 									"reference": "B153",
-									"cost": -10,
-									"cost_type": "points",
+									"cost_adj": "-10",
 									"disabled": true
 								},
 								{
 									"id": "mHcozxfbg8Gkn3g7j",
 									"name": "@Entire Race@",
 									"reference": "B153",
-									"cost": -15,
-									"cost_type": "points",
+									"cost_adj": "-15",
 									"disabled": true
 								},
 								{
 									"id": "mwkkex2PKGR1SQw1H",
 									"name": "Every Living Being",
 									"reference": "B153",
-									"cost": -20,
-									"cost_type": "points",
+									"cost_adj": "-20",
 									"disabled": true
 								}
 							],
@@ -1436,7 +1376,7 @@
 							"id": "t5BQ7mo-fOu2qGuE1",
 							"name": "Overconfidence",
 							"reference": "B148",
-							"notes": "You must make a self-control roll any time the GM feels you show an unreasonable degree of caution. If you fail, you must go ahead as though you were able to handle the situation!",
+							"local_notes": "You must make a self-control roll any time the GM feels you show an unreasonable degree of caution. If you fail, you must go ahead as though you were able to handle the situation!",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -1483,7 +1423,7 @@
 							"id": "t6bdGEJAM1m7ma4Yw",
 							"name": "Trickster",
 							"reference": "B159",
-							"notes": "Make a self-control roll each day. If you fail, you must try to trick a dangerous subject: a skilled warrior, a dangerous monster, a whole group of reasonably competent opponents, etc. If you resist, you get a cumulative -1 per day to your self-control roll until you finally fail a roll!",
+							"local_notes": "Make a self-control roll each day. If you fail, you must try to trick a dangerous subject: a skilled warrior, a dangerous monster, a whole group of reasonably competent opponents, etc. If you resist, you get a cumulative -1 per day to your self-control roll until you finally fail a roll!",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -1498,7 +1438,7 @@
 							"id": "tqYUl2d7EdWV6OQ-I",
 							"name": "Unluckiness",
 							"reference": "B160",
-							"notes": "Once per play session, the GM will arbitrarily and maliciously make something go wrong for you.",
+							"local_notes": "Once per play session, the GM will arbitrarily and maliciously make something go wrong for you.",
 							"tags": [
 								"Disadvantage",
 								"Mental"

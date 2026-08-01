@@ -43,7 +43,7 @@
 				"type": "integer",
 				"name": "ST",
 				"full_name": "Strength",
-				"attribute_base": "10",
+				"base": "10",
 				"cost_per_point": 10,
 				"cost_adj_percent_per_sm": 10
 			},
@@ -52,7 +52,7 @@
 				"type": "integer",
 				"name": "DX",
 				"full_name": "Dexterity",
-				"attribute_base": "10",
+				"base": "10",
 				"cost_per_point": 20
 			},
 			{
@@ -60,7 +60,7 @@
 				"type": "integer",
 				"name": "IQ",
 				"full_name": "Intelligence",
-				"attribute_base": "10",
+				"base": "10",
 				"cost_per_point": 20
 			},
 			{
@@ -68,21 +68,21 @@
 				"type": "integer",
 				"name": "HT",
 				"full_name": "Health",
-				"attribute_base": "10",
+				"base": "10",
 				"cost_per_point": 10
 			},
 			{
 				"id": "will",
 				"type": "integer",
 				"name": "Will",
-				"attribute_base": "$iq",
+				"base": "$iq",
 				"cost_per_point": 5
 			},
 			{
 				"id": "fright_check",
 				"type": "integer",
 				"name": "Fright Check",
-				"attribute_base": "$will",
+				"base": "$will",
 				"cost_per_point": 2
 			},
 			{
@@ -90,49 +90,49 @@
 				"type": "integer",
 				"name": "Per",
 				"full_name": "Perception",
-				"attribute_base": "$iq",
+				"base": "$iq",
 				"cost_per_point": 5
 			},
 			{
 				"id": "vision",
 				"type": "integer",
 				"name": "Vision",
-				"attribute_base": "$per",
+				"base": "$per",
 				"cost_per_point": 2
 			},
 			{
 				"id": "hearing",
 				"type": "integer",
 				"name": "Hearing",
-				"attribute_base": "$per",
+				"base": "$per",
 				"cost_per_point": 2
 			},
 			{
 				"id": "taste_smell",
 				"type": "integer",
 				"name": "Taste \u0026 Smell",
-				"attribute_base": "$per",
+				"base": "$per",
 				"cost_per_point": 2
 			},
 			{
 				"id": "touch",
 				"type": "integer",
 				"name": "Touch",
-				"attribute_base": "$per",
+				"base": "$per",
 				"cost_per_point": 2
 			},
 			{
 				"id": "basic_speed",
 				"type": "decimal",
 				"name": "Basic Speed",
-				"attribute_base": "($dx+$ht)/4",
+				"base": "($dx + $ht) / 4",
 				"cost_per_point": 20
 			},
 			{
 				"id": "basic_move",
 				"type": "integer",
 				"name": "Basic Move",
-				"attribute_base": "floor($basic_speed)",
+				"base": "Math.floor($basic_speed)",
 				"cost_per_point": 5
 			},
 			{
@@ -140,12 +140,12 @@
 				"type": "pool",
 				"name": "FP",
 				"full_name": "Fatigue Points",
-				"attribute_base": "$ht",
+				"base": "$ht",
 				"cost_per_point": 3,
 				"thresholds": [
 					{
 						"state": "Unconscious",
-						"expression": "-$fp",
+						"value": "-$fp",
 						"ops": [
 							"halve_move",
 							"halve_dodge",
@@ -154,7 +154,7 @@
 					},
 					{
 						"state": "Collapse",
-						"expression": "0",
+						"value": "0",
 						"explanation": "Roll vs. Will to do anything besides talk or rest; failure causes unconsciousness\nEach FP you lose below 0 also causes 1 HP of injury\nMove, Dodge and ST are halved (B426)",
 						"ops": [
 							"halve_move",
@@ -164,7 +164,7 @@
 					},
 					{
 						"state": "Tired",
-						"expression": "round($fp/3)",
+						"value": "Math.round($fp / 3)",
 						"explanation": "Move, Dodge and ST are halved (B426)",
 						"ops": [
 							"halve_move",
@@ -174,11 +174,11 @@
 					},
 					{
 						"state": "Tiring",
-						"expression": "$fp-1"
+						"value": "$fp - 1"
 					},
 					{
 						"state": "Rested",
-						"expression": "$fp"
+						"value": "$fp"
 					}
 				]
 			},
@@ -187,13 +187,13 @@
 				"type": "pool",
 				"name": "HP",
 				"full_name": "Hit Points",
-				"attribute_base": "$st",
+				"base": "$st",
 				"cost_per_point": 2,
 				"cost_adj_percent_per_sm": 10,
 				"thresholds": [
 					{
 						"state": "Dead",
-						"expression": "round(-$hp*5)",
+						"value": "Math.round(-$hp * 5)",
 						"ops": [
 							"halve_move",
 							"halve_dodge"
@@ -201,7 +201,7 @@
 					},
 					{
 						"state": "Dying #4",
-						"expression": "round(-$hp*4)",
+						"value": "Math.round(-$hp * 4)",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-4 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -210,7 +210,7 @@
 					},
 					{
 						"state": "Dying #3",
-						"expression": "round(-$hp*3)",
+						"value": "Math.round(-$hp * 3)",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-3 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -219,7 +219,7 @@
 					},
 					{
 						"state": "Dying #2",
-						"expression": "round(-$hp*2)",
+						"value": "Math.round(-$hp * 2)",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-2 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -228,7 +228,7 @@
 					},
 					{
 						"state": "Dying #1",
-						"expression": "-$hp",
+						"value": "-$hp",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-1 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -237,7 +237,7 @@
 					},
 					{
 						"state": "Collapse",
-						"expression": "0",
+						"value": "0",
 						"explanation": "Roll vs. HT every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -246,7 +246,7 @@
 					},
 					{
 						"state": "Reeling",
-						"expression": "round($hp/3)",
+						"value": "Math.round($hp / 3)",
 						"explanation": "Move and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -255,11 +255,11 @@
 					},
 					{
 						"state": "Wounded",
-						"expression": "$hp-1"
+						"value": "$hp - 1"
 					},
 					{
 						"state": "Healthy",
-						"expression": "$hp"
+						"value": "$hp"
 					}
 				]
 			},
@@ -272,31 +272,31 @@
 				"id": "cm10",
 				"type": "integer_ref",
 				"name": "CM x 0.1",
-				"attribute_base": "ceil(0.1*$cm)"
+				"base": "Math.ceil(0.1 * $cm)"
 			},
 			{
 				"id": "cm05",
 				"type": "integer_ref",
 				"name": "CM x 0.5",
-				"attribute_base": "ceil(0.5*$cm)"
+				"base": "Math.ceil(0.5 * $cm)"
 			},
 			{
 				"id": "cm",
 				"type": "integer_ref",
 				"name": "CM",
-				"attribute_base": "$st+if(has_trait(Lifting ST),trait_level(Lifting ST),0)+if(skill_level(Sumo Wrestling)-$dx \u003c 1,0,1)+if(skill_level(Sumo Wrestling)-$dx \u003e 1,1,0)+if(has_trait(Wrestling Master),if(skill_level(Wrestling)-$dx \u003c 1,0,skill_level(Wrestling)-$dx),if(skill_level(Wrestling)-$dx \u003c 1,0,1)+if(skill_level(Wrestling)-$dx \u003e 1,1,0))"
+				"base": "$st + iff(entity.hasTrait(\"Lifting ST\"), entity.traitLevel(\"Lifting ST\"), 0) + iff(entity.skillLevel(\"Sumo Wrestling\") - $dx \u003c 1, 0, 1) + iff(entity.skillLevel(\"Sumo Wrestling\") - $dx \u003e 1, 1, 0) + iff(entity.hasTrait(\"Wrestling Master\"), iff(entity.skillLevel(\"Wrestling\") - $dx \u003c 1, 0, entity.skillLevel(\"Wrestling\") - $dx), iff(entity.skillLevel(\"Wrestling\") - $dx \u003c 1, 0, 1) + iff(entity.skillLevel(\"Wrestling\") - $dx \u003e 1, 1, 0))"
 			},
 			{
 				"id": "cm15",
 				"type": "integer_ref",
 				"name": "CM x 1.5",
-				"attribute_base": "ceil(1.5*$cm)"
+				"base": "Math.ceil(1.5 * $cm)"
 			},
 			{
 				"id": "cm2",
 				"type": "integer_ref",
 				"name": "CM x 2",
-				"attribute_base": "ceil(2*$cm)"
+				"base": "Math.ceil(2 * $cm)"
 			}
 		],
 		"body_type": {
@@ -520,42 +520,42 @@
 									"id": "mClPG-axa3nM4QuZw",
 									"name": "Cyclic",
 									"reference": "B103",
-									"notes": "1 sec",
-									"cost": 100,
+									"local_notes": "1 sec",
+									"cost_adj": "100%",
 									"levels": 1,
 									"disabled": true
 								},
 								{
 									"id": "mEZIKr5IWNYnv4pz8",
 									"name": "Accessibility, Only on organic materials",
-									"cost": -15
+									"cost_adj": "-15%"
 								},
 								{
 									"id": "mVSSpxyUN_eeQPg2d",
 									"name": "Always On",
-									"cost": -20
+									"cost_adj": "-20%"
 								},
 								{
 									"id": "mVpspvRzZ13CtFUQa",
 									"name": "Aura",
-									"cost": 80
+									"cost_adj": "80%"
 								},
 								{
 									"id": "mDS0pWsc-Hkr4Yomp",
 									"name": "Melee Attack, Reach C",
-									"cost": -30
+									"cost_adj": "-30%"
 								},
 								{
 									"id": "mMnkpVn6d9B_elU0O",
 									"name": "Selective Effect",
-									"cost": 20
+									"cost_adj": "20%"
 								},
 								{
 									"id": "mt0-SKJFwF8lA6MOP",
 									"name": "Cyclic",
 									"reference": "B103",
-									"notes": "10 sec",
-									"cost": 50,
+									"local_notes": "10 sec",
+									"cost_adj": "50%",
 									"levels": 1,
 									"disabled": true
 								},
@@ -563,8 +563,8 @@
 									"id": "mCQurZyg5IJo5OKTp",
 									"name": "Cyclic",
 									"reference": "B103",
-									"notes": "1 min",
-									"cost": 40,
+									"local_notes": "1 min",
+									"cost_adj": "40%",
 									"levels": 1,
 									"disabled": true
 								},
@@ -572,8 +572,8 @@
 									"id": "mOYusMQsJdI2dK2ex",
 									"name": "Cyclic",
 									"reference": "B103",
-									"notes": "1 hr",
-									"cost": 20,
+									"local_notes": "1 hr",
+									"cost_adj": "20%",
 									"levels": 1,
 									"disabled": true
 								},
@@ -581,8 +581,8 @@
 									"id": "magXt0ZJcN1Q_hQm-",
 									"name": "Cyclic",
 									"reference": "B103",
-									"notes": "1 day",
-									"cost": 10,
+									"local_notes": "1 day",
+									"cost_adj": "10%",
 									"levels": 1,
 									"disabled": true
 								},
@@ -590,8 +590,8 @@
 									"id": "mIi1RAw6myYeH4MAf",
 									"name": "Cyclic",
 									"reference": "B103",
-									"notes": "1 sec; Resistible",
-									"cost": 50,
+									"local_notes": "1 sec; Resistible",
+									"cost_adj": "50%",
 									"levels": 1,
 									"disabled": true
 								},
@@ -599,8 +599,8 @@
 									"id": "m_2-Gs03J-ebINmt1",
 									"name": "Cyclic",
 									"reference": "B103",
-									"notes": "10 sec; Resistible",
-									"cost": 25,
+									"local_notes": "10 sec; Resistible",
+									"cost_adj": "25%",
 									"levels": 1,
 									"disabled": true
 								},
@@ -608,8 +608,8 @@
 									"id": "moj0NAmxFHtX99ksy",
 									"name": "Cyclic",
 									"reference": "B103",
-									"notes": "1 min; Resistible",
-									"cost": 20,
+									"local_notes": "1 min; Resistible",
+									"cost_adj": "20%",
 									"levels": 1,
 									"disabled": true
 								},
@@ -617,8 +617,8 @@
 									"id": "mLNb2-_qDT3v4n4Ai",
 									"name": "Cyclic",
 									"reference": "B103",
-									"notes": "1 hr; Resistible",
-									"cost": 10,
+									"local_notes": "1 hr; Resistible",
+									"cost_adj": "10%",
 									"levels": 1,
 									"disabled": true
 								},
@@ -626,8 +626,8 @@
 									"id": "mKuD0-8cCSIlPPtsx",
 									"name": "Cyclic",
 									"reference": "B103",
-									"notes": "1 day; Resistible",
-									"cost": 5,
+									"local_notes": "1 day; Resistible",
+									"cost_adj": "5%",
 									"levels": 1,
 									"disabled": true
 								},
@@ -635,31 +635,31 @@
 									"id": "mdA_Do41UYzf66d4r",
 									"name": "Contagious",
 									"reference": "B103",
-									"notes": "Mildly",
-									"cost": 20,
+									"local_notes": "Mildly",
+									"cost_adj": "20%",
 									"disabled": true
 								},
 								{
 									"id": "mqjpU6OD1_emsIYH0",
 									"name": "Contagious",
 									"reference": "B103",
-									"notes": "Highly",
-									"cost": 50,
+									"local_notes": "Highly",
+									"cost_adj": "50%",
 									"disabled": true
 								},
 								{
 									"id": "mf51Cl8TWYLozfuiY",
 									"name": "Double Blunt Trauma",
 									"reference": "B104",
-									"notes": "1HP per 10 dmg",
-									"cost": 20,
+									"local_notes": "1HP per 10 dmg",
+									"cost_adj": "20%",
 									"disabled": true
 								},
 								{
 									"id": "mxEQVoryty-ihfgr1",
 									"name": "Explosion",
 									"reference": "B104",
-									"cost": 50,
+									"cost_adj": "50%",
 									"levels": 1,
 									"disabled": true
 								},
@@ -667,7 +667,7 @@
 									"id": "mDw9xJctnm-7ie9so",
 									"name": "Fragmentation",
 									"reference": "B104",
-									"cost": 15,
+									"cost_adj": "15%",
 									"levels": 1,
 									"disabled": true
 								},
@@ -675,8 +675,8 @@
 									"id": "mqAtfsBmg4Q7y-EEr",
 									"name": "Fragmentation",
 									"reference": "B104",
-									"notes": "Hot",
-									"cost": 15,
+									"local_notes": "Hot",
+									"cost_adj": "15%",
 									"levels": 1,
 									"disabled": true
 								},
@@ -684,91 +684,91 @@
 									"id": "mNrmfTjlGt_M8oFNr",
 									"name": "Surge",
 									"reference": "B104",
-									"cost": 20,
+									"cost_adj": "20%",
 									"disabled": true
 								},
 								{
 									"id": "mkNABD8814Q8y0TfL",
 									"name": "Armor Divisor",
 									"reference": "B102",
-									"notes": "2",
-									"cost": 50,
+									"local_notes": "2",
+									"cost_adj": "50%",
 									"disabled": true
 								},
 								{
 									"id": "mcdK80YdZFUxXXuyY",
 									"name": "Armor Divisor",
 									"reference": "B102",
-									"notes": "3",
-									"cost": 100,
+									"local_notes": "3",
+									"cost_adj": "100%",
 									"disabled": true
 								},
 								{
 									"id": "mnYbKqeEe7OGK2iUB",
 									"name": "Armor Divisor",
 									"reference": "B102",
-									"notes": "5",
-									"cost": 150,
+									"local_notes": "5",
+									"cost_adj": "150%",
 									"disabled": true
 								},
 								{
 									"id": "mCiI2khp9m-z5q-6f",
 									"name": "Armor Divisor",
 									"reference": "B102",
-									"notes": "10",
-									"cost": 200,
+									"local_notes": "10",
+									"cost_adj": "200%",
 									"disabled": true
 								},
 								{
 									"id": "m0Od4Rjturp2V9gT9",
 									"name": "Side Effect",
 									"reference": "B109",
-									"notes": "@Effect@",
+									"local_notes": "@Effect@",
 									"disabled": true
 								},
 								{
 									"id": "m7PKT8J3j6NqcIv5Z",
 									"name": "Symptoms",
 									"reference": "B109",
-									"notes": "@Effect@",
+									"local_notes": "@Effect@",
 									"disabled": true
 								},
 								{
 									"id": "mVkmVZg03wjvA0yxf",
 									"name": "Armor Divisor",
 									"reference": "B110",
-									"notes": "0.5",
-									"cost": -30,
+									"local_notes": "0.5",
+									"cost_adj": "-30%",
 									"disabled": true
 								},
 								{
 									"id": "m5nn6pM-BaQuNRjZm",
 									"name": "Armor Divisor",
 									"reference": "B110",
-									"notes": "0.2",
-									"cost": -50,
+									"local_notes": "0.2",
+									"cost_adj": "-50%",
 									"disabled": true
 								},
 								{
 									"id": "mf0h08TiBVDCly4WU",
 									"name": "Armor Divisor",
 									"reference": "B110",
-									"notes": "0.1",
-									"cost": -70,
+									"local_notes": "0.1",
+									"cost_adj": "-70%",
 									"disabled": true
 								},
 								{
 									"id": "mUTS-kdJMtsIduX0U",
 									"name": "No Wounding",
 									"reference": "B111",
-									"cost": -50,
+									"cost_adj": "-50%",
 									"disabled": true
 								},
 								{
 									"id": "mFjEhko-nQuCr0pld",
 									"name": "Incendiary",
 									"reference": "B104",
-									"cost": 10,
+									"cost_adj": "10%",
 									"disabled": true
 								}
 							],
@@ -786,7 +786,7 @@
 					"id": "tBmfTIOZU5j6HWv_9",
 					"name": "Blindness",
 					"reference": "B124",
-					"notes": "Cannot target hit locations",
+					"local_notes": "Cannot target hit locations",
 					"tags": [
 						"Disadvantage",
 						"Physical"
@@ -841,7 +841,8 @@
 					"can_level": true,
 					"levels": 4,
 					"calc": {
-						"points": -20
+						"points": -20,
+						"current_level": 4
 					}
 				},
 				{
@@ -865,7 +866,8 @@
 					"can_level": true,
 					"levels": 2,
 					"calc": {
-						"points": -40
+						"points": -40,
+						"current_level": 2
 					}
 				},
 				{
@@ -889,7 +891,8 @@
 					"can_level": true,
 					"levels": 10,
 					"calc": {
-						"points": -200
+						"points": -200,
+						"current_level": 10
 					}
 				},
 				{
@@ -906,70 +909,69 @@
 							"id": "mxoj_NhC2WX4KGeRW",
 							"name": "Gills",
 							"reference": "B49",
-							"cost": -50,
+							"cost_adj": "-50%",
 							"disabled": true
 						},
 						{
 							"id": "mTfl_rz_Lym9ySdKc",
 							"name": "Gills",
 							"reference": "B49",
-							"notes": "Suffocates in air",
-							"cost": -20,
-							"cost_type": "points",
+							"local_notes": "Suffocates in air",
+							"cost_adj": "-20",
 							"disabled": true
 						},
 						{
 							"id": "mmOgASVLE7hGJ2PdU",
 							"name": "Oxygen Absorption",
 							"reference": "B49",
-							"cost": -25,
+							"cost_adj": "-25%",
 							"disabled": true
 						},
 						{
 							"id": "mFupzPjnuHqLk70W7",
 							"name": "Oxygen Storage",
 							"reference": "B49",
-							"notes": "Can hold breath 25 times as long as normal",
-							"cost": -50,
+							"local_notes": "Can hold breath 25 times as long as normal",
+							"cost_adj": "-50%",
 							"disabled": true
 						},
 						{
 							"id": "mX8gDySHKpEImaKvf",
 							"name": "Oxygen Storage",
 							"reference": "B49",
-							"notes": "Can hold breath 50 times as long as normal",
-							"cost": -40,
+							"local_notes": "Can hold breath 50 times as long as normal",
+							"cost_adj": "-40%",
 							"disabled": true
 						},
 						{
 							"id": "mh_YHKm5Ygd9BCmJr",
 							"name": "Oxygen Storage",
 							"reference": "B49",
-							"notes": "Can hold breath 100 times as long as normal",
-							"cost": -30,
+							"local_notes": "Can hold breath 100 times as long as normal",
+							"cost_adj": "-30%",
 							"disabled": true
 						},
 						{
 							"id": "mhlBbsbMSCy6uijvg",
 							"name": "Oxygen Storage",
 							"reference": "B49",
-							"notes": "Can hold breath 200 times as long as normal",
-							"cost": -20,
+							"local_notes": "Can hold breath 200 times as long as normal",
+							"cost_adj": "-20%",
 							"disabled": true
 						},
 						{
 							"id": "mvaSQZdmVqpWO9QND",
 							"name": "Oxygen Storage",
 							"reference": "B49",
-							"notes": "Can hold breath 300 times as long as normal",
-							"cost": -10,
+							"local_notes": "Can hold breath 300 times as long as normal",
+							"cost_adj": "-10%",
 							"disabled": true
 						},
 						{
 							"id": "mua7xe-Z_9mr5zSXW",
 							"name": "Oxygen Combustion",
 							"reference": "B49",
-							"cost": -50,
+							"cost_adj": "-50%",
 							"disabled": true
 						}
 					],
@@ -1010,89 +1012,89 @@
 									"id": "mP2DxvCR5niAOIrrL",
 									"name": "Engulfing",
 									"reference": "B40",
-									"cost": 60,
+									"cost_adj": "60%",
 									"disabled": true
 								},
 								{
 									"id": "mXOsYk-AuJc4GoDsL",
 									"name": "Always On",
-									"cost": -20
+									"cost_adj": "-20%"
 								},
 								{
 									"id": "mK0MChOBc5kVRsF0y",
 									"name": "Aura",
-									"cost": 80
+									"cost_adj": "80%"
 								},
 								{
 									"id": "mTxxZXedtGCnEypIO",
 									"name": "Constricting, Only on smaller targets",
-									"cost": 55
+									"cost_adj": "55%"
 								},
 								{
 									"id": "mmFNdIB8raWdFy-IT",
 									"name": "Engulfing, Only on smaller targets",
-									"cost": 40
+									"cost_adj": "40%"
 								},
 								{
 									"id": "mAWwNzAGm81oz9gOG",
 									"name": "Suffocating, Only on smaller targets",
-									"cost": 55
+									"cost_adj": "55%"
 								},
 								{
 									"id": "mTwKHUYw6Lnz5mqOi",
 									"name": "Melee Attack, Reach C",
-									"cost": -30
+									"cost_adj": "-30%"
 								},
 								{
 									"id": "mAKO3ybOPPu2ccpic",
 									"name": "Selective Effect",
-									"cost": 20
+									"cost_adj": "20%"
 								},
 								{
 									"id": "myxrA20Fh9Wf9fUnL",
 									"name": "Only Damaged by @Burning/Corrosion/Cutting/Crushing@",
 									"reference": "B40",
-									"cost": 30,
+									"cost_adj": "30%",
 									"disabled": true
 								},
 								{
 									"id": "mocoMnJGQRlCZisby",
 									"name": "Only Damaged by @1. Choose one from Burning/Corrosion/Cutting/Crushing@ or @2. Choose one from Burning/Corrosion/Cutting/Crushing@",
 									"reference": "B40",
-									"cost": 20,
+									"cost_adj": "20%",
 									"disabled": true
 								},
 								{
 									"id": "mU4lKInH_oUEfOgvp",
 									"name": "Only Damaged by @1. Choose one from Burning/Corrosion/Cutting/Crushing@, @2. Choose one from Burning/Corrosion/Cutting/Crushing@ or @3. Choose one from Burning/Corrosion/Cutting/Crushing@",
 									"reference": "B40",
-									"cost": 10,
+									"cost_adj": "10%",
 									"disabled": true
 								},
 								{
 									"id": "mEYj75vjTEt-3R8Xq",
 									"name": "Sticky",
 									"reference": "B40",
-									"cost": 20,
+									"cost_adj": "20%",
 									"disabled": true
 								},
 								{
 									"id": "mPL9Vamk8Z2JEMCAV",
 									"name": "Unbreakable",
 									"reference": "B40",
-									"cost": 40
+									"cost_adj": "40%"
 								},
 								{
 									"id": "mg58CWfqKWAUvmaa0",
 									"name": "One Shot",
 									"reference": "B40",
-									"cost": -10
+									"cost_adj": "-10%"
 								},
 								{
 									"id": "m6mSqh16BE3DQszsF",
 									"name": "Super-Binding",
 									"reference": "SU25",
-									"cost": 400,
+									"cost_adj": "400%",
 									"disabled": true
 								}
 							],
@@ -1100,6 +1102,7 @@
 							"weapons": [
 								{
 									"id": "w8x5FGblsFV5foIWS",
+									"sv": 1,
 									"damage": {
 										"type": "cr"
 									},
@@ -1114,7 +1117,8 @@
 							"can_level": true,
 							"levels": 30,
 							"calc": {
-								"points": 198
+								"points": 198,
+								"current_level": 30
 							}
 						}
 					],
@@ -1135,7 +1139,7 @@
 						{
 							"id": "mGGHLzynz3JGAnHl8",
 							"name": "Size",
-							"cost": -10,
+							"cost_adj": "-10%",
 							"levels": 4
 						}
 					],
@@ -1151,7 +1155,8 @@
 					"can_level": true,
 					"levels": 97,
 					"calc": {
-						"points": 117
+						"points": 117,
+						"current_level": 97
 					}
 				},
 				{
@@ -1178,7 +1183,7 @@
 					"id": "toyo7yxj5GnTV-OC7",
 					"name": "High Pain Threshold",
 					"reference": "B59",
-					"notes": "Never suffer shock penalties when injured",
+					"local_notes": "Never suffer shock penalties when injured",
 					"tags": [
 						"Advantage",
 						"Physical"
@@ -1221,7 +1226,8 @@
 					"can_level": true,
 					"levels": 2,
 					"calc": {
-						"points": 20
+						"points": 20,
+						"current_level": 2
 					}
 				},
 				{
@@ -1246,7 +1252,8 @@
 					"can_level": true,
 					"levels": 10,
 					"calc": {
-						"points": 50
+						"points": 50,
+						"current_level": 10
 					}
 				},
 				{
@@ -1263,20 +1270,20 @@
 							"id": "m2lVLrXNTBVUhOUTO",
 							"name": "No Fine Manipulators",
 							"reference": "B15",
-							"cost": -40
+							"cost_adj": "-40%"
 						},
 						{
 							"id": "mOkCzWt7MHjwypc_e",
 							"name": "Size",
 							"reference": "B15",
-							"cost": -10,
+							"cost_adj": "-10%",
 							"levels": 4
 						},
 						{
 							"id": "mVupqBoO8QuKgtFl0",
 							"name": "Super-Effort",
 							"reference": "SU24",
-							"cost": 300,
+							"cost_adj": "300%",
 							"disabled": true
 						}
 					],
@@ -1292,7 +1299,8 @@
 					"can_level": true,
 					"levels": 40,
 					"calc": {
-						"points": 80
+						"points": 80,
+						"current_level": 40
 					}
 				},
 				{
@@ -1309,76 +1317,67 @@
 							"id": "mc0rqMIc7pByTxe1Q",
 							"name": "Diffuse",
 							"reference": "B60",
-							"notes": "Immune to crippling injuries. Brain, Vitals and Groin cannot be targeted. Most foes cannot slam or grapple you (GM's decision). Do not bleed. Unaffected by blood-borne toxins. Immune to attacks that rely on cutting off blood to part of your body. Impaling and piercing attacks of any size never do more than 1 HP of injury, regardless of penetrating damage. Other attacks never do more than 2 HP of injury. Exception: Area-effect, cone, and explosion attacks cause normal injury",
-							"cost": 100,
-							"cost_type": "points",
+							"local_notes": "Immune to crippling injuries. Brain, Vitals and Groin cannot be targeted. Most foes cannot slam or grapple you (GM's decision). Do not bleed. Unaffected by blood-borne toxins. Immune to attacks that rely on cutting off blood to part of your body. Impaling and piercing attacks of any size never do more than 1 HP of injury, regardless of penetrating damage. Other attacks never do more than 2 HP of injury. Exception: Area-effect, cone, and explosion attacks cause normal injury",
+							"cost_adj": "100",
 							"disabled": true
 						},
 						{
 							"id": "m5AgvV42gIevEfWqT",
 							"name": "Homogenous",
 							"reference": "B60",
-							"notes": "Altered wound modifiers: imp \u0026 pi++ are x1/2, pi+ is x1/3, pi is x1/5, pi- is x1/10",
-							"cost": 40,
-							"cost_type": "points"
+							"local_notes": "Altered wound modifiers: imp \u0026 pi++ are x1/2, pi+ is x1/3, pi is x1/5, pi- is x1/10",
+							"cost_adj": "40"
 						},
 						{
 							"id": "mDKLqcFz65HNCVT2T",
 							"name": "No Blood",
 							"reference": "B61",
-							"notes": "Do not bleed, unaffected by blood-borne toxins, immune to attacks that rely on cutting off blood to part of your body",
-							"cost": 5,
-							"cost_type": "points"
+							"local_notes": "Do not bleed, unaffected by blood-borne toxins, immune to attacks that rely on cutting off blood to part of your body",
+							"cost_adj": "5"
 						},
 						{
 							"id": "mhlCR4kTotvrDwLSg",
 							"name": "No Brain",
 							"reference": "B61",
-							"notes": "Brain cannot be targeted. Blows to the skull or eye are treated like blows to the face, except that eye injury can still cripple the eye",
-							"cost": 5,
-							"cost_type": "points",
+							"local_notes": "Brain cannot be targeted. Blows to the skull or eye are treated like blows to the face, except that eye injury can still cripple the eye",
+							"cost_adj": "5",
 							"disabled": true
 						},
 						{
 							"id": "mW5AaA3eayW5-rTS2",
 							"name": "No Eyes",
 							"reference": "B61",
-							"notes": "Eyes may not be targeted. Immune to blinding attacks",
-							"cost": 5,
-							"cost_type": "points"
+							"local_notes": "Eyes may not be targeted. Immune to blinding attacks",
+							"cost_adj": "5"
 						},
 						{
 							"id": "maQHK_RzjoPR9g4Nr",
 							"name": "No Head",
 							"reference": "B61",
-							"notes": "Skull, Brain and Face cannot be targeted",
-							"cost": 7,
-							"cost_type": "points"
+							"local_notes": "Skull, Brain and Face cannot be targeted",
+							"cost_adj": "7"
 						},
 						{
 							"id": "m9cud2UwGAE4r8W_O",
 							"name": "No Neck",
 							"reference": "B61",
-							"notes": "Neck may not be targeted and cannot be decapitated, choked or strangled",
-							"cost": 5,
-							"cost_type": "points"
+							"local_notes": "Neck may not be targeted and cannot be decapitated, choked or strangled",
+							"cost_adj": "5"
 						},
 						{
 							"id": "mSuvkAr-KWPjz5p7V",
 							"name": "No Vitals",
 							"reference": "B61",
-							"notes": "Attacks to the Vitals or Groin are treated as attacks to the Torso",
-							"cost": 5,
-							"cost_type": "points",
+							"local_notes": "Attacks to the Vitals or Groin are treated as attacks to the Torso",
+							"cost_adj": "5",
 							"disabled": true
 						},
 						{
 							"id": "mUmEdFFriuO-jTOU2",
 							"name": "Unliving",
 							"reference": "B61",
-							"notes": "Altered wound modifiers: imp \u0026 pi++ are x1, pi+ is x1/2, pi is x1/3, pi- is x1/5",
-							"cost": 20,
-							"cost_type": "points",
+							"local_notes": "Altered wound modifiers: imp \u0026 pi++ are x1, pi+ is x1/2, pi is x1/3, pi- is x1/5",
+							"cost_adj": "20",
 							"disabled": true
 						}
 					],
@@ -1415,96 +1414,96 @@
 							"id": "mvYfwtu01mMuJK2wt",
 							"name": "Affects Machines",
 							"reference": "B63",
-							"cost": 50
+							"cost_adj": "50%"
 						},
 						{
 							"id": "mqVsdoFVd-2Wms3K9",
 							"name": "Can Carry Objects",
 							"reference": "B63",
-							"notes": "Up to No Encumbrance",
-							"cost": 10,
+							"local_notes": "Up to No Encumbrance",
+							"cost_adj": "10%",
 							"disabled": true
 						},
 						{
 							"id": "meVGN1oKZ4GYQyP7B",
 							"name": "Can Carry Objects",
 							"reference": "B63",
-							"notes": "Up to Light Encumbrance",
-							"cost": 20,
+							"local_notes": "Up to Light Encumbrance",
+							"cost_adj": "20%",
 							"disabled": true
 						},
 						{
 							"id": "mFQFnr88gvJ3IN946",
 							"name": "Can Carry Objects",
 							"reference": "B63",
-							"notes": "Up to Medium Encumbrance",
-							"cost": 50,
+							"local_notes": "Up to Medium Encumbrance",
+							"cost_adj": "50%",
 							"disabled": true
 						},
 						{
 							"id": "mfzKLRjAI7Jw09K4y",
 							"name": "Can Carry Objects",
 							"reference": "B63",
-							"notes": "Up to Heavy Encumbrance",
-							"cost": 100,
+							"local_notes": "Up to Heavy Encumbrance",
+							"cost_adj": "100%",
 							"disabled": true
 						},
 						{
 							"id": "mX4Cylh4HwC1X_etl",
 							"name": "Extended",
 							"reference": "B63",
-							"notes": "@Type@",
-							"cost": 20,
+							"local_notes": "@Type@",
+							"cost_adj": "20%",
 							"disabled": true
 						},
 						{
 							"id": "mlVcD4R3o53ahs3mK",
 							"name": "Switchable",
 							"reference": "B63",
-							"cost": 10,
+							"cost_adj": "10%",
 							"disabled": true
 						},
 						{
 							"id": "mZFofYyjYwkEroygM",
 							"name": "Usually On",
 							"reference": "B63",
-							"notes": "Turning visible costs 1 FP per second",
-							"cost": 5,
+							"local_notes": "Turning visible costs 1 FP per second",
+							"cost_adj": "5%",
 							"disabled": true
 						},
 						{
 							"id": "m084HTuXLMvtoPSez",
 							"name": "Machines Only",
 							"reference": "B63",
-							"cost": -50,
+							"cost_adj": "-50%",
 							"disabled": true
 						},
 						{
 							"id": "m6jvbMyR-RqNrhLow",
 							"name": "Substantial Only",
 							"reference": "B63",
-							"cost": -10,
+							"cost_adj": "-10%",
 							"disabled": true
 						},
 						{
 							"id": "mYcxfUZVOg3BgwydN",
 							"name": "Visible Reflection",
 							"reference": "B63",
-							"cost": -10,
+							"cost_adj": "-10%",
 							"disabled": true
 						},
 						{
 							"id": "m0jUl90j8uZAo_smY",
 							"name": "Visible Shadow",
 							"reference": "B63",
-							"cost": -10,
+							"cost_adj": "-10%",
 							"disabled": true
 						},
 						{
 							"id": "mLwGYuPFc878YLKJj",
 							"name": "Fringe",
 							"reference": "P56",
-							"cost": -10
+							"cost_adj": "-10%"
 						}
 					],
 					"base_points": 40,
@@ -1574,7 +1573,8 @@
 							"can_level": true,
 							"levels": 5,
 							"calc": {
-								"points": 10
+								"points": 10,
+								"current_level": 5
 							}
 						},
 						{
@@ -1590,7 +1590,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 1
+								"points": 1,
+								"current_level": 1
 							}
 						},
 						{
@@ -1606,7 +1607,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 1
+								"points": 1,
+								"current_level": 1
 							}
 						},
 						{
@@ -1623,21 +1625,21 @@
 									"id": "mS2e26sObhouBt4rT",
 									"name": "Universal",
 									"reference": "B96",
-									"cost": 50,
+									"cost_adj": "50%",
 									"disabled": true
 								},
 								{
 									"id": "mqFUrGNw8Is5RN7Mg",
 									"name": "Sense of Perception",
 									"reference": "P86",
-									"cost": 100,
+									"cost_adj": "100%",
 									"disabled": true
 								},
 								{
 									"id": "m4-ugwxnGawrnhj6B",
 									"name": "Targeting",
 									"reference": "P86",
-									"cost": 20,
+									"cost_adj": "20%",
 									"disabled": true
 								},
 								{
@@ -1649,6 +1651,7 @@
 							"weapons": [
 								{
 									"id": "wUvpPlrjv0KZoj0Ie",
+									"sv": 1,
 									"damage": {
 										"type": "cr"
 									},
@@ -1691,8 +1694,8 @@
 											"id": "mXcNRf9c9ZJ-dprus",
 											"name": "DX Penalty",
 											"reference": "B36",
-											"notes": "Gives -1 to DX per level",
-											"cost": 10,
+											"local_notes": "Gives -1 to DX per level",
+											"cost_adj": "10%",
 											"levels": 1,
 											"disabled": true
 										},
@@ -1700,8 +1703,8 @@
 											"id": "m2h2b-MxHm4HBw2q7",
 											"name": "HT Penalty",
 											"reference": "B36",
-											"notes": "Gives -1 to HT per level",
-											"cost": 5,
+											"local_notes": "Gives -1 to HT per level",
+											"cost_adj": "5%",
 											"levels": 1,
 											"disabled": true
 										},
@@ -1709,8 +1712,8 @@
 											"id": "mDYDepxapIWAN_mYP",
 											"name": "IQ Penalty",
 											"reference": "B36",
-											"notes": "Gives -1 to IQ per level",
-											"cost": 10,
+											"local_notes": "Gives -1 to IQ per level",
+											"cost_adj": "10%",
 											"levels": 1,
 											"disabled": true
 										},
@@ -1718,8 +1721,8 @@
 											"id": "mzbLrWZIlvlUSk87v",
 											"name": "ST Penalty",
 											"reference": "B36",
-											"notes": "Gives -1 to ST per level",
-											"cost": 5,
+											"local_notes": "Gives -1 to ST per level",
+											"cost_adj": "5%",
 											"levels": 1,
 											"disabled": true
 										}
@@ -1729,39 +1732,39 @@
 									"id": "mMH10WKpp9Lspzxtw",
 									"name": "Cancellation",
 									"reference": "PSI13",
-									"cost": 10,
+									"cost_adj": "10%",
 									"disabled": true
 								},
 								{
 									"id": "mdzSj9ert8L3t2VHV",
 									"name": "Always On",
-									"cost": -20
+									"cost_adj": "-20%"
 								},
 								{
 									"id": "md8fIt90cEKk38ipl",
 									"name": "Aura",
-									"cost": 80
+									"cost_adj": "80%"
 								},
 								{
 									"id": "mzjD2Tmpp1Xd7Ceou",
 									"name": "Contact Agent",
-									"cost": -30
+									"cost_adj": "-30%"
 								},
 								{
 									"id": "mVzfqumGcsSFcqTdA",
 									"name": "Melee Attack, Reach C",
-									"cost": -30
+									"cost_adj": "-30%"
 								},
 								{
 									"id": "mQ_4B6NXeCROg_i-I",
 									"name": "Reduced Duration, 1/20",
-									"cost": -25
+									"cost_adj": "-25%"
 								},
 								{
 									"id": "m9PqnFKTm4ac-SDIn",
 									"name": "Cumulative",
 									"reference": "B36",
-									"cost": 400,
+									"cost_adj": "400%",
 									"disabled": true
 								},
 								{
@@ -1773,70 +1776,70 @@
 											"id": "mfzkrQhR5QPKZBKkY",
 											"name": "Agony",
 											"reference": "B428",
-											"notes": "Lose 1 FP per minute",
-											"cost": 100,
+											"local_notes": "Lose 1 FP per minute",
+											"cost_adj": "100%",
 											"disabled": true
 										},
 										{
 											"id": "mTxAaIa6eqoArXDW4",
 											"name": "Choking",
 											"reference": "B428",
-											"cost": 100,
+											"cost_adj": "100%",
 											"disabled": true
 										},
 										{
 											"id": "mZR078zl3A24oqexD",
 											"name": "Daze",
 											"reference": "B428",
-											"cost": 50,
+											"cost_adj": "50%",
 											"disabled": true
 										},
 										{
 											"id": "m2_abbEf2AOBDjFzc",
 											"name": "Ecstasy",
 											"reference": "B428",
-											"cost": 100,
+											"cost_adj": "100%",
 											"disabled": true
 										},
 										{
 											"id": "mrQIaFqKNhQ58NbJe",
 											"name": "Hallucination",
 											"reference": "B429",
-											"cost": 50,
+											"cost_adj": "50%",
 											"disabled": true
 										},
 										{
 											"id": "mWduV_QbACvDydYHI",
 											"name": "Paralysis",
 											"reference": "B429",
-											"cost": 150
+											"cost_adj": "150%"
 										},
 										{
 											"id": "mcsQuv8BNRG94nC_k",
 											"name": "Retching",
 											"reference": "B429",
-											"cost": 50,
+											"cost_adj": "50%",
 											"disabled": true
 										},
 										{
 											"id": "mLvRTDD-Ss__vAdXi",
 											"name": "Seizure",
 											"reference": "B429",
-											"notes": "Lose 1d FP at the end of the seizure",
-											"cost": 100,
+											"local_notes": "Lose 1d FP at the end of the seizure",
+											"cost_adj": "100%",
 											"disabled": true
 										},
 										{
 											"id": "m3K42uwFi0TLX1GaT",
 											"name": "Sleep",
-											"cost": 150,
+											"cost_adj": "150%",
 											"disabled": true
 										},
 										{
 											"id": "mIatjZOPpLP-4w955",
 											"name": "Unconsciousness",
 											"reference": "B429",
-											"cost": 200,
+											"cost_adj": "200%",
 											"disabled": true
 										}
 									]
@@ -1850,64 +1853,64 @@
 											"id": "mjs5692pbChH2_No6",
 											"name": "Coughing",
 											"reference": "B428",
-											"notes": "Gives -3 to DX and -1 to IQ and cannot use Stealth",
-											"cost": 20,
+											"local_notes": "Gives -3 to DX and -1 to IQ and cannot use Stealth",
+											"cost_adj": "20%",
 											"disabled": true
 										},
 										{
 											"id": "mDkKY-_m5-VrU3yrq",
 											"name": "Drunk",
 											"reference": "B428",
-											"notes": "Gives -2 to DX and IQ; -4 to self-control rolls except those to resist Cowardice",
-											"cost": 20,
+											"local_notes": "Gives -2 to DX and IQ; -4 to self-control rolls except those to resist Cowardice",
+											"cost_adj": "20%",
 											"disabled": true
 										},
 										{
 											"id": "mUAe4a_dBY3Hmx7S7",
 											"name": "Euphoria",
 											"reference": "B428",
-											"notes": "Gives -3 to all DX, IQ, skill and self-control rolls",
-											"cost": 30,
+											"local_notes": "Gives -3 to all DX, IQ, skill and self-control rolls",
+											"cost_adj": "30%",
 											"disabled": true
 										},
 										{
 											"id": "m1Lgl4V33bzrmXVQa",
 											"name": "Moderate Pain",
 											"reference": "B428",
-											"notes": "-2 to all DX, IQ, skill and self-control rolls",
-											"cost": 20,
+											"local_notes": "-2 to all DX, IQ, skill and self-control rolls",
+											"cost_adj": "20%",
 											"disabled": true
 										},
 										{
 											"id": "m-CYMzHtHzNPsqXZE",
 											"name": "Nauseated",
 											"reference": "B428",
-											"notes": "-2 to all attribute and skill rolls; -1 to active defenses",
-											"cost": 30,
+											"local_notes": "-2 to all attribute and skill rolls; -1 to active defenses",
+											"cost_adj": "30%",
 											"disabled": true
 										},
 										{
 											"id": "mufFPAKDbpVMk-pMX",
 											"name": "Severe Pain",
 											"reference": "B428",
-											"notes": "-4 to all DX, IQ, skill and self-control rolls",
-											"cost": 40,
+											"local_notes": "-4 to all DX, IQ, skill and self-control rolls",
+											"cost_adj": "40%",
 											"disabled": true
 										},
 										{
 											"id": "m9OH0-dlMtJy7X7XK",
 											"name": "Terrible Pain",
 											"reference": "B428",
-											"notes": "-6 to all DX, IQ, skill and self-control rolls",
-											"cost": 60,
+											"local_notes": "-6 to all DX, IQ, skill and self-control rolls",
+											"cost_adj": "60%",
 											"disabled": true
 										},
 										{
 											"id": "m5HevSeIupRVnqEux",
 											"name": "Tipsy",
 											"reference": "B428",
-											"notes": "-1 to DX and IQ, -2 to self-control rolls except those to resist Cowardice",
-											"cost": 10,
+											"local_notes": "-1 to DX and IQ, -2 to self-control rolls except those to resist Cowardice",
+											"cost_adj": "10%",
 											"disabled": true
 										}
 									]
@@ -1920,14 +1923,14 @@
 											"id": "mCM3MzZLWWbegWXKA",
 											"name": "Coma",
 											"reference": "B429",
-											"cost": 250,
+											"cost_adj": "250%",
 											"disabled": true
 										},
 										{
 											"id": "mRC7ERNapBOcSQJt5",
 											"name": "Heart Attack",
 											"reference": "B429",
-											"cost": 300,
+											"cost_adj": "300%",
 											"disabled": true
 										}
 									]
@@ -1936,7 +1939,7 @@
 									"id": "m6-KtdXfAK34QicWF",
 									"name": "Stunning",
 									"reference": "B36",
-									"cost": 10,
+									"cost_adj": "10%",
 									"disabled": true
 								},
 								{
@@ -1947,8 +1950,8 @@
 											"id": "myof3Bd_2AQW_LZbT",
 											"name": "Gives @Advantage@",
 											"reference": "B36",
-											"notes": "1 point per level",
-											"cost": 10,
+											"local_notes": "1 point per level",
+											"cost_adj": "10%",
 											"levels": 1,
 											"disabled": true
 										},
@@ -1956,8 +1959,8 @@
 											"id": "mSKIYGEjb3iJ7JafK",
 											"name": "Gives @Disadvantage@",
 											"reference": "B36",
-											"notes": "1 point per level",
-											"cost": 10,
+											"local_notes": "1 point per level",
+											"cost_adj": "10%",
 											"levels": 1,
 											"disabled": true
 										},
@@ -1965,8 +1968,8 @@
 											"id": "mg4Oz_2n1m6vsDs4O",
 											"name": "Negates @Advantage@",
 											"reference": "B36",
-											"notes": "1 point per level",
-											"cost": 1,
+											"local_notes": "1 point per level",
+											"cost_adj": "1%",
 											"levels": 1,
 											"disabled": true
 										}
@@ -1977,6 +1980,7 @@
 							"weapons": [
 								{
 									"id": "wuUp0rr4cQltrlZAQ",
+									"sv": 1,
 									"damage": {
 										"type": "cr"
 									},
@@ -1991,7 +1995,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 23
+								"points": 23,
+								"current_level": 1
 							}
 						}
 					],
@@ -2012,54 +2017,47 @@
 							"id": "m5OU8TdtBoN3M9DJS",
 							"name": "Metabolic Hazards",
 							"reference": "B80",
-							"cost": 30,
-							"cost_type": "points"
+							"cost_adj": "30"
 						},
 						{
 							"id": "mCQWweAXZ341HoNhP",
 							"name": "@Common: Poison, Sickness, etc.@",
 							"reference": "B81",
-							"cost": 15,
-							"cost_type": "points",
+							"cost_adj": "15",
 							"disabled": true
 						},
 						{
 							"id": "miBVoiJ-vE_BEd_ZQ",
 							"name": "@Occasional: Disease, Ingested Poison, etc.@",
 							"reference": "B81",
-							"cost": 10,
-							"cost_type": "points",
+							"cost_adj": "10",
 							"disabled": true
 						},
 						{
 							"id": "mpQqrvM38DxcRfjw9",
 							"name": "@Rare: Acceleration, Altitude Sickness, Bends, Seasickness, Space Sickness, Nanomachines, etc.@",
 							"reference": "B81",
-							"cost": 5,
-							"cost_type": "points",
+							"cost_adj": "5",
 							"disabled": true
 						},
 						{
 							"id": "mJ4oZtl0ENKwyzYXd",
 							"name": "Immunity",
 							"reference": "B81",
-							"cost": 1,
-							"cost_type": "multiplier"
+							"cost_adj": "x1"
 						},
 						{
 							"id": "mX8VxIRPwWdZilCi2",
 							"name": "+8 to all HT rolls to resist",
 							"reference": "B81",
-							"cost": 0.5,
-							"cost_type": "multiplier",
+							"cost_adj": "x0.5",
 							"disabled": true
 						},
 						{
 							"id": "mQIxI8HLi7coULxvo",
 							"name": "+3 to all HT rolls to resist",
 							"reference": "B81",
-							"cost": 0.33,
-							"cost_type": "multiplier",
+							"cost_adj": "x0.33",
 							"disabled": true
 						}
 					],
@@ -2082,7 +2080,7 @@
 							"id": "mbmYI-_16tJu8hIbJ",
 							"name": "Affects Others Only",
 							"reference": "MATG29",
-							"cost": 100,
+							"cost_adj": "100%",
 							"disabled": true
 						}
 					],
@@ -2102,7 +2100,8 @@
 					"can_level": true,
 					"levels": 5,
 					"calc": {
-						"points": 10
+						"points": 10,
+						"current_level": 5
 					}
 				}
 			],

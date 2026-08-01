@@ -37,7 +37,7 @@
 				"type": "integer",
 				"name": "ST",
 				"full_name": "Strength",
-				"attribute_base": "10",
+				"base": "10",
 				"cost_per_point": 10,
 				"cost_adj_percent_per_sm": 10
 			},
@@ -46,7 +46,7 @@
 				"type": "integer",
 				"name": "DX",
 				"full_name": "Dexterity",
-				"attribute_base": "10",
+				"base": "10",
 				"cost_per_point": 20
 			},
 			{
@@ -54,7 +54,7 @@
 				"type": "integer",
 				"name": "IQ",
 				"full_name": "Intelligence",
-				"attribute_base": "10",
+				"base": "10",
 				"cost_per_point": 20
 			},
 			{
@@ -62,21 +62,21 @@
 				"type": "integer",
 				"name": "HT",
 				"full_name": "Health",
-				"attribute_base": "10",
+				"base": "10",
 				"cost_per_point": 10
 			},
 			{
 				"id": "will",
 				"type": "integer",
 				"name": "Will",
-				"attribute_base": "$iq",
+				"base": "$iq",
 				"cost_per_point": 5
 			},
 			{
 				"id": "fright_check",
 				"type": "integer",
 				"name": "Fright Check",
-				"attribute_base": "$will",
+				"base": "$will",
 				"cost_per_point": 2
 			},
 			{
@@ -84,49 +84,49 @@
 				"type": "integer",
 				"name": "Per",
 				"full_name": "Perception",
-				"attribute_base": "$iq",
+				"base": "$iq",
 				"cost_per_point": 5
 			},
 			{
 				"id": "vision",
 				"type": "integer",
 				"name": "Vision",
-				"attribute_base": "$per",
+				"base": "$per",
 				"cost_per_point": 2
 			},
 			{
 				"id": "hearing",
 				"type": "integer",
 				"name": "Hearing",
-				"attribute_base": "$per",
+				"base": "$per",
 				"cost_per_point": 2
 			},
 			{
 				"id": "taste_smell",
 				"type": "integer",
 				"name": "Taste \u0026 Smell",
-				"attribute_base": "$per",
+				"base": "$per",
 				"cost_per_point": 2
 			},
 			{
 				"id": "touch",
 				"type": "integer",
 				"name": "Touch",
-				"attribute_base": "$per",
+				"base": "$per",
 				"cost_per_point": 2
 			},
 			{
 				"id": "basic_speed",
 				"type": "decimal",
 				"name": "Basic Speed",
-				"attribute_base": "($dx+$ht)/4",
+				"base": "($dx + $ht) / 4",
 				"cost_per_point": 20
 			},
 			{
 				"id": "basic_move",
 				"type": "integer",
 				"name": "Basic Move",
-				"attribute_base": "floor($basic_speed)",
+				"base": "Math.floor($basic_speed)",
 				"cost_per_point": 5
 			},
 			{
@@ -134,12 +134,12 @@
 				"type": "pool",
 				"name": "FP",
 				"full_name": "Fatigue Points",
-				"attribute_base": "$ht",
+				"base": "$ht",
 				"cost_per_point": 3,
 				"thresholds": [
 					{
 						"state": "Unconscious",
-						"expression": "-$fp",
+						"value": "-$fp",
 						"ops": [
 							"halve_move",
 							"halve_dodge",
@@ -148,7 +148,7 @@
 					},
 					{
 						"state": "Collapse",
-						"expression": "0",
+						"value": "0",
 						"explanation": "\u003chtml\u003e\u003cbody\u003e\n\u003cb\u003eRoll vs. Will\u003c/b\u003e to do anything besides talk or rest; failure causes unconsciousness\u003cbr\u003e\nEach FP you lose below 0 also causes 1 HP of injury\u003cbr\u003e\nMove, Dodge and ST are halved (B426)\n\u003c/body\u003e\u003c/html\u003e",
 						"ops": [
 							"halve_move",
@@ -158,7 +158,7 @@
 					},
 					{
 						"state": "Tired",
-						"expression": "round($fp/3)",
+						"value": "Math.round($fp / 3)",
 						"explanation": "Move, Dodge and ST are halved (B426)",
 						"ops": [
 							"halve_move",
@@ -168,11 +168,11 @@
 					},
 					{
 						"state": "Tiring",
-						"expression": "$fp-1"
+						"value": "$fp - 1"
 					},
 					{
 						"state": "Rested",
-						"expression": "$fp"
+						"value": "$fp"
 					}
 				]
 			},
@@ -181,13 +181,13 @@
 				"type": "pool",
 				"name": "HP",
 				"full_name": "Hit Points",
-				"attribute_base": "$st",
+				"base": "$st",
 				"cost_per_point": 2,
 				"cost_adj_percent_per_sm": 10,
 				"thresholds": [
 					{
 						"state": "Dead",
-						"expression": "round(-$hp*5)",
+						"value": "Math.round(-$hp * 5)",
 						"ops": [
 							"halve_move",
 							"halve_dodge"
@@ -195,7 +195,7 @@
 					},
 					{
 						"state": "Dying #4",
-						"expression": "round(-$hp*4)",
+						"value": "Math.round(-$hp * 4)",
 						"explanation": "\u003chtml\u003e\u003cbody\u003e\n\u003cb\u003eRoll vs. HT\u003c/b\u003e to avoid death\u003cbr\u003e\n\u003cb\u003eRoll vs. HT-4\u003c/b\u003e every second to avoid falling unconscious\u003cbr\u003e\nMove and Dodge are halved (B419)\n\u003c/body\u003e\u003c/html\u003e",
 						"ops": [
 							"halve_move",
@@ -204,7 +204,7 @@
 					},
 					{
 						"state": "Dying #3",
-						"expression": "round(-$hp*3)",
+						"value": "Math.round(-$hp * 3)",
 						"explanation": "\u003chtml\u003e\u003cbody\u003e\n\u003cb\u003eRoll vs. HT\u003c/b\u003e to avoid death\u003cbr\u003e\n\u003cb\u003eRoll vs. HT-3\u003c/b\u003e every second to avoid falling unconscious\u003cbr\u003e\nMove and Dodge are halved (B419)\n\u003c/body\u003e\u003c/html\u003e",
 						"ops": [
 							"halve_move",
@@ -213,7 +213,7 @@
 					},
 					{
 						"state": "Dying #2",
-						"expression": "round(-$hp*2)",
+						"value": "Math.round(-$hp * 2)",
 						"explanation": "\u003chtml\u003e\u003cbody\u003e\n\u003cb\u003eRoll vs. HT\u003c/b\u003e to avoid death\u003cbr\u003e\n\u003cb\u003eRoll vs. HT-2\u003c/b\u003e every second to avoid falling unconscious\u003cbr\u003e\nMove and Dodge are halved (B419)\n\u003c/body\u003e\u003c/html\u003e",
 						"ops": [
 							"halve_move",
@@ -222,7 +222,7 @@
 					},
 					{
 						"state": "Dying #1",
-						"expression": "-$hp",
+						"value": "-$hp",
 						"explanation": "\u003chtml\u003e\u003cbody\u003e\n\u003cb\u003eRoll vs. HT\u003c/b\u003e to avoid death\u003cbr\u003e\n\u003cb\u003eRoll vs. HT-1\u003c/b\u003e every second to avoid falling unconscious\u003cbr\u003e\nMove and Dodge are halved (B419)\n\u003c/body\u003e\u003c/html\u003e",
 						"ops": [
 							"halve_move",
@@ -231,7 +231,7 @@
 					},
 					{
 						"state": "Collapse",
-						"expression": "0",
+						"value": "0",
 						"explanation": "\u003chtml\u003e\u003cbody\u003e\n\u003cb\u003eRoll vs. HT\u003c/b\u003e every second to avoid falling unconscious\u003cbr\u003e\nMove and Dodge are halved (B419)\n\u003c/body\u003e\u003c/html\u003e",
 						"ops": [
 							"halve_move",
@@ -240,7 +240,7 @@
 					},
 					{
 						"state": "Reeling",
-						"expression": "round($hp/3)",
+						"value": "Math.round($hp / 3)",
 						"explanation": "Move and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -249,11 +249,11 @@
 					},
 					{
 						"state": "Wounded",
-						"expression": "$hp-1"
+						"value": "$hp - 1"
 					},
 					{
 						"state": "Healthy",
-						"expression": "$hp"
+						"value": "$hp"
 					}
 				]
 			}
@@ -452,8 +452,7 @@
 		"skill_level_adj_display": "tooltip",
 		"show_trait_modifier_adj": true,
 		"show_equipment_modifier_adj": true,
-		"show_spell_adj": true,
-		"exclude_unspent_points_from_total": false
+		"show_spell_adj": true
 	},
 	"attributes": [
 		{
@@ -610,7 +609,7 @@
 			"id": "tBWBlfkOnkKLsOOXi",
 			"name": "Combat Reflexes",
 			"reference": "DFA48",
-			"notes": "Never freeze",
+			"local_notes": "Never freeze",
 			"tags": [
 				"Advantage",
 				"Mental"
@@ -773,32 +772,46 @@
 			}
 		},
 		{
-			"id": "t8uwBzq95CVv2pozf",
-			"name": "Enhanced Parry (Broadsword)",
+			"id": "trWZ2cPL6dgV5PEmo",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Traits.adq",
+				"id": "tfE1xvUa4a3Ppo5aq"
+			},
+			"name": "Enhanced Parry (@Melee weapon skill Or Unarmed@)",
 			"reference": "DFA49",
 			"tags": [
 				"Advantage",
 				"Mental"
 			],
+			"replacements": {
+				"Melee weapon skill Or Unarmed": "Broadsword"
+			},
 			"points_per_level": 5,
 			"features": [
 				{
-					"type": "attribute_bonus",
-					"attribute": "parry",
-					"amount": 1
+					"type": "weapon_parry_bonus",
+					"selection_type": "weapons_with_required_skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "@Melee weapon skill Or Unarmed@"
+					},
+					"amount": 1,
+					"leveled": true
 				}
 			],
 			"can_level": true,
 			"levels": 1,
 			"calc": {
-				"points": 5
+				"points": 5,
+				"current_level": 1
 			}
 		},
 		{
 			"id": "t88pdswP0PMZL29mF",
 			"name": "Higher Purpose",
 			"reference": "DFA27",
-			"notes": "Kill cheaters",
+			"local_notes": "Kill cheaters",
 			"tags": [
 				"Advantage",
 				"Exotic",
@@ -808,7 +821,8 @@
 			"can_level": true,
 			"levels": 2,
 			"calc": {
-				"points": 10
+				"points": 10,
+				"current_level": 2
 			}
 		},
 		{
@@ -833,7 +847,8 @@
 			"can_level": true,
 			"levels": 2,
 			"calc": {
-				"points": 10
+				"points": 10,
+				"current_level": 2
 			}
 		},
 		{
@@ -848,26 +863,26 @@
 			"modifiers": [
 				{
 					"id": "mLEFPnTtZkVEF6R3k",
-					"name": "Achilles' Heal",
+					"name": "Achilles' Heel",
 					"reference": "DFM12",
-					"notes": "@Rare Achilles' Heal@",
-					"cost": -10,
+					"local_notes": "@Rare Achilles' Heel@",
+					"cost_adj": "-10%",
 					"disabled": true
 				},
 				{
 					"id": "mpB2RdI25WJkMK7WN",
-					"name": "Achilles' Heal",
+					"name": "Achilles' Heel",
 					"reference": "DFM12",
-					"notes": "@Occasional Achilles' Heal@",
-					"cost": -30,
+					"local_notes": "@Occasional Achilles' Heel@",
+					"cost_adj": "-30%",
 					"disabled": true
 				},
 				{
 					"id": "mJUP7G7HdTvBTwmgv",
-					"name": "Achilles' Heal",
+					"name": "Achilles' Heel",
 					"reference": "DFM12",
-					"notes": "Sword blow",
-					"cost": -50
+					"local_notes": "Sword blow",
+					"cost_adj": "-50%"
 				}
 			],
 			"base_points": 50,
@@ -912,8 +927,7 @@
 					"id": "mwXNvRJ7wV1JV4Izi",
 					"name": "One weapon",
 					"reference": "B99",
-					"cost": 20,
-					"cost_type": "points",
+					"cost_adj": "20",
 					"features": [
 						{
 							"type": "weapon_bonus",
@@ -949,32 +963,28 @@
 					"id": "mX97sM_FnuGf8FtWc",
 					"name": "Two weapons",
 					"reference": "B99",
-					"cost": 25,
-					"cost_type": "points",
+					"cost_adj": "25",
 					"disabled": true
 				},
 				{
 					"id": "mLadxC-rDA5lYR_I2",
 					"name": "Small class",
 					"reference": "B99",
-					"cost": 30,
-					"cost_type": "points",
+					"cost_adj": "30",
 					"disabled": true
 				},
 				{
 					"id": "m0GnbC1iNuM3j_wSK",
 					"name": "Medium class",
 					"reference": "B99",
-					"cost": 35,
-					"cost_type": "points",
+					"cost_adj": "35",
 					"disabled": true
 				},
 				{
 					"id": "mny9ppQl_XUDTAoSC",
 					"name": "Large class",
 					"reference": "B99",
-					"cost": 40,
-					"cost_type": "points",
+					"cost_adj": "40",
 					"disabled": true
 				}
 			],
@@ -1130,11 +1140,12 @@
 			"tags": [
 				"Melee Weapon"
 			],
-			"value": 600,
-			"weight": "3 lb",
+			"base_value": "600",
+			"base_weight": "3 lb",
 			"weapons": [
 				{
 					"id": "wUtbP-TxKQr8FXK1t",
+					"sv": 1,
 					"damage": {
 						"type": "cut",
 						"st": "sw",
@@ -1187,6 +1198,7 @@
 				},
 				{
 					"id": "w-kPH_AsCLvqZi-v3",
+					"sv": 1,
 					"damage": {
 						"type": "imp",
 						"st": "thr",
@@ -1243,7 +1255,7 @@
 					"id": "frRhCCdKxvTCTWHLi",
 					"name": "Fine",
 					"reference": "DFA106",
-					"notes": "-1 to odds of breakage.",
+					"local_notes": "-1 to odds of breakage.",
 					"cost_type": "to_base_cost",
 					"cost": "+3 CF",
 					"features": [
@@ -1258,7 +1270,9 @@
 			"quantity": 1,
 			"equipped": true,
 			"calc": {
+				"value": 2400,
 				"extended_value": 2400,
+				"weight": "3 lb",
 				"extended_weight": "3 lb"
 			}
 		}
@@ -1266,19 +1280,19 @@
 	"notes": [
 		{
 			"id": "nClkv7zD-0FoAY05B",
-			"text": "Higher Purpose gives the spirit +2 on all dice rolls in any situation but a strict one-on-one duel with no allies, no spells, and only the gear each fighter had at the moment of the challenge! Achilles Heel for Unkillable is triggered by a death blow with any metal weapon covered by a Fencing Weapons (Adventurers, p. 81) or Swords (Adventurers, pp. 81-82). The stats already incorporate the effects of traits and fine blade quality, but don’t forget that Weapon Master means multiple parries have a cumulative -2 (not -4) – or -1 if the spirit uses a fencing weapon – and Rapid Strikes are at -3 (not -6). Compulsive Dueling compels the spirit to duel master swordsmen to the death. Sword spirits can negotiate, but are only interested in dueling master swordsmen.",
+			"markdown": "Higher Purpose gives the spirit +2 on all dice rolls in any situation but a strict one-on-one duel with no allies, no spells, and only the gear each fighter had at the moment of the challenge! Achilles Heel for Unkillable is triggered by a death blow with any metal weapon covered by a Fencing Weapons (Adventurers, p. 81) or Swords (Adventurers, pp. 81-82). The stats already incorporate the effects of traits and fine blade quality, but don’t forget that Weapon Master means multiple parries have a cumulative -2 (not -4) – or -1 if the spirit uses a fencing weapon – and Rapid Strikes are at -3 (not -6). Compulsive Dueling compels the spirit to duel master swordsmen to the death. Sword spirits can negotiate, but are only interested in dueling master swordsmen.",
 			"reference": "DFM55"
 		}
 	],
 	"created_date": "2021-11-17T00:22:00-08:00",
-	"modified_date": "2021-11-17T00:28:00-08:00",
+	"modified_date": "2025-08-30T19:44:52+01:00",
 	"calc": {
 		"swing": "2d+1",
 		"thrust": "1d+1",
 		"basic_lift": "34 lb",
 		"striking_st_bonus": 2,
 		"dodge_bonus": 1,
-		"parry_bonus": 2,
+		"parry_bonus": 1,
 		"block_bonus": 1,
 		"move": [
 			8,

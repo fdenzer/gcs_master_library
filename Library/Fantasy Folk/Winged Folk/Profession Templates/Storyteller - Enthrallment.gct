@@ -28,7 +28,8 @@
 					"can_level": true,
 					"levels": 3,
 					"calc": {
-						"points": 60
+						"points": 60,
+						"current_level": 3
 					}
 				},
 				{
@@ -52,7 +53,8 @@
 					"can_level": true,
 					"levels": 3,
 					"calc": {
-						"points": 15
+						"points": 15,
+						"current_level": 3
 					}
 				},
 				{
@@ -121,7 +123,8 @@
 					"can_level": true,
 					"levels": 1,
 					"calc": {
-						"points": 5
+						"points": 5,
+						"current_level": 1
 					}
 				},
 				{
@@ -199,7 +202,8 @@
 					"can_level": true,
 					"levels": 2,
 					"calc": {
-						"points": 10
+						"points": 10,
+						"current_level": 2
 					}
 				},
 				{
@@ -343,47 +347,47 @@
 									"id": "mukfETCVWZHZWlXI8",
 									"name": "Remote",
 									"reference": "P48",
-									"cost": 50,
+									"cost_adj": "50%",
 									"disabled": true
 								},
 								{
 									"id": "mzBcQUhA1VwfYxMnD",
 									"name": "Specialized",
 									"reference": "B87",
-									"notes": "All aquatic animals",
-									"cost": -40,
+									"local_notes": "All aquatic animals",
+									"cost_adj": "-40%",
 									"disabled": true
 								},
 								{
 									"id": "mVWBKM2HO1jakFch8",
 									"name": "Specialized",
 									"reference": "B87",
-									"notes": "All land animals",
-									"cost": -40,
+									"local_notes": "All land animals",
+									"cost_adj": "-40%",
 									"disabled": true
 								},
 								{
 									"id": "muWee8KwRKnOSI7yk",
 									"name": "Specialized",
 									"reference": "B87",
-									"notes": "@One class: Mammals, Birds, etc.@",
-									"cost": -50,
+									"local_notes": "@One class: Mammals, Birds, etc.@",
+									"cost_adj": "-50%",
 									"disabled": true
 								},
 								{
 									"id": "mkACBuBQHL7vTJCMZ",
 									"name": "Specialized",
 									"reference": "B87",
-									"notes": "@One family: Felines, Parrots, etc.@",
-									"cost": -60,
+									"local_notes": "@One family: Felines, Parrots, etc.@",
+									"cost_adj": "-60%",
 									"disabled": true
 								},
 								{
 									"id": "mxPwSoImSxvtIftOd",
 									"name": "Specialized",
 									"reference": "B87",
-									"notes": "@One species: House Cats, Macaws, etc.@",
-									"cost": -80,
+									"local_notes": "@One species: House Cats, Macaws, etc.@",
+									"cost_adj": "-80%",
 									"disabled": true
 								}
 							],
@@ -473,7 +477,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 5
+								"points": 5,
+								"current_level": 1
 							}
 						},
 						{
@@ -488,8 +493,8 @@
 								{
 									"id": "mcoUIqFPJSXJrcMDT",
 									"name": "Universal",
-									"notes": "Reaction modifier applies regardless of race",
-									"cost": 25,
+									"local_notes": "Reaction modifier applies regardless of race",
+									"cost_adj": "25%",
 									"disabled": true
 								}
 							],
@@ -517,36 +522,31 @@
 								{
 									"id": "ms3hDrWj7YKluRhg_",
 									"name": "@Friend with crash space@ (crash space)",
-									"cost": 1,
-									"cost_type": "points",
+									"cost_adj": "1",
 									"disabled": true
 								},
 								{
 									"id": "mJLVJeM4EOzo_vAeo",
 									"name": "@Group@ - @Services@",
-									"cost": 1,
-									"cost_type": "points",
+									"cost_adj": "1",
 									"disabled": true
 								},
 								{
 									"id": "mojnWJqLd3kI-WpGR",
 									"name": "@Group@ - Has @Resources@",
-									"cost": 2,
-									"cost_type": "points",
+									"cost_adj": "2",
 									"disabled": true
 								},
 								{
 									"id": "m8fiyX8rhCjkQiqD1",
 									"name": "@Large Group@ - Has @Lots of Services@",
-									"cost": 5,
-									"cost_type": "points",
+									"cost_adj": "5",
 									"disabled": true
 								},
 								{
 									"id": "mBsj6YNXxKlmlRAQ9",
 									"name": "@Vast Group@ - @Complete Services@",
-									"cost": 10,
-									"cost_type": "points",
+									"cost_adj": "10",
 									"disabled": true
 								}
 							],
@@ -588,14 +588,15 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 2
+								"points": 2,
+								"current_level": 1
 							}
 						},
 						{
 							"id": "ty5mNgGNj_o7V1ARl",
 							"name": "Fit",
 							"reference": "B55",
-							"notes": "Recover FP at twice the normal rate (but not FP spent for spells or psi powers)",
+							"local_notes": "Recover FP at twice the normal rate (but not FP spent for spells or psi powers)",
 							"tags": [
 								"Advantage",
 								"Physical"
@@ -616,7 +617,7 @@
 							"id": "t7V6BOewafAw17ur-",
 							"name": "Very Fit",
 							"reference": "B55",
-							"notes": "Recover FP at twice the normal rate; lose FP at half the normal rate (in both cases, not FP spent for spells or psi powers)",
+							"local_notes": "Recover FP at twice the normal rate; lose FP at half the normal rate (in both cases, not FP spent for spells or psi powers)",
 							"tags": [
 								"Advantage",
 								"Physical"
@@ -637,7 +638,7 @@
 							"id": "tz3oeFaiYiGCMwgxL",
 							"name": "Indomitable",
 							"reference": "B60",
-							"notes": "Impossible to influence through ordinary words or actions",
+							"local_notes": "Impossible to influence through ordinary words or actions",
 							"tags": [
 								"Advantage",
 								"Mental"
@@ -660,14 +661,13 @@
 								{
 									"id": "mgAqUwN3t0FF-R03k",
 									"name": "Alternate Benefit",
-									"notes": "Bonus to HT rolls to avoid harm from failure of covered skills",
+									"local_notes": "Bonus to HT rolls to avoid harm from failure of covered skills",
 									"disabled": true
 								},
 								{
 									"id": "mimkcBSynYTeMBc-5",
 									"name": "Alternative Cost",
-									"cost": -3,
-									"cost_type": "points",
+									"cost_adj": "-3",
 									"affects": "levels_only",
 									"disabled": true
 								}
@@ -754,7 +754,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 10
+								"points": 10,
+								"current_level": 1
 							}
 						},
 						{
@@ -824,7 +825,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 1
+								"points": 1,
+								"current_level": 1
 							}
 						},
 						{
@@ -848,7 +850,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 20
+								"points": 20,
+								"current_level": 1
 							}
 						},
 						{
@@ -872,7 +875,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 20
+								"points": 20,
+								"current_level": 1
 							}
 						},
 						{
@@ -896,7 +900,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 10
+								"points": 10,
+								"current_level": 1
 							}
 						},
 						{
@@ -920,7 +925,8 @@
 							"can_level": true,
 							"levels": 2,
 							"calc": {
-								"points": 20
+								"points": 20,
+								"current_level": 2
 							}
 						},
 						{
@@ -944,7 +950,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 5
+								"points": 5,
+								"current_level": 1
 							}
 						},
 						{
@@ -968,7 +975,8 @@
 							"can_level": true,
 							"levels": 2,
 							"calc": {
-								"points": 10
+								"points": 10,
+								"current_level": 2
 							}
 						},
 						{
@@ -992,7 +1000,8 @@
 							"can_level": true,
 							"levels": 3,
 							"calc": {
-								"points": 15
+								"points": 15,
+								"current_level": 3
 							}
 						},
 						{
@@ -1016,7 +1025,8 @@
 							"can_level": true,
 							"levels": 4,
 							"calc": {
-								"points": 20
+								"points": 20,
+								"current_level": 4
 							}
 						},
 						{
@@ -1040,7 +1050,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 3
+								"points": 3,
+								"current_level": 1
 							}
 						},
 						{
@@ -1064,7 +1075,8 @@
 							"can_level": true,
 							"levels": 2,
 							"calc": {
-								"points": 6
+								"points": 6,
+								"current_level": 2
 							}
 						},
 						{
@@ -1088,7 +1100,8 @@
 							"can_level": true,
 							"levels": 3,
 							"calc": {
-								"points": 9
+								"points": 9,
+								"current_level": 3
 							}
 						},
 						{
@@ -1112,7 +1125,8 @@
 							"can_level": true,
 							"levels": 4,
 							"calc": {
-								"points": 12
+								"points": 12,
+								"current_level": 4
 							}
 						},
 						{
@@ -1135,7 +1149,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 2
+								"points": 2,
+								"current_level": 1
 							}
 						},
 						{
@@ -1158,7 +1173,8 @@
 							"can_level": true,
 							"levels": 2,
 							"calc": {
-								"points": 4
+								"points": 4,
+								"current_level": 2
 							}
 						},
 						{
@@ -1181,7 +1197,8 @@
 							"can_level": true,
 							"levels": 3,
 							"calc": {
-								"points": 6
+								"points": 6,
+								"current_level": 3
 							}
 						},
 						{
@@ -1204,7 +1221,8 @@
 							"can_level": true,
 							"levels": 4,
 							"calc": {
-								"points": 8
+								"points": 8,
+								"current_level": 4
 							}
 						},
 						{
@@ -1219,8 +1237,8 @@
 								{
 									"id": "mdw7kKOKJMqtTr8Db",
 									"name": "Universal",
-									"notes": "Reaction modifier applies regardless of race",
-									"cost": 25,
+									"local_notes": "Reaction modifier applies regardless of race",
+									"cost_adj": "25%",
 									"disabled": true
 								}
 							],
@@ -1248,8 +1266,8 @@
 								{
 									"id": "mxiQRCasCxcFmjKmL",
 									"name": "Universal",
-									"notes": "Reaction modifier applies regardless of race",
-									"cost": 25,
+									"local_notes": "Reaction modifier applies regardless of race",
+									"cost_adj": "25%",
 									"disabled": true
 								}
 							],
@@ -1282,8 +1300,8 @@
 								{
 									"id": "mBzNfRv2utMTQTF2r",
 									"name": "Universal",
-									"notes": "Reaction modifier applies regardless of race",
-									"cost": 25,
+									"local_notes": "Reaction modifier applies regardless of race",
+									"cost_adj": "25%",
 									"disabled": true
 								}
 							],
@@ -1321,8 +1339,8 @@
 								{
 									"id": "m4JwRUmwOZCHTiMaJ",
 									"name": "Universal",
-									"notes": "Reaction modifier applies regardless of race",
-									"cost": 25,
+									"local_notes": "Reaction modifier applies regardless of race",
+									"cost_adj": "25%",
 									"disabled": true
 								}
 							],
@@ -1431,7 +1449,7 @@
 									"id": "m3Y1YGNvRXaJHKEyH",
 									"name": "Concious",
 									"reference": "P45",
-									"cost": 50,
+									"cost_adj": "50%",
 									"disabled": true
 								}
 							],
@@ -1453,8 +1471,7 @@
 									"id": "mddtaq0eFal3bi9A3",
 									"name": "Photographic",
 									"reference": "B51",
-									"cost": 5,
-									"cost_type": "points",
+									"cost_adj": "5",
 									"disabled": true
 								}
 							],
@@ -1480,7 +1497,7 @@
 							"id": "tKzy_NDLmkIj0xtVh",
 							"name": "Luck",
 							"reference": "B66,P59",
-							"notes": "Usable once per hour of play",
+							"local_notes": "Usable once per hour of play",
 							"tags": [
 								"Advantage",
 								"Mental"
@@ -1490,29 +1507,29 @@
 									"id": "m3lPrgAYajoIHsVpR",
 									"name": "Active",
 									"reference": "B66",
-									"cost": -40,
+									"cost_adj": "-40%",
 									"disabled": true
 								},
 								{
 									"id": "mxffdDn9Ye5I2o8rm",
 									"name": "Aspected",
 									"reference": "B66",
-									"notes": "@Aspect@",
-									"cost": -20,
+									"local_notes": "@Aspect@",
+									"cost_adj": "-20%",
 									"disabled": true
 								},
 								{
 									"id": "mUfZOVltYOwgnb7Ay",
 									"name": "Defensive",
 									"reference": "B66",
-									"cost": -20,
+									"cost_adj": "-20%",
 									"disabled": true
 								},
 								{
 									"id": "mEVQMF-1E0I4MDEYy",
 									"name": "Wishing",
 									"reference": "P59",
-									"cost": 100,
+									"cost_adj": "100%",
 									"disabled": true
 								}
 							],
@@ -1604,7 +1621,7 @@
 									"id": "meSisTDJ7DBikGjrq",
 									"name": "Words of Power",
 									"reference": "P70",
-									"cost": 100,
+									"cost_adj": "100%",
 									"disabled": true
 								}
 							],
@@ -1651,14 +1668,13 @@
 								{
 									"id": "mpVQp711C5Pgd3fhH",
 									"name": "Alternate Benefit",
-									"notes": "Bonus to resist covered skills",
+									"local_notes": "Bonus to resist covered skills",
 									"disabled": true
 								},
 								{
 									"id": "m0MC-CHAtHG2lVEN-",
 									"name": "Alternative Cost",
-									"cost": -2,
-									"cost_type": "points",
+									"cost_adj": "-2",
 									"affects": "levels_only",
 									"disabled": true
 								}
@@ -1841,7 +1857,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 15
+								"points": 15,
+								"current_level": 1
 							}
 						},
 						{
@@ -1996,7 +2013,7 @@
 							"id": "th-vIygaRhDr1ktsx",
 							"name": "Claustrophobia (Enclosed Spaces)",
 							"reference": "B149",
-							"notes": "You are uncomfortable any time you can’t see the sky – or at least a very high ceiling. In a small room or vehicle, you feel the walls closing in on you... You need air! This is a dangerous fear for someone who plans to go underground.",
+							"local_notes": "You are uncomfortable any time you can’t see the sky – or at least a very high ceiling. In a small room or vehicle, you feel the walls closing in on you... You need air! This is a dangerous fear for someone who plans to go underground.",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -2113,7 +2130,7 @@
 							"id": "tqpp2_6_FQcv_lL2t",
 							"name": "Overconfidence",
 							"reference": "B148",
-							"notes": "You must make a self-control roll any time the GM feels you show an unreasonable degree of caution. If you fail, you must go ahead as though you were able to handle the situation!",
+							"local_notes": "You must make a self-control roll any time the GM feels you show an unreasonable degree of caution. If you fail, you must go ahead as though you were able to handle the situation!",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -2140,7 +2157,7 @@
 							"id": "tWi_uWfJwPRp4fSZV",
 							"name": "Selfish",
 							"reference": "B153",
-							"notes": "Make a self-control roll whenever you experience a clear social slight or “snub.” On a failure, you lash out at the offending party just as if you had Bad Temper.",
+							"local_notes": "Make a self-control roll whenever you experience a clear social slight or “snub.” On a failure, you lash out at the offending party just as if you had Bad Temper.",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -2162,7 +2179,7 @@
 							"id": "tYl3cF2BLFn99xUtv",
 							"name": "Social Stigma (Minority Group)",
 							"reference": "B155",
-							"notes": "You are a member of a minority that the dominant culture around you regards as “barbarians” or “inferior.”",
+							"local_notes": "You are a member of a minority that the dominant culture around you regards as “barbarians” or “inferior.”",
 							"tags": [
 								"Disadvantage",
 								"Social"
@@ -2278,7 +2295,7 @@
 							"id": "thnQSgsBbqDxkTp5l",
 							"name": "Curious",
 							"reference": "B129",
-							"notes": "Make a self-control roll when presented with an interesting item or situation",
+							"local_notes": "Make a self-control roll when presented with an interesting item or situation",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -2346,7 +2363,7 @@
 							"id": "tStnpbh9zn3Q8KG7e",
 							"name": "Lecherousness",
 							"reference": "B142",
-							"notes": "Make a self-control roll whenever you have more than the briefest contact with an appealing member of the sex you find attractive, at -5 if this person is Handsome/Beautiful, or at -10 if Very Handsome/Very Beautiful. If you fail, you must make a “pass” using whatever wiles and skills you can bring to bear.",
+							"local_notes": "Make a self-control roll whenever you have more than the briefest contact with an appealing member of the sex you find attractive, at -5 if this person is Handsome/Beautiful, or at -10 if Very Handsome/Very Beautiful. If you fail, you must make a “pass” using whatever wiles and skills you can bring to bear.",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -2387,7 +2404,7 @@
 							"id": "twcweS2L8ONYDTR9E",
 							"name": "Pacifism: Reluctant Killer",
 							"reference": "B148",
-							"notes": "You are psychologically unprepared to kill people. Whenever you make a deadly attack (e.g., with a knife or a gun) against an obvious person whose face is visible to you, you are at -4 to hit and may not Aim. If you cannot see the foe’s face (due to a mask, darkness, or distance, or because you attacked from behind), the penalty is only -2, save in close combat. You have no penalty to attack a vehicle (even an occupied one), an opponent you do not believe is a person (including things with Horrific or Monstrous appearance), or a target you can’t actually see (e.g., a set of map coordinates or a blip on a radar screen). If you kill a recognizable person, the effect on you is the same as for Pacifism: Cannot Kill. You have no problem with your allies killing; you may even supply ammo, loaded weapons, and encouragement! You just can’t do the killing yourself.",
+							"local_notes": "You are psychologically unprepared to kill people. Whenever you make a deadly attack (e.g., with a knife or a gun) against an obvious person whose face is visible to you, you are at -4 to hit and may not Aim. If you cannot see the foe’s face (due to a mask, darkness, or distance, or because you attacked from behind), the penalty is only -2, save in close combat. You have no penalty to attack a vehicle (even an occupied one), an opponent you do not believe is a person (including things with Horrific or Monstrous appearance), or a target you can’t actually see (e.g., a set of map coordinates or a blip on a radar screen). If you kill a recognizable person, the effect on you is the same as for Pacifism: Cannot Kill. You have no problem with your allies killing; you may even supply ammo, loaded weapons, and encouragement! You just can’t do the killing yourself.",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -2397,7 +2414,7 @@
 									"id": "mDWF1mD9UfTq5ud6P",
 									"name": "Species-Specific",
 									"reference": "UT32",
-									"cost": -80,
+									"cost_adj": "-80%",
 									"disabled": true
 								}
 							],
@@ -2410,7 +2427,7 @@
 							"id": "tTFpVnOIjC_ZE55OP",
 							"name": "Selfish",
 							"reference": "B153",
-							"notes": "Make a self-control roll whenever you experience a clear social slight or “snub.” On a failure, you lash out at the offending party just as if you had Bad Temper.",
+							"local_notes": "Make a self-control roll whenever you experience a clear social slight or “snub.” On a failure, you lash out at the offending party just as if you had Bad Temper.",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -2432,7 +2449,7 @@
 							"id": "tVX_4pa_z9Hs_sSp0",
 							"name": "Truthfulness",
 							"reference": "B159",
-							"notes": "Make a self-control roll whenever you must keep silent about an uncomfortable truth (lying by omission). Roll at -5 if you actually have to tell a falsehood! If you fail, you blurt out the truth, or stumble so much that your lie is obvious.",
+							"local_notes": "Make a self-control roll whenever you must keep silent about an uncomfortable truth (lying by omission). Roll at -5 if you actually have to tell a falsehood! If you fail, you blurt out the truth, or stumble so much that your lie is obvious.",
 							"tags": [
 								"Disadvantage",
 								"Mental"

@@ -6,7 +6,7 @@
 			"id": "TzGayQiF3llD2Ia1U",
 			"name": "Europan",
 			"reference": "DB112",
-			"notes": "2090; $69,000; Avatar Klusterkorp",
+			"local_notes": "2090; $69,000; Avatar Klusterkorp",
 			"tags": [
 				"Aquatic",
 				"Bioroid",
@@ -34,7 +34,8 @@
 					"can_level": true,
 					"levels": 3,
 					"calc": {
-						"points": 9
+						"points": 9,
+						"current_level": 3
 					}
 				},
 				{
@@ -51,7 +52,7 @@
 							"id": "mzQLrxmZ3CAAkJ706",
 							"name": "Handling Bonus",
 							"reference": "B52",
-							"cost": 5,
+							"cost_adj": "5%",
 							"levels": 1,
 							"disabled": true
 						},
@@ -59,7 +60,7 @@
 							"id": "mG9LgLLhZiDertabv",
 							"name": "Handling Penalty",
 							"reference": "B52",
-							"cost": -5,
+							"cost_adj": "-5%",
 							"levels": 1,
 							"disabled": true
 						},
@@ -67,37 +68,37 @@
 							"id": "mW0miOQncItlB9Ruw",
 							"name": "Newtonian",
 							"reference": "B52",
-							"cost": -50,
+							"cost_adj": "-50%",
 							"disabled": true
 						},
 						{
 							"id": "mbAR6Ab93r2HqicsV",
 							"name": "Road-Bound",
 							"reference": "B52",
-							"cost": -50,
+							"cost_adj": "-50%",
 							"disabled": true
 						},
 						{
 							"id": "mdRNNSVZxLwgiqXzV",
 							"name": "All-Out",
 							"reference": "P49",
-							"cost": -20,
+							"cost_adj": "-20%",
 							"disabled": true
 						},
 						{
 							"id": "mBkstB2cNg5Q086XF",
 							"name": "Cosmic",
 							"reference": "SU26",
-							"notes": "Instantaneous Acceleration",
-							"cost": 50,
+							"local_notes": "Instantaneous Acceleration",
+							"cost_adj": "50%",
 							"disabled": true
 						},
 						{
 							"id": "mfnVWp1Ls0Gs5eyg_",
 							"name": "Cosmic",
 							"reference": "SU27",
-							"notes": "Complete Maneuverability",
-							"cost": 50,
+							"local_notes": "Complete Maneuverability",
+							"cost_adj": "50%",
 							"disabled": true
 						}
 					],
@@ -105,14 +106,15 @@
 					"can_level": true,
 					"levels": 0.5,
 					"calc": {
-						"points": 10
+						"points": 10,
+						"current_level": 0.5
 					}
 				},
 				{
 					"id": "tJU3dskrIAxrMyvPL",
 					"name": "Fit",
 					"reference": "B55",
-					"notes": "+1 to all HT rolls to stay conscious, avoid death, resist disease, resist poison; recover FP at twice the normal rate (but not FP spent for spells or psi powers)",
+					"local_notes": "+1 to all HT rolls to stay conscious, avoid death, resist disease, resist poison; recover FP at twice the normal rate (but not FP spent for spells or psi powers)",
 					"tags": [
 						"Advantage",
 						"Physical"
@@ -148,7 +150,8 @@
 					"can_level": true,
 					"levels": 1,
 					"calc": {
-						"points": 1
+						"points": 1,
+						"current_level": 1
 					}
 				},
 				{
@@ -163,7 +166,8 @@
 					"can_level": true,
 					"levels": 8,
 					"calc": {
-						"points": 8
+						"points": 8,
+						"current_level": 8
 					}
 				},
 				{
@@ -180,21 +184,21 @@
 							"id": "mvVSZBL5YLhvybElh",
 							"name": "Universal",
 							"reference": "B96",
-							"cost": 50,
+							"cost_adj": "50%",
 							"disabled": true
 						},
 						{
 							"id": "mxXa09hdHduMDp8wU",
 							"name": "Sense of Perception",
 							"reference": "P86",
-							"cost": 100,
+							"cost_adj": "100%",
 							"disabled": true
 						},
 						{
 							"id": "mNcF_Uh4zBXzuQmFM",
 							"name": "Targeting",
 							"reference": "P86",
-							"cost": 20,
+							"cost_adj": "20%",
 							"disabled": true
 						}
 					],
@@ -207,7 +211,7 @@
 					"id": "tgZyRJfmhxfXcvwTG",
 					"name": "Temperature Tolerance",
 					"reference": "B93",
-					"notes": "-5° through 55° Farenheight / -20° through 15° Celsius",
+					"local_notes": "-5° through 55° Farenheight / -20° through 15° Celsius",
 					"tags": [
 						"Advantage",
 						"Physical"
@@ -216,7 +220,8 @@
 					"can_level": true,
 					"levels": 4,
 					"calc": {
-						"points": 4
+						"points": 4,
+						"current_level": 4
 					}
 				},
 				{
@@ -347,69 +352,68 @@
 							"id": "mt_cLEdR-VXHnL5cc",
 							"name": "Gills",
 							"reference": "B49",
-							"cost": -50,
+							"cost_adj": "-50%",
 							"disabled": true
 						},
 						{
 							"id": "m3kAx68iph6YM6WoW",
 							"name": "Gills",
 							"reference": "B49",
-							"notes": "Suffocates in air",
-							"cost": -20,
-							"cost_type": "points"
+							"local_notes": "Suffocates in air",
+							"cost_adj": "-20"
 						},
 						{
 							"id": "mtAZFdQBdHbJZ3SMw",
 							"name": "Oxygen Absorption",
 							"reference": "B49",
-							"cost": -25,
+							"cost_adj": "-25%",
 							"disabled": true
 						},
 						{
 							"id": "mPQJJhueSkVLW5v08",
 							"name": "Oxygen Storage",
 							"reference": "B49",
-							"notes": "Can hold breath 25 times as long as normal",
-							"cost": -50,
+							"local_notes": "Can hold breath 25 times as long as normal",
+							"cost_adj": "-50%",
 							"disabled": true
 						},
 						{
 							"id": "mSMKNs4QFrXVeElXT",
 							"name": "Oxygen Storage",
 							"reference": "B49",
-							"notes": "Can hold breath 50 times as long as normal",
-							"cost": -40,
+							"local_notes": "Can hold breath 50 times as long as normal",
+							"cost_adj": "-40%",
 							"disabled": true
 						},
 						{
 							"id": "md8NhoZ919oHVoU2E",
 							"name": "Oxygen Storage",
 							"reference": "B49",
-							"notes": "Can hold breath 100 times as long as normal",
-							"cost": -30,
+							"local_notes": "Can hold breath 100 times as long as normal",
+							"cost_adj": "-30%",
 							"disabled": true
 						},
 						{
 							"id": "mIS-kkJR7EYUCwuxL",
 							"name": "Oxygen Storage",
 							"reference": "B49",
-							"notes": "Can hold breath 200 times as long as normal",
-							"cost": -20,
+							"local_notes": "Can hold breath 200 times as long as normal",
+							"cost_adj": "-20%",
 							"disabled": true
 						},
 						{
 							"id": "mvRMdP88KrNP2q5pa",
 							"name": "Oxygen Storage",
 							"reference": "B49",
-							"notes": "Can hold breath 300 times as long as normal",
-							"cost": -10,
+							"local_notes": "Can hold breath 300 times as long as normal",
+							"cost_adj": "-10%",
 							"disabled": true
 						},
 						{
 							"id": "myOmCyKLxcHH5lRjB",
 							"name": "Oxygen Combustion",
 							"reference": "B49",
-							"cost": -50,
+							"cost_adj": "-50%",
 							"disabled": true
 						}
 					],
@@ -421,7 +425,7 @@
 				{
 					"id": "tti6LXkQamea_Sx4U",
 					"name": "Transgenic features",
-					"notes": "Flippers instead of feet",
+					"local_notes": "Flippers instead of feet",
 					"tags": [
 						"Physical",
 						"Trait",

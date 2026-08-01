@@ -27,7 +27,8 @@
 					"can_level": true,
 					"levels": 1,
 					"calc": {
-						"points": -5
+						"points": -5,
+						"current_level": 1
 					}
 				},
 				{
@@ -51,7 +52,8 @@
 					"can_level": true,
 					"levels": 2,
 					"calc": {
-						"points": 10
+						"points": 10,
+						"current_level": 2
 					}
 				},
 				{
@@ -67,7 +69,7 @@
 						{
 							"id": "mMMVPgjCMN2mzr_zn",
 							"name": "No Fine Manipulators",
-							"cost": -40,
+							"cost_adj": "-40%",
 							"disabled": true
 						}
 					],
@@ -83,7 +85,8 @@
 					"can_level": true,
 					"levels": 4,
 					"calc": {
-						"points": 80
+						"points": 80,
+						"current_level": 4
 					}
 				},
 				{
@@ -107,7 +110,8 @@
 					"can_level": true,
 					"levels": 2,
 					"calc": {
-						"points": 20
+						"points": 20,
+						"current_level": 2
 					}
 				},
 				{
@@ -131,7 +135,8 @@
 					"can_level": true,
 					"levels": 1,
 					"calc": {
-						"points": 20
+						"points": 20,
+						"current_level": 1
 					}
 				},
 				{
@@ -148,14 +153,14 @@
 							"id": "moaCmyKTKCT-tBy4a",
 							"name": "No Fine Manipulators",
 							"reference": "B15",
-							"cost": -40,
+							"cost_adj": "-40%",
 							"disabled": true
 						},
 						{
 							"id": "mdGk_o8OLUqXsPimB",
 							"name": "Size",
 							"reference": "B15",
-							"cost": -10,
+							"cost_adj": "-10%",
 							"levels": 1,
 							"disabled": true
 						},
@@ -163,7 +168,7 @@
 							"id": "mt4KBSlbfposV6cgQ",
 							"name": "Super-Effort",
 							"reference": "SU24",
-							"cost": 300,
+							"cost_adj": "300%",
 							"disabled": true
 						}
 					],
@@ -179,7 +184,8 @@
 					"can_level": true,
 					"levels": 2,
 					"calc": {
-						"points": 20
+						"points": 20,
+						"current_level": 2
 					}
 				}
 			],
@@ -195,7 +201,7 @@
 					"id": "t5wL_yrRaMVzaOIyj",
 					"name": "Combat Reflexes",
 					"reference": "B43",
-					"notes": "Never freeze",
+					"local_notes": "Never freeze",
 					"tags": [
 						"Advantage",
 						"Mental"
@@ -264,7 +270,7 @@
 					"id": "tsg2_mhbWXdXSj3n7",
 					"name": "Fit",
 					"reference": "B55",
-					"notes": "Recover FP at twice the normal rate (but not FP spent for spells or psi powers)",
+					"local_notes": "Recover FP at twice the normal rate (but not FP spent for spells or psi powers)",
 					"tags": [
 						"Advantage",
 						"Physical"
@@ -294,60 +300,53 @@
 							"id": "mjvBYsNh4vdVplUz3",
 							"name": "People Affected",
 							"reference": "B27",
-							"notes": "Almost everyone",
-							"cost": 1,
-							"cost_type": "multiplier",
+							"local_notes": "Almost everyone",
+							"cost_adj": "x1",
 							"disabled": true
 						},
 						{
 							"id": "m0JSYXdX7Qv1T6e-y",
 							"name": "People Affected",
 							"reference": "B27",
-							"notes": "Almost everyone except @large class of people@",
-							"cost": 0.67,
-							"cost_type": "multiplier",
+							"local_notes": "Almost everyone except @large class of people@",
+							"cost_adj": "x0.67",
 							"disabled": true
 						},
 						{
 							"id": "mgZIdodReB9oqm9wA",
 							"name": "People Affected",
 							"reference": "B27",
-							"notes": "Dangerous Vigilante; Among Criminals; Always known",
-							"cost": 0.5,
-							"cost_type": "multiplier"
+							"local_notes": "Dangerous Vigilante; Among Criminals; Always known",
+							"cost_adj": "x0.5"
 						},
 						{
 							"id": "mGD3awFYanOevUflQ",
 							"name": "People Affected",
 							"reference": "B27",
-							"notes": "@Small class of people@",
-							"cost": 0.33,
-							"cost_type": "multiplier",
+							"local_notes": "@Small class of people@",
+							"cost_adj": "x0.33",
 							"disabled": true
 						},
 						{
 							"id": "mjxJIGnuPDYeOa3Wh",
 							"name": "Recognized all the time",
 							"reference": "B28",
-							"cost": 1,
-							"cost_type": "multiplier"
+							"cost_adj": "x1"
 						},
 						{
 							"id": "mhtGl3D6E-gJjnX3e",
 							"name": "Recognized sometimes",
 							"reference": "B28",
-							"notes": "10-",
-							"cost": 0.5,
-							"cost_type": "multiplier",
+							"local_notes": "10-",
+							"cost_adj": "x0.5",
 							"disabled": true
 						},
 						{
 							"id": "mf3C5gqjVp_K4Bvad",
 							"name": "Recognized occasionally",
 							"reference": "B28",
-							"notes": "7-",
-							"cost": 0.33,
-							"cost_type": "multiplier",
+							"local_notes": "7-",
+							"cost_adj": "x0.33",
 							"disabled": true
 						}
 					],
@@ -356,7 +355,8 @@
 					"can_level": true,
 					"levels": 2,
 					"calc": {
-						"points": 5
+						"points": 5,
+						"current_level": 2
 					}
 				}
 			],
@@ -382,43 +382,43 @@
 							"id": "mI2Hmxi2wCtYDds7H",
 							"name": "Extended",
 							"reference": "B41",
-							"notes": "@Sense@",
+							"local_notes": "@Sense@",
 							"disabled": true
 						},
 						{
 							"id": "mloq8ebKXnN2AgbcI",
 							"name": "Always On",
 							"reference": "B41",
-							"cost": -10,
+							"cost_adj": "-10%",
 							"disabled": true
 						},
 						{
 							"id": "m9ZwOkYlBNOKJbypF",
 							"name": "Controllable",
 							"reference": "P43",
-							"cost": 20,
+							"cost_adj": "20%",
 							"disabled": true
 						},
 						{
 							"id": "mBZs1YWcQalaRo_RI",
 							"name": "Dynamic",
 							"reference": "P43",
-							"cost": 40,
+							"cost_adj": "40%",
 							"disabled": true
 						},
 						{
 							"id": "mdI1V4szgQjw7a0el",
 							"name": "Based on , Own Roll",
 							"reference": "PU4:12",
-							"cost": 20,
+							"cost_adj": "20%",
 							"disabled": true
 						},
 						{
 							"id": "mbHxTIUVR6nI7bnE8",
 							"name": "Glamour (Will)",
 							"reference": "PU8:13",
-							"notes": "Resistance roll is -5 Plus levels of Glamour",
-							"cost": -5,
+							"local_notes": "Resistance roll is -5 Plus levels of Glamour",
+							"cost_adj": "-5%",
 							"levels": 5
 						}
 					],
@@ -426,7 +426,8 @@
 					"can_level": true,
 					"levels": 4,
 					"calc": {
-						"points": 15
+						"points": 15,
+						"current_level": 4
 					}
 				},
 				{
@@ -456,14 +457,14 @@
 							"id": "mpoVeMRkRPZ1pjyIG",
 							"name": "Only underwater",
 							"reference": "B49",
-							"cost": -30,
+							"cost_adj": "-30%",
 							"disabled": true
 						},
 						{
 							"id": "mRh-1EuD6z6OuEym7",
 							"name": "Profiling",
 							"reference": "P47",
-							"cost": 50,
+							"cost_adj": "50%",
 							"disabled": true
 						}
 					],
@@ -486,14 +487,14 @@
 							"id": "mpjh25MQvqMohKHLp",
 							"name": "Emotion Sense",
 							"reference": "B49",
-							"cost": 50,
+							"cost_adj": "50%",
 							"disabled": true
 						},
 						{
 							"id": "mdAIxWEdORTn_Hj23",
 							"name": "Profiling",
 							"reference": "P47",
-							"cost": 50,
+							"cost_adj": "50%",
 							"disabled": true
 						}
 					],
@@ -522,7 +523,8 @@
 					"can_level": true,
 					"levels": 1,
 					"calc": {
-						"points": 15
+						"points": 15,
+						"current_level": 1
 					}
 				},
 				{
@@ -537,7 +539,8 @@
 					"can_level": true,
 					"levels": 3,
 					"calc": {
-						"points": 15
+						"points": 15,
+						"current_level": 3
 					}
 				},
 				{
@@ -548,7 +551,7 @@
 							"id": "t18xhXTNAXpHfS0ZM",
 							"name": "High Pain Threshold",
 							"reference": "B59",
-							"notes": "Never suffer shock penalties when injured",
+							"local_notes": "Never suffer shock penalties when injured",
 							"tags": [
 								"Advantage",
 								"Physical"
@@ -603,61 +606,61 @@
 							"id": "mF256YTusY0soqQx0",
 							"name": "Directed",
 							"reference": "P69",
-							"cost": 50,
+							"cost_adj": "50%",
 							"disabled": true
 						},
 						{
 							"id": "mOJ6AL28batyRGBeI",
 							"name": "Immersive",
 							"reference": "P69",
-							"cost": 100,
+							"cost_adj": "100%",
 							"disabled": true
 						},
 						{
 							"id": "mFTUJE9cQc-xPE77C",
 							"name": "Sensitive",
 							"reference": "P69",
-							"cost": 30
+							"cost_adj": "30%"
 						},
 						{
 							"id": "m6cRhSzPPYilPr2BO",
 							"name": "Active Only",
 							"reference": "P69",
-							"cost": -20,
+							"cost_adj": "-20%",
 							"disabled": true
 						},
 						{
 							"id": "mpqVF-uLyta31urWD",
 							"name": "Hypersensory",
 							"reference": "P69",
-							"cost": -50
+							"cost_adj": "-50%"
 						},
 						{
 							"id": "mjzoDKxXlixGryCFs",
 							"name": "Mundane",
 							"reference": "P69",
-							"cost": -30,
+							"cost_adj": "-30%",
 							"disabled": true
 						},
 						{
 							"id": "m4gCHFkT6aVh908ET",
 							"name": "Passive Only",
 							"reference": "P69",
-							"cost": -60,
+							"cost_adj": "-60%",
 							"disabled": true
 						},
 						{
 							"id": "mFnihTNlC8qZ-ScdM",
 							"name": "Visions",
 							"reference": "PSI17",
-							"cost": 50,
+							"cost_adj": "50%",
 							"disabled": true
 						},
 						{
 							"id": "mEVse6k7fc5C48Lln",
 							"name": "Costs Fatigue",
 							"reference": "B111,P101",
-							"cost": -5,
+							"cost_adj": "-5%",
 							"levels": 1
 						}
 					],
@@ -670,7 +673,7 @@
 					"id": "tMMxuFJbyD-X-KSO8",
 					"name": "Signature Gear",
 					"reference": "B85",
-					"notes": "For equipment normally bought with money, each point gives goods worth up to 50% of the average campaign starting wealth (but never cash).",
+					"local_notes": "For equipment normally bought with money, each point gives goods worth up to 50% of the average campaign starting wealth (but never cash).",
 					"tags": [
 						"Advantage",
 						"Social"
@@ -679,7 +682,8 @@
 					"can_level": true,
 					"levels": 1,
 					"calc": {
-						"points": 1
+						"points": 1,
+						"current_level": 1
 					}
 				},
 				{
@@ -695,13 +699,13 @@
 						{
 							"id": "mtXzjJLvHfSzxy6y8",
 							"name": "No Fine Manipulators",
-							"cost": -40,
+							"cost_adj": "-40%",
 							"disabled": true
 						},
 						{
 							"id": "mIw7fg8n3oHdz3kUK",
 							"name": "Size",
-							"cost": -10,
+							"cost_adj": "-10%",
 							"levels": 1,
 							"disabled": true
 						},
@@ -709,23 +713,22 @@
 							"id": "mu4YOXnDIHiY5373a",
 							"name": "Super Effort",
 							"reference": "SU24",
-							"cost": 400,
+							"cost_adj": "400%",
 							"disabled": true
 						},
 						{
 							"id": "muJ5t9wgegiERA-NG",
 							"name": "One Attack Only",
 							"reference": "P79",
-							"notes": "@Attack@",
-							"cost": -60,
+							"local_notes": "@Attack@",
+							"cost_adj": "-60%",
 							"disabled": true
 						},
 						{
 							"id": "mYW0b1wXe6pkAkUoi",
 							"name": "Know Your Own Strength Pricing Variant",
 							"reference": "PY83:18",
-							"cost": -4,
-							"cost_type": "points",
+							"cost_adj": "-4",
 							"affects": "levels_only",
 							"disabled": true
 						}
@@ -743,7 +746,8 @@
 					"can_level": true,
 					"levels": 3,
 					"calc": {
-						"points": 15
+						"points": 15,
+						"current_level": 3
 					}
 				}
 			],
@@ -768,23 +772,20 @@
 							"id": "m8x4jz9b1YJY-8ren",
 							"name": "Minor",
 							"reference": "B161",
-							"cost": -5,
-							"cost_type": "points"
+							"cost_adj": "-5"
 						},
 						{
 							"id": "meKCH9hlDikOKrxaq",
 							"name": "Major",
 							"reference": "B161",
-							"cost": -10,
-							"cost_type": "points",
+							"cost_adj": "-10",
 							"disabled": true
 						},
 						{
 							"id": "muGcsN3EtNPFxULG7",
 							"name": "Great",
 							"reference": "B161",
-							"cost": -15,
-							"cost_type": "points",
+							"cost_adj": "-15",
 							"disabled": true
 						}
 					],
@@ -805,7 +806,7 @@
 					"id": "tzxrefGmOUPu6H6Wp",
 					"name": "Berserk",
 					"reference": "B124",
-					"notes": "Make a self-control roll any time you suffer damage over 1/4 your HP in the space of one second, and whenever you witness equivalent harm to a loved one",
+					"local_notes": "Make a self-control roll any time you suffer damage over 1/4 your HP in the space of one second, and whenever you witness equivalent harm to a loved one",
 					"tags": [
 						"Disadvantage",
 						"Mental"
@@ -814,7 +815,7 @@
 						{
 							"id": "mVen6n4q-o2fCVAng",
 							"name": "Battle Rage",
-							"cost": 50,
+							"cost_adj": "50%",
 							"disabled": true
 						}
 					],
@@ -974,7 +975,7 @@
 					"id": "tD3Xf7KnCGKhS3Ei6",
 					"name": "Loner",
 					"reference": "B142",
-					"notes": "Make a self-control roll whenever anyone lingers nearby, watches over your shoulder, etc. If you fail, you lash out at that person just as if you had Bad Temper.",
+					"local_notes": "Make a self-control roll whenever anyone lingers nearby, watches over your shoulder, etc. If you fail, you lash out at that person just as if you had Bad Temper.",
 					"tags": [
 						"Disadvantage",
 						"Mental"
@@ -990,7 +991,7 @@
 					"id": "tKelJE1Ls8bZW9IoN",
 					"name": "Overconfidence",
 					"reference": "B148",
-					"notes": "You must make a self-control roll any time the GM feels you show an unreasonable degree of caution. If you fail, you must go ahead as though you were able to handle the situation!",
+					"local_notes": "You must make a self-control roll any time the GM feels you show an unreasonable degree of caution. If you fail, you must go ahead as though you were able to handle the situation!",
 					"tags": [
 						"Disadvantage",
 						"Mental"
@@ -1021,7 +1022,7 @@
 							"id": "tv4cm_iYGhrZUmoH7",
 							"name": "Pacifism: Cannot Harm Innocents",
 							"reference": "B148",
-							"notes": "You may fight – you may even start fights – but you may only use deadly force on a foe that is attempting to do you serious harm. Capture is not “serious harm” unless you are already under penalty of death or have a Code of Honor that would require suicide if captured. You never intentionally do anything that causes, or even threatens to cause, injury to the uninvolved – particularly if they are “ordinary folks.”",
+							"local_notes": "You may fight – you may even start fights – but you may only use deadly force on a foe that is attempting to do you serious harm. Capture is not “serious harm” unless you are already under penalty of death or have a Code of Honor that would require suicide if captured. You never intentionally do anything that causes, or even threatens to cause, injury to the uninvolved – particularly if they are “ordinary folks.”",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -1031,7 +1032,7 @@
 									"id": "mBZDFF95l7cbkSgs5",
 									"name": "Species-Specific",
 									"reference": "UT32",
-									"cost": -80,
+									"cost_adj": "-80%",
 									"disabled": true
 								}
 							],
@@ -1044,7 +1045,7 @@
 							"id": "t_v5k49Xzy9m71-jR",
 							"name": "Pacifism: Cannot Kill",
 							"reference": "B148",
-							"notes": "You may fight – you may even start fights – but you may never do anything that seems likely to kill another. This includes abandoning a wounded foe to die “on his own”! You must do your best to keep your companions from killing, too. If you do kill someone (or feel responsible for a death), you immediately suffer a nervous breakdown. Roll 3d and be totally morose and useless for that many days. During this time, you must make a Will roll to offer any sort of violence toward anyone, for any reason.",
+							"local_notes": "You may fight – you may even start fights – but you may never do anything that seems likely to kill another. This includes abandoning a wounded foe to die “on his own”! You must do your best to keep your companions from killing, too. If you do kill someone (or feel responsible for a death), you immediately suffer a nervous breakdown. Roll 3d and be totally morose and useless for that many days. During this time, you must make a Will roll to offer any sort of violence toward anyone, for any reason.",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -1054,7 +1055,7 @@
 									"id": "mkr4nzeOc7PuFVFlg",
 									"name": "Species-Specific",
 									"reference": "UT32",
-									"cost": -80,
+									"cost_adj": "-80%",
 									"disabled": true
 								}
 							],
@@ -1067,7 +1068,7 @@
 							"id": "tbP4jdxTYCuhNdmO3",
 							"name": "Pacifism: Reluctant Killer",
 							"reference": "B148",
-							"notes": "You are psychologically unprepared to kill people. Whenever you make a deadly attack (e.g., with a knife or a gun) against an obvious person whose face is visible to you, you are at -4 to hit and may not Aim. If you cannot see the foe’s face (due to a mask, darkness, or distance, or because you attacked from behind), the penalty is only -2, save in close combat. You have no penalty to attack a vehicle (even an occupied one), an opponent you do not believe is a person (including things with Horrific or Monstrous appearance), or a target you can’t actually see (e.g., a set of map coordinates or a blip on a radar screen). If you kill a recognizable person, the effect on you is the same as for Pacifism: Cannot Kill. You have no problem with your allies killing; you may even supply ammo, loaded weapons, and encouragement! You just can’t do the killing yourself.",
+							"local_notes": "You are psychologically unprepared to kill people. Whenever you make a deadly attack (e.g., with a knife or a gun) against an obvious person whose face is visible to you, you are at -4 to hit and may not Aim. If you cannot see the foe’s face (due to a mask, darkness, or distance, or because you attacked from behind), the penalty is only -2, save in close combat. You have no penalty to attack a vehicle (even an occupied one), an opponent you do not believe is a person (including things with Horrific or Monstrous appearance), or a target you can’t actually see (e.g., a set of map coordinates or a blip on a radar screen). If you kill a recognizable person, the effect on you is the same as for Pacifism: Cannot Kill. You have no problem with your allies killing; you may even supply ammo, loaded weapons, and encouragement! You just can’t do the killing yourself.",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -1077,7 +1078,7 @@
 									"id": "mOMF5J3TdxziqCdYu",
 									"name": "Species-Specific",
 									"reference": "UT32",
-									"cost": -80,
+									"cost_adj": "-80%",
 									"disabled": true
 								}
 							],
@@ -1104,48 +1105,42 @@
 							"id": "mBwMeQN85_cXCqRMo",
 							"name": "Friends and Companions",
 							"reference": "B153",
-							"cost": -5,
-							"cost_type": "points",
+							"cost_adj": "-5",
 							"disabled": true
 						},
 						{
 							"id": "mNDWgJJPkwNCDQl7K",
 							"name": "@Small Group@",
 							"reference": "B153",
-							"cost": -5,
-							"cost_type": "points",
+							"cost_adj": "-5",
 							"disabled": true
 						},
 						{
 							"id": "m_4BmOiI-FmghjD7b",
 							"name": "@Individual@",
 							"reference": "B153",
-							"cost": -2,
-							"cost_type": "points",
+							"cost_adj": "-2",
 							"disabled": true
 						},
 						{
 							"id": "mpGj8YrQPEEgvYbai",
 							"name": "@Large Group@",
 							"reference": "B153",
-							"cost": -10,
-							"cost_type": "points",
+							"cost_adj": "-10",
 							"disabled": true
 						},
 						{
 							"id": "mBD5IukqY2XqfFaKB",
 							"name": "@Entire Race@",
 							"reference": "B153",
-							"cost": -15,
-							"cost_type": "points",
+							"cost_adj": "-15",
 							"disabled": true
 						},
 						{
 							"id": "mWl-wXD0YxoIKUft_",
 							"name": "Every Living Being",
 							"reference": "B153",
-							"cost": -20,
-							"cost_type": "points",
+							"cost_adj": "-20",
 							"disabled": true
 						}
 					],
@@ -1685,7 +1680,7 @@
 					"id": "sKgNTbmTzdkz2nbS0",
 					"name": "Area Knowledge",
 					"reference": "B176",
-					"notes": "All important businesses, streets, citizens, leaders, etc.",
+					"local_notes": "All important businesses, streets, citizens, leaders, etc.",
 					"tags": [
 						"Everyman",
 						"Knowledge"
@@ -2583,7 +2578,7 @@
 	"notes": [
 		{
 			"id": "n_iyjx159rr5OeZZY",
-			"text": "250 points - You’re a classic masked vigilante, prowling the night and striking terror into the hearts of evildoers. Your abilities come primarily from training and equipment; any powers you have are minor. You’re even more secretive than the average masked hero: The fear inspired by your unknown abilities and purposes puts your foes at a disadvantage."
+			"markdown": "250 points - You’re a classic masked vigilante, prowling the night and striking terror into the hearts of evildoers. Your abilities come primarily from training and equipment; any powers you have are minor. You’re even more secretive than the average masked hero: The fear inspired by your unknown abilities and purposes puts your foes at a disadvantage."
 		}
 	]
 }

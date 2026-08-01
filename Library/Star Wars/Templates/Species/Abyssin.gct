@@ -6,7 +6,7 @@
 			"id": "Ti00QAVl4qkL2Zbvn",
 			"name": "Abyssin",
 			"reference": "SWS7",
-			"notes": "TL-9",
+			"local_notes": "TL-9",
 			"ancestry": "Human",
 			"container_type": "ancestry",
 			"children": [
@@ -22,7 +22,8 @@
 					"can_level": true,
 					"levels": 2,
 					"calc": {
-						"points": -10
+						"points": -10,
+						"current_level": 2
 					}
 				},
 				{
@@ -39,14 +40,14 @@
 							"id": "mmpEBvB1tarPOgynj",
 							"name": "No Fine Manipulators",
 							"reference": "B15",
-							"cost": -40,
+							"cost_adj": "-40%",
 							"disabled": true
 						},
 						{
 							"id": "mrPxXVnohOfLB42Gd",
 							"name": "Size",
 							"reference": "B15",
-							"cost": -10,
+							"cost_adj": "-10%",
 							"levels": 1,
 							"disabled": true
 						},
@@ -54,7 +55,7 @@
 							"id": "m49n_I65Rl_nlSdd-",
 							"name": "Super-Effort",
 							"reference": "SU24",
-							"cost": 300,
+							"cost_adj": "300%",
 							"disabled": true
 						}
 					],
@@ -70,7 +71,8 @@
 					"can_level": true,
 					"levels": 2,
 					"calc": {
-						"points": 20
+						"points": 20,
+						"current_level": 2
 					}
 				},
 				{
@@ -94,7 +96,8 @@
 					"can_level": true,
 					"levels": 4,
 					"calc": {
-						"points": -80
+						"points": -80,
+						"current_level": 4
 					}
 				},
 				{
@@ -118,7 +121,8 @@
 					"can_level": true,
 					"levels": 2,
 					"calc": {
-						"points": 20
+						"points": 20,
+						"current_level": 2
 					}
 				},
 				{
@@ -133,6 +137,7 @@
 					"weapons": [
 						{
 							"id": "wH2Daa1g20dBUinbL",
+							"sv": 1,
 							"damage": {
 								"type": "cut",
 								"st": "thr",
@@ -164,6 +169,7 @@
 						},
 						{
 							"id": "wpxn5IT2xPn15iG_G",
+							"sv": 1,
 							"damage": {
 								"type": "cut",
 								"st": "thr"
@@ -199,7 +205,7 @@
 					"id": "tpu4YslRveljmAum-",
 					"name": "Cultural Familiarity (Abyssin)",
 					"reference": "B23",
-					"notes": "Do not suffer the normal -3 penalty for unfamiliarity",
+					"local_notes": "Do not suffer the normal -3 penalty for unfamiliarity",
 					"tags": [
 						"Advantage",
 						"Mental"
@@ -208,15 +214,13 @@
 						{
 							"id": "m8N3PynAriI6lsnIg",
 							"name": "Alien",
-							"cost": 1,
-							"cost_type": "points",
+							"cost_adj": "1",
 							"disabled": true
 						},
 						{
 							"id": "mJ7t1J_ZeEw-0Yjo5",
 							"name": "Native",
-							"cost": -1,
-							"cost_type": "points"
+							"cost_adj": "-1"
 						}
 					],
 					"base_points": 1,
@@ -237,7 +241,8 @@
 					"can_level": true,
 					"levels": 2,
 					"calc": {
-						"points": 4
+						"points": 4,
+						"current_level": 2
 					}
 				},
 				{
@@ -254,76 +259,67 @@
 							"id": "mOOrUL_Gqq-W4qum-",
 							"name": "Native",
 							"reference": "B23",
-							"cost": -6,
-							"cost_type": "points"
+							"cost_adj": "-6"
 						},
 						{
 							"id": "mtofeRn8NhAWSrrxX",
 							"name": "Spoken",
 							"reference": "B24",
-							"notes": "None",
-							"cost_type": "points",
+							"local_notes": "None",
 							"disabled": true
 						},
 						{
 							"id": "mqtd6muxy5h9qpL7v",
 							"name": "Spoken",
 							"reference": "B24",
-							"notes": "Broken",
-							"cost": 1,
-							"cost_type": "points",
+							"local_notes": "Broken",
+							"cost_adj": "1",
 							"disabled": true
 						},
 						{
 							"id": "mtOS4kkNoD5h4ovCb",
 							"name": "Spoken",
 							"reference": "B24",
-							"notes": "Accented",
-							"cost": 2,
-							"cost_type": "points",
+							"local_notes": "Accented",
+							"cost_adj": "2",
 							"disabled": true
 						},
 						{
 							"id": "mDn0wdz-LCznGvHAy",
 							"name": "Spoken",
 							"reference": "B24",
-							"notes": "Native",
-							"cost": 3,
-							"cost_type": "points"
+							"local_notes": "Native",
+							"cost_adj": "3"
 						},
 						{
 							"id": "myK6g93-sdtgQ0nhy",
 							"name": "Written",
 							"reference": "B24",
-							"notes": "None",
-							"cost_type": "points",
+							"local_notes": "None",
 							"disabled": true
 						},
 						{
 							"id": "mgXwU7fuD_B0YCpGw",
 							"name": "Written",
 							"reference": "B24",
-							"notes": "Broken",
-							"cost": 1,
-							"cost_type": "points",
+							"local_notes": "Broken",
+							"cost_adj": "1",
 							"disabled": true
 						},
 						{
 							"id": "mLb54x5t_Bkcug5Do",
 							"name": "Written",
 							"reference": "B24",
-							"notes": "Accented",
-							"cost": 2,
-							"cost_type": "points",
+							"local_notes": "Accented",
+							"cost_adj": "2",
 							"disabled": true
 						},
 						{
 							"id": "mn6ImzW6d6CD_Vcw6",
 							"name": "Written",
 							"reference": "B24",
-							"notes": "Native",
-							"cost": 3,
-							"cost_type": "points"
+							"local_notes": "Native",
+							"cost_adj": "3"
 						}
 					],
 					"calc": {
@@ -344,65 +340,60 @@
 							"id": "mfhs6l1Dkqlasy7cp",
 							"name": "Slow",
 							"reference": "B80",
-							"notes": "You recover 1 HP per 12 hours",
-							"cost": 10,
-							"cost_type": "points",
+							"local_notes": "You recover 1 HP per 12 hours",
+							"cost_adj": "10",
 							"disabled": true
 						},
 						{
 							"id": "mJjKfAHsxsiSb6iLb",
 							"name": "Regular",
 							"reference": "B80",
-							"notes": "You recover 1 HP per hour",
-							"cost": 25,
-							"cost_type": "points"
+							"local_notes": "You recover 1 HP per hour",
+							"cost_adj": "25"
 						},
 						{
 							"id": "mhFUBS1tJYz00pe1G",
 							"name": "Fast",
 							"reference": "B80",
-							"notes": "You recover 1 HP per minute",
-							"cost": 50,
-							"cost_type": "points",
+							"local_notes": "You recover 1 HP per minute",
+							"cost_adj": "50",
 							"disabled": true
 						},
 						{
 							"id": "mvnZxTqWTcrfP7tlb",
 							"name": "Very Fast",
 							"reference": "B80",
-							"notes": "You recover 1 HP per second",
-							"cost": 100,
-							"cost_type": "points",
+							"local_notes": "You recover 1 HP per second",
+							"cost_adj": "100",
 							"disabled": true
 						},
 						{
 							"id": "my1xsirEirk3TJCnt",
 							"name": "Extreme",
 							"reference": "B80",
-							"notes": "You recover 10 HP per second",
-							"cost": 150,
-							"cost_type": "points",
+							"local_notes": "You recover 10 HP per second",
+							"cost_adj": "150",
 							"disabled": true
 						},
 						{
 							"id": "mLwBiJinypR1NRA38",
 							"name": "Heals Radiation",
 							"reference": "B80",
-							"cost": 40,
+							"cost_adj": "40%",
 							"disabled": true
 						},
 						{
 							"id": "mW1ZEHG4jfxBiylUW",
 							"name": "Radiation Only",
 							"reference": "B80",
-							"cost": -60,
+							"cost_adj": "-60%",
 							"disabled": true
 						},
 						{
 							"id": "mch1PPF0IFxkgoUuK",
 							"name": "Fatigue Recovery",
 							"reference": "P70",
-							"cost": 100,
+							"cost_adj": "100%",
 							"disabled": true
 						},
 						{
@@ -415,31 +406,31 @@
 							"id": "miVTulA8LN3X-xI7D",
 							"name": "Limited: @Advantage@ Only",
 							"reference": "P70",
-							"cost": -40,
+							"cost_adj": "-40%",
 							"disabled": true
 						},
 						{
 							"id": "mB6MSv7d7SX6txEV7",
 							"name": "Bane",
 							"reference": "H18",
-							"notes": "@Common or Very Common@",
-							"cost": -50,
+							"local_notes": "@Common or Very Common@",
+							"cost_adj": "-50%",
 							"disabled": true
 						},
 						{
 							"id": "muYQbqq9yvDJe30vi",
 							"name": "Bane",
 							"reference": "H18",
-							"notes": "@Occasional@",
-							"cost": -30,
+							"local_notes": "@Occasional@",
+							"cost_adj": "-30%",
 							"disabled": true
 						},
 						{
 							"id": "mbc5HikIqn1V1z76h",
 							"name": "Bane",
 							"reference": "H18",
-							"notes": "@Rare@",
-							"cost": -10,
+							"local_notes": "@Rare@",
+							"cost_adj": "-10%",
 							"disabled": true
 						}
 					],
@@ -504,7 +495,7 @@
 					"id": "tDJMhEh2djPh4YqYL",
 					"name": "Social Stigma (Minority Group)",
 					"reference": "B155",
-					"notes": "You are a member of a minority that the dominant culture around you regards as “barbarians” or “inferior.”",
+					"local_notes": "You are a member of a minority that the dominant culture around you regards as “barbarians” or “inferior.”",
 					"tags": [
 						"Disadvantage",
 						"Social"
@@ -552,7 +543,8 @@
 					"can_level": true,
 					"levels": 1,
 					"calc": {
-						"points": 2
+						"points": 2,
+						"current_level": 1
 					}
 				},
 				{
@@ -585,7 +577,8 @@
 					"can_level": true,
 					"levels": 3,
 					"calc": {
-						"points": 6
+						"points": 6,
+						"current_level": 3
 					}
 				}
 			],

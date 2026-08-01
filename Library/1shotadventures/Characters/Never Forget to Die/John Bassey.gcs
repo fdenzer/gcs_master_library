@@ -48,7 +48,7 @@
 				"type": "integer",
 				"name": "ST",
 				"full_name": "Strength",
-				"attribute_base": "10",
+				"base": "10",
 				"cost_per_point": 10,
 				"cost_adj_percent_per_sm": 10
 			},
@@ -57,7 +57,7 @@
 				"type": "integer",
 				"name": "DX",
 				"full_name": "Dexterity",
-				"attribute_base": "10",
+				"base": "10",
 				"cost_per_point": 20
 			},
 			{
@@ -65,7 +65,7 @@
 				"type": "integer",
 				"name": "IQ",
 				"full_name": "Intelligence",
-				"attribute_base": "10",
+				"base": "10",
 				"cost_per_point": 20
 			},
 			{
@@ -73,21 +73,21 @@
 				"type": "integer",
 				"name": "HT",
 				"full_name": "Health",
-				"attribute_base": "10",
+				"base": "10",
 				"cost_per_point": 10
 			},
 			{
 				"id": "will",
 				"type": "integer",
 				"name": "Will",
-				"attribute_base": "$iq",
+				"base": "$iq",
 				"cost_per_point": 5
 			},
 			{
 				"id": "fright_check",
 				"type": "integer",
 				"name": "Fright Check",
-				"attribute_base": "$will",
+				"base": "$will",
 				"cost_per_point": 2
 			},
 			{
@@ -95,49 +95,49 @@
 				"type": "integer",
 				"name": "Per",
 				"full_name": "Perception",
-				"attribute_base": "$iq",
+				"base": "$iq",
 				"cost_per_point": 5
 			},
 			{
 				"id": "vision",
 				"type": "integer",
 				"name": "Vision",
-				"attribute_base": "$per",
+				"base": "$per",
 				"cost_per_point": 2
 			},
 			{
 				"id": "hearing",
 				"type": "integer",
 				"name": "Hearing",
-				"attribute_base": "$per",
+				"base": "$per",
 				"cost_per_point": 2
 			},
 			{
 				"id": "taste_smell",
 				"type": "integer",
 				"name": "Taste \u0026 Smell",
-				"attribute_base": "$per",
+				"base": "$per",
 				"cost_per_point": 2
 			},
 			{
 				"id": "touch",
 				"type": "integer",
 				"name": "Touch",
-				"attribute_base": "$per",
+				"base": "$per",
 				"cost_per_point": 2
 			},
 			{
 				"id": "basic_speed",
 				"type": "decimal",
 				"name": "Basic Speed",
-				"attribute_base": "($dx+$ht)/4",
+				"base": "($dx + $ht) / 4",
 				"cost_per_point": 20
 			},
 			{
 				"id": "basic_move",
 				"type": "integer",
 				"name": "Basic Move",
-				"attribute_base": "floor($basic_speed)",
+				"base": "Math.floor($basic_speed)",
 				"cost_per_point": 5
 			},
 			{
@@ -145,12 +145,12 @@
 				"type": "pool",
 				"name": "FP",
 				"full_name": "Fatigue Points",
-				"attribute_base": "$ht",
+				"base": "$ht",
 				"cost_per_point": 3,
 				"thresholds": [
 					{
 						"state": "Unconscious",
-						"expression": "-$fp",
+						"value": "-$fp",
 						"ops": [
 							"halve_move",
 							"halve_dodge",
@@ -159,7 +159,7 @@
 					},
 					{
 						"state": "Collapse",
-						"expression": "0",
+						"value": "0",
 						"explanation": "Roll vs. Will to do anything besides talk or rest; failure causes unconsciousness\nEach FP you lose below 0 also causes 1 HP of injury\nMove, Dodge and ST are halved (B426)",
 						"ops": [
 							"halve_move",
@@ -169,7 +169,7 @@
 					},
 					{
 						"state": "Tired",
-						"expression": "round($fp/3)",
+						"value": "Math.round($fp / 3)",
 						"explanation": "Move, Dodge and ST are halved (B426)",
 						"ops": [
 							"halve_move",
@@ -179,11 +179,11 @@
 					},
 					{
 						"state": "Tiring",
-						"expression": "$fp-1"
+						"value": "$fp - 1"
 					},
 					{
 						"state": "Rested",
-						"expression": "$fp"
+						"value": "$fp"
 					}
 				]
 			},
@@ -192,13 +192,13 @@
 				"type": "pool",
 				"name": "HP",
 				"full_name": "Hit Points",
-				"attribute_base": "$st",
+				"base": "$st",
 				"cost_per_point": 2,
 				"cost_adj_percent_per_sm": 10,
 				"thresholds": [
 					{
 						"state": "Dead",
-						"expression": "round(-$hp*5)",
+						"value": "Math.round(-$hp * 5)",
 						"ops": [
 							"halve_move",
 							"halve_dodge"
@@ -206,7 +206,7 @@
 					},
 					{
 						"state": "Dying #4",
-						"expression": "round(-$hp*4)",
+						"value": "Math.round(-$hp * 4)",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-4 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -215,7 +215,7 @@
 					},
 					{
 						"state": "Dying #3",
-						"expression": "round(-$hp*3)",
+						"value": "Math.round(-$hp * 3)",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-3 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -224,7 +224,7 @@
 					},
 					{
 						"state": "Dying #2",
-						"expression": "round(-$hp*2)",
+						"value": "Math.round(-$hp * 2)",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-2 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -233,7 +233,7 @@
 					},
 					{
 						"state": "Dying #1",
-						"expression": "-$hp",
+						"value": "-$hp",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-1 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -242,7 +242,7 @@
 					},
 					{
 						"state": "Collapse",
-						"expression": "0",
+						"value": "0",
 						"explanation": "Roll vs. HT every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -251,7 +251,7 @@
 					},
 					{
 						"state": "Reeling",
-						"expression": "round($hp/3)",
+						"value": "Math.round($hp / 3)",
 						"explanation": "Move and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -260,11 +260,11 @@
 					},
 					{
 						"state": "Wounded",
-						"expression": "$hp-1"
+						"value": "$hp - 1"
 					},
 					{
 						"state": "Healthy",
-						"expression": "$hp"
+						"value": "$hp"
 					}
 				]
 			}
@@ -461,8 +461,7 @@
 		"modifiers_display": "inline",
 		"notes_display": "inline",
 		"skill_level_adj_display": "tooltip",
-		"show_spell_adj": true,
-		"exclude_unspent_points_from_total": false
+		"show_spell_adj": true
 	},
 	"attributes": [
 		{
@@ -628,8 +627,7 @@
 					"id": "mHpvCjLcGjkFatxRy",
 					"name": "Attractive",
 					"reference": "B21",
-					"cost": 4,
-					"cost_type": "points",
+					"cost_adj": "4",
 					"features": [
 						{
 							"type": "reaction_bonus",
@@ -642,106 +640,97 @@
 					"id": "mV7ziWkf7UmuBpZx5",
 					"name": "Average",
 					"reference": "B21",
-					"cost_type": "points",
 					"disabled": true
 				},
 				{
 					"id": "mWm-ZPB-jKRk7zR8R",
 					"name": "Beautiful",
 					"reference": "B21",
-					"cost": 12,
-					"cost_type": "points",
-					"disabled": true,
+					"cost_adj": "12",
 					"features": [
 						{
 							"type": "reaction_bonus",
 							"situation": "from those attracted to members of your sex, +2 from everyone else",
 							"amount": 4
 						}
-					]
+					],
+					"disabled": true
 				},
 				{
 					"id": "mi7eVKWxMEPwmGM4M",
 					"name": "Beautiful (Androgynous)",
 					"reference": "B21",
-					"cost": 12,
-					"cost_type": "points",
-					"disabled": true,
+					"cost_adj": "12",
 					"features": [
 						{
 							"type": "reaction_bonus",
 							"situation": "from others",
 							"amount": 3
 						}
-					]
+					],
+					"disabled": true
 				},
 				{
 					"id": "moCSLg0Ez6GjoKqJS",
 					"name": "Beautiful (Impressive)",
 					"reference": "B21",
-					"cost": 12,
-					"cost_type": "points",
-					"disabled": true,
+					"cost_adj": "12",
 					"features": [
 						{
 							"type": "reaction_bonus",
 							"situation": "from others",
 							"amount": 3
 						}
-					]
+					],
+					"disabled": true
 				},
 				{
 					"id": "mk59z7lgYNW6GLEpL",
 					"name": "Handsome",
 					"reference": "B21",
-					"cost": 12,
-					"cost_type": "points",
-					"disabled": true,
+					"cost_adj": "12",
 					"features": [
 						{
 							"type": "reaction_bonus",
 							"situation": "from those attracted to members of your sex, +2 from everyone else",
 							"amount": 4
 						}
-					]
+					],
+					"disabled": true
 				},
 				{
 					"id": "mvh6cihbyFuyBFA3t",
 					"name": "Handsome (Androgynous)",
 					"reference": "B21",
-					"cost": 12,
-					"cost_type": "points",
-					"disabled": true,
+					"cost_adj": "12",
 					"features": [
 						{
 							"type": "reaction_bonus",
 							"situation": "from others",
 							"amount": 3
 						}
-					]
+					],
+					"disabled": true
 				},
 				{
 					"id": "m-Y20J1do6QLhqLdQ",
 					"name": "Handsome (Impressive)",
 					"reference": "B21",
-					"cost": 12,
-					"cost_type": "points",
-					"disabled": true,
+					"cost_adj": "12",
 					"features": [
 						{
 							"type": "reaction_bonus",
 							"situation": "from others",
 							"amount": 3
 						}
-					]
+					],
+					"disabled": true
 				},
 				{
 					"id": "mTt43zizhZlk5dcua",
 					"name": "Hideous",
 					"reference": "B21,B202",
-					"cost": -16,
-					"cost_type": "points",
-					"disabled": true,
+					"cost_adj": "-16",
 					"features": [
 						{
 							"type": "skill_bonus",
@@ -757,15 +746,14 @@
 							"situation": "from others",
 							"amount": -4
 						}
-					]
+					],
+					"disabled": true
 				},
 				{
 					"id": "mY9W-mFZlh_AgZPYg",
 					"name": "Horrific",
 					"reference": "B21,B202",
-					"cost": -24,
-					"cost_type": "points",
-					"disabled": true,
+					"cost_adj": "-24",
 					"features": [
 						{
 							"type": "skill_bonus",
@@ -781,22 +769,20 @@
 							"situation": "from others",
 							"amount": -6
 						}
-					]
+					],
+					"disabled": true
 				},
 				{
 					"id": "m0vEDwxtFeokQbRkp",
 					"name": "Impressive",
 					"reference": "B21",
-					"cost_type": "points",
 					"disabled": true
 				},
 				{
 					"id": "mCbmaijnTEmbZ338_",
 					"name": "Monstrous",
 					"reference": "B21,B202",
-					"cost": -20,
-					"cost_type": "points",
-					"disabled": true,
+					"cost_adj": "-20",
 					"features": [
 						{
 							"type": "skill_bonus",
@@ -812,187 +798,177 @@
 							"situation": "from others",
 							"amount": -5
 						}
-					]
+					],
+					"disabled": true
 				},
 				{
 					"id": "mY7mwpnjVzwEY5o8e",
 					"name": "Off-the-Shelf Looks",
 					"reference": "B21",
-					"notes": "Halves the usual reaction bonus - adjust manually",
-					"cost": -50,
+					"local_notes": "Halves the usual reaction bonus - adjust manually",
+					"cost_adj": "-50%",
 					"disabled": true
 				},
 				{
 					"id": "mCgLVSbGevdOZGz4T",
 					"name": "Transcendent",
 					"reference": "B21",
-					"cost": 20,
-					"cost_type": "points",
-					"disabled": true,
+					"cost_adj": "20",
 					"features": [
 						{
 							"type": "reaction_bonus",
 							"situation": "from those attracted to members of your sex, +2 from everyone else. Exception: Members of the same sex with reason to dislike you (more than -4 in reaction penalties regardless of bonuses) resent your good looks and react at -2 instead.",
 							"amount": 8
 						}
-					]
+					],
+					"disabled": true
 				},
 				{
 					"id": "m4v0wFw05B_2kfPJM",
 					"name": "Transcendent (Androgynous)",
 					"reference": "B21",
-					"cost": 20,
-					"cost_type": "points",
-					"disabled": true,
+					"cost_adj": "20",
 					"features": [
 						{
 							"type": "reaction_bonus",
 							"situation": "from others",
 							"amount": 5
 						}
-					]
+					],
+					"disabled": true
 				},
 				{
 					"id": "m-15BwweTk1ISXZ5H",
 					"name": "Transcendent (Impressive)",
 					"reference": "B21",
-					"cost": 20,
-					"cost_type": "points",
-					"disabled": true,
+					"cost_adj": "20",
 					"features": [
 						{
 							"type": "reaction_bonus",
 							"situation": "from others",
 							"amount": 5
 						}
-					]
+					],
+					"disabled": true
 				},
 				{
 					"id": "mEQ8mxMVfUJzSouj3",
 					"name": "Ugly",
 					"reference": "B21",
-					"cost": -8,
-					"cost_type": "points",
-					"disabled": true,
+					"cost_adj": "-8",
 					"features": [
 						{
 							"type": "reaction_bonus",
 							"situation": "from others",
 							"amount": -2
 						}
-					]
+					],
+					"disabled": true
 				},
 				{
 					"id": "mA-aAv7IPPDraqAHL",
 					"name": "Unattractive",
 					"reference": "B21",
-					"cost": -4,
-					"cost_type": "points",
-					"disabled": true,
+					"cost_adj": "-4",
 					"features": [
 						{
 							"type": "reaction_bonus",
 							"situation": "from others",
 							"amount": -1
 						}
-					]
+					],
+					"disabled": true
 				},
 				{
 					"id": "mZ0TE3ZoxL9xYecK3",
 					"name": "Universal",
 					"reference": "B21",
-					"cost": 25,
+					"cost_adj": "25%",
 					"disabled": true
 				},
 				{
 					"id": "moO3wc8ONVQQ1vFU0",
 					"name": "Very Beautiful",
 					"reference": "B21",
-					"cost": 16,
-					"cost_type": "points",
-					"disabled": true,
+					"cost_adj": "16",
 					"features": [
 						{
 							"type": "reaction_bonus",
 							"situation": "from those attracted to members of your sex, +2 from everyone else. Exception: Members of the same sex with reason to dislike you (more than -4 in reaction penalties regardless of bonuses) resent your good looks and react at -2 instead.",
 							"amount": 6
 						}
-					]
+					],
+					"disabled": true
 				},
 				{
 					"id": "mmy8YzptkNHnCU65G",
 					"name": "Very Beautiful (Androgynous)",
 					"reference": "B21",
-					"cost": 16,
-					"cost_type": "points",
-					"disabled": true,
+					"cost_adj": "16",
 					"features": [
 						{
 							"type": "reaction_bonus",
 							"situation": "from others",
 							"amount": 4
 						}
-					]
+					],
+					"disabled": true
 				},
 				{
 					"id": "mfxcPBykDO-XgjJvi",
 					"name": "Very Beautiful (Impressive)",
 					"reference": "B21",
-					"cost": 16,
-					"cost_type": "points",
-					"disabled": true,
+					"cost_adj": "16",
 					"features": [
 						{
 							"type": "reaction_bonus",
 							"situation": "from others",
 							"amount": 4
 						}
-					]
+					],
+					"disabled": true
 				},
 				{
 					"id": "mWzFijy0vJKD90-Ab",
 					"name": "Very Handsome",
 					"reference": "B21",
-					"cost": 16,
-					"cost_type": "points",
-					"disabled": true,
+					"cost_adj": "16",
 					"features": [
 						{
 							"type": "reaction_bonus",
 							"situation": "from those attracted to members of your sex, +2 from everyone else. Exception: Members of the same sex with reason to dislike you (more than -4 in reaction penalties regardless of bonuses) resent your good looks and react at -2 instead.",
 							"amount": 6
 						}
-					]
+					],
+					"disabled": true
 				},
 				{
 					"id": "mku3GZD205sSvVVc7",
 					"name": "Very Handsome (Androgynous)",
 					"reference": "B21",
-					"cost": 16,
-					"cost_type": "points",
-					"disabled": true,
+					"cost_adj": "16",
 					"features": [
 						{
 							"type": "reaction_bonus",
 							"situation": "from others",
 							"amount": 4
 						}
-					]
+					],
+					"disabled": true
 				},
 				{
 					"id": "mJ0-osMj3mrfZUNzn",
 					"name": "Very Handsome (Impressive)",
 					"reference": "B21",
-					"cost": 16,
-					"cost_type": "points",
-					"disabled": true,
+					"cost_adj": "16",
 					"features": [
 						{
 							"type": "reaction_bonus",
 							"situation": "from others",
 							"amount": 4
 						}
-					]
+					],
+					"disabled": true
 				}
 			],
 			"calc": {
@@ -1012,7 +988,6 @@
 				"Advantage",
 				"Mental"
 			],
-			"levels": 1,
 			"points_per_level": 5,
 			"features": [
 				{
@@ -1069,8 +1044,10 @@
 				}
 			],
 			"can_level": true,
+			"levels": 1,
 			"calc": {
-				"points": 5
+				"points": 5,
+				"current_level": 1
 			}
 		},
 		{
@@ -1082,7 +1059,7 @@
 			},
 			"name": "Code of Honor (Soldier's)",
 			"reference": "B127",
-			"notes": "An officer should be tough but fair, lead from the front, and look out for his men; an enlisted man should look out for his buddies and take care of his kit. Every soldier should be willing to fight and die for the honor of his unit, service, and country; follow orders; obey the “rules of war”; treat an honorable enemy with respect (a dishonorable enemy deserves a bullet); and wear the uniform with pride.",
+			"local_notes": "An officer should be tough but fair, lead from the front, and look out for his men; an enlisted man should look out for his buddies and take care of his kit. Every soldier should be willing to fight and die for the honor of his unit, service, and country; follow orders; obey the “rules of war”; treat an honorable enemy with respect (a dishonorable enemy deserves a bullet); and wear the uniform with pride.",
 			"tags": [
 				"Disadvantage",
 				"Mental"
@@ -1101,12 +1078,11 @@
 			},
 			"name": "Combat Reflexes",
 			"reference": "B43",
-			"notes": "Never freeze",
+			"local_notes": "Never freeze",
 			"tags": [
 				"Advantage",
 				"Mental"
 			],
-			"base_points": 15,
 			"prereqs": {
 				"type": "prereq_list",
 				"all": true,
@@ -1121,6 +1097,7 @@
 					}
 				]
 			},
+			"base_points": 15,
 			"features": [
 				{
 					"type": "skill_bonus",
@@ -1179,9 +1156,6 @@
 				"Disadvantage",
 				"Mental"
 			],
-			"cr": 12,
-			"cr_adj": "minor_cost_of_living_increase",
-			"base_points": -5,
 			"prereqs": {
 				"type": "prereq_list",
 				"all": true,
@@ -1196,6 +1170,9 @@
 					}
 				]
 			},
+			"cr_adj": "minor_cost_of_living_increase",
+			"cr": 12,
+			"base_points": -5,
 			"features": [
 				{
 					"type": "reaction_bonus",
@@ -1227,112 +1204,97 @@
 				{
 					"id": "mohKyQP9Ozxn735OK",
 					"name": "Effective skill",
-					"notes": "12",
-					"cost": 1,
-					"cost_type": "points",
+					"local_notes": "12",
+					"cost_adj": "1",
 					"disabled": true
 				},
 				{
 					"id": "m6qGx_DXLp7dQrRDT",
 					"name": "Effective skill",
-					"notes": "15",
-					"cost": 2,
-					"cost_type": "points"
+					"local_notes": "15",
+					"cost_adj": "2"
 				},
 				{
 					"id": "mybmN7sYpQ3UyNecc",
 					"name": "Effective skill",
-					"notes": "18",
-					"cost": 3,
-					"cost_type": "points",
+					"local_notes": "18",
+					"cost_adj": "3",
 					"disabled": true
 				},
 				{
 					"id": "mn2kdBR0EkZunrTbR",
 					"name": "Effective skill",
-					"notes": "21",
-					"cost": 4,
-					"cost_type": "points",
+					"local_notes": "21",
+					"cost_adj": "4",
 					"disabled": true
 				},
 				{
 					"id": "mW1RQ4OSRu7GABVcA",
 					"name": "Can obtain information using supernatural talents",
-					"cost": 1,
-					"cost_type": "points",
+					"cost_adj": "1",
 					"disabled": true
 				},
 				{
 					"id": "mafHmr7H9vEloo0Ks",
 					"name": "Group",
-					"cost": 5,
-					"cost_type": "multiplier",
+					"cost_adj": "x5",
 					"disabled": true
 				},
 				{
 					"id": "mc1Uv7bPORspJ6oo1",
 					"name": "Appears almost all the time",
-					"notes": "15-",
-					"cost": 3,
-					"cost_type": "multiplier",
+					"local_notes": "15-",
+					"cost_adj": "x3",
 					"disabled": true
 				},
 				{
 					"id": "mtsFYz33jzFn8er3f",
 					"name": "Appears quite often",
-					"notes": "12-",
-					"cost": 2,
-					"cost_type": "multiplier",
+					"local_notes": "12-",
+					"cost_adj": "x2",
 					"disabled": true
 				},
 				{
 					"id": "mJSi4OWoDU_5lFhA6",
 					"name": "Appears fairly often",
-					"notes": "9-",
-					"cost": 1,
-					"cost_type": "multiplier"
+					"local_notes": "9-",
+					"cost_adj": "x1"
 				},
 				{
 					"id": "m7-ZwBBAwVHrzsstp",
 					"name": "Appears quite rarely",
-					"notes": "6-",
-					"cost": 0.5,
-					"cost_type": "multiplier",
+					"local_notes": "6-",
+					"cost_adj": "x0.5",
 					"disabled": true
 				},
 				{
 					"id": "m8-WFKoccOnfzaS6_",
 					"name": "Completely reliable",
-					"cost": 3,
-					"cost_type": "multiplier"
+					"cost_adj": "x3"
 				},
 				{
 					"id": "mRT_s6su8lR3YCYGh",
 					"name": "Usually reliable",
-					"cost": 2,
-					"cost_type": "multiplier",
+					"cost_adj": "x2",
 					"disabled": true
 				},
 				{
 					"id": "mHJa-2cl0rypvH5kz",
 					"name": "Somewhat reliable",
-					"cost": 1,
-					"cost_type": "multiplier",
+					"cost_adj": "x1",
 					"disabled": true
 				},
 				{
 					"id": "mxzToLKx0D5h3UpHK",
 					"name": "Unreliable",
-					"cost": 0.5,
-					"cost_type": "multiplier",
+					"cost_adj": "x0.5",
 					"disabled": true
 				},
 				{
 					"id": "mPRk7lfBvgpUC2N7O",
 					"name": "Favor",
 					"reference": "B55",
-					"cost": 0.2,
-					"cost_type": "multiplier",
+					"cost_adj": "x0.2",
 					"disabled": true
 				}
 			],
@@ -1360,48 +1322,41 @@
 				{
 					"id": "mvsKMVbl92QHCcKNT",
 					"name": "FR: 6",
-					"cost": -2,
-					"cost_type": "points",
+					"cost_adj": "-2",
 					"disabled": true
 				},
 				{
 					"id": "m3uuUTCzDfmwGDfzb",
 					"name": "FR: 9",
-					"cost": -5,
-					"cost_type": "points",
+					"cost_adj": "-5",
 					"disabled": true
 				},
 				{
 					"id": "mcNxbzsnK9iI1uQWY",
 					"name": "FR: 12",
-					"cost": -10,
-					"cost_type": "points",
+					"cost_adj": "-10",
 					"disabled": true
 				},
 				{
 					"id": "mLLwPhOf-4ehchBAB",
 					"name": "FR: 15",
-					"cost": -15,
-					"cost_type": "points"
+					"cost_adj": "-15"
 				},
 				{
 					"id": "my29MjWUemFnSYSAI",
 					"name": "Extremely Hazardous",
-					"cost": -5,
-					"cost_type": "points"
+					"cost_adj": "-5"
 				},
 				{
 					"id": "m3Ueg-JO97JmEf133",
 					"name": "Involuntary",
-					"cost": -5,
-					"cost_type": "points",
+					"cost_adj": "-5",
 					"disabled": true
 				},
 				{
 					"id": "mv5EmHmzqitY5wU9K",
 					"name": "Nonhazardous",
-					"cost": 5,
-					"cost_type": "points",
+					"cost_adj": "5",
 					"disabled": true
 				}
 			],
@@ -1418,7 +1373,7 @@
 			},
 			"name": "Fit",
 			"reference": "B55",
-			"notes": "Recover FP at twice the normal rate (but not FP spent for spells or psi powers)",
+			"local_notes": "Recover FP at twice the normal rate (but not FP spent for spells or psi powers)",
 			"tags": [
 				"Advantage",
 				"Physical"
@@ -1448,7 +1403,6 @@
 				"Advantage",
 				"Physical"
 			],
-			"levels": 1,
 			"points_per_level": 2,
 			"features": [
 				{
@@ -1459,8 +1413,10 @@
 				}
 			],
 			"can_level": true,
+			"levels": 1,
 			"calc": {
-				"points": 2
+				"points": 2,
+				"current_level": 1
 			}
 		},
 		{
@@ -1493,7 +1449,7 @@
 			},
 			"name": "High Pain Threshold",
 			"reference": "B59",
-			"notes": "Never suffer shock penalties when injured",
+			"local_notes": "Never suffer shock penalties when injured",
 			"tags": [
 				"Advantage",
 				"Physical"
@@ -1533,17 +1489,15 @@
 					"id": "mE0G_OUXkOCXdhIE1",
 					"name": "Mild",
 					"reference": "B140",
-					"notes": "GM secretly rolls 3d for the number of days between episodes",
-					"cost": -10,
-					"cost_type": "points"
+					"local_notes": "GM secretly rolls 3d for the number of days between episodes",
+					"cost_adj": "-10"
 				},
 				{
 					"id": "mqbYFstZlThl7bPMw",
 					"name": "Severe",
 					"reference": "B140",
-					"notes": "GM secretly rolls 2d-1 for the number of days between episodes",
-					"cost": -15,
-					"cost_type": "points",
+					"local_notes": "GM secretly rolls 2d-1 for the number of days between episodes",
+					"cost_adj": "-15",
 					"disabled": true
 				}
 			],
@@ -1565,86 +1519,6 @@
 				"Language",
 				"Mental"
 			],
-			"replacements": {
-				"Language": "English"
-			},
-			"modifiers": [
-				{
-					"id": "mNk7I4hwtTs0IhnvA",
-					"name": "Native",
-					"reference": "B23",
-					"cost": -6,
-					"cost_type": "points"
-				},
-				{
-					"id": "myZOTYOsmuqPJ6uSv",
-					"name": "Spoken",
-					"reference": "B24",
-					"notes": "None",
-					"cost_type": "points",
-					"disabled": true
-				},
-				{
-					"id": "mG9w0GdJsvUXYHkTB",
-					"name": "Spoken",
-					"reference": "B24",
-					"notes": "Broken",
-					"cost": 1,
-					"cost_type": "points",
-					"disabled": true
-				},
-				{
-					"id": "miM6RswWg-wXKaFjB",
-					"name": "Spoken",
-					"reference": "B24",
-					"notes": "Accented",
-					"cost": 2,
-					"cost_type": "points",
-					"disabled": true
-				},
-				{
-					"id": "myZP2CkTPXOtUgi-8",
-					"name": "Spoken",
-					"reference": "B24",
-					"notes": "Native",
-					"cost": 3,
-					"cost_type": "points"
-				},
-				{
-					"id": "me2IEiMmp_sh_q6Zy",
-					"name": "Written",
-					"reference": "B24",
-					"notes": "None",
-					"cost_type": "points",
-					"disabled": true
-				},
-				{
-					"id": "m7smr5AjKXYr6KVHE",
-					"name": "Written",
-					"reference": "B24",
-					"notes": "Broken",
-					"cost": 1,
-					"cost_type": "points",
-					"disabled": true
-				},
-				{
-					"id": "msS-E0VYrmxEml1DZ",
-					"name": "Written",
-					"reference": "B24",
-					"notes": "Accented",
-					"cost": 2,
-					"cost_type": "points",
-					"disabled": true
-				},
-				{
-					"id": "meVL8-OJWGUm3aXhT",
-					"name": "Written",
-					"reference": "B24",
-					"notes": "Native",
-					"cost": 3,
-					"cost_type": "points"
-				}
-			],
 			"prereqs": {
 				"type": "prereq_list",
 				"all": true,
@@ -1662,6 +1536,77 @@
 					}
 				]
 			},
+			"replacements": {
+				"Language": "English"
+			},
+			"modifiers": [
+				{
+					"id": "mNk7I4hwtTs0IhnvA",
+					"name": "Native",
+					"reference": "B23",
+					"cost_adj": "-6"
+				},
+				{
+					"id": "myZOTYOsmuqPJ6uSv",
+					"name": "Spoken",
+					"reference": "B24",
+					"local_notes": "None",
+					"disabled": true
+				},
+				{
+					"id": "mG9w0GdJsvUXYHkTB",
+					"name": "Spoken",
+					"reference": "B24",
+					"local_notes": "Broken",
+					"cost_adj": "1",
+					"disabled": true
+				},
+				{
+					"id": "miM6RswWg-wXKaFjB",
+					"name": "Spoken",
+					"reference": "B24",
+					"local_notes": "Accented",
+					"cost_adj": "2",
+					"disabled": true
+				},
+				{
+					"id": "myZP2CkTPXOtUgi-8",
+					"name": "Spoken",
+					"reference": "B24",
+					"local_notes": "Native",
+					"cost_adj": "3"
+				},
+				{
+					"id": "me2IEiMmp_sh_q6Zy",
+					"name": "Written",
+					"reference": "B24",
+					"local_notes": "None",
+					"disabled": true
+				},
+				{
+					"id": "m7smr5AjKXYr6KVHE",
+					"name": "Written",
+					"reference": "B24",
+					"local_notes": "Broken",
+					"cost_adj": "1",
+					"disabled": true
+				},
+				{
+					"id": "msS-E0VYrmxEml1DZ",
+					"name": "Written",
+					"reference": "B24",
+					"local_notes": "Accented",
+					"cost_adj": "2",
+					"disabled": true
+				},
+				{
+					"id": "meVL8-OJWGUm3aXhT",
+					"name": "Written",
+					"reference": "B24",
+					"local_notes": "Native",
+					"cost_adj": "3"
+				}
+			],
 			"calc": {
 				"points": 0
 			}
@@ -1680,88 +1625,6 @@
 				"Language",
 				"Mental"
 			],
-			"replacements": {
-				"Language": "Korean"
-			},
-			"modifiers": [
-				{
-					"id": "mYbAQlISxggyyTYSS",
-					"name": "Native",
-					"reference": "B23",
-					"cost": -6,
-					"cost_type": "points",
-					"disabled": true
-				},
-				{
-					"id": "mCcz9SSuJLOetQOO_",
-					"name": "Spoken",
-					"reference": "B24",
-					"notes": "None",
-					"cost_type": "points",
-					"disabled": true
-				},
-				{
-					"id": "mJ-Mc5pIpLuCQzJKv",
-					"name": "Spoken",
-					"reference": "B24",
-					"notes": "Broken",
-					"cost": 1,
-					"cost_type": "points"
-				},
-				{
-					"id": "mU1apbPf61-4doVdm",
-					"name": "Spoken",
-					"reference": "B24",
-					"notes": "Accented",
-					"cost": 2,
-					"cost_type": "points",
-					"disabled": true
-				},
-				{
-					"id": "mLs-rXhz-mlFUJwXE",
-					"name": "Spoken",
-					"reference": "B24",
-					"notes": "Native",
-					"cost": 3,
-					"cost_type": "points",
-					"disabled": true
-				},
-				{
-					"id": "mRNklLY3A6GGyVU3g",
-					"name": "Written",
-					"reference": "B24",
-					"notes": "None",
-					"cost_type": "points",
-					"disabled": true
-				},
-				{
-					"id": "m0tpYSUreuD_gcKnK",
-					"name": "Written",
-					"reference": "B24",
-					"notes": "Broken",
-					"cost": 1,
-					"cost_type": "points",
-					"disabled": true
-				},
-				{
-					"id": "mFdBw1A4cwPx-w42E",
-					"name": "Written",
-					"reference": "B24",
-					"notes": "Accented",
-					"cost": 2,
-					"cost_type": "points",
-					"disabled": true
-				},
-				{
-					"id": "mFVtdE4q2se1p7QRL",
-					"name": "Written",
-					"reference": "B24",
-					"notes": "Native",
-					"cost": 3,
-					"cost_type": "points",
-					"disabled": true
-				}
-			],
 			"prereqs": {
 				"type": "prereq_list",
 				"all": true,
@@ -1779,6 +1642,79 @@
 					}
 				]
 			},
+			"replacements": {
+				"Language": "Korean"
+			},
+			"modifiers": [
+				{
+					"id": "mYbAQlISxggyyTYSS",
+					"name": "Native",
+					"reference": "B23",
+					"cost_adj": "-6",
+					"disabled": true
+				},
+				{
+					"id": "mCcz9SSuJLOetQOO_",
+					"name": "Spoken",
+					"reference": "B24",
+					"local_notes": "None",
+					"disabled": true
+				},
+				{
+					"id": "mJ-Mc5pIpLuCQzJKv",
+					"name": "Spoken",
+					"reference": "B24",
+					"local_notes": "Broken",
+					"cost_adj": "1"
+				},
+				{
+					"id": "mU1apbPf61-4doVdm",
+					"name": "Spoken",
+					"reference": "B24",
+					"local_notes": "Accented",
+					"cost_adj": "2",
+					"disabled": true
+				},
+				{
+					"id": "mLs-rXhz-mlFUJwXE",
+					"name": "Spoken",
+					"reference": "B24",
+					"local_notes": "Native",
+					"cost_adj": "3",
+					"disabled": true
+				},
+				{
+					"id": "mRNklLY3A6GGyVU3g",
+					"name": "Written",
+					"reference": "B24",
+					"local_notes": "None",
+					"disabled": true
+				},
+				{
+					"id": "m0tpYSUreuD_gcKnK",
+					"name": "Written",
+					"reference": "B24",
+					"local_notes": "Broken",
+					"cost_adj": "1",
+					"disabled": true
+				},
+				{
+					"id": "mFdBw1A4cwPx-w42E",
+					"name": "Written",
+					"reference": "B24",
+					"local_notes": "Accented",
+					"cost_adj": "2",
+					"disabled": true
+				},
+				{
+					"id": "mFVtdE4q2se1p7QRL",
+					"name": "Written",
+					"reference": "B24",
+					"local_notes": "Native",
+					"cost_adj": "3",
+					"disabled": true
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -1797,87 +1733,6 @@
 				"Language",
 				"Mental"
 			],
-			"replacements": {
-				"Language": "Spanish"
-			},
-			"modifiers": [
-				{
-					"id": "m7g2ULH3vVRKGMmVZ",
-					"name": "Native",
-					"reference": "B23",
-					"cost": -6,
-					"cost_type": "points",
-					"disabled": true
-				},
-				{
-					"id": "m3_j0Mx4uv9v0Bdtg",
-					"name": "Spoken",
-					"reference": "B24",
-					"notes": "None",
-					"cost_type": "points",
-					"disabled": true
-				},
-				{
-					"id": "mN2cqpWwHqJCU6up3",
-					"name": "Spoken",
-					"reference": "B24",
-					"notes": "Broken",
-					"cost": 1,
-					"cost_type": "points"
-				},
-				{
-					"id": "mMQIJCaxJTs655xas",
-					"name": "Spoken",
-					"reference": "B24",
-					"notes": "Accented",
-					"cost": 2,
-					"cost_type": "points",
-					"disabled": true
-				},
-				{
-					"id": "m-QX2B-UwBB_CgYiL",
-					"name": "Spoken",
-					"reference": "B24",
-					"notes": "Native",
-					"cost": 3,
-					"cost_type": "points",
-					"disabled": true
-				},
-				{
-					"id": "mzJHTOZf9rym9xdk4",
-					"name": "Written",
-					"reference": "B24",
-					"notes": "None",
-					"cost_type": "points",
-					"disabled": true
-				},
-				{
-					"id": "mvYt6VeU3T_hnzhre",
-					"name": "Written",
-					"reference": "B24",
-					"notes": "Broken",
-					"cost": 1,
-					"cost_type": "points"
-				},
-				{
-					"id": "mK9uaVJ49XYFeXbSj",
-					"name": "Written",
-					"reference": "B24",
-					"notes": "Accented",
-					"cost": 2,
-					"cost_type": "points",
-					"disabled": true
-				},
-				{
-					"id": "miOmSYsVSWZwX9OMy",
-					"name": "Written",
-					"reference": "B24",
-					"notes": "Native",
-					"cost": 3,
-					"cost_type": "points",
-					"disabled": true
-				}
-			],
 			"prereqs": {
 				"type": "prereq_list",
 				"all": true,
@@ -1895,6 +1750,78 @@
 					}
 				]
 			},
+			"replacements": {
+				"Language": "Spanish"
+			},
+			"modifiers": [
+				{
+					"id": "m7g2ULH3vVRKGMmVZ",
+					"name": "Native",
+					"reference": "B23",
+					"cost_adj": "-6",
+					"disabled": true
+				},
+				{
+					"id": "m3_j0Mx4uv9v0Bdtg",
+					"name": "Spoken",
+					"reference": "B24",
+					"local_notes": "None",
+					"disabled": true
+				},
+				{
+					"id": "mN2cqpWwHqJCU6up3",
+					"name": "Spoken",
+					"reference": "B24",
+					"local_notes": "Broken",
+					"cost_adj": "1"
+				},
+				{
+					"id": "mMQIJCaxJTs655xas",
+					"name": "Spoken",
+					"reference": "B24",
+					"local_notes": "Accented",
+					"cost_adj": "2",
+					"disabled": true
+				},
+				{
+					"id": "m-QX2B-UwBB_CgYiL",
+					"name": "Spoken",
+					"reference": "B24",
+					"local_notes": "Native",
+					"cost_adj": "3",
+					"disabled": true
+				},
+				{
+					"id": "mzJHTOZf9rym9xdk4",
+					"name": "Written",
+					"reference": "B24",
+					"local_notes": "None",
+					"disabled": true
+				},
+				{
+					"id": "mvYt6VeU3T_hnzhre",
+					"name": "Written",
+					"reference": "B24",
+					"local_notes": "Broken",
+					"cost_adj": "1"
+				},
+				{
+					"id": "mK9uaVJ49XYFeXbSj",
+					"name": "Written",
+					"reference": "B24",
+					"local_notes": "Accented",
+					"cost_adj": "2",
+					"disabled": true
+				},
+				{
+					"id": "miOmSYsVSWZwX9OMy",
+					"name": "Written",
+					"reference": "B24",
+					"local_notes": "Native",
+					"cost_adj": "3",
+					"disabled": true
+				}
+			],
 			"calc": {
 				"points": 2
 			}
@@ -1927,6 +1854,7 @@
 			"weapons": [
 				{
 					"id": "wvbE_5lYob0fqFFOI",
+					"sv": 1,
 					"damage": {
 						"type": "cr",
 						"st": "thr",
@@ -1950,6 +1878,7 @@
 				},
 				{
 					"id": "wYWqGf3YNwErVLLvO",
+					"sv": 1,
 					"damage": {
 						"type": "cr",
 						"st": "thr",
@@ -1983,6 +1912,7 @@
 				},
 				{
 					"id": "wIE_HpkVb7DDT6Vhf",
+					"sv": 1,
 					"damage": {
 						"type": "cr",
 						"st": "thr"
@@ -2049,7 +1979,7 @@
 			},
 			"name": "Overconfidence",
 			"reference": "B148",
-			"notes": "You must make a self-control roll any time the GM feels you show an unreasonable degree of caution. If you fail, you must go ahead as though you were able to handle the situation!",
+			"local_notes": "You must make a self-control roll any time the GM feels you show an unreasonable degree of caution. If you fail, you must go ahead as though you were able to handle the situation!",
 			"tags": [
 				"Disadvantage",
 				"Mental"
@@ -2111,47 +2041,41 @@
 					"id": "mr1CQyKEpEEfmNx6-",
 					"name": "Friends and Companions",
 					"reference": "B153",
-					"cost": -5,
-					"cost_type": "points"
+					"cost_adj": "-5"
 				},
 				{
 					"id": "mWK3-9w9KmIAINxz6",
 					"name": "@Small Group@",
 					"reference": "B153",
-					"cost": -5,
-					"cost_type": "points",
+					"cost_adj": "-5",
 					"disabled": true
 				},
 				{
 					"id": "mwAd9yNF4BBrdz8pm",
 					"name": "@Individual@",
 					"reference": "B153",
-					"cost": -2,
-					"cost_type": "points",
+					"cost_adj": "-2",
 					"disabled": true
 				},
 				{
 					"id": "mbXuZZbOr1ywV-0hu",
 					"name": "@Large Group@",
 					"reference": "B153",
-					"cost": -10,
-					"cost_type": "points",
+					"cost_adj": "-10",
 					"disabled": true
 				},
 				{
 					"id": "m_DXSjRvrsB2A-M3T",
 					"name": "@Entire Race@",
 					"reference": "B153",
-					"cost": -15,
-					"cost_type": "points",
+					"cost_adj": "-15",
 					"disabled": true
 				},
 				{
 					"id": "mq-frlf4G-a_OKnMb",
 					"name": "Every Living Being",
 					"reference": "B153",
-					"cost": -20,
-					"cost_type": "points",
+					"cost_adj": "-20",
 					"disabled": true
 				}
 			],
@@ -2187,18 +2111,16 @@
 				{
 					"id": "mLvOlxeVxK4VwhZO4",
 					"name": "Alternate Benefit",
-					"notes": "@Alternate Benefit@",
+					"local_notes": "@Alternate Benefit@",
 					"disabled": true
 				},
 				{
 					"id": "mArXZnKO6xhuGChMZ",
 					"name": "Alternative Cost",
 					"affects": "levels_only",
-					"cost_type": "points",
 					"disabled": true
 				}
 			],
-			"levels": 4,
 			"points_per_level": 5,
 			"features": [
 				{
@@ -2269,8 +2191,10 @@
 				}
 			],
 			"can_level": true,
+			"levels": 4,
 			"calc": {
-				"points": 20
+				"points": 20,
+				"current_level": 4
 			}
 		}
 	],
@@ -2290,7 +2214,6 @@
 				"Weapon"
 			],
 			"difficulty": "dx/a",
-			"points": 8,
 			"features": [
 				{
 					"type": "weapon_bonus",
@@ -2321,6 +2244,7 @@
 					"per_die": true
 				}
 			],
+			"points": 8,
 			"calc": {
 				"level": 14,
 				"rsl": "DX+2"
@@ -2341,6 +2265,12 @@
 				"Street"
 			],
 			"difficulty": "ht/e",
+			"defaults": [
+				{
+					"type": "ht",
+					"modifier": -4
+				}
+			],
 			"points": 1,
 			"defaulted_from": {
 				"type": "ht",
@@ -2349,12 +2279,6 @@
 				"adjusted_level": 8,
 				"points": -8
 			},
-			"defaults": [
-				{
-					"type": "ht",
-					"modifier": -4
-				}
-			],
 			"calc": {
 				"level": 12,
 				"rsl": "HT+0"
@@ -2374,6 +2298,12 @@
 				"Entertainment"
 			],
 			"difficulty": "dx/a",
+			"defaults": [
+				{
+					"type": "dx",
+					"modifier": -5
+				}
+			],
 			"points": 2,
 			"defaulted_from": {
 				"type": "dx",
@@ -2382,12 +2312,6 @@
 				"adjusted_level": 7,
 				"points": -7
 			},
-			"defaults": [
-				{
-					"type": "dx",
-					"modifier": -5
-				}
-			],
 			"calc": {
 				"level": 12,
 				"rsl": "DX+0"
@@ -2408,14 +2332,6 @@
 				"Social"
 			],
 			"difficulty": "iq/h",
-			"points": 4,
-			"defaulted_from": {
-				"type": "iq",
-				"modifier": -6,
-				"level": 6,
-				"adjusted_level": 6,
-				"points": -6
-			},
 			"defaults": [
 				{
 					"type": "iq",
@@ -2427,6 +2343,14 @@
 					"modifier": -6
 				}
 			],
+			"points": 4,
+			"defaulted_from": {
+				"type": "iq",
+				"modifier": -6,
+				"level": 6,
+				"adjusted_level": 6,
+				"points": -6
+			},
 			"calc": {
 				"level": 12,
 				"rsl": "IQ+0"
@@ -2445,16 +2369,7 @@
 				"Vehicle"
 			],
 			"specialization": "Automobile",
-			"tech_level": "7",
 			"difficulty": "dx/a",
-			"points": 2,
-			"defaulted_from": {
-				"type": "dx",
-				"modifier": -5,
-				"level": 7,
-				"adjusted_level": 7,
-				"points": -7
-			},
 			"defaults": [
 				{
 					"type": "dx",
@@ -2476,6 +2391,15 @@
 					"modifier": -4
 				}
 			],
+			"tech_level": "7",
+			"points": 2,
+			"defaulted_from": {
+				"type": "dx",
+				"modifier": -5,
+				"level": 7,
+				"adjusted_level": 7,
+				"points": -7
+			},
 			"calc": {
 				"level": 16,
 				"rsl": "DX+4"
@@ -2496,16 +2420,7 @@
 				"Technical"
 			],
 			"specialization": "Surveillance",
-			"tech_level": "7",
 			"difficulty": "iq/a",
-			"points": 2,
-			"defaulted_from": {
-				"type": "iq",
-				"modifier": -5,
-				"level": 7,
-				"adjusted_level": 7,
-				"points": -7
-			},
 			"defaults": [
 				{
 					"type": "iq",
@@ -2529,6 +2444,15 @@
 					"modifier": -4
 				}
 			],
+			"tech_level": "7",
+			"points": 2,
+			"defaulted_from": {
+				"type": "iq",
+				"modifier": -5,
+				"level": 7,
+				"adjusted_level": 7,
+				"points": -7
+			},
 			"calc": {
 				"level": 12,
 				"rsl": "IQ+0"
@@ -2550,16 +2474,7 @@
 				"Technical"
 			],
 			"specialization": "Demolition",
-			"tech_level": "7",
 			"difficulty": "iq/a",
-			"points": 2,
-			"defaulted_from": {
-				"type": "iq",
-				"modifier": -5,
-				"level": 7,
-				"adjusted_level": 7,
-				"points": -7
-			},
 			"defaults": [
 				{
 					"type": "iq",
@@ -2589,6 +2504,15 @@
 					"modifier": -4
 				}
 			],
+			"tech_level": "7",
+			"points": 2,
+			"defaulted_from": {
+				"type": "iq",
+				"modifier": -5,
+				"level": 7,
+				"adjusted_level": 7,
+				"points": -7
+			},
 			"calc": {
 				"level": 12,
 				"rsl": "IQ+0"
@@ -2607,16 +2531,7 @@
 				"Everyman",
 				"Medical"
 			],
-			"tech_level": "7",
 			"difficulty": "iq/e",
-			"points": 1,
-			"defaulted_from": {
-				"type": "iq",
-				"modifier": -4,
-				"level": 8,
-				"adjusted_level": 8,
-				"points": -8
-			},
 			"defaults": [
 				{
 					"type": "iq",
@@ -2636,6 +2551,15 @@
 					"modifier": -4
 				}
 			],
+			"tech_level": "7",
+			"points": 1,
+			"defaulted_from": {
+				"type": "iq",
+				"modifier": -4,
+				"level": 8,
+				"adjusted_level": 8,
+				"points": -8
+			},
 			"calc": {
 				"level": 12,
 				"rsl": "IQ+0"
@@ -2656,18 +2580,7 @@
 				"Weapon"
 			],
 			"specialization": "Pistol",
-			"tech_level": "7",
 			"difficulty": "dx/e",
-			"points": 3,
-			"defaulted_from": {
-				"type": "skill",
-				"name": "Guns",
-				"specialization": "Rifle",
-				"modifier": -2,
-				"level": 12,
-				"adjusted_level": 12,
-				"points": 1
-			},
 			"defaults": [
 				{
 					"type": "dx",
@@ -2728,6 +2641,17 @@
 					"modifier": -2
 				}
 			],
+			"tech_level": "7",
+			"points": 3,
+			"defaulted_from": {
+				"type": "skill",
+				"name": "Guns",
+				"specialization": "Rifle",
+				"modifier": -2,
+				"level": 12,
+				"adjusted_level": 12,
+				"points": 1
+			},
 			"calc": {
 				"level": 14,
 				"rsl": "DX+2"
@@ -2748,16 +2672,7 @@
 				"Weapon"
 			],
 			"specialization": "Rifle",
-			"tech_level": "7",
 			"difficulty": "dx/e",
-			"points": 4,
-			"defaulted_from": {
-				"type": "dx",
-				"modifier": -4,
-				"level": 8,
-				"adjusted_level": 8,
-				"points": -8
-			},
 			"defaults": [
 				{
 					"type": "dx",
@@ -2818,6 +2733,15 @@
 					"modifier": -2
 				}
 			],
+			"tech_level": "7",
+			"points": 4,
+			"defaulted_from": {
+				"type": "dx",
+				"modifier": -4,
+				"level": 8,
+				"adjusted_level": 8,
+				"points": -8
+			},
 			"calc": {
 				"level": 14,
 				"rsl": "DX+2"
@@ -2838,18 +2762,7 @@
 				"Weapon"
 			],
 			"specialization": "Shotgun",
-			"tech_level": "7",
 			"difficulty": "dx/e",
-			"points": 1,
-			"defaulted_from": {
-				"type": "skill",
-				"name": "Guns",
-				"specialization": "Pistol",
-				"modifier": -2,
-				"level": 12,
-				"adjusted_level": 12,
-				"points": 1
-			},
 			"defaults": [
 				{
 					"type": "dx",
@@ -2904,6 +2817,17 @@
 					"modifier": -2
 				}
 			],
+			"tech_level": "7",
+			"points": 1,
+			"defaulted_from": {
+				"type": "skill",
+				"name": "Guns",
+				"specialization": "Pistol",
+				"modifier": -2,
+				"level": 12,
+				"adjusted_level": 12,
+				"points": 1
+			},
 			"calc": {
 				"level": 13,
 				"rsl": "DX+1"
@@ -2924,18 +2848,7 @@
 				"Weapon"
 			],
 			"specialization": "Submachine Gun",
-			"tech_level": "7",
 			"difficulty": "dx/e",
-			"points": 1,
-			"defaulted_from": {
-				"type": "skill",
-				"name": "Guns",
-				"specialization": "Pistol",
-				"modifier": -2,
-				"level": 12,
-				"adjusted_level": 12,
-				"points": 1
-			},
 			"defaults": [
 				{
 					"type": "dx",
@@ -2990,6 +2903,17 @@
 					"modifier": -2
 				}
 			],
+			"tech_level": "7",
+			"points": 1,
+			"defaulted_from": {
+				"type": "skill",
+				"name": "Guns",
+				"specialization": "Pistol",
+				"modifier": -2,
+				"level": 12,
+				"adjusted_level": 12,
+				"points": 1
+			},
 			"calc": {
 				"level": 13,
 				"rsl": "DX+1"
@@ -3009,16 +2933,7 @@
 				"Police",
 				"Spy"
 			],
-			"tech_level": "7",
 			"difficulty": "iq/h",
-			"points": 1,
-			"defaulted_from": {
-				"type": "iq",
-				"modifier": -6,
-				"level": 6,
-				"adjusted_level": 6,
-				"points": -6
-			},
 			"defaults": [
 				{
 					"type": "iq",
@@ -3030,6 +2945,15 @@
 					"modifier": -6
 				}
 			],
+			"tech_level": "7",
+			"points": 1,
+			"defaulted_from": {
+				"type": "iq",
+				"modifier": -6,
+				"level": 6,
+				"adjusted_level": 6,
+				"points": -6
+			},
 			"calc": {
 				"level": 10,
 				"rsl": "IQ-2"
@@ -3050,14 +2974,6 @@
 				"Spy"
 			],
 			"difficulty": "iq/a",
-			"points": 2,
-			"defaulted_from": {
-				"type": "iq",
-				"modifier": -5,
-				"level": 7,
-				"adjusted_level": 7,
-				"points": -7
-			},
 			"defaults": [
 				{
 					"type": "iq",
@@ -3074,6 +2990,14 @@
 					"modifier": -4
 				}
 			],
+			"points": 2,
+			"defaulted_from": {
+				"type": "iq",
+				"modifier": -5,
+				"level": 7,
+				"adjusted_level": 7,
+				"points": -7
+			},
 			"calc": {
 				"level": 12,
 				"rsl": "IQ+0"
@@ -3094,14 +3018,6 @@
 				"Weapon"
 			],
 			"difficulty": "dx/e",
-			"points": 2,
-			"defaulted_from": {
-				"type": "dx",
-				"modifier": -4,
-				"level": 8,
-				"adjusted_level": 8,
-				"points": -8
-			},
 			"defaults": [
 				{
 					"type": "skill",
@@ -3123,6 +3039,14 @@
 					"modifier": -4
 				}
 			],
+			"points": 2,
+			"defaulted_from": {
+				"type": "dx",
+				"modifier": -4,
+				"level": 8,
+				"adjusted_level": 8,
+				"points": -8
+			},
 			"calc": {
 				"level": 13,
 				"rsl": "DX+1"
@@ -3142,6 +3066,12 @@
 				"Social"
 			],
 			"difficulty": "iq/a",
+			"defaults": [
+				{
+					"type": "iq",
+					"modifier": -5
+				}
+			],
 			"points": 4,
 			"defaulted_from": {
 				"type": "iq",
@@ -3150,12 +3080,6 @@
 				"adjusted_level": 7,
 				"points": -7
 			},
-			"defaults": [
-				{
-					"type": "iq",
-					"modifier": -5
-				}
-			],
 			"calc": {
 				"level": 14,
 				"rsl": "IQ+2"
@@ -3175,16 +3099,7 @@
 				"Repair"
 			],
 			"specialization": "Automobile",
-			"tech_level": "7",
 			"difficulty": "iq/a",
-			"points": 2,
-			"defaulted_from": {
-				"type": "iq",
-				"modifier": -5,
-				"level": 7,
-				"adjusted_level": 7,
-				"points": -7
-			},
 			"defaults": [
 				{
 					"type": "iq",
@@ -3207,6 +3122,15 @@
 					"modifier": -4
 				}
 			],
+			"tech_level": "7",
+			"points": 2,
+			"defaulted_from": {
+				"type": "iq",
+				"modifier": -5,
+				"level": 7,
+				"adjusted_level": 7,
+				"points": -7
+			},
 			"calc": {
 				"level": 12,
 				"rsl": "IQ+0"
@@ -3226,14 +3150,6 @@
 				"Social"
 			],
 			"difficulty": "iq/a",
-			"points": 1,
-			"defaulted_from": {
-				"type": "iq",
-				"modifier": -5,
-				"level": 7,
-				"adjusted_level": 7,
-				"points": -7
-			},
 			"defaults": [
 				{
 					"type": "iq",
@@ -3250,6 +3166,14 @@
 					"modifier": -4
 				}
 			],
+			"points": 1,
+			"defaulted_from": {
+				"type": "iq",
+				"modifier": -5,
+				"level": 7,
+				"adjusted_level": 7,
+				"points": -7
+			},
 			"calc": {
 				"level": 11,
 				"rsl": "IQ-1"
@@ -3269,8 +3193,14 @@
 				"Military",
 				"Technical"
 			],
-			"tech_level": "7",
 			"difficulty": "dx/e",
+			"defaults": [
+				{
+					"type": "dx",
+					"modifier": -4
+				}
+			],
+			"tech_level": "7",
 			"points": 4,
 			"defaulted_from": {
 				"type": "dx",
@@ -3279,12 +3209,6 @@
 				"adjusted_level": 8,
 				"points": -8
 			},
-			"defaults": [
-				{
-					"type": "dx",
-					"modifier": -4
-				}
-			],
 			"calc": {
 				"level": 14,
 				"rsl": "DX+2"
@@ -3303,16 +3227,7 @@
 				"Vehicle"
 			],
 			"specialization": "High-Performance Airplane",
-			"tech_level": "7",
 			"difficulty": "dx/a",
-			"points": 2,
-			"defaulted_from": {
-				"type": "iq",
-				"modifier": -6,
-				"level": 6,
-				"adjusted_level": 6,
-				"points": -6
-			},
 			"defaults": [
 				{
 					"type": "iq",
@@ -3342,6 +3257,15 @@
 					"modifier": -5
 				}
 			],
+			"tech_level": "7",
+			"points": 2,
+			"defaulted_from": {
+				"type": "iq",
+				"modifier": -6,
+				"level": 6,
+				"adjusted_level": 6,
+				"points": -6
+			},
 			"calc": {
 				"level": 16,
 				"rsl": "DX+4"
@@ -3361,14 +3285,6 @@
 				"Spy"
 			],
 			"difficulty": "per/a",
-			"points": 2,
-			"defaulted_from": {
-				"type": "per",
-				"modifier": -5,
-				"level": 7,
-				"adjusted_level": 7,
-				"points": -7
-			},
 			"defaults": [
 				{
 					"type": "per",
@@ -3380,6 +3296,14 @@
 					"modifier": -5
 				}
 			],
+			"points": 2,
+			"defaulted_from": {
+				"type": "per",
+				"modifier": -5,
+				"level": 7,
+				"adjusted_level": 7,
+				"points": -7
+			},
 			"calc": {
 				"level": 12,
 				"rsl": "Per+0"
@@ -3398,6 +3322,12 @@
 				"Social"
 			],
 			"difficulty": "ht/a",
+			"defaults": [
+				{
+					"type": "ht",
+					"modifier": -3
+				}
+			],
 			"points": 1,
 			"defaulted_from": {
 				"type": "ht",
@@ -3406,12 +3336,6 @@
 				"adjusted_level": 9,
 				"points": -9
 			},
-			"defaults": [
-				{
-					"type": "ht",
-					"modifier": -3
-				}
-			],
 			"calc": {
 				"level": 11,
 				"rsl": "HT-1"
@@ -3433,15 +3357,6 @@
 				"Street"
 			],
 			"difficulty": "iq/a",
-			"points": 2,
-			"defaulted_from": {
-				"type": "skill",
-				"name": "Stealth",
-				"modifier": -4,
-				"level": 8,
-				"adjusted_level": 8,
-				"points": -8
-			},
 			"defaults": [
 				{
 					"type": "iq",
@@ -3458,6 +3373,15 @@
 					"modifier": -4
 				}
 			],
+			"points": 2,
+			"defaulted_from": {
+				"type": "skill",
+				"name": "Stealth",
+				"modifier": -4,
+				"level": 8,
+				"adjusted_level": 8,
+				"points": -8
+			},
 			"calc": {
 				"level": 12,
 				"rsl": "IQ+0"
@@ -3475,8 +3399,14 @@
 			"tags": [
 				"Military"
 			],
-			"tech_level": "7",
 			"difficulty": "iq/a",
+			"defaults": [
+				{
+					"type": "iq",
+					"modifier": -5
+				}
+			],
+			"tech_level": "7",
 			"points": 2,
 			"defaulted_from": {
 				"type": "iq",
@@ -3485,12 +3415,6 @@
 				"adjusted_level": 7,
 				"points": -7
 			},
-			"defaults": [
-				{
-					"type": "iq",
-					"modifier": -5
-				}
-			],
 			"calc": {
 				"level": 12,
 				"rsl": "IQ+0"
@@ -3512,15 +3436,7 @@
 				"Street"
 			],
 			"difficulty": "dx/a",
-			"points": 2,
 			"encumbrance_penalty_multiplier": 1,
-			"defaulted_from": {
-				"type": "iq",
-				"modifier": -5,
-				"level": 7,
-				"adjusted_level": 7,
-				"points": -7
-			},
 			"defaults": [
 				{
 					"type": "iq",
@@ -3531,6 +3447,14 @@
 					"modifier": -5
 				}
 			],
+			"points": 2,
+			"defaulted_from": {
+				"type": "iq",
+				"modifier": -5,
+				"level": 7,
+				"adjusted_level": 7,
+				"points": -7
+			},
 			"calc": {
 				"level": 12,
 				"rsl": "DX+0"
@@ -3551,14 +3475,6 @@
 			],
 			"specialization": "Mountain",
 			"difficulty": "per/a",
-			"points": 1,
-			"defaulted_from": {
-				"type": "per",
-				"modifier": -5,
-				"level": 7,
-				"adjusted_level": 7,
-				"points": -7
-			},
 			"defaults": [
 				{
 					"type": "per",
@@ -3612,6 +3528,14 @@
 					"modifier": -3
 				}
 			],
+			"points": 1,
+			"defaulted_from": {
+				"type": "per",
+				"modifier": -5,
+				"level": 7,
+				"adjusted_level": 7,
+				"points": -7
+			},
 			"calc": {
 				"level": 11,
 				"rsl": "Per-1"
@@ -3632,8 +3556,14 @@
 				"Outdoor"
 			],
 			"difficulty": "ht/e",
-			"points": 2,
 			"encumbrance_penalty_multiplier": 2,
+			"defaults": [
+				{
+					"type": "ht",
+					"modifier": -4
+				}
+			],
+			"points": 2,
 			"defaulted_from": {
 				"type": "ht",
 				"modifier": -4,
@@ -3641,12 +3571,6 @@
 				"adjusted_level": 8,
 				"points": -8
 			},
-			"defaults": [
-				{
-					"type": "ht",
-					"modifier": -4
-				}
-			],
 			"calc": {
 				"level": 13,
 				"rsl": "HT+1"
@@ -3666,14 +3590,6 @@
 				"Police"
 			],
 			"difficulty": "iq/h",
-			"points": 2,
-			"defaulted_from": {
-				"type": "iq",
-				"modifier": -6,
-				"level": 6,
-				"adjusted_level": 6,
-				"points": -6
-			},
 			"defaults": [
 				{
 					"type": "iq",
@@ -3685,6 +3601,14 @@
 					"modifier": -6
 				}
 			],
+			"points": 2,
+			"defaulted_from": {
+				"type": "iq",
+				"modifier": -6,
+				"level": 6,
+				"adjusted_level": 6,
+				"points": -6
+			},
 			"calc": {
 				"level": 11,
 				"rsl": "IQ-1"
@@ -3706,13 +3630,13 @@
 				"Weapon"
 			],
 			"difficulty": "a",
-			"points": 1,
 			"default": {
 				"type": "skill",
 				"name": "Boxing",
 				"modifier": -1
 			},
 			"limit": 0,
+			"points": 1,
 			"calc": {
 				"level": 14,
 				"rsl": "+0"
@@ -3733,11 +3657,13 @@
 			"tags": [
 				"Money: GURPS Standard Medieval Coins"
 			],
+			"base_value": "100",
 			"quantity": 1,
-			"value": 100,
 			"equipped": true,
 			"calc": {
+				"value": 100,
 				"extended_value": 100,
+				"weight": "0 lb",
 				"extended_weight": "0 lb"
 			}
 		},
@@ -3754,12 +3680,12 @@
 			"tags": [
 				"Firearms"
 			],
-			"quantity": 1,
-			"value": 350,
-			"weight": "3 lb",
+			"base_value": "350",
+			"base_weight": "3 lb",
 			"weapons": [
 				{
 					"id": "WpN5134zPnymZLrd4",
+					"sv": 1,
 					"damage": {
 						"type": "pi+",
 						"base": "2d+1"
@@ -3846,9 +3772,12 @@
 					}
 				}
 			],
+			"quantity": 1,
 			"equipped": true,
 			"calc": {
+				"value": 350,
 				"extended_value": 350,
+				"weight": "3 lb",
 				"extended_weight": "3 lb"
 			}
 		},
@@ -3861,17 +3790,19 @@
 			},
 			"description": "Black Outfit with Web Gear",
 			"reference": "B289",
-			"notes": "Belt and suspenders with puches and rings for gear",
+			"local_notes": "Belt and suspenders with puches and rings for gear",
 			"tech_level": "6",
 			"tags": [
 				"Weapon and Combat Accessories"
 			],
+			"base_value": "50",
+			"base_weight": "2 lb",
 			"quantity": 1,
-			"value": 50,
-			"weight": "2 lb",
 			"equipped": true,
 			"calc": {
+				"value": 50,
 				"extended_value": 50,
+				"weight": "2 lb",
 				"extended_weight": "2 lb"
 			}
 		},
@@ -3888,12 +3819,14 @@
 			"tags": [
 				"Camping and Survival Gear"
 			],
+			"base_value": "40",
+			"base_weight": "0.075 lb",
 			"quantity": 1,
-			"value": 40,
-			"weight": "0.075 lb",
 			"equipped": true,
 			"calc": {
+				"value": 40,
 				"extended_value": 40,
+				"weight": "0.075 lb",
 				"extended_weight": "0.075 lb"
 			}
 		},
@@ -3906,24 +3839,28 @@
 			},
 			"description": "Italian leather shoes",
 			"reference": "B284",
-			"notes": "Flexible; Concealable",
+			"local_notes": "Flexible; Concealable",
 			"tech_level": "1",
 			"tags": [
 				"Footwear"
 			],
-			"quantity": 1,
-			"value": 60,
-			"weight": "2 lb",
+			"base_value": "60",
+			"base_weight": "2 lb",
 			"features": [
 				{
 					"type": "dr_bonus",
-					"location": "foot",
+					"locations": [
+						"foot"
+					],
 					"amount": 1
 				}
 			],
+			"quantity": 1,
 			"equipped": true,
 			"calc": {
+				"value": 60,
 				"extended_value": 60,
+				"weight": "2 lb",
 				"extended_weight": "2 lb"
 			}
 		},
@@ -3939,9 +3876,9 @@
 			"tags": [
 				"Armor"
 			],
+			"base_value": "150",
+			"base_weight": "2 lb",
 			"quantity": 1,
-			"value": 150,
-			"weight": "2 lb",
 			"equipped": true,
 			"children": [
 				{
@@ -3953,22 +3890,26 @@
 					},
 					"description": "Sunglasses",
 					"reference": "ACT1:29",
-					"notes": "Protected Vision vs. ordinary light.",
+					"local_notes": "Protected Vision vs. ordinary light.",
 					"tags": [
 						"Personal Accessories"
 					],
-					"quantity": 1,
-					"value": 10,
+					"base_value": "10",
 					"features": [
 						{
 							"type": "dr_bonus",
-							"location": "eye",
+							"locations": [
+								"eye"
+							],
 							"amount": 1
 						}
 					],
+					"quantity": 1,
 					"equipped": true,
 					"calc": {
+						"value": 10,
 						"extended_value": 10,
+						"weight": "0 lb",
 						"extended_weight": "0 lb"
 					}
 				},
@@ -3985,17 +3926,21 @@
 					"tags": [
 						"General Equipment"
 					],
+					"base_value": "5",
 					"quantity": 1,
-					"value": 5,
 					"equipped": true,
 					"calc": {
+						"value": 5,
 						"extended_value": 5,
+						"weight": "0 lb",
 						"extended_weight": "0 lb"
 					}
 				}
 			],
 			"calc": {
+				"value": 150,
 				"extended_value": 165,
+				"weight": "2 lb",
 				"extended_weight": "2 lb"
 			}
 		}

@@ -30,7 +30,8 @@
 					"can_level": true,
 					"levels": 4,
 					"calc": {
-						"points": 80
+						"points": 80,
+						"current_level": 4
 					}
 				},
 				{
@@ -54,7 +55,8 @@
 					"can_level": true,
 					"levels": 2,
 					"calc": {
-						"points": -20
+						"points": -20,
+						"current_level": 2
 					}
 				},
 				{
@@ -77,7 +79,8 @@
 					"can_level": true,
 					"levels": 2,
 					"calc": {
-						"points": 4
+						"points": 4,
+						"current_level": 2
 					}
 				},
 				{
@@ -100,7 +103,8 @@
 					"can_level": true,
 					"levels": 2,
 					"calc": {
-						"points": 4
+						"points": 4,
+						"current_level": 2
 					}
 				},
 				{
@@ -204,14 +208,15 @@
 					"can_level": true,
 					"levels": 1,
 					"calc": {
-						"points": 10
+						"points": 10,
+						"current_level": 1
 					}
 				},
 				{
 					"id": "tJo3c5z8Z06cSIhCU",
 					"name": "Cultural Familiarity (Adarian)",
 					"reference": "B23",
-					"notes": "Do not suffer the normal -3 penalty for unfamiliarity",
+					"local_notes": "Do not suffer the normal -3 penalty for unfamiliarity",
 					"tags": [
 						"Advantage",
 						"Mental"
@@ -220,15 +225,13 @@
 						{
 							"id": "m4U-slishFZLPRQ2h",
 							"name": "Alien",
-							"cost": 1,
-							"cost_type": "points",
+							"cost_adj": "1",
 							"disabled": true
 						},
 						{
 							"id": "mwKWB-2zzVsHeJzjA",
 							"name": "Native",
-							"cost": -1,
-							"cost_type": "points"
+							"cost_adj": "-1"
 						}
 					],
 					"base_points": 1,
@@ -250,76 +253,67 @@
 							"id": "mS58rKgBWnP6vwWrm",
 							"name": "Native",
 							"reference": "B23",
-							"cost": -6,
-							"cost_type": "points"
+							"cost_adj": "-6"
 						},
 						{
 							"id": "myHJ3xha0179cFghc",
 							"name": "Spoken",
 							"reference": "B24",
-							"notes": "None",
-							"cost_type": "points",
+							"local_notes": "None",
 							"disabled": true
 						},
 						{
 							"id": "mo92OEn8NlCm7YnJj",
 							"name": "Spoken",
 							"reference": "B24",
-							"notes": "Broken",
-							"cost": 1,
-							"cost_type": "points",
+							"local_notes": "Broken",
+							"cost_adj": "1",
 							"disabled": true
 						},
 						{
 							"id": "mNCjNJqTLOHv8hXjn",
 							"name": "Spoken",
 							"reference": "B24",
-							"notes": "Accented",
-							"cost": 2,
-							"cost_type": "points",
+							"local_notes": "Accented",
+							"cost_adj": "2",
 							"disabled": true
 						},
 						{
 							"id": "my7miE7PeDhxvm0wB",
 							"name": "Spoken",
 							"reference": "B24",
-							"notes": "Native",
-							"cost": 3,
-							"cost_type": "points"
+							"local_notes": "Native",
+							"cost_adj": "3"
 						},
 						{
 							"id": "m6eDtJ9pOIFnH-QLv",
 							"name": "Written",
 							"reference": "B24",
-							"notes": "None",
-							"cost_type": "points",
+							"local_notes": "None",
 							"disabled": true
 						},
 						{
 							"id": "mPPtaUFM7N4nvaDim",
 							"name": "Written",
 							"reference": "B24",
-							"notes": "Broken",
-							"cost": 1,
-							"cost_type": "points",
+							"local_notes": "Broken",
+							"cost_adj": "1",
 							"disabled": true
 						},
 						{
 							"id": "mC3DKcvgWxXdqs_kL",
 							"name": "Written",
 							"reference": "B24",
-							"notes": "Accented",
-							"cost": 2,
-							"cost_type": "points",
+							"local_notes": "Accented",
+							"cost_adj": "2",
 							"disabled": true
 						},
 						{
 							"id": "mThUfRrfqjdbNcQrC",
 							"name": "Written",
 							"reference": "B24",
-							"notes": "Native",
-							"cost": 3,
-							"cost_type": "points"
+							"local_notes": "Native",
+							"cost_adj": "3"
 						}
 					],
 					"calc": {
@@ -330,7 +324,7 @@
 					"id": "tS7nGLVg5Ly2pDwIC",
 					"name": "Indecisive",
 					"reference": "B140",
-					"notes": "Make a self-control roll whenever a choice confronts you, modified downward by 1 for each alternative you can see. If you fail, you do nothing.",
+					"local_notes": "Make a self-control roll whenever a choice confronts you, modified downward by 1 for each alternative you can see. If you fail, you do nothing.",
 					"tags": [
 						"Disadvantage",
 						"Mental"
@@ -354,47 +348,41 @@
 							"id": "mLx7J0Da_IMuCIamd",
 							"name": "Friends and Companions",
 							"reference": "B153",
-							"cost": -5,
-							"cost_type": "points",
+							"cost_adj": "-5",
 							"disabled": true
 						},
 						{
 							"id": "mSol8cEcSlRJoao-u",
 							"name": "@Small Group@",
 							"reference": "B153",
-							"cost": -5,
-							"cost_type": "points",
+							"cost_adj": "-5",
 							"disabled": true
 						},
 						{
 							"id": "mGDQYccU8PXkzJ9du",
 							"name": "@Individual@",
 							"reference": "B153",
-							"cost": -2,
-							"cost_type": "points",
+							"cost_adj": "-2",
 							"disabled": true
 						},
 						{
 							"id": "mpbZGlXks8C6Hca67",
 							"name": "Higher Caste",
 							"reference": "B153",
-							"cost": -10,
-							"cost_type": "points"
+							"cost_adj": "-10"
 						},
 						{
 							"id": "mtMAjtZ8TU_C7CR3O",
 							"name": "@Entire Race@",
 							"reference": "B153",
-							"cost": -15,
-							"cost_type": "points",
+							"cost_adj": "-15",
 							"disabled": true
 						},
 						{
 							"id": "mY2-v8zEDRGtLecNs",
 							"name": "Every Living Being",
 							"reference": "B153",
-							"cost": -20,
-							"cost_type": "points",
+							"cost_adj": "-20",
 							"disabled": true
 						}
 					],
@@ -452,7 +440,8 @@
 					"can_level": true,
 					"levels": 1,
 					"calc": {
-						"points": 2
+						"points": 2,
+						"current_level": 1
 					}
 				}
 			],
@@ -466,7 +455,7 @@
 			"id": "sFcjvhIBKQIaDl8KL",
 			"name": "Area Knowledge",
 			"reference": "B176",
-			"notes": "Location of its major cities and important sites; awareness of its major customs, ethnic groups, and languages (but not necessarily expertise); names of folk of Status 7+; and a general understanding of the economic and political situation",
+			"local_notes": "Location of its major cities and important sites; awareness of its major customs, ethnic groups, and languages (but not necessarily expertise); names of folk of Status 7+; and a general understanding of the economic and political situation",
 			"tags": [
 				"Everyman",
 				"Knowledge"

@@ -96,7 +96,7 @@
 			"id": "t50RYqFLKGRMdD6rL",
 			"name": "Social Stigma (Barbarian)",
 			"reference": "BS186",
-			"notes": "-2 Reaction from others; +2 Reaction by Barbarians",
+			"local_notes": "-2 Reaction from others; +2 Reaction by Barbarians",
 			"tags": [
 				"Disadvantage",
 				"Social"
@@ -110,7 +110,7 @@
 			"id": "to1n-zhNitwzci0Oi",
 			"name": "Social Stigma (Known Criminal)",
 			"reference": "BS186",
-			"notes": "-1 Reaction, -2 for cops \u0026 judges after public denouncement or visible sign",
+			"local_notes": "-1 Reaction, -2 for cops \u0026 judges after public denouncement or visible sign",
 			"tags": [
 				"Disadvantage",
 				"Social"
@@ -124,7 +124,7 @@
 			"id": "tp-0a-eUxOjeW5dp6",
 			"name": "Social Stigma (Perceived as an Animal)",
 			"reference": "BS186",
-			"notes": "No intellectual respect; killing you is not a crime",
+			"local_notes": "No intellectual respect; killing you is not a crime",
 			"tags": [
 				"Disadvantage",
 				"Social"
@@ -136,8 +136,13 @@
 		},
 		{
 			"id": "tLYHL9pEv58Bzks0z",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Power Ups/Power Ups Traits.adq",
+				"id": "tgnQFo-hK7YwexD2S"
+			},
 			"name": "Talent (Born War-Leader)",
-			"reference": "BS184,DF1:14,PU3:12",
+			"reference": "PU3:12, BS184, DF1:14, MH1:25",
 			"tags": [
 				"Advantage",
 				"Mental",
@@ -145,15 +150,37 @@
 			],
 			"modifiers": [
 				{
-					"id": "mWoTPwBs7nzH3ZuRE",
-					"name": "Reaction Bonus",
-					"notes": "Military officers, tribal war-leaders, soldiers, and other professional warriors"
-				},
-				{
-					"id": "m2Slosn9ARL0-Z-bV",
-					"name": "Alternate Benefit",
-					"notes": "Bonus to initiative rolls if leader",
-					"disabled": true
+					"id": "MnYoC6SXIkwZcKT7r",
+					"name": "Benefits",
+					"children": [
+						{
+							"id": "m1l07XifEU2xPseoG",
+							"name": "Reaction Bonus",
+							"use_level_from_trait": true,
+							"features": [
+								{
+									"type": "reaction_bonus",
+									"situation": "From military officers, tribal war-leaders, soldiers, and other professional warriors.",
+									"amount": 1,
+									"per_level": true
+								}
+							]
+						},
+						{
+							"id": "mn9StSpQDp5O682RP",
+							"name": "Alternative Benefit",
+							"use_level_from_trait": true,
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "Bonus to initiative rolls if leader",
+									"amount": 1,
+									"per_level": true
+								}
+							],
+							"disabled": true
+						}
+					]
 				}
 			],
 			"points_per_level": 5,
@@ -163,31 +190,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "Intelligence Analysis"
-					},
-					"amount": 1,
-					"per_level": true
-				},
-				{
-					"type": "skill_bonus",
-					"selection_type": "skills_with_name",
-					"name": {
-						"compare": "is",
 						"qualifier": "Leadership"
-					},
-					"amount": 1,
-					"per_level": true
-				},
-				{
-					"type": "skill_bonus",
-					"selection_type": "skills_with_name",
-					"name": {
-						"compare": "is",
-						"qualifier": "Savoir-Faire"
-					},
-					"specialization": {
-						"compare": "is",
-						"qualifier": "Military"
 					},
 					"amount": 1,
 					"per_level": true
@@ -206,8 +209,32 @@
 					"type": "skill_bonus",
 					"selection_type": "skills_with_name",
 					"name": {
-						"compare": "is",
+						"compare": "starts_with",
 						"qualifier": "Tactics"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "skill_bonus",
+					"selection_type": "skills_with_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Intelligence Analysis"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "skill_bonus",
+					"selection_type": "skills_with_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Savoir-Faire"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Military"
 					},
 					"amount": 1,
 					"per_level": true
@@ -216,7 +243,8 @@
 			"can_level": true,
 			"levels": 1,
 			"calc": {
-				"points": 5
+				"points": 5,
+				"current_level": 1
 			}
 		},
 		{
@@ -247,12 +275,12 @@
 				{
 					"id": "mEqlONdr5BuN4MThK",
 					"name": "Reaction Bonus",
-					"notes": "Ranged weapon users"
+					"local_notes": "Ranged weapon users"
 				},
 				{
 					"id": "m4kCzTm_sKNqitt5b",
 					"name": "Alternate Benefit",
-					"notes": "Bonus to default rolls to maintain, evaluate, or trade in ranged weapons",
+					"local_notes": "Bonus to default rolls to maintain, evaluate, or trade in ranged weapons",
 					"disabled": true
 				}
 			],
@@ -334,7 +362,8 @@
 			"can_level": true,
 			"levels": 1,
 			"calc": {
-				"points": 5
+				"points": 5,
+				"current_level": 1
 			}
 		}
 	]

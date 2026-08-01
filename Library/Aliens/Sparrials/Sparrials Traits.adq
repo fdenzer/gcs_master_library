@@ -60,7 +60,7 @@
 					"name": "Bad Sight (Nearsighted)",
 					"reference": "A4",
 					"reference_highlight": "Treat this as Bad Sight",
-					"notes": "In bright light (Accessibility, Bright light, -20%): double actual distance to the target when calculating the range modifier for ranged attacks",
+					"local_notes": "In bright light (Accessibility, Bright light, -20%): double actual distance to the target when calculating the range modifier for ranged attacks",
 					"tags": [
 						"Disadvantage",
 						"Physical"
@@ -69,13 +69,13 @@
 						{
 							"id": "mRPseoz8mMxpJB9b6",
 							"name": "Mitigator",
-							"notes": "Eye Protection",
-							"cost": -60
+							"local_notes": "Eye Protection",
+							"cost_adj": "-60%"
 						},
 						{
 							"id": "mDpEy8t1L9gqMjLcS",
 							"name": "Accessibility, Bright light",
-							"cost": -20,
+							"cost_adj": "-20%",
 							"use_level_from_trait": true
 						}
 					],
@@ -111,7 +111,7 @@
 			"name": "Cultural Familiarity (Spacers)",
 			"reference": "AS4",
 			"reference_highlight": "Cultural Familiarity (Spacers)",
-			"notes": "Do not suffer the normal -3 penalty for unfamiliarity",
+			"local_notes": "Do not suffer the normal -3 penalty for unfamiliarity",
 			"tags": [
 				"Advantage",
 				"Mental"
@@ -120,15 +120,13 @@
 				{
 					"id": "mzdF-UiaAh-t8Sz3P",
 					"name": "Alien",
-					"cost": 1,
-					"cost_type": "points",
+					"cost_adj": "1",
 					"disabled": true
 				},
 				{
 					"id": "mJLiX8hRLc9fnqpcn",
 					"name": "Native",
-					"cost": -1,
-					"cost_type": "points",
+					"cost_adj": "-1",
 					"disabled": true
 				}
 			],
@@ -142,7 +140,7 @@
 			"name": "Size Modifier -1",
 			"reference": "AS4",
 			"reference_highlight": "Size Modifier:",
-			"notes": "Must often get specially constructed gear, but can fit into spaces few adult humans could manage, even without Flexibility.\n",
+			"local_notes": "Must often get specially constructed gear, but can fit into spaces few adult humans could manage, even without Flexibility.\n",
 			"calc": {
 				"points": 0
 			}
@@ -156,7 +154,7 @@
 			},
 			"name": "Social Stigma (Ignorant)",
 			"reference": "B155",
-			"notes": "Sparrials should have a point in Filch or Pickpocket or Sleight of Hand, as well as Stealth. A “primitive” sparrial would also want Cooking, Survival (Woodlands), Tracking, and Professional Skill (Weaving) (see p. 5)",
+			"local_notes": "Sparrials should have a point in Filch or Pickpocket or Sleight of Hand, as well as Stealth. A “primitive” sparrial would also want Cooking, Survival (Woodlands), Tracking, and Professional Skill (Weaving) (see p. 5)",
 			"tags": [
 				"Disadvantage",
 				"Social"
@@ -198,7 +196,7 @@
 					"name": "Clairosmia",
 					"reference": "AS10",
 					"reference_highlight": "Clairosmia",
-					"notes": "Remote senses ability. You can project your sense of smell away from your body.",
+					"local_notes": "Remote senses ability. You can project your sense of smell away from your body.",
 					"tags": [
 						"ESP",
 						"Mental",
@@ -211,7 +209,8 @@
 					"can_level": true,
 					"levels": 1,
 					"calc": {
-						"points": 18
+						"points": 18,
+						"current_level": 1
 					}
 				}
 			],
@@ -233,7 +232,7 @@
 					"name": "Biting Mastery",
 					"reference": "PU2:16, AR10",
 					"reference_highlight": "Hands-Free",
-					"notes": "Cinematic combat version of Hands Free (Judo)",
+					"local_notes": "Cinematic combat version of Hands Free (Judo)",
 					"tags": [
 						"Mental",
 						"Perk",
@@ -254,7 +253,7 @@
 					},
 					"name": "Drunken Fighting",
 					"reference": "MA50",
-					"notes": "Let you fight effectively when intoxicated",
+					"local_notes": "Let you fight effectively when intoxicated",
 					"tags": [
 						"Cinematic",
 						"Exotic",
@@ -276,7 +275,7 @@
 					"name": "Skill Adaptation (Acrobatic Feints)",
 					"reference": "MA51",
 					"reference_highlight": "Acrobatic Feints",
-					"notes": "Lets you base Techniques on different skill.",
+					"local_notes": "Lets you base Techniques on different skill.",
 					"tags": [
 						"Mental",
 						"Perk"
@@ -299,7 +298,7 @@
 							},
 							"name": "Overconfidence",
 							"reference": "B148",
-							"notes": "You must make a self-control roll any time the GM feels you show an unreasonable degree of caution. If you fail, you must go ahead as though you were able to handle the situation!",
+							"local_notes": "You must make a self-control roll any time the GM feels you show an unreasonable degree of caution. If you fail, you must go ahead as though you were able to handle the situation!",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -331,7 +330,7 @@
 							},
 							"name": "On the Edge",
 							"reference": "B146",
-							"notes": "Make a self-control roll whenever you face a life-threatening situation: piloting a burning vehicle, staring down an entire street gang while armed only with a toothbrush, etc. If you fail, you may not back down from the challenge – but you may roll again after every success roll or reaction roll relating to the situation. In combat, make a self-control roll every time you take your turn. If you fail, you must make an All-Out attack or engage in some other kind of near-insane, suicidal behavior.",
+							"local_notes": "Make a self-control roll whenever you face a life-threatening situation: piloting a burning vehicle, staring down an entire street gang while armed only with a toothbrush, etc. If you fail, you may not back down from the challenge – but you may roll again after every success roll or reaction roll relating to the situation. In combat, make a self-control roll every time you take your turn. If you fail, you must make an All-Out attack or engage in some other kind of near-insane, suicidal behavior.",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -358,7 +357,7 @@
 							},
 							"name": "Indomitable",
 							"reference": "B60",
-							"notes": "Impossible to influence through ordinary words or actions",
+							"local_notes": "Impossible to influence through ordinary words or actions",
 							"tags": [
 								"Advantage",
 								"Mental"
@@ -377,7 +376,7 @@
 							},
 							"name": "Unfazeable",
 							"reference": "B95",
-							"notes": "Exempt from fright checks. Reaction modifiers do not affect you.",
+							"local_notes": "Exempt from fright checks. Reaction modifiers do not affect you.",
 							"tags": [
 								"Advantage",
 								"Mental"
@@ -387,7 +386,7 @@
 									"id": "mAbRmhF9ZOOXnmYIB",
 									"name": "Familiar Horrors",
 									"reference": "H20",
-									"cost": -50,
+									"cost_adj": "-50%",
 									"disabled": true
 								}
 							],
@@ -405,7 +404,7 @@
 							},
 							"name": "High Pain Threshold",
 							"reference": "B59",
-							"notes": "Never suffer shock penalties when injured",
+							"local_notes": "Never suffer shock penalties when injured",
 							"tags": [
 								"Advantage",
 								"Physical"
@@ -436,7 +435,7 @@
 							},
 							"name": "Combat Reflexes",
 							"reference": "B43",
-							"notes": "Never freeze",
+							"local_notes": "Never freeze",
 							"tags": [
 								"Advantage",
 								"Mental"
@@ -544,7 +543,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 15
+								"points": 15,
+								"current_level": 1
 							}
 						},
 						{
@@ -640,7 +640,7 @@
 									"id": "mGK9fn5kLvCwSWtmW",
 									"name": "Words of Power",
 									"reference": "P70",
-									"cost": 100,
+									"cost_adj": "100%",
 									"disabled": true
 								}
 							],
@@ -658,7 +658,7 @@
 							},
 							"name": "Language: Sparrial",
 							"reference": "B24",
-							"notes": "For non-sparrials",
+							"local_notes": "For non-sparrials",
 							"tags": [
 								"Advantage",
 								"Language",
@@ -686,76 +686,67 @@
 									"id": "mlTKEJ26zK_CZ4QOC",
 									"name": "Native",
 									"reference": "B23",
-									"cost": -6,
-									"cost_type": "points",
+									"cost_adj": "-6",
 									"disabled": true
 								},
 								{
 									"id": "maXaXY8iQHOuSGlZP",
 									"name": "Spoken",
 									"reference": "B24",
-									"notes": "None",
-									"cost_type": "points",
+									"local_notes": "None",
 									"disabled": true
 								},
 								{
 									"id": "mGMbLWKtBpoqHgUro",
 									"name": "Spoken",
 									"reference": "B24",
-									"notes": "Broken",
-									"cost": 1,
-									"cost_type": "points",
+									"local_notes": "Broken",
+									"cost_adj": "1",
 									"disabled": true
 								},
 								{
 									"id": "m1S59AC9OLZORjdYW",
 									"name": "Spoken",
 									"reference": "B24",
-									"notes": "Accented",
-									"cost": 2,
-									"cost_type": "points"
+									"local_notes": "Accented",
+									"cost_adj": "2"
 								},
 								{
 									"id": "mxpBLHVncdLQe_rjy",
 									"name": "Spoken",
 									"reference": "B24",
-									"notes": "Native",
-									"cost": 3,
-									"cost_type": "points",
+									"local_notes": "Native",
+									"cost_adj": "3",
 									"disabled": true
 								},
 								{
 									"id": "maIfBx7j3s_xBM89S",
 									"name": "Written",
 									"reference": "B24",
-									"notes": "None",
-									"cost_type": "points"
+									"local_notes": "None"
 								},
 								{
 									"id": "mYDJ5azvX5MkPvtF1",
 									"name": "Written",
 									"reference": "B24",
-									"notes": "Broken",
-									"cost": 1,
-									"cost_type": "points",
+									"local_notes": "Broken",
+									"cost_adj": "1",
 									"disabled": true
 								},
 								{
 									"id": "mXdxDRrABVvZeDaCO",
 									"name": "Written",
 									"reference": "B24",
-									"notes": "Accented",
-									"cost": 2,
-									"cost_type": "points",
+									"local_notes": "Accented",
+									"cost_adj": "2",
 									"disabled": true
 								},
 								{
 									"id": "mMTnDM4tFFEcbFRSv",
 									"name": "Written",
 									"reference": "B24",
-									"notes": "Native",
-									"cost": 3,
-									"cost_type": "points",
+									"local_notes": "Native",
+									"cost_adj": "3",
 									"disabled": true
 								}
 							],
@@ -773,7 +764,7 @@
 							"name": "Sure-Footed (Rachou)",
 							"reference": "MA52",
 							"reference_highlight": "Sure-Footed",
-							"notes": "This lets you ignore the -2 to attack and -1 to defend when on the back of a rachou (Aliens: Sparrials, pp. 26-27).",
+							"local_notes": "This lets you ignore the -2 to attack and -1 to defend when on the back of a rachou (Aliens: Sparrials, pp. 26-27).",
 							"tags": [
 								"Cinematic",
 								"Exotic",
@@ -813,7 +804,7 @@
 				{
 					"id": "mjjct4pH9-nzac4IW",
 					"name": "Smell-based",
-					"cost": -20,
+					"cost_adj": "-20%",
 					"use_level_from_trait": true
 				}
 			],
@@ -875,7 +866,8 @@
 			"can_level": true,
 			"levels": 1,
 			"calc": {
-				"points": 4
+				"points": 4,
+				"current_level": 1
 			}
 		},
 		{
@@ -896,7 +888,7 @@
 				{
 					"id": "mDLgkwTnNWDapTLGs",
 					"name": "Smell-based",
-					"cost": -20,
+					"cost_adj": "-20%",
 					"use_level_from_trait": true
 				}
 			],
@@ -958,7 +950,8 @@
 			"can_level": true,
 			"levels": 1,
 			"calc": {
-				"points": -4
+				"points": -4,
+				"current_level": 1
 			}
 		},
 		{
@@ -971,7 +964,7 @@
 			"name": "Quirk (Species Scent)",
 			"reference": "AS7",
 			"reference_highlight": "Species Scent",
-			"notes": "Sparrials dislike your species' scent.",
+			"local_notes": "Sparrials dislike your species' scent.",
 			"tags": [
 				"Physical",
 				"Quirk"
@@ -986,7 +979,7 @@
 			"name": "Perk (Species Scent)",
 			"reference": "AS7",
 			"reference_highlight": "Species Scent",
-			"notes": "Sparrials like your species' scent",
+			"local_notes": "Sparrials like your species' scent",
 			"calc": {
 				"points": 0
 			}
@@ -1125,7 +1118,7 @@
 					},
 					"name": "Giant Weapons",
 					"reference": "DF3:14",
-					"notes": "see p. 8 of Aliens: Sparrials",
+					"local_notes": "see p. 8 of Aliens: Sparrials",
 					"tags": [
 						"Perk",
 						"Physical"
@@ -1134,7 +1127,8 @@
 					"can_level": true,
 					"levels": 1,
 					"calc": {
-						"points": 1
+						"points": 1,
+						"current_level": 1
 					}
 				},
 				{
@@ -1175,49 +1169,42 @@
 						{
 							"id": "mvo8TW_FMODSkEsD3",
 							"name": "FR: 6",
-							"cost": -2,
-							"cost_type": "points",
+							"cost_adj": "-2",
 							"disabled": true
 						},
 						{
 							"id": "mUDGqfXS8pLpX6bC-",
 							"name": "FR: 9",
-							"cost": -5,
-							"cost_type": "points",
+							"cost_adj": "-5",
 							"disabled": true
 						},
 						{
 							"id": "mefgVGfNzWU6C2GkE",
 							"name": "FR: 12",
-							"cost": -10,
-							"cost_type": "points",
+							"cost_adj": "-10",
 							"disabled": true
 						},
 						{
 							"id": "mrxGvNmtPac7EZWOm",
 							"name": "FR: 15",
-							"cost": -15,
-							"cost_type": "points",
+							"cost_adj": "-15",
 							"disabled": true
 						},
 						{
 							"id": "mmbtERInLEv-sz_T7",
 							"name": "Extremely Hazardous",
-							"cost": -5,
-							"cost_type": "points",
+							"cost_adj": "-5",
 							"disabled": true
 						},
 						{
 							"id": "m7-TZTwpYDLbF9gha",
 							"name": "Involuntary",
-							"cost": -5,
-							"cost_type": "points"
+							"cost_adj": "-5"
 						},
 						{
 							"id": "mQXylv014Dd27Evcd",
 							"name": "Nonhazardous",
-							"cost": 5,
-							"cost_type": "points",
+							"cost_adj": "5",
 							"disabled": true
 						}
 					],
@@ -1245,7 +1232,7 @@
 							},
 							"name": "Social Stigma (Second-Class Citizen)",
 							"reference": "B155",
-							"notes": "You belong to a group that receives fewer rights and privileges than “full citizens.”",
+							"local_notes": "You belong to a group that receives fewer rights and privileges than “full citizens.”",
 							"tags": [
 								"Disadvantage",
 								"Social"
@@ -1271,7 +1258,7 @@
 							},
 							"name": "Social Stigma (Minority Group)",
 							"reference": "B155",
-							"notes": "You are a member of a minority that the dominant culture around you regards as “barbarians” or “inferior.”",
+							"local_notes": "You are a member of a minority that the dominant culture around you regards as “barbarians” or “inferior.”",
 							"tags": [
 								"Disadvantage",
 								"Social"
@@ -1353,24 +1340,21 @@
 							"id": "mt0hbkNWBbx0O_cEi",
 							"name": "Mild",
 							"reference": "B156",
-							"cost": -10,
-							"cost_type": "points",
+							"cost_adj": "-10",
 							"disabled": true
 						},
 						{
 							"id": "mgNZ5upxSR-_gIZZE",
 							"name": "Moderate",
 							"reference": "B156",
-							"cost": -15,
-							"cost_type": "points",
+							"cost_adj": "-15",
 							"disabled": true
 						},
 						{
 							"id": "mTEq9wqtI5VeuKS0p",
 							"name": "Severe",
 							"reference": "B156",
-							"cost": -20,
-							"cost_type": "points",
+							"cost_adj": "-20",
 							"disabled": true
 						}
 					],
@@ -1458,7 +1442,7 @@
 							},
 							"name": "Semi-Upright",
 							"reference": "B153",
-							"notes": "Moving while upright reduces Move by 40%",
+							"local_notes": "Moving while upright reduces Move by 40%",
 							"tags": [
 								"Disadvantage",
 								"Exotic",

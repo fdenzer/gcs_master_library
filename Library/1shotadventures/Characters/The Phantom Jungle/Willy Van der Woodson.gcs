@@ -48,7 +48,7 @@
 				"type": "integer",
 				"name": "ST",
 				"full_name": "Strength",
-				"attribute_base": "10",
+				"base": "10",
 				"cost_per_point": 10,
 				"cost_adj_percent_per_sm": 10
 			},
@@ -57,7 +57,7 @@
 				"type": "integer",
 				"name": "DX",
 				"full_name": "Dexterity",
-				"attribute_base": "10",
+				"base": "10",
 				"cost_per_point": 20
 			},
 			{
@@ -65,7 +65,7 @@
 				"type": "integer",
 				"name": "IQ",
 				"full_name": "Intelligence",
-				"attribute_base": "10",
+				"base": "10",
 				"cost_per_point": 20
 			},
 			{
@@ -73,21 +73,21 @@
 				"type": "integer",
 				"name": "HT",
 				"full_name": "Health",
-				"attribute_base": "10",
+				"base": "10",
 				"cost_per_point": 10
 			},
 			{
 				"id": "will",
 				"type": "integer",
 				"name": "Will",
-				"attribute_base": "$iq",
+				"base": "$iq",
 				"cost_per_point": 5
 			},
 			{
 				"id": "fright_check",
 				"type": "integer",
 				"name": "Fright Check",
-				"attribute_base": "$will",
+				"base": "$will",
 				"cost_per_point": 2
 			},
 			{
@@ -95,49 +95,49 @@
 				"type": "integer",
 				"name": "Per",
 				"full_name": "Perception",
-				"attribute_base": "$iq",
+				"base": "$iq",
 				"cost_per_point": 5
 			},
 			{
 				"id": "vision",
 				"type": "integer",
 				"name": "Vision",
-				"attribute_base": "$per",
+				"base": "$per",
 				"cost_per_point": 2
 			},
 			{
 				"id": "hearing",
 				"type": "integer",
 				"name": "Hearing",
-				"attribute_base": "$per",
+				"base": "$per",
 				"cost_per_point": 2
 			},
 			{
 				"id": "taste_smell",
 				"type": "integer",
 				"name": "Taste \u0026 Smell",
-				"attribute_base": "$per",
+				"base": "$per",
 				"cost_per_point": 2
 			},
 			{
 				"id": "touch",
 				"type": "integer",
 				"name": "Touch",
-				"attribute_base": "$per",
+				"base": "$per",
 				"cost_per_point": 2
 			},
 			{
 				"id": "basic_speed",
 				"type": "decimal",
 				"name": "Basic Speed",
-				"attribute_base": "($dx+$ht)/4",
+				"base": "($dx + $ht) / 4",
 				"cost_per_point": 20
 			},
 			{
 				"id": "basic_move",
 				"type": "integer",
 				"name": "Basic Move",
-				"attribute_base": "floor($basic_speed)",
+				"base": "Math.floor($basic_speed)",
 				"cost_per_point": 5
 			},
 			{
@@ -145,12 +145,12 @@
 				"type": "pool",
 				"name": "FP",
 				"full_name": "Fatigue Points",
-				"attribute_base": "$ht",
+				"base": "$ht",
 				"cost_per_point": 3,
 				"thresholds": [
 					{
 						"state": "Unconscious",
-						"expression": "-$fp",
+						"value": "-$fp",
 						"ops": [
 							"halve_move",
 							"halve_dodge",
@@ -159,7 +159,7 @@
 					},
 					{
 						"state": "Collapse",
-						"expression": "0",
+						"value": "0",
 						"explanation": "Roll vs. Will to do anything besides talk or rest; failure causes unconsciousness\nEach FP you lose below 0 also causes 1 HP of injury\nMove, Dodge and ST are halved (B426)",
 						"ops": [
 							"halve_move",
@@ -169,7 +169,7 @@
 					},
 					{
 						"state": "Tired",
-						"expression": "round($fp/3)",
+						"value": "Math.round($fp / 3)",
 						"explanation": "Move, Dodge and ST are halved (B426)",
 						"ops": [
 							"halve_move",
@@ -179,11 +179,11 @@
 					},
 					{
 						"state": "Tiring",
-						"expression": "$fp-1"
+						"value": "$fp - 1"
 					},
 					{
 						"state": "Rested",
-						"expression": "$fp"
+						"value": "$fp"
 					}
 				]
 			},
@@ -192,13 +192,13 @@
 				"type": "pool",
 				"name": "HP",
 				"full_name": "Hit Points",
-				"attribute_base": "$st",
+				"base": "$st",
 				"cost_per_point": 2,
 				"cost_adj_percent_per_sm": 10,
 				"thresholds": [
 					{
 						"state": "Dead",
-						"expression": "round(-$hp*5)",
+						"value": "Math.round(-$hp * 5)",
 						"ops": [
 							"halve_move",
 							"halve_dodge"
@@ -206,7 +206,7 @@
 					},
 					{
 						"state": "Dying #4",
-						"expression": "round(-$hp*4)",
+						"value": "Math.round(-$hp * 4)",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-4 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -215,7 +215,7 @@
 					},
 					{
 						"state": "Dying #3",
-						"expression": "round(-$hp*3)",
+						"value": "Math.round(-$hp * 3)",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-3 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -224,7 +224,7 @@
 					},
 					{
 						"state": "Dying #2",
-						"expression": "round(-$hp*2)",
+						"value": "Math.round(-$hp * 2)",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-2 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -233,7 +233,7 @@
 					},
 					{
 						"state": "Dying #1",
-						"expression": "-$hp",
+						"value": "-$hp",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-1 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -242,7 +242,7 @@
 					},
 					{
 						"state": "Collapse",
-						"expression": "0",
+						"value": "0",
 						"explanation": "Roll vs. HT every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -251,7 +251,7 @@
 					},
 					{
 						"state": "Reeling",
-						"expression": "round($hp/3)",
+						"value": "Math.round($hp / 3)",
 						"explanation": "Move and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -260,11 +260,11 @@
 					},
 					{
 						"state": "Wounded",
-						"expression": "$hp-1"
+						"value": "$hp - 1"
 					},
 					{
 						"state": "Healthy",
-						"expression": "$hp"
+						"value": "$hp"
 					}
 				]
 			}
@@ -461,8 +461,7 @@
 		"modifiers_display": "inline",
 		"notes_display": "inline",
 		"skill_level_adj_display": "tooltip",
-		"show_spell_adj": true,
-		"exclude_unspent_points_from_total": false
+		"show_spell_adj": true
 	},
 	"attributes": [
 		{
@@ -681,7 +680,8 @@
 			"can_level": true,
 			"levels": 1,
 			"calc": {
-				"points": 5
+				"points": 5,
+				"current_level": 1
 			}
 		},
 		{
@@ -716,7 +716,7 @@
 			"id": "tlbfaPlQ6VdHiAy2n",
 			"name": "Curious",
 			"reference": "B129",
-			"notes": "Make a self-control roll when presented with an interesting item or situation",
+			"local_notes": "Make a self-control roll when presented with an interesting item or situation",
 			"tags": [
 				"Disadvantage",
 				"Mental"
@@ -731,7 +731,7 @@
 			"id": "tsNl6oNMcFl2n_wE5",
 			"name": "Doodad",
 			"reference": "PU2:9",
-			"notes": "Once per game, pull out a piece of insignificant gear",
+			"local_notes": "Once per game, pull out a piece of insignificant gear",
 			"tags": [
 				"Cinematic",
 				"Perk"
@@ -740,7 +740,8 @@
 			"can_level": true,
 			"levels": 1,
 			"calc": {
-				"points": 1
+				"points": 1,
+				"current_level": 1
 			}
 		},
 		{
@@ -756,149 +757,131 @@
 					"id": "mwbZHCxr7D75lhjgg",
 					"name": "Weak Individual",
 					"reference": "B135",
-					"notes": "50% of your starting points",
-					"cost": -5,
-					"cost_type": "points",
+					"local_notes": "50% of your starting points",
+					"cost_adj": "-5",
 					"disabled": true
 				},
 				{
 					"id": "my52-hInOJD5_lMvC",
 					"name": "Equal Individual",
 					"reference": "B135",
-					"notes": "100% of your starting points",
-					"cost": -10,
-					"cost_type": "points"
+					"local_notes": "100% of your starting points",
+					"cost_adj": "-10"
 				},
 				{
 					"id": "mEpLiVWI5XGsX8xbi",
 					"name": "Powerful Individual",
 					"reference": "B135",
-					"notes": "\u003e150% of your starting points",
-					"cost": -20,
-					"cost_type": "points",
+					"local_notes": "\\\u003e150% of your starting points",
+					"cost_adj": "-20",
 					"disabled": true
 				},
 				{
 					"id": "mVhqzW0kf2RUmJWZk",
 					"name": "Weak Group",
 					"reference": "B135",
-					"cost": -10,
-					"cost_type": "points",
+					"cost_adj": "-10",
 					"disabled": true
 				},
 				{
 					"id": "mLdsYIP7C9RZ6_b72",
 					"name": "Medium Group",
 					"reference": "B135",
-					"cost": -20,
-					"cost_type": "points",
+					"cost_adj": "-20",
 					"disabled": true
 				},
 				{
 					"id": "mTQM3e3mKy1HS9hvw",
 					"name": "Appears almost all the time",
 					"reference": "B36",
-					"notes": "15-",
-					"cost": 3,
-					"cost_type": "multiplier",
+					"local_notes": "15-",
+					"cost_adj": "x3",
 					"disabled": true
 				},
 				{
 					"id": "m8CHq5xJ7i_jCCHRB",
 					"name": "Appears quite often",
 					"reference": "B36",
-					"notes": "12-",
-					"cost": 2,
-					"cost_type": "multiplier",
+					"local_notes": "12-",
+					"cost_adj": "x2",
 					"disabled": true
 				},
 				{
 					"id": "mIKLQ5KLgo-oNoXQ1",
 					"name": "Appears fairly often",
 					"reference": "B36",
-					"notes": "9-",
-					"cost": 1,
-					"cost_type": "multiplier"
+					"local_notes": "9-",
+					"cost_adj": "x1"
 				},
 				{
 					"id": "mwvoH5g5yghegWafd",
 					"name": "Appears quite rarely",
 					"reference": "B36",
-					"notes": "6-",
-					"cost": 0.5,
-					"cost_type": "multiplier",
+					"local_notes": "6-",
+					"cost_adj": "x0.5",
 					"disabled": true
 				},
 				{
 					"id": "mf8I96Rc3PuIqZwzU",
 					"name": "Large/Powerful Group",
 					"reference": "B135",
-					"cost": -30,
-					"cost_type": "points",
+					"cost_adj": "-30",
 					"disabled": true
 				},
 				{
 					"id": "mC8DkwOe-D-i7lTX2",
 					"name": "Utterly Formidable Group",
 					"reference": "B135",
-					"cost": -40,
-					"cost_type": "points",
+					"cost_adj": "-40",
 					"disabled": true
 				},
 				{
 					"id": "mqGWUlwxedQZ41x3a",
 					"name": "Unknown",
 					"reference": "B135",
-					"cost": -5,
-					"cost_type": "points",
+					"cost_adj": "-5",
 					"disabled": true
 				},
 				{
 					"id": "mpt4YdGlDXa_hIPf6",
 					"name": "Evil Twin",
 					"reference": "B135",
-					"cost_type": "points",
 					"disabled": true
 				},
 				{
 					"id": "mWnjYazXmVTdeWt9f",
 					"name": "Evil Twin",
 					"reference": "B135",
-					"notes": "More skilled or extra abilities",
-					"cost": -5,
-					"cost_type": "points",
+					"local_notes": "More skilled or extra abilities",
+					"cost_adj": "-5",
 					"disabled": true
 				},
 				{
 					"id": "m5xxrIGZgIB1zgham",
 					"name": "Evil Twin",
 					"reference": "B135",
-					"notes": "More skilled and extra abilities",
-					"cost": -10,
-					"cost_type": "points",
+					"local_notes": "More skilled and extra abilities",
+					"cost_adj": "-10",
 					"disabled": true
 				},
 				{
 					"id": "mr69KvYFyMnM68hRT",
 					"name": "Watcher",
 					"reference": "B135",
-					"cost": 0.25,
-					"cost_type": "multiplier",
+					"cost_adj": "x0.25",
 					"disabled": true
 				},
 				{
 					"id": "mz5sgalH4oUaIFUF1",
 					"name": "Rival",
 					"reference": "B135",
-					"cost": 0.5,
-					"cost_type": "multiplier"
+					"cost_adj": "x0.5"
 				},
 				{
 					"id": "mf0mtyw2o7l5CZTun",
 					"name": "Hunter",
 					"reference": "B135",
-					"cost": 1,
-					"cost_type": "multiplier",
+					"cost_adj": "x1",
 					"disabled": true
 				}
 			],
@@ -910,7 +893,7 @@
 			"id": "trQspAbBtO4XqeYbF",
 			"name": "Independent Income",
 			"reference": "B26",
-			"notes": "$2500 monthly trust fund",
+			"local_notes": "$2500 monthly trust fund",
 			"tags": [
 				"Advantage",
 				"Social"
@@ -919,7 +902,8 @@
 			"can_level": true,
 			"levels": 5,
 			"calc": {
-				"points": 5
+				"points": 5,
+				"current_level": 5
 			}
 		},
 		{
@@ -935,7 +919,7 @@
 					"id": "mMxdo6bdH-AZLWZiB",
 					"name": "Inspired",
 					"reference": "P56",
-					"cost": 100,
+					"cost_adj": "100%",
 					"disabled": true
 				}
 			],
@@ -958,76 +942,67 @@
 					"id": "m8Ysfo1lXqvAhHB0Y",
 					"name": "Native",
 					"reference": "B23",
-					"cost": -6,
-					"cost_type": "points",
+					"cost_adj": "-6",
 					"disabled": true
 				},
 				{
 					"id": "mWq6VJHAnXXQJkNaH",
 					"name": "Spoken",
 					"reference": "B24",
-					"notes": "None",
-					"cost_type": "points",
+					"local_notes": "None",
 					"disabled": true
 				},
 				{
 					"id": "mrrdR4Ed_rYU5yQOx",
 					"name": "Spoken",
 					"reference": "B24",
-					"notes": "Broken",
-					"cost": 1,
-					"cost_type": "points",
+					"local_notes": "Broken",
+					"cost_adj": "1",
 					"disabled": true
 				},
 				{
 					"id": "mb-OgzyJVR5Bqx99a",
 					"name": "Spoken",
 					"reference": "B24",
-					"notes": "Accented",
-					"cost": 2,
-					"cost_type": "points"
+					"local_notes": "Accented",
+					"cost_adj": "2"
 				},
 				{
 					"id": "mDS-P2Sj8lVkXUq7I",
 					"name": "Spoken",
 					"reference": "B24",
-					"notes": "Native",
-					"cost": 3,
-					"cost_type": "points",
+					"local_notes": "Native",
+					"cost_adj": "3",
 					"disabled": true
 				},
 				{
 					"id": "mv3djZFkHR1zEPeUk",
 					"name": "Written",
 					"reference": "B24",
-					"notes": "None",
-					"cost_type": "points",
+					"local_notes": "None",
 					"disabled": true
 				},
 				{
 					"id": "mSfVW_ohDUCnGnhTb",
 					"name": "Written",
 					"reference": "B24",
-					"notes": "Broken",
-					"cost": 1,
-					"cost_type": "points"
+					"local_notes": "Broken",
+					"cost_adj": "1"
 				},
 				{
 					"id": "mPWXlFUWBGUM2gLbn",
 					"name": "Written",
 					"reference": "B24",
-					"notes": "Accented",
-					"cost": 2,
-					"cost_type": "points",
+					"local_notes": "Accented",
+					"cost_adj": "2",
 					"disabled": true
 				},
 				{
 					"id": "mB1td8K5cpcsBprev",
 					"name": "Written",
 					"reference": "B24",
-					"notes": "Native",
-					"cost": 3,
-					"cost_type": "points",
+					"local_notes": "Native",
+					"cost_adj": "3",
 					"disabled": true
 				}
 			],
@@ -1049,76 +1024,67 @@
 					"id": "miemWjb7im_JZMadh",
 					"name": "Native",
 					"reference": "B23",
-					"cost": -6,
-					"cost_type": "points"
+					"cost_adj": "-6"
 				},
 				{
 					"id": "mitvkJwf2AdXT9YKm",
 					"name": "Spoken",
 					"reference": "B24",
-					"notes": "None",
-					"cost_type": "points",
+					"local_notes": "None",
 					"disabled": true
 				},
 				{
 					"id": "mRrP4mnqtXXoIGNhz",
 					"name": "Spoken",
 					"reference": "B24",
-					"notes": "Broken",
-					"cost": 1,
-					"cost_type": "points",
+					"local_notes": "Broken",
+					"cost_adj": "1",
 					"disabled": true
 				},
 				{
 					"id": "miiLOCcbgHpqoZwRH",
 					"name": "Spoken",
 					"reference": "B24",
-					"notes": "Accented",
-					"cost": 2,
-					"cost_type": "points",
+					"local_notes": "Accented",
+					"cost_adj": "2",
 					"disabled": true
 				},
 				{
 					"id": "mTlHT5P2YrqQ3xUoe",
 					"name": "Spoken",
 					"reference": "B24",
-					"notes": "Native",
-					"cost": 3,
-					"cost_type": "points"
+					"local_notes": "Native",
+					"cost_adj": "3"
 				},
 				{
 					"id": "mdROGxy8eoHiDXoxM",
 					"name": "Written",
 					"reference": "B24",
-					"notes": "None",
-					"cost_type": "points",
+					"local_notes": "None",
 					"disabled": true
 				},
 				{
 					"id": "mrXnNqZx9q3FUruz6",
 					"name": "Written",
 					"reference": "B24",
-					"notes": "Broken",
-					"cost": 1,
-					"cost_type": "points",
+					"local_notes": "Broken",
+					"cost_adj": "1",
 					"disabled": true
 				},
 				{
 					"id": "mRv-m5m1w-D8O-a1k",
 					"name": "Written",
 					"reference": "B24",
-					"notes": "Accented",
-					"cost": 2,
-					"cost_type": "points",
+					"local_notes": "Accented",
+					"cost_adj": "2",
 					"disabled": true
 				},
 				{
 					"id": "m4RI9-MKKUxDLn08D",
 					"name": "Written",
 					"reference": "B24",
-					"notes": "Native",
-					"cost": 3,
-					"cost_type": "points"
+					"local_notes": "Native",
+					"cost_adj": "3"
 				}
 			],
 			"calc": {
@@ -1139,77 +1105,68 @@
 					"id": "mNAPXp8SO49PE7bAe",
 					"name": "Native",
 					"reference": "B23",
-					"cost": -6,
-					"cost_type": "points",
+					"cost_adj": "-6",
 					"disabled": true
 				},
 				{
 					"id": "m6FIqMauqzYYpspiV",
 					"name": "Spoken",
 					"reference": "B24",
-					"notes": "None",
-					"cost_type": "points",
+					"local_notes": "None",
 					"disabled": true
 				},
 				{
 					"id": "mk8f0tPA4csHFhT1z",
 					"name": "Spoken",
 					"reference": "B24",
-					"notes": "Broken",
-					"cost": 1,
-					"cost_type": "points",
+					"local_notes": "Broken",
+					"cost_adj": "1",
 					"disabled": true
 				},
 				{
 					"id": "mtjMatgqGt9cUQ9Ic",
 					"name": "Spoken",
 					"reference": "B24",
-					"notes": "Accented",
-					"cost": 2,
-					"cost_type": "points",
+					"local_notes": "Accented",
+					"cost_adj": "2",
 					"disabled": true
 				},
 				{
 					"id": "mpA3kvw9F9654PFfK",
 					"name": "Spoken",
 					"reference": "B24",
-					"notes": "Native",
-					"cost": 3,
-					"cost_type": "points",
+					"local_notes": "Native",
+					"cost_adj": "3",
 					"disabled": true
 				},
 				{
 					"id": "mnVwWsklltH2nj6MM",
 					"name": "Written",
 					"reference": "B24",
-					"notes": "None",
-					"cost_type": "points",
+					"local_notes": "None",
 					"disabled": true
 				},
 				{
 					"id": "mDfYXjEEIh6G3yiq4",
 					"name": "Written",
 					"reference": "B24",
-					"notes": "Broken",
-					"cost": 1,
-					"cost_type": "points"
+					"local_notes": "Broken",
+					"cost_adj": "1"
 				},
 				{
 					"id": "mm1_8W5aDUJfr21Ua",
 					"name": "Written",
 					"reference": "B24",
-					"notes": "Accented",
-					"cost": 2,
-					"cost_type": "points",
+					"local_notes": "Accented",
+					"cost_adj": "2",
 					"disabled": true
 				},
 				{
 					"id": "mRB61pJcarEwx_Zhx",
 					"name": "Written",
 					"reference": "B24",
-					"notes": "Native",
-					"cost": 3,
-					"cost_type": "points",
+					"local_notes": "Native",
+					"cost_adj": "3",
 					"disabled": true
 				}
 			],
@@ -1253,6 +1210,7 @@
 			"weapons": [
 				{
 					"id": "w2Of7lrgC2wCEglNM",
+					"sv": 1,
 					"damage": {
 						"type": "cr",
 						"st": "thr",
@@ -1276,6 +1234,7 @@
 				},
 				{
 					"id": "wHWHlgAKsRNlohJt4",
+					"sv": 1,
 					"damage": {
 						"type": "cr",
 						"st": "thr",
@@ -1309,6 +1268,7 @@
 				},
 				{
 					"id": "wKhkZJu5Oi3tGL33H",
+					"sv": 1,
 					"damage": {
 						"type": "cr",
 						"st": "thr"
@@ -1362,7 +1322,7 @@
 			"id": "t-A2efc-_dx3nVcPy",
 			"name": "Odious Personal Habit",
 			"reference": "B22",
-			"notes": "Big - almost fake - smile all the time",
+			"local_notes": "Big - almost fake - smile all the time",
 			"tags": [
 				"Disadvantage",
 				"Physical"
@@ -1372,23 +1332,20 @@
 					"id": "m2FmgIhLefj3HaEB4",
 					"name": "-1 Reaction",
 					"reference": "B22",
-					"cost": -5,
-					"cost_type": "points"
+					"cost_adj": "-5"
 				},
 				{
 					"id": "meiDUXFC1JQg1ZHTu",
 					"name": "-2 Reaction",
 					"reference": "B22",
-					"cost": -10,
-					"cost_type": "points",
+					"cost_adj": "-10",
 					"disabled": true
 				},
 				{
 					"id": "mhSq9FQRY7NrDFUWw",
 					"name": "-3 Reaction",
 					"reference": "B22",
-					"cost": -15,
-					"cost_type": "points",
+					"cost_adj": "-15",
 					"disabled": true
 				}
 			],
@@ -1400,7 +1357,7 @@
 			"id": "thuECUpOR5LVIZsOU",
 			"name": "Overconfidence",
 			"reference": "B148",
-			"notes": "You must make a self-control roll any time the GM feels you show an unreasonable degree of caution. If you fail, you must go ahead as though you were able to handle the situation!",
+			"local_notes": "You must make a self-control roll any time the GM feels you show an unreasonable degree of caution. If you fail, you must go ahead as though you were able to handle the situation!",
 			"tags": [
 				"Disadvantage",
 				"Mental"
@@ -1427,7 +1384,7 @@
 			"id": "tZZtzgcovdvWJ9wR6",
 			"name": "Status",
 			"reference": "B28",
-			"notes": "Upper Class",
+			"local_notes": "Upper Class",
 			"tags": [
 				"Advantage",
 				"Social"
@@ -1436,7 +1393,8 @@
 			"can_level": true,
 			"levels": 2,
 			"calc": {
-				"points": 10
+				"points": 10,
+				"current_level": 2
 			}
 		},
 		{
@@ -1550,14 +1508,15 @@
 			"can_level": true,
 			"levels": 1,
 			"calc": {
-				"points": 10
+				"points": 10,
+				"current_level": 1
 			}
 		},
 		{
 			"id": "tSaVYTo_ERh46zvFF",
 			"name": "Very Wealthy",
 			"reference": "B25",
-			"notes": "Starting wealth is 20x normal",
+			"local_notes": "Starting wealth is 20x normal",
 			"tags": [
 				"Advantage",
 				"Social",
@@ -2309,7 +2268,7 @@
 			"id": "sBc2GkOxEvBK6YPKz",
 			"name": "Merchant",
 			"reference": "B209",
-			"notes": "Note: -3 when haggling due to Compulsive Spending",
+			"local_notes": "Note: -3 when haggling due to Compulsive Spending",
 			"tags": [
 				"Business",
 				"Social"
@@ -2510,17 +2469,18 @@
 			"id": "e1KQe-YKHs211jks0",
 			"description": "S\u0026W Safety Hammerless, .38 S\u0026W",
 			"reference": "HT94",
-			"notes": "No lanyard ring.",
+			"local_notes": "No lanyard ring.",
 			"tech_level": "6",
 			"legality_class": "3",
 			"tags": [
 				"Firearms"
 			],
-			"value": 400,
-			"weight": "1.3 lb",
+			"base_value": "400",
+			"base_weight": "1.3 lb",
 			"weapons": [
 				{
 					"id": "WWNZGhvxjXWSTrraK",
+					"sv": 1,
 					"damage": {
 						"type": "pi",
 						"base": "2d-1"
@@ -2609,7 +2569,9 @@
 			"quantity": 1,
 			"equipped": true,
 			"calc": {
+				"value": 400,
 				"extended_value": 400,
+				"weight": "1.3 lb",
 				"extended_weight": "1.3 lb"
 			}
 		},
@@ -2617,12 +2579,14 @@
 			"id": "eWjPLIq0YC0-ddNDI",
 			"description": "Leather Carrier Bag",
 			"legality_class": "4",
-			"value": 10,
-			"weight": "2 lb",
+			"base_value": "10",
+			"base_weight": "2 lb",
 			"quantity": 1,
 			"equipped": true,
 			"calc": {
+				"value": 10,
 				"extended_value": 10,
+				"weight": "2 lb",
 				"extended_weight": "2 lb"
 			}
 		},
@@ -2630,12 +2594,14 @@
 			"id": "ehRlQW3w6nm58AaHl",
 			"description": "German PERTRIX Flashlight Torch",
 			"legality_class": "4",
-			"value": 10,
-			"weight": "1 lb",
+			"base_value": "10",
+			"base_weight": "1 lb",
 			"quantity": 1,
 			"equipped": true,
 			"calc": {
+				"value": 10,
 				"extended_value": 10,
+				"weight": "1 lb",
 				"extended_weight": "1 lb"
 			}
 		},
@@ -2643,11 +2609,13 @@
 			"id": "esIisw_7s_SAbr3Jw",
 			"description": "Rolex \"Oyster\" Watch",
 			"legality_class": "4",
-			"value": 30,
+			"base_value": "30",
 			"quantity": 1,
 			"equipped": true,
 			"calc": {
+				"value": 30,
 				"extended_value": 30,
+				"weight": "0 lb",
 				"extended_weight": "0 lb"
 			}
 		},
@@ -2655,11 +2623,13 @@
 			"id": "eg8HNoqNYgWkpeM0d",
 			"description": "Cash",
 			"legality_class": "4",
-			"value": 1,
+			"base_value": "1",
 			"quantity": 2500,
 			"equipped": true,
 			"calc": {
+				"value": 1,
 				"extended_value": 2500,
+				"weight": "0 lb",
 				"extended_weight": "0 lb"
 			}
 		},
@@ -2667,13 +2637,13 @@
 			"id": "eVynNZxAZZlAjKUk5",
 			"description": "Italian Leather Shoes",
 			"reference": "B284",
-			"notes": "Flexible; Concealable",
+			"local_notes": "Flexible; Concealable",
 			"tech_level": "1",
 			"tags": [
 				"Footwear"
 			],
-			"value": 40,
-			"weight": "2 lb",
+			"base_value": "40",
+			"base_weight": "2 lb",
 			"features": [
 				{
 					"type": "dr_bonus",
@@ -2686,7 +2656,9 @@
 			"quantity": 1,
 			"equipped": true,
 			"calc": {
+				"value": 40,
 				"extended_value": 40,
+				"weight": "2 lb",
 				"extended_weight": "2 lb"
 			}
 		},
@@ -2694,11 +2666,13 @@
 			"id": "eB3gEB45scv0OIRpi",
 			"description": "Travel diary and pencil",
 			"legality_class": "4",
-			"value": 2,
+			"base_value": "2",
 			"quantity": 1,
 			"equipped": true,
 			"calc": {
+				"value": 2,
 				"extended_value": 2,
+				"weight": "0 lb",
 				"extended_weight": "0 lb"
 			}
 		},
@@ -2706,11 +2680,13 @@
 			"id": "ewgEA_vQb5uKSdFat",
 			"description": "Nice European suit",
 			"legality_class": "4",
-			"value": 30,
+			"base_value": "30",
 			"quantity": 1,
 			"equipped": true,
 			"calc": {
+				"value": 30,
 				"extended_value": 30,
+				"weight": "0 lb",
 				"extended_weight": "0 lb"
 			}
 		}
@@ -2719,13 +2695,15 @@
 		{
 			"id": "eg0-nsmDW2X2UlNwB",
 			"description": "1932 Talbot 65 Coupes",
-			"notes": "In New Haven, CT",
+			"local_notes": "In New Haven, CT",
 			"legality_class": "4",
-			"value": 650,
+			"base_value": "650",
 			"quantity": 2,
 			"equipped": true,
 			"calc": {
+				"value": 650,
 				"extended_value": 1300,
+				"weight": "0 lb",
 				"extended_weight": "0 lb"
 			}
 		}
@@ -2733,7 +2711,7 @@
 	"notes": [
 		{
 			"id": "ni51qdIang11VRMxa",
-			"text": "Note"
+			"markdown": "Note"
 		}
 	],
 	"created_date": "2022-02-22T22:28:00-08:00",

@@ -48,7 +48,7 @@
 				"type": "integer",
 				"name": "ST",
 				"full_name": "Strength",
-				"attribute_base": "10",
+				"base": "10",
 				"cost_per_point": 10,
 				"cost_adj_percent_per_sm": 10
 			},
@@ -57,7 +57,7 @@
 				"type": "integer",
 				"name": "DX",
 				"full_name": "Dexterity",
-				"attribute_base": "10",
+				"base": "10",
 				"cost_per_point": 20
 			},
 			{
@@ -65,7 +65,7 @@
 				"type": "integer",
 				"name": "IQ",
 				"full_name": "Intelligence",
-				"attribute_base": "10",
+				"base": "10",
 				"cost_per_point": 20
 			},
 			{
@@ -73,21 +73,21 @@
 				"type": "integer",
 				"name": "HT",
 				"full_name": "Health",
-				"attribute_base": "10",
+				"base": "10",
 				"cost_per_point": 10
 			},
 			{
 				"id": "will",
 				"type": "integer",
 				"name": "Will",
-				"attribute_base": "$iq",
+				"base": "$iq",
 				"cost_per_point": 5
 			},
 			{
 				"id": "fright_check",
 				"type": "integer",
 				"name": "Fright Check",
-				"attribute_base": "$will",
+				"base": "$will",
 				"cost_per_point": 2
 			},
 			{
@@ -95,49 +95,49 @@
 				"type": "integer",
 				"name": "Per",
 				"full_name": "Perception",
-				"attribute_base": "$iq",
+				"base": "$iq",
 				"cost_per_point": 5
 			},
 			{
 				"id": "vision",
 				"type": "integer",
 				"name": "Vision",
-				"attribute_base": "$per",
+				"base": "$per",
 				"cost_per_point": 2
 			},
 			{
 				"id": "hearing",
 				"type": "integer",
 				"name": "Hearing",
-				"attribute_base": "$per",
+				"base": "$per",
 				"cost_per_point": 2
 			},
 			{
 				"id": "taste_smell",
 				"type": "integer",
 				"name": "Taste \u0026 Smell",
-				"attribute_base": "$per",
+				"base": "$per",
 				"cost_per_point": 2
 			},
 			{
 				"id": "touch",
 				"type": "integer",
 				"name": "Touch",
-				"attribute_base": "$per",
+				"base": "$per",
 				"cost_per_point": 2
 			},
 			{
 				"id": "basic_speed",
 				"type": "decimal",
 				"name": "Basic Speed",
-				"attribute_base": "($dx+$ht)/4",
+				"base": "($dx + $ht) / 4",
 				"cost_per_point": 20
 			},
 			{
 				"id": "basic_move",
 				"type": "integer",
 				"name": "Basic Move",
-				"attribute_base": "floor($basic_speed)",
+				"base": "Math.floor($basic_speed)",
 				"cost_per_point": 5
 			},
 			{
@@ -145,12 +145,12 @@
 				"type": "pool",
 				"name": "FP",
 				"full_name": "Fatigue Points",
-				"attribute_base": "$ht",
+				"base": "$ht",
 				"cost_per_point": 3,
 				"thresholds": [
 					{
 						"state": "Unconscious",
-						"expression": "-$fp",
+						"value": "-$fp",
 						"ops": [
 							"halve_move",
 							"halve_dodge",
@@ -159,7 +159,7 @@
 					},
 					{
 						"state": "Collapse",
-						"expression": "0",
+						"value": "0",
 						"explanation": "\u003chtml\u003e\u003cbody\u003e\n\u003cb\u003eRoll vs. Will\u003c/b\u003e to do anything besides talk or rest; failure causes unconsciousness\u003cbr\u003e\nEach FP you lose below 0 also causes 1 HP of injury\u003cbr\u003e\nMove, Dodge and ST are halved (B426)\n\u003c/body\u003e\u003c/html\u003e",
 						"ops": [
 							"halve_move",
@@ -169,7 +169,7 @@
 					},
 					{
 						"state": "Tired",
-						"expression": "round($fp/3)",
+						"value": "Math.round($fp / 3)",
 						"explanation": "Move, Dodge and ST are halved (B426)",
 						"ops": [
 							"halve_move",
@@ -179,11 +179,11 @@
 					},
 					{
 						"state": "Tiring",
-						"expression": "$fp-1"
+						"value": "$fp - 1"
 					},
 					{
 						"state": "Rested",
-						"expression": "$fp"
+						"value": "$fp"
 					}
 				]
 			},
@@ -192,13 +192,13 @@
 				"type": "pool",
 				"name": "HP",
 				"full_name": "Hit Points",
-				"attribute_base": "$st",
+				"base": "$st",
 				"cost_per_point": 2,
 				"cost_adj_percent_per_sm": 10,
 				"thresholds": [
 					{
 						"state": "Dead",
-						"expression": "round(-$hp*5)",
+						"value": "Math.round(-$hp * 5)",
 						"ops": [
 							"halve_move",
 							"halve_dodge"
@@ -206,7 +206,7 @@
 					},
 					{
 						"state": "Dying #4",
-						"expression": "round(-$hp*4)",
+						"value": "Math.round(-$hp * 4)",
 						"explanation": "\u003chtml\u003e\u003cbody\u003e\n\u003cb\u003eRoll vs. HT\u003c/b\u003e to avoid death\u003cbr\u003e\n\u003cb\u003eRoll vs. HT-4\u003c/b\u003e every second to avoid falling unconscious\u003cbr\u003e\nMove and Dodge are halved (B419)\n\u003c/body\u003e\u003c/html\u003e",
 						"ops": [
 							"halve_move",
@@ -215,7 +215,7 @@
 					},
 					{
 						"state": "Dying #3",
-						"expression": "round(-$hp*3)",
+						"value": "Math.round(-$hp * 3)",
 						"explanation": "\u003chtml\u003e\u003cbody\u003e\n\u003cb\u003eRoll vs. HT\u003c/b\u003e to avoid death\u003cbr\u003e\n\u003cb\u003eRoll vs. HT-3\u003c/b\u003e every second to avoid falling unconscious\u003cbr\u003e\nMove and Dodge are halved (B419)\n\u003c/body\u003e\u003c/html\u003e",
 						"ops": [
 							"halve_move",
@@ -224,7 +224,7 @@
 					},
 					{
 						"state": "Dying #2",
-						"expression": "round(-$hp*2)",
+						"value": "Math.round(-$hp * 2)",
 						"explanation": "\u003chtml\u003e\u003cbody\u003e\n\u003cb\u003eRoll vs. HT\u003c/b\u003e to avoid death\u003cbr\u003e\n\u003cb\u003eRoll vs. HT-2\u003c/b\u003e every second to avoid falling unconscious\u003cbr\u003e\nMove and Dodge are halved (B419)\n\u003c/body\u003e\u003c/html\u003e",
 						"ops": [
 							"halve_move",
@@ -233,7 +233,7 @@
 					},
 					{
 						"state": "Dying #1",
-						"expression": "-$hp",
+						"value": "-$hp",
 						"explanation": "\u003chtml\u003e\u003cbody\u003e\n\u003cb\u003eRoll vs. HT\u003c/b\u003e to avoid death\u003cbr\u003e\n\u003cb\u003eRoll vs. HT-1\u003c/b\u003e every second to avoid falling unconscious\u003cbr\u003e\nMove and Dodge are halved (B419)\n\u003c/body\u003e\u003c/html\u003e",
 						"ops": [
 							"halve_move",
@@ -242,7 +242,7 @@
 					},
 					{
 						"state": "Collapse",
-						"expression": "0",
+						"value": "0",
 						"explanation": "\u003chtml\u003e\u003cbody\u003e\n\u003cb\u003eRoll vs. HT\u003c/b\u003e every second to avoid falling unconscious\u003cbr\u003e\nMove and Dodge are halved (B419)\n\u003c/body\u003e\u003c/html\u003e",
 						"ops": [
 							"halve_move",
@@ -251,7 +251,7 @@
 					},
 					{
 						"state": "Reeling",
-						"expression": "round($hp/3)",
+						"value": "Math.round($hp / 3)",
 						"explanation": "Move and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -260,11 +260,11 @@
 					},
 					{
 						"state": "Wounded",
-						"expression": "$hp-1"
+						"value": "$hp - 1"
 					},
 					{
 						"state": "Healthy",
-						"expression": "$hp"
+						"value": "$hp"
 					}
 				]
 			}
@@ -461,8 +461,7 @@
 		"modifiers_display": "inline",
 		"notes_display": "inline",
 		"skill_level_adj_display": "tooltip",
-		"show_spell_adj": true,
-		"exclude_unspent_points_from_total": false
+		"show_spell_adj": true
 	},
 	"attributes": [
 		{
@@ -602,228 +601,209 @@
 					"id": "msM7AjofJawQhOj6b",
 					"name": "Point total",
 					"reference": "B37",
-					"notes": "25% of your starting points",
-					"cost": 1,
-					"cost_type": "points",
+					"local_notes": "25% of your starting points",
+					"cost_adj": "1",
 					"disabled": true
 				},
 				{
 					"id": "mCx63Q_MDUARH-kFG",
 					"name": "Point total",
 					"reference": "B37",
-					"notes": "50% of your starting points",
-					"cost": 2,
-					"cost_type": "points"
+					"local_notes": "50% of your starting points",
+					"cost_adj": "2"
 				},
 				{
 					"id": "mC6yhh2ZYgNYllEGt",
 					"name": "Point total",
 					"reference": "B37",
-					"notes": "75% of your starting points",
-					"cost": 3,
-					"cost_type": "points",
+					"local_notes": "75% of your starting points",
+					"cost_adj": "3",
 					"disabled": true
 				},
 				{
 					"id": "m-UXYP7Ni3n-4EqtI",
 					"name": "Point total",
 					"reference": "B37",
-					"notes": "100% of your starting points",
-					"cost": 5,
-					"cost_type": "points",
+					"local_notes": "100% of your starting points",
+					"cost_adj": "5",
 					"disabled": true
 				},
 				{
 					"id": "mer5hF93IJ74iFGSK",
 					"name": "Point total",
 					"reference": "B37",
-					"notes": "150% of your starting points",
-					"cost": 10,
-					"cost_type": "points",
+					"local_notes": "150% of your starting points",
+					"cost_adj": "10",
 					"disabled": true
 				},
 				{
 					"id": "mmra4oESo7Tf2dG-c",
 					"name": "Appears constantly",
 					"reference": "B36",
-					"notes": "No roll required",
-					"cost": 4,
-					"cost_type": "multiplier",
+					"local_notes": "No roll required",
+					"cost_adj": "x4",
 					"disabled": true
 				},
 				{
 					"id": "mc4seq2_MuFa6We_9",
 					"name": "Appears almost all the time",
 					"reference": "B36",
-					"notes": "15-",
-					"cost": 3,
-					"cost_type": "multiplier"
+					"local_notes": "15-",
+					"cost_adj": "x3"
 				},
 				{
 					"id": "mP3h0qez1bSMAl9PC",
 					"name": "Appears quite often",
 					"reference": "B36",
-					"notes": "12-",
-					"cost": 2,
-					"cost_type": "multiplier",
+					"local_notes": "12-",
+					"cost_adj": "x2",
 					"disabled": true
 				},
 				{
 					"id": "mOCAoLT-DQ5mNaceF",
 					"name": "Appears fairly often",
 					"reference": "B36",
-					"notes": "9-",
-					"cost": 1,
-					"cost_type": "multiplier",
+					"local_notes": "9-",
+					"cost_adj": "x1",
 					"disabled": true
 				},
 				{
 					"id": "mayAr2y0NI9yuA02O",
 					"name": "Appears quite rarely",
 					"reference": "B36",
-					"notes": "6-",
-					"cost": 0.5,
-					"cost_type": "multiplier",
+					"local_notes": "6-",
+					"cost_adj": "x0.5",
 					"disabled": true
 				},
 				{
 					"id": "mbFi3HOIft-mICVQt",
 					"name": "Group of 6-10",
 					"reference": "B37",
-					"cost": 6,
-					"cost_type": "multiplier",
+					"cost_adj": "x6",
 					"disabled": true
 				},
 				{
 					"id": "mC5PACm88v1hUcx2E",
 					"name": "Group of 11-20",
 					"reference": "B37",
-					"cost": 8,
-					"cost_type": "multiplier",
+					"cost_adj": "x8",
 					"disabled": true
 				},
 				{
 					"id": "mRiXyGd9CGGVul2w6",
 					"name": "Group of 21-50",
 					"reference": "B37",
-					"cost": 10,
-					"cost_type": "multiplier",
+					"cost_adj": "x10",
 					"disabled": true
 				},
 				{
 					"id": "mlKYZMnUJokAFFcb8",
 					"name": "Group of 51-100",
 					"reference": "B37",
-					"cost": 12,
-					"cost_type": "multiplier",
+					"cost_adj": "x12",
 					"disabled": true
 				},
 				{
 					"id": "mXfcDE2vvFRHBQLuf",
 					"name": "Group of 101-1000",
 					"reference": "B37",
-					"cost": 18,
-					"cost_type": "multiplier",
+					"cost_adj": "x18",
 					"disabled": true
 				},
 				{
 					"id": "mpYBISYbs4IjKCNJP",
 					"name": "Group of 1001-10000",
 					"reference": "B37",
-					"cost": 24,
-					"cost_type": "multiplier",
+					"cost_adj": "x24",
 					"disabled": true
 				},
 				{
 					"id": "m1PLydvqqSXNFbEO8",
 					"name": "Group of 10001-100000",
 					"reference": "B37",
-					"cost": 30,
-					"cost_type": "multiplier",
+					"cost_adj": "x30",
 					"disabled": true
 				},
 				{
 					"id": "m2hu4hT55VHpISFgp",
 					"name": "Group of 100001-1000000",
 					"reference": "B37",
-					"cost": 36,
-					"cost_type": "multiplier",
+					"cost_adj": "x36",
 					"disabled": true
 				},
 				{
 					"id": "m-j1qXIAudt0tdrxF",
 					"name": "Minion",
 					"reference": "B38",
-					"cost": 50,
+					"cost_adj": "50%",
 					"disabled": true
 				},
 				{
 					"id": "muxA1lmu7IsbWeJDs",
 					"name": "Minion",
 					"reference": "B38",
-					"notes": "IQ 0 or Slave Mentality",
+					"local_notes": "IQ 0 or Slave Mentality",
 					"disabled": true
 				},
 				{
 					"id": "mvEyyOj2ONOev9Vq3",
 					"name": "Special Abilities",
 					"reference": "B38",
-					"notes": "@Abilities@",
-					"cost": 50,
+					"local_notes": "@Abilities@",
+					"cost_adj": "50%",
 					"disabled": true
 				},
 				{
 					"id": "mvZnnjmeGRaeNeO7a",
 					"name": "Summonable",
 					"reference": "B38",
-					"cost": 100,
+					"cost_adj": "100%",
 					"disabled": true
 				},
 				{
 					"id": "mwfqDWyWSe-rxphIe",
 					"name": "Sympathy",
 					"reference": "B38",
-					"notes": "Death of one party reduces the other to 0 HP",
-					"cost": -25,
+					"local_notes": "Death of one party reduces the other to 0 HP",
+					"cost_adj": "-25%",
 					"disabled": true
 				},
 				{
 					"id": "mkLe8geU5leWHaDRY",
 					"name": "Sympathy",
 					"reference": "B38",
-					"notes": "Death of one party reduces the other to 0 HP and wounds affect ally but not you",
-					"cost": -5,
+					"local_notes": "Death of one party reduces the other to 0 HP and wounds affect ally but not you",
+					"cost_adj": "-5%",
 					"disabled": true
 				},
 				{
 					"id": "m45BtR5E6Qz27I6Fa",
 					"name": "Sympathy",
 					"reference": "B38",
-					"notes": "Death of one party kills the other",
-					"cost": -50,
+					"local_notes": "Death of one party kills the other",
+					"cost_adj": "-50%",
 					"disabled": true
 				},
 				{
 					"id": "mRII67Kfpf-GQEBA3",
 					"name": "Sympathy",
 					"reference": "B38",
-					"notes": "Death of one party kills the other and wounds affect ally but not you",
-					"cost": -10,
+					"local_notes": "Death of one party kills the other and wounds affect ally but not you",
+					"cost_adj": "-10%",
 					"disabled": true
 				},
 				{
 					"id": "mJq_No_uwsGzE2mYw",
 					"name": "Unwilling",
 					"reference": "B38",
-					"cost": -50,
+					"cost_adj": "-50%",
 					"disabled": true
 				},
 				{
 					"id": "mRtAljNbGxuayoRRY",
 					"name": "Favor",
 					"reference": "B55",
-					"cost": 0.2,
-					"cost_type": "multiplier",
+					"cost_adj": "x0.2",
 					"disabled": true
 				}
 			],
@@ -844,47 +824,47 @@
 					"id": "mnj3uJeGSmoetfDnp",
 					"name": "Remote",
 					"reference": "P48",
-					"cost": 50,
+					"cost_adj": "50%",
 					"disabled": true
 				},
 				{
 					"id": "mWAtw9RPcNRfQ7KOK",
 					"name": "Specialized",
 					"reference": "B87",
-					"notes": "All aquatic animals",
-					"cost": -40,
+					"local_notes": "All aquatic animals",
+					"cost_adj": "-40%",
 					"disabled": true
 				},
 				{
 					"id": "mGw8AwBjedwnIe2mQ",
 					"name": "Specialized",
 					"reference": "B87",
-					"notes": "All land animals",
-					"cost": -40,
+					"local_notes": "All land animals",
+					"cost_adj": "-40%",
 					"disabled": true
 				},
 				{
 					"id": "mdaxvKoKBwr6wlGyI",
 					"name": "Specialized",
 					"reference": "B87",
-					"notes": "@One class: Mammals, Birds, etc.@",
-					"cost": -50,
+					"local_notes": "@One class: Mammals, Birds, etc.@",
+					"cost_adj": "-50%",
 					"disabled": true
 				},
 				{
 					"id": "m7KKM8FKwJV70cq0Z",
 					"name": "Specialized",
 					"reference": "B87",
-					"notes": "@One family: Felines, Parrots, etc.@",
-					"cost": -60,
+					"local_notes": "@One family: Felines, Parrots, etc.@",
+					"cost_adj": "-60%",
 					"disabled": true
 				},
 				{
 					"id": "mCL0Zj4nSChhhkg1s",
 					"name": "Specialized",
 					"reference": "B87",
-					"notes": "@One species: House Cats, Macaws, etc.@",
-					"cost": -80,
+					"local_notes": "@One species: House Cats, Macaws, etc.@",
+					"cost_adj": "-80%",
 					"disabled": true
 				}
 			],
@@ -906,8 +886,7 @@
 					"id": "mZHC5dP_TsA-xIxRa",
 					"name": "Attractive",
 					"reference": "B21",
-					"cost": 4,
-					"cost_type": "points",
+					"cost_adj": "4",
 					"features": [
 						{
 							"type": "reaction_bonus",
@@ -921,15 +900,13 @@
 					"id": "mzQ8X20VBExymWreV",
 					"name": "Average",
 					"reference": "B21",
-					"cost_type": "points",
 					"disabled": true
 				},
 				{
 					"id": "mVOpxl0pdKpUrf8wP",
 					"name": "Beautiful",
 					"reference": "B21",
-					"cost": 12,
-					"cost_type": "points",
+					"cost_adj": "12",
 					"features": [
 						{
 							"type": "reaction_bonus",
@@ -942,8 +919,7 @@
 					"id": "muQdbPfOJp2yD5yWf",
 					"name": "Beautiful (Androgynous)",
 					"reference": "B21",
-					"cost": 12,
-					"cost_type": "points",
+					"cost_adj": "12",
 					"features": [
 						{
 							"type": "reaction_bonus",
@@ -957,8 +933,7 @@
 					"id": "m0UBEXS2nVacgAv-i",
 					"name": "Beautiful (Impressive)",
 					"reference": "B21",
-					"cost": 12,
-					"cost_type": "points",
+					"cost_adj": "12",
 					"features": [
 						{
 							"type": "reaction_bonus",
@@ -972,8 +947,7 @@
 					"id": "m5xFJMRnuFki8qPuG",
 					"name": "Handsome",
 					"reference": "B21",
-					"cost": 12,
-					"cost_type": "points",
+					"cost_adj": "12",
 					"features": [
 						{
 							"type": "reaction_bonus",
@@ -987,8 +961,7 @@
 					"id": "mTzkXKKGyOofjoxQP",
 					"name": "Handsome (Androgynous)",
 					"reference": "B21",
-					"cost": 12,
-					"cost_type": "points",
+					"cost_adj": "12",
 					"features": [
 						{
 							"type": "reaction_bonus",
@@ -1002,8 +975,7 @@
 					"id": "mD15NDkSDcHKSqu4J",
 					"name": "Handsome (Impressive)",
 					"reference": "B21",
-					"cost": 12,
-					"cost_type": "points",
+					"cost_adj": "12",
 					"features": [
 						{
 							"type": "reaction_bonus",
@@ -1017,8 +989,7 @@
 					"id": "mdY8yOrG2iOjTQ2sO",
 					"name": "Hideous",
 					"reference": "B21",
-					"cost": -16,
-					"cost_type": "points",
+					"cost_adj": "-16",
 					"features": [
 						{
 							"type": "reaction_bonus",
@@ -1032,8 +1003,7 @@
 					"id": "mtOEagOv74vvAQBNm",
 					"name": "Horrific",
 					"reference": "B21",
-					"cost": -24,
-					"cost_type": "points",
+					"cost_adj": "-24",
 					"features": [
 						{
 							"type": "reaction_bonus",
@@ -1047,15 +1017,13 @@
 					"id": "mLQHvbfRvRv1NlL-H",
 					"name": "Impressive",
 					"reference": "B21",
-					"cost_type": "points",
 					"disabled": true
 				},
 				{
 					"id": "mfGIHzHT_Hu-D1_05",
 					"name": "Monstrous",
 					"reference": "B21",
-					"cost": -20,
-					"cost_type": "points",
+					"cost_adj": "-20",
 					"features": [
 						{
 							"type": "reaction_bonus",
@@ -1069,16 +1037,15 @@
 					"id": "mwEcpDT2k6C3yUxdd",
 					"name": "Off-the-Shelf Looks",
 					"reference": "B21",
-					"notes": "Halves the usual reaction bonus - adjust manually",
-					"cost": -50,
+					"local_notes": "Halves the usual reaction bonus - adjust manually",
+					"cost_adj": "-50%",
 					"disabled": true
 				},
 				{
 					"id": "mxy6r-pFW_D5DRB73",
 					"name": "Transcendent",
 					"reference": "B21",
-					"cost": 20,
-					"cost_type": "points",
+					"cost_adj": "20",
 					"features": [
 						{
 							"type": "reaction_bonus",
@@ -1092,8 +1059,7 @@
 					"id": "myfsUbrItGh1en-_r",
 					"name": "Transcendent (Androgynous)",
 					"reference": "B21",
-					"cost": 20,
-					"cost_type": "points",
+					"cost_adj": "20",
 					"features": [
 						{
 							"type": "reaction_bonus",
@@ -1107,8 +1073,7 @@
 					"id": "ms-YNrYlKHS1ooPEm",
 					"name": "Transcendent (Impressive)",
 					"reference": "B21",
-					"cost": 20,
-					"cost_type": "points",
+					"cost_adj": "20",
 					"features": [
 						{
 							"type": "reaction_bonus",
@@ -1122,8 +1087,7 @@
 					"id": "m1c44_AFXnElSeMYS",
 					"name": "Ugly",
 					"reference": "B21",
-					"cost": -8,
-					"cost_type": "points",
+					"cost_adj": "-8",
 					"features": [
 						{
 							"type": "reaction_bonus",
@@ -1137,8 +1101,7 @@
 					"id": "mqYI3OEGeTtlxhPS9",
 					"name": "Unattractive",
 					"reference": "B21",
-					"cost": -4,
-					"cost_type": "points",
+					"cost_adj": "-4",
 					"features": [
 						{
 							"type": "reaction_bonus",
@@ -1152,15 +1115,14 @@
 					"id": "m6ibjg4rDShBnTSZt",
 					"name": "Universal",
 					"reference": "B21",
-					"cost": 25,
+					"cost_adj": "25%",
 					"disabled": true
 				},
 				{
 					"id": "m5fNUMTZY0EUhrol_",
 					"name": "Very Beautiful",
 					"reference": "B21",
-					"cost": 16,
-					"cost_type": "points",
+					"cost_adj": "16",
 					"features": [
 						{
 							"type": "reaction_bonus",
@@ -1174,8 +1136,7 @@
 					"id": "mJAqgYTWY11_mkbSJ",
 					"name": "Very Beautiful (Androgynous)",
 					"reference": "B21",
-					"cost": 16,
-					"cost_type": "points",
+					"cost_adj": "16",
 					"features": [
 						{
 							"type": "reaction_bonus",
@@ -1189,8 +1150,7 @@
 					"id": "mvH0B7VsFJfPNWy9x",
 					"name": "Very Beautiful (Impressive)",
 					"reference": "B21",
-					"cost": 16,
-					"cost_type": "points",
+					"cost_adj": "16",
 					"features": [
 						{
 							"type": "reaction_bonus",
@@ -1204,8 +1164,7 @@
 					"id": "mzfPJqCWjBhseKAma",
 					"name": "Very Handsome",
 					"reference": "B21",
-					"cost": 16,
-					"cost_type": "points",
+					"cost_adj": "16",
 					"features": [
 						{
 							"type": "reaction_bonus",
@@ -1219,8 +1178,7 @@
 					"id": "mNz8iNfyvDUpsrjzW",
 					"name": "Very Handsome (Androgynous)",
 					"reference": "B21",
-					"cost": 16,
-					"cost_type": "points",
+					"cost_adj": "16",
 					"features": [
 						{
 							"type": "reaction_bonus",
@@ -1234,8 +1192,7 @@
 					"id": "mgKYW02Wm2hCmS_hL",
 					"name": "Very Handsome (Impressive)",
 					"reference": "B21",
-					"cost": 16,
-					"cost_type": "points",
+					"cost_adj": "16",
 					"features": [
 						{
 							"type": "reaction_bonus",
@@ -1254,7 +1211,7 @@
 			"id": "t-oiUS1MVjsWtFTQb",
 			"name": "Clueless",
 			"reference": "B126",
-			"notes": "+4 to resist Sex Appeal",
+			"local_notes": "+4 to resist Sex Appeal",
 			"tags": [
 				"Disadvantage",
 				"Mental"
@@ -1368,76 +1325,67 @@
 					"id": "mB5cNAoxrYeixPoTf",
 					"name": "Native",
 					"reference": "B23",
-					"cost": -6,
-					"cost_type": "points"
+					"cost_adj": "-6"
 				},
 				{
 					"id": "mwU49FlUjpqt8GOqa",
 					"name": "Spoken",
 					"reference": "B24",
-					"notes": "None",
-					"cost_type": "points",
+					"local_notes": "None",
 					"disabled": true
 				},
 				{
 					"id": "mestY0taKsHAZTJrt",
 					"name": "Spoken",
 					"reference": "B24",
-					"notes": "Broken",
-					"cost": 1,
-					"cost_type": "points",
+					"local_notes": "Broken",
+					"cost_adj": "1",
 					"disabled": true
 				},
 				{
 					"id": "mH2WO0jg5G2CsYU6-",
 					"name": "Spoken",
 					"reference": "B24",
-					"notes": "Accented",
-					"cost": 2,
-					"cost_type": "points",
+					"local_notes": "Accented",
+					"cost_adj": "2",
 					"disabled": true
 				},
 				{
 					"id": "m1fMLGycq6RM8fxXG",
 					"name": "Spoken",
 					"reference": "B24",
-					"notes": "Native",
-					"cost": 3,
-					"cost_type": "points"
+					"local_notes": "Native",
+					"cost_adj": "3"
 				},
 				{
 					"id": "mHCFP4Adse6ltXT46",
 					"name": "Written",
 					"reference": "B24",
-					"notes": "None",
-					"cost_type": "points",
+					"local_notes": "None",
 					"disabled": true
 				},
 				{
 					"id": "mtJ0ArulGZPocbTJi",
 					"name": "Written",
 					"reference": "B24",
-					"notes": "Broken",
-					"cost": 1,
-					"cost_type": "points",
+					"local_notes": "Broken",
+					"cost_adj": "1",
 					"disabled": true
 				},
 				{
 					"id": "mFMIFBD2_UUqrtnMl",
 					"name": "Written",
 					"reference": "B24",
-					"notes": "Accented",
-					"cost": 2,
-					"cost_type": "points",
+					"local_notes": "Accented",
+					"cost_adj": "2",
 					"disabled": true
 				},
 				{
 					"id": "mJ-DN_GktbeRAmwzk",
 					"name": "Written",
 					"reference": "B24",
-					"notes": "Native",
-					"cost": 3,
-					"cost_type": "points"
+					"local_notes": "Native",
+					"cost_adj": "3"
 				}
 			],
 			"calc": {
@@ -1457,57 +1405,57 @@
 				{
 					"id": "mo7UN5gX4H3gP5JHP",
 					"name": "Dance",
-					"cost": -40,
+					"cost_adj": "-40%",
 					"affects": "levels_only",
 					"disabled": true
 				},
 				{
 					"id": "mGxWTbvazTMRAbPhY",
 					"name": "Dark-Aspected",
-					"cost": -50,
+					"cost_adj": "-50%",
 					"affects": "levels_only",
 					"disabled": true
 				},
 				{
 					"id": "miKKsw4YRCPTqXYc7",
 					"name": "Day-Aspected",
-					"cost": -40,
+					"cost_adj": "-40%",
 					"affects": "levels_only",
 					"disabled": true
 				},
 				{
 					"id": "mSrLrryZZGyD4rz9D",
 					"name": "Musical",
-					"cost": -50,
+					"cost_adj": "-50%",
 					"affects": "levels_only",
 					"disabled": true
 				},
 				{
 					"id": "m8rEyl8JM7AFmsnRX",
 					"name": "Night-Aspected",
-					"cost": -40,
+					"cost_adj": "-40%",
 					"affects": "levels_only",
 					"disabled": true
 				},
 				{
 					"id": "m78TBWp3OvhZir5DY",
 					"name": "One College",
-					"notes": "@College@",
-					"cost": -40,
+					"local_notes": "@College@",
+					"cost_adj": "-40%",
 					"affects": "levels_only",
 					"disabled": true
 				},
 				{
 					"id": "mSjhb1foDdXQuDwOA",
 					"name": "Solitary",
-					"cost": -40,
+					"cost_adj": "-40%",
 					"affects": "levels_only",
 					"disabled": true
 				},
 				{
 					"id": "mxjEqCuNLfxefnB1v",
 					"name": "Song",
-					"cost": -40,
+					"cost_adj": "-40%",
 					"affects": "levels_only",
 					"disabled": true
 				}
@@ -1535,7 +1483,8 @@
 			"can_level": true,
 			"levels": 3,
 			"calc": {
-				"points": 35
+				"points": 35,
+				"current_level": 3
 			}
 		},
 		{
@@ -1548,6 +1497,7 @@
 			"weapons": [
 				{
 					"id": "wrzVbcZ343z32zwbV",
+					"sv": 1,
 					"damage": {
 						"type": "cr",
 						"st": "thr",
@@ -1571,6 +1521,7 @@
 				},
 				{
 					"id": "w8P0ghXS64GqoTF1D",
+					"sv": 1,
 					"damage": {
 						"type": "cr",
 						"st": "thr",
@@ -1604,6 +1555,7 @@
 				},
 				{
 					"id": "w5AK4FRbWjvZpQbA5",
+					"sv": 1,
 					"damage": {
 						"type": "cr",
 						"st": "thr"
@@ -1698,47 +1650,41 @@
 					"id": "mA6WcCnt4ZzHstpXD",
 					"name": "Friends and Companions",
 					"reference": "B153",
-					"cost": -5,
-					"cost_type": "points",
+					"cost_adj": "-5",
 					"disabled": true
 				},
 				{
 					"id": "m3jdpVvsFh_6uGvfS",
 					"name": "@Small Group@",
 					"reference": "B153",
-					"cost": -5,
-					"cost_type": "points",
+					"cost_adj": "-5",
 					"disabled": true
 				},
 				{
 					"id": "mtsbMa9_qNkfKkV3c",
 					"name": "@Individual@",
 					"reference": "B153",
-					"cost": -2,
-					"cost_type": "points",
+					"cost_adj": "-2",
 					"disabled": true
 				},
 				{
 					"id": "mvRWz6mLkSKvNxV55",
 					"name": "Animals",
 					"reference": "B153",
-					"cost": -10,
-					"cost_type": "points"
+					"cost_adj": "-10"
 				},
 				{
 					"id": "m1vBq3_tMUagPUQDh",
 					"name": "@Entire Race@",
 					"reference": "B153",
-					"cost": -15,
-					"cost_type": "points",
+					"cost_adj": "-15",
 					"disabled": true
 				},
 				{
 					"id": "my2feovaz3nkZxeOj",
 					"name": "Every Living Being",
 					"reference": "B153",
-					"cost": -20,
-					"cost_type": "points",
+					"cost_adj": "-20",
 					"disabled": true
 				}
 			],
@@ -1772,8 +1718,7 @@
 				{
 					"id": "mbx1JDNtdFCajDi8E",
 					"name": "Alternative Cost",
-					"cost": 1,
-					"cost_type": "points",
+					"cost_adj": "1",
 					"affects": "levels_only",
 					"disabled": true
 				}
@@ -1850,14 +1795,15 @@
 			"can_level": true,
 			"levels": 1,
 			"calc": {
-				"points": 5
+				"points": 5,
+				"current_level": 1
 			}
 		},
 		{
 			"id": "tWTL2g2YAOOzg10Rq",
 			"name": "Vow",
 			"reference": "B161",
-			"notes": "Strict vegetarian",
+			"local_notes": "Strict vegetarian",
 			"tags": [
 				"Disadvantage",
 				"Physical"
@@ -1867,23 +1813,20 @@
 					"id": "mmtnntZpcsl2Q2-7-",
 					"name": "Minor",
 					"reference": "B161",
-					"cost": -5,
-					"cost_type": "points"
+					"cost_adj": "-5"
 				},
 				{
 					"id": "mMcvOrdLHZcAGou1M",
 					"name": "Major",
 					"reference": "B161",
-					"cost": -10,
-					"cost_type": "points",
+					"cost_adj": "-10",
 					"disabled": true
 				},
 				{
 					"id": "mgtt8RX_evovElcuR",
 					"name": "Great",
 					"reference": "B161",
-					"cost": -15,
-					"cost_type": "points",
+					"cost_adj": "-15",
 					"disabled": true
 				}
 			],
@@ -2010,7 +1953,7 @@
 			"id": "sGgvEW1MXxp754hJg",
 			"name": "Area Knowledge",
 			"reference": "B176",
-			"notes": "All important citizens and businesses, and most unimportant ones; all public buildings and most houses",
+			"local_notes": "All important citizens and businesses, and most unimportant ones; all public buildings and most houses",
 			"tags": [
 				"Everyman",
 				"Knowledge"
@@ -2583,7 +2526,7 @@
 			"id": "p5bOyoRrfOKYYQo98",
 			"name": "Apportation",
 			"reference": "M142",
-			"notes": "Wingardium Leviosa",
+			"local_notes": "Wingardium Leviosa",
 			"tags": [
 				"Movement"
 			],
@@ -2651,7 +2594,7 @@
 			"id": "pu0ezszx7FmQECAMG",
 			"name": "Beast Soother",
 			"reference": "M29",
-			"notes": "Scamander Charm",
+			"local_notes": "Scamander Charm",
 			"tags": [
 				"Animal"
 			],
@@ -2714,7 +2657,7 @@
 			"id": "pWhCj_8fmN-YZweJD",
 			"name": "Continual Light",
 			"reference": "M110",
-			"notes": "Lumos Maxima",
+			"local_notes": "Lumos Maxima",
 			"tags": [
 				"Light \u0026 Darkness"
 			],
@@ -2757,7 +2700,7 @@
 			"id": "pLmWvXpMXpTZJmJ89",
 			"name": "Haste",
 			"reference": "M142",
-			"notes": "Rapidus",
+			"local_notes": "Rapidus",
 			"tags": [
 				"Movement"
 			],
@@ -2781,7 +2724,7 @@
 			"id": "p4l7MMCDIXvTtXw1M",
 			"name": "Itch",
 			"reference": "M35",
-			"notes": "Prurus Pexis",
+			"local_notes": "Prurus Pexis",
 			"tags": [
 				"Body Control"
 			],
@@ -2806,7 +2749,7 @@
 			"id": "p7lKFvB6HAXXtXn65",
 			"name": "Lend Energy",
 			"reference": "M89",
-			"notes": "Renervate",
+			"local_notes": "Renervate",
 			"tags": [
 				"Healing"
 			],
@@ -2882,7 +2825,7 @@
 			"id": "pvKyuC2ci232_WmZV",
 			"name": "Lend Vitality",
 			"reference": "M89",
-			"notes": "Emendo",
+			"local_notes": "Emendo",
 			"tags": [
 				"Healing"
 			],
@@ -2925,7 +2868,7 @@
 			"id": "ps6tt3vJINf0r0-c9",
 			"name": "Light",
 			"reference": "M110",
-			"notes": "Lumos",
+			"local_notes": "Lumos",
 			"tags": [
 				"Light \u0026 Darkness"
 			],
@@ -2949,7 +2892,7 @@
 			"id": "pvEHzDw_EFZsPLbPn",
 			"name": "Pain",
 			"reference": "M36",
-			"notes": "Stinging Hex",
+			"local_notes": "Stinging Hex",
 			"tags": [
 				"Body Control"
 			],
@@ -2992,7 +2935,7 @@
 		{
 			"id": "pSyhuzgJSF_MgrSS4",
 			"name": "Transfiguration, Minor",
-			"notes": "Transfiguration",
+			"local_notes": "Transfiguration",
 			"difficulty": "iq/h",
 			"power_source": "Arcane",
 			"spell_class": "Regular",
@@ -3009,7 +2952,7 @@
 			"id": "p5erkGSr8yraGA_rm",
 			"name": "Spasm",
 			"reference": "M35",
-			"notes": "Expeliarmus",
+			"local_notes": "Expeliarmus",
 			"tags": [
 				"Body Control"
 			],
@@ -3053,7 +2996,7 @@
 			"id": "pY1xzo0DzwifOaW_W",
 			"name": "Stun",
 			"reference": "M37",
-			"notes": "Bat-Bogey Hex",
+			"local_notes": "Bat-Bogey Hex",
 			"tags": [
 				"Body Control"
 			],
@@ -3116,71 +3059,83 @@
 		{
 			"id": "eCIjGQgeOrTPBtnqt",
 			"description": "11\" laurel wand, kelpie hair core",
-			"notes": "DR 1 HP 4",
-			"value": 120,
-			"weight": "0.5 lb",
+			"local_notes": "DR 1 HP 4",
+			"base_value": "120",
+			"base_weight": "0.5 lb",
 			"quantity": 1,
 			"equipped": true,
 			"calc": {
+				"value": 120,
 				"extended_value": 120,
+				"weight": "0.5 lb",
 				"extended_weight": "0.5 lb"
 			}
 		},
 		{
 			"id": "eCawNhIQJ9LV5Q3qZ",
 			"description": "Fantastic Beasts and Where to Find Them, 1st printing",
-			"value": 10,
-			"weight": "0.5 lb",
+			"base_value": "10",
+			"base_weight": "0.5 lb",
 			"quantity": 1,
 			"equipped": true,
 			"calc": {
+				"value": 10,
 				"extended_value": 10,
+				"weight": "0.5 lb",
 				"extended_weight": "0.5 lb"
 			}
 		},
 		{
 			"id": "eUFagBmsgB1KlGddD",
 			"description": "Ravenclaw robes",
-			"value": 50,
-			"weight": "2 lb",
+			"base_value": "50",
+			"base_weight": "2 lb",
 			"quantity": 1,
 			"equipped": true,
 			"calc": {
+				"value": 50,
 				"extended_value": 50,
+				"weight": "2 lb",
 				"extended_weight": "2 lb"
 			}
 		},
 		{
 			"id": "eYCdQ6qE3a0ugvQ9a",
 			"description": "Faux, bright pink raccoon tail hat",
-			"value": 50,
+			"base_value": "50",
 			"quantity": 1,
 			"equipped": true,
 			"calc": {
+				"value": 50,
 				"extended_value": 50,
+				"weight": "0 lb",
 				"extended_weight": "0 lb"
 			}
 		},
 		{
 			"id": "e8WqsVY9zFC9IFhDb",
 			"description": "Ruby and emerald bracelet (faux)",
-			"value": 5,
+			"base_value": "5",
 			"quantity": 1,
 			"equipped": true,
 			"calc": {
+				"value": 5,
 				"extended_value": 5,
+				"weight": "0 lb",
 				"extended_weight": "0 lb"
 			}
 		},
 		{
 			"id": "ePIqeb6g8k-mD0pU3",
 			"description": "Sunflower-shaped backpack",
-			"value": 35,
-			"weight": "2 lb",
+			"base_value": "35",
+			"base_weight": "2 lb",
 			"quantity": 1,
 			"equipped": true,
 			"calc": {
+				"value": 35,
 				"extended_value": 35,
+				"weight": "2 lb",
 				"extended_weight": "2 lb"
 			}
 		}
@@ -3189,12 +3144,14 @@
 		{
 			"id": "e-72H8YB3HU1tbMNe",
 			"description": "Fat Leonard",
-			"notes": "ST 4 DX 12 IQ 5 HT 12 HP 6 WIll 13 Per 12 FP 12 Move 5 Dodge 8 Dmg 1d-5 cut SM -3 Kleptomania, Stubbornness, Climbing-11, Stealth-11, Escape-10",
-			"weight": "25 lb",
+			"local_notes": "ST 4 DX 12 IQ 5 HT 12 HP 6 WIll 13 Per 12 FP 12 Move 5 Dodge 8 Dmg 1d-5 cut SM -3 Kleptomania, Stubbornness, Climbing-11, Stealth-11, Escape-10",
+			"base_weight": "25 lb",
 			"quantity": 1,
 			"equipped": true,
 			"calc": {
+				"value": 0,
 				"extended_value": 0,
+				"weight": "25 lb",
 				"extended_weight": "25 lb"
 			}
 		}
@@ -3202,11 +3159,11 @@
 	"notes": [
 		{
 			"id": "nDcxqrJr55cSlQInv",
-			"text": "Though a little spacy, this second-year Ravenclaw is the first to volunteer to help with anything."
+			"markdown": "Though a little spacy, this second-year Ravenclaw is the first to volunteer to help with anything."
 		},
 		{
 			"id": "n7W1vX4CaD76rFP1g",
-			"text": "Your parents are the owners of Miskal's Mysterious Menagerie, one of the most famous magical pet stores in Diagon Alley.  You can't even remember a time when you haven't been surrounded by nifflers, crups, kneazles, and runespoons -- and you love them all equally, even the one that bit you on the neck in June and didn't let go until August.  You're happy to be back at Hogwarts again, though you're still shocked that you got sorted in Ravenclaw a year ago!  Your entire family have been loyal Hufflepuffs for over a hundred years!  You've never felt clever in your whole life.  But Dumbledore even pulled you aside and told you that cleverness and wisdom comes as much from the heart as it does from the mind.  You're not sure what that means, but it sounds good."
+			"markdown": "Your parents are the owners of Miskal's Mysterious Menagerie, one of the most famous magical pet stores in Diagon Alley.  You can't even remember a time when you haven't been surrounded by nifflers, crups, kneazles, and runespoons -- and you love them all equally, even the one that bit you on the neck in June and didn't let go until August.  You're happy to be back at Hogwarts again, though you're still shocked that you got sorted in Ravenclaw a year ago!  Your entire family have been loyal Hufflepuffs for over a hundred years!  You've never felt clever in your whole life.  But Dumbledore even pulled you aside and told you that cleverness and wisdom comes as much from the heart as it does from the mind.  You're not sure what that means, but it sounds good."
 		}
 	],
 	"created_date": "2021-05-12T19:03:00-07:00",

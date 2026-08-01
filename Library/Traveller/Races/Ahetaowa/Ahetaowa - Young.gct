@@ -34,7 +34,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 20
+								"points": 20,
+								"current_level": 1
 							}
 						},
 						{
@@ -51,13 +52,13 @@
 									"id": "m2ZXhJ_3e8qkr7EVo",
 									"name": "No Fine Manipulators",
 									"reference": "B15",
-									"cost": -40
+									"cost_adj": "-40%"
 								},
 								{
 									"id": "mhHBhQckkQLhh5uDl",
 									"name": "Size",
 									"reference": "B15",
-									"cost": -10,
+									"cost_adj": "-10%",
 									"levels": 1,
 									"disabled": true
 								},
@@ -65,7 +66,7 @@
 									"id": "m-tisMdtE6PX0U7sh",
 									"name": "Super-Effort",
 									"reference": "SU24",
-									"cost": 300,
+									"cost_adj": "300%",
 									"disabled": true
 								}
 							],
@@ -81,7 +82,8 @@
 							"can_level": true,
 							"levels": 2,
 							"calc": {
-								"points": 12
+								"points": 12,
+								"current_level": 2
 							}
 						}
 					],
@@ -107,22 +109,22 @@
 									"id": "mgi0mYrTbgfyeApmV",
 									"name": "Easy to hit ",
 									"reference": "B34",
-									"notes": "Others can target your eyes at -6",
-									"cost": -20,
+									"local_notes": "Others can target your eyes at -6",
+									"cost_adj": "-20%",
 									"disabled": true
 								},
 								{
 									"id": "mOSKl5UAt6kU9Wgw1",
 									"name": "Panoptic 1",
 									"reference": "P39",
-									"cost": 20,
+									"cost_adj": "20%",
 									"disabled": true
 								},
 								{
 									"id": "mcc8YK_eFQSpBz7oO",
 									"name": "Panoptic 2",
 									"reference": "P39",
-									"cost": 60,
+									"cost_adj": "60%",
 									"disabled": true
 								}
 							],
@@ -135,7 +137,7 @@
 							"id": "tCFKeZSNrzkUeBSCp",
 							"name": "Autoteleport",
 							"reference": "PSI68",
-							"notes": "Teleportation ability. Instantly travel over great distances. ",
+							"local_notes": "Teleportation ability. Instantly travel over great distances. ",
 							"tags": [
 								"Mental",
 								"Psionics",
@@ -145,29 +147,30 @@
 								{
 									"id": "mPSaazLfcqoXzZXIo",
 									"name": "Unconscious",
-									"cost": -20
+									"cost_adj": "-20%"
 								},
 								{
 									"id": "m4gS9spPyXES5wAkW",
 									"name": "Uncontrollable",
-									"cost": -30
+									"cost_adj": "-30%"
 								},
 								{
 									"id": "mtRRKF4ubVbMqQNU8",
 									"name": "Retain orientation and speed",
-									"cost": -50
+									"cost_adj": "-50%"
 								},
 								{
 									"id": "mUxusFXr11Cjmxwqt",
 									"name": "Goes into hibernation when used",
-									"cost": -10
+									"cost_adj": "-10%"
 								}
 							],
 							"base_points": 75,
 							"can_level": true,
 							"levels": 15,
 							"calc": {
-								"points": 15
+								"points": 15,
+								"current_level": 15
 							}
 						},
 						{
@@ -183,7 +186,7 @@
 								{
 									"id": "mQOnmLjwMMU7P5Imq",
 									"name": "Psychic Vampirism",
-									"cost": -10
+									"cost_adj": "-10%"
 								}
 							],
 							"base_points": 30,
@@ -204,7 +207,8 @@
 							"can_level": true,
 							"levels": 2,
 							"calc": {
-								"points": 4
+								"points": 4,
+								"current_level": 2
 							}
 						},
 						{
@@ -235,80 +239,71 @@
 									"id": "mnkeE-roybwZ4sNIX",
 									"name": "Diffuse",
 									"reference": "B60",
-									"notes": "Immune to crippling injuries. Brain, Vitals and Groin cannot be targeted. Most foes cannot slam or grapple you (GM's decision). Do not bleed. Unaffected by blood-borne toxins. Immune to attacks that rely on cutting off blood to part of your body. Impaling and piercing attacks of any size never do more than 1 HP of injury, regardless of penetrating damage. Other attacks never do more than 2 HP of injury. Exception: Area-effect, cone, and explosion attacks cause normal injury",
-									"cost": 100,
-									"cost_type": "points",
+									"local_notes": "Immune to crippling injuries. Brain, Vitals and Groin cannot be targeted. Most foes cannot slam or grapple you (GM's decision). Do not bleed. Unaffected by blood-borne toxins. Immune to attacks that rely on cutting off blood to part of your body. Impaling and piercing attacks of any size never do more than 1 HP of injury, regardless of penetrating damage. Other attacks never do more than 2 HP of injury. Exception: Area-effect, cone, and explosion attacks cause normal injury",
+									"cost_adj": "100",
 									"disabled": true
 								},
 								{
 									"id": "mxGKWnxe_mFOxW2FL",
 									"name": "Homogenous",
 									"reference": "B60",
-									"notes": "Altered wound modifiers: imp \u0026 pi++ are x1/2, pi+ is x1/3, pi is x1/5, pi- is x1/10",
-									"cost": 40,
-									"cost_type": "points",
+									"local_notes": "Altered wound modifiers: imp \u0026 pi++ are x1/2, pi+ is x1/3, pi is x1/5, pi- is x1/10",
+									"cost_adj": "40",
 									"disabled": true
 								},
 								{
 									"id": "m_l-ty3IL5mS9h0kL",
 									"name": "No Blood",
 									"reference": "B61",
-									"notes": "Do not bleed, unaffected by blood-borne toxins, immune to attacks that rely on cutting off blood to part of your body",
-									"cost": 5,
-									"cost_type": "points",
+									"local_notes": "Do not bleed, unaffected by blood-borne toxins, immune to attacks that rely on cutting off blood to part of your body",
+									"cost_adj": "5",
 									"disabled": true
 								},
 								{
 									"id": "mOYMZGubp5o35Zluy",
 									"name": "No Brain",
 									"reference": "B61",
-									"notes": "Brain cannot be targeted. Blows to the skull or eye are treated like blows to the face, except that eye injury can still cripple the eye",
-									"cost": 5,
-									"cost_type": "points",
+									"local_notes": "Brain cannot be targeted. Blows to the skull or eye are treated like blows to the face, except that eye injury can still cripple the eye",
+									"cost_adj": "5",
 									"disabled": true
 								},
 								{
 									"id": "mftBYeARfqH10iMQ_",
 									"name": "No Eyes",
 									"reference": "B61",
-									"notes": "Eyes may not be targeted. Immune to blinding attacks",
-									"cost": 5,
-									"cost_type": "points",
+									"local_notes": "Eyes may not be targeted. Immune to blinding attacks",
+									"cost_adj": "5",
 									"disabled": true
 								},
 								{
 									"id": "mNcpiYvTsoXHevqTT",
 									"name": "No Head",
 									"reference": "B61",
-									"notes": "Skull, Brain and Face cannot be targeted",
-									"cost": 7,
-									"cost_type": "points",
+									"local_notes": "Skull, Brain and Face cannot be targeted",
+									"cost_adj": "7",
 									"disabled": true
 								},
 								{
 									"id": "mmeO4OOQBb8yavlij",
 									"name": "No Neck",
 									"reference": "B61",
-									"notes": "Neck may not be targeted and cannot be decapitated, choked or strangled",
-									"cost": 5,
-									"cost_type": "points"
+									"local_notes": "Neck may not be targeted and cannot be decapitated, choked or strangled",
+									"cost_adj": "5"
 								},
 								{
 									"id": "mn6Hn_4lVkHT1uPhQ",
 									"name": "No Vitals",
 									"reference": "B61",
-									"notes": "Attacks to the Vitals or Groin are treated as attacks to the Torso",
-									"cost": 5,
-									"cost_type": "points",
+									"local_notes": "Attacks to the Vitals or Groin are treated as attacks to the Torso",
+									"cost_adj": "5",
 									"disabled": true
 								},
 								{
 									"id": "myi11qfwpBg8J7mnJ",
 									"name": "Unliving",
 									"reference": "B61",
-									"notes": "Altered wound modifiers: imp \u0026 pi++ are x1, pi+ is x1/2, pi is x1/3, pi- is x1/5",
-									"cost": 20,
-									"cost_type": "points",
+									"local_notes": "Altered wound modifiers: imp \u0026 pi++ are x1, pi+ is x1/2, pi is x1/3, pi- is x1/5",
+									"cost_adj": "20",
 									"disabled": true
 								}
 							],
@@ -330,16 +325,16 @@
 									"id": "me8sXtNn7WE514EeF",
 									"name": "Cyclic",
 									"reference": "B103",
-									"notes": "1 sec",
-									"cost": 100,
+									"local_notes": "1 sec",
+									"cost_adj": "100%",
 									"levels": 1
 								},
 								{
 									"id": "meUHzvR9idCsPcygX",
 									"name": "Cyclic",
 									"reference": "B103",
-									"notes": "10 sec",
-									"cost": 50,
+									"local_notes": "10 sec",
+									"cost_adj": "50%",
 									"levels": 1,
 									"disabled": true
 								},
@@ -347,8 +342,8 @@
 									"id": "my-PcJTv_pUlAf3xs",
 									"name": "Cyclic",
 									"reference": "B103",
-									"notes": "1 min",
-									"cost": 40,
+									"local_notes": "1 min",
+									"cost_adj": "40%",
 									"levels": 1,
 									"disabled": true
 								},
@@ -356,8 +351,8 @@
 									"id": "mRhwTU-mkNEYFcZ8I",
 									"name": "Cyclic",
 									"reference": "B103",
-									"notes": "1 hr",
-									"cost": 20,
+									"local_notes": "1 hr",
+									"cost_adj": "20%",
 									"levels": 1,
 									"disabled": true
 								},
@@ -365,8 +360,8 @@
 									"id": "mQT4dvZPft5paZvVE",
 									"name": "Cyclic",
 									"reference": "B103",
-									"notes": "1 day",
-									"cost": 10,
+									"local_notes": "1 day",
+									"cost_adj": "10%",
 									"levels": 1,
 									"disabled": true
 								},
@@ -374,8 +369,8 @@
 									"id": "mfBQ803gH82DE-YOg",
 									"name": "Cyclic",
 									"reference": "B103",
-									"notes": "1 sec; Resistible",
-									"cost": 50,
+									"local_notes": "1 sec; Resistible",
+									"cost_adj": "50%",
 									"levels": 1,
 									"disabled": true
 								},
@@ -383,8 +378,8 @@
 									"id": "meSEje9I_LqLo_Vbn",
 									"name": "Cyclic",
 									"reference": "B103",
-									"notes": "10 sec; Resistible",
-									"cost": 25,
+									"local_notes": "10 sec; Resistible",
+									"cost_adj": "25%",
 									"levels": 1,
 									"disabled": true
 								},
@@ -392,8 +387,8 @@
 									"id": "mDAKAxdwu2KCs8m2X",
 									"name": "Cyclic",
 									"reference": "B103",
-									"notes": "1 min; Resistible",
-									"cost": 20,
+									"local_notes": "1 min; Resistible",
+									"cost_adj": "20%",
 									"levels": 1,
 									"disabled": true
 								},
@@ -401,8 +396,8 @@
 									"id": "mBjNMCW9gae8S3rBg",
 									"name": "Cyclic",
 									"reference": "B103",
-									"notes": "1 hr; Resistible",
-									"cost": 10,
+									"local_notes": "1 hr; Resistible",
+									"cost_adj": "10%",
 									"levels": 1,
 									"disabled": true
 								},
@@ -410,8 +405,8 @@
 									"id": "m_MTA1FBq4j2aV_nl",
 									"name": "Cyclic",
 									"reference": "B103",
-									"notes": "1 day; Resistible",
-									"cost": 5,
+									"local_notes": "1 day; Resistible",
+									"cost_adj": "5%",
 									"levels": 1,
 									"disabled": true
 								},
@@ -419,31 +414,31 @@
 									"id": "mrXUp58u7KBkK2kv1",
 									"name": "Contagious",
 									"reference": "B103",
-									"notes": "Mildly",
-									"cost": 20,
+									"local_notes": "Mildly",
+									"cost_adj": "20%",
 									"disabled": true
 								},
 								{
 									"id": "mf93DfqGkJSXokJg9",
 									"name": "Contagious",
 									"reference": "B103",
-									"notes": "Highly",
-									"cost": 50,
+									"local_notes": "Highly",
+									"cost_adj": "50%",
 									"disabled": true
 								},
 								{
 									"id": "mnd-PGlRQW2J7XQ3n",
 									"name": "Double Blunt Trauma",
 									"reference": "B104",
-									"notes": "1HP per 10 dmg",
-									"cost": 20,
+									"local_notes": "1HP per 10 dmg",
+									"cost_adj": "20%",
 									"disabled": true
 								},
 								{
 									"id": "m1hXjv1mOrx60td4j",
 									"name": "Explosion",
 									"reference": "B104",
-									"cost": 50,
+									"cost_adj": "50%",
 									"levels": 1,
 									"disabled": true
 								},
@@ -451,7 +446,7 @@
 									"id": "m6JMbwuxpsKNACdVV",
 									"name": "Fragmentation",
 									"reference": "B104",
-									"cost": 15,
+									"cost_adj": "15%",
 									"levels": 1,
 									"disabled": true
 								},
@@ -459,8 +454,8 @@
 									"id": "mGDBKpU83syYak9sU",
 									"name": "Fragmentation",
 									"reference": "B104",
-									"notes": "Hot",
-									"cost": 15,
+									"local_notes": "Hot",
+									"cost_adj": "15%",
 									"levels": 1,
 									"disabled": true
 								},
@@ -468,98 +463,98 @@
 									"id": "mtyEK-VuKq3xbn9rD",
 									"name": "Radiation",
 									"reference": "B104",
-									"cost": 100,
+									"cost_adj": "100%",
 									"disabled": true
 								},
 								{
 									"id": "mRZlaDdEYlodfvrJB",
 									"name": "Surge",
 									"reference": "B104",
-									"cost": 20,
+									"cost_adj": "20%",
 									"disabled": true
 								},
 								{
 									"id": "mSDoeOtn5p0hQo10n",
 									"name": "Armor Divisor",
 									"reference": "B102",
-									"notes": "2",
-									"cost": 50,
+									"local_notes": "2",
+									"cost_adj": "50%",
 									"disabled": true
 								},
 								{
 									"id": "mnIgI0k0jKWR22tZ0",
 									"name": "Armor Divisor",
 									"reference": "B102",
-									"notes": "3",
-									"cost": 100,
+									"local_notes": "3",
+									"cost_adj": "100%",
 									"disabled": true
 								},
 								{
 									"id": "mytehIt5q538gtiM2",
 									"name": "Armor Divisor",
 									"reference": "B102",
-									"notes": "5",
-									"cost": 150,
+									"local_notes": "5",
+									"cost_adj": "150%",
 									"disabled": true
 								},
 								{
 									"id": "mgSfvdEzTGSPATAlQ",
 									"name": "Armor Divisor",
 									"reference": "B102",
-									"notes": "10",
-									"cost": 200,
+									"local_notes": "10",
+									"cost_adj": "200%",
 									"disabled": true
 								},
 								{
 									"id": "mnTDxDCjD1yaWx5oG",
 									"name": "Side Effect",
 									"reference": "B109",
-									"notes": "@Effect@",
+									"local_notes": "@Effect@",
 									"disabled": true
 								},
 								{
 									"id": "muAHN5YD2RzayEAIL",
 									"name": "Symptoms",
 									"reference": "B109",
-									"notes": "@Effect@",
+									"local_notes": "@Effect@",
 									"disabled": true
 								},
 								{
 									"id": "mB3eBZuyXNARGvfxS",
 									"name": "Armor Divisor",
 									"reference": "B110",
-									"notes": "0.5",
-									"cost": -30,
+									"local_notes": "0.5",
+									"cost_adj": "-30%",
 									"disabled": true
 								},
 								{
 									"id": "m1kKmrMuHJS1MzMli",
 									"name": "Armor Divisor",
 									"reference": "B110",
-									"notes": "0.2",
-									"cost": -50,
+									"local_notes": "0.2",
+									"cost_adj": "-50%",
 									"disabled": true
 								},
 								{
 									"id": "mxVUKU5XNVW9x__Tk",
 									"name": "Armor Divisor",
 									"reference": "B110",
-									"notes": "0.1",
-									"cost": -70,
+									"local_notes": "0.1",
+									"cost_adj": "-70%",
 									"disabled": true
 								},
 								{
 									"id": "mjmu7Ty9Q-wpGJIKY",
 									"name": "No Wounding",
 									"reference": "B111",
-									"cost": -50,
+									"cost_adj": "-50%",
 									"disabled": true
 								},
 								{
 									"id": "m1B2v487tg3O3xDA8",
 									"name": "Incendiary",
 									"reference": "B104",
-									"cost": 10,
+									"cost_adj": "10%",
 									"disabled": true
 								}
 							],
@@ -567,9 +562,10 @@
 							"weapons": [
 								{
 									"id": "WRx3qSYWJ4k4FTax-",
+									"sv": 1,
 									"damage": {
 										"type": "tox",
-										"base": "1d"
+										"base_leveled": "1d"
 									},
 									"accuracy": "3",
 									"range": "10/100",
@@ -592,20 +588,26 @@
 										}
 									],
 									"calc": {
-										"damage": "1d tox"
+										"damage": "1d per level  tox"
 									}
 								}
 							],
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 8
+								"points": 8,
+								"current_level": 1
 							}
 						},
 						{
 							"id": "tNVJfiacCp_XmWpX1",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "t6p_KdmzfBCpkYoyn"
+							},
 							"name": "Metabolism Control",
-							"reference": "B68",
+							"reference": "B68,P60",
 							"tags": [
 								"Advantage",
 								"Physical"
@@ -615,13 +617,13 @@
 									"id": "m6hvXCk528olbtAiO",
 									"name": "Hibernation",
 									"reference": "B68",
-									"cost": -60
+									"cost_adj": "-60%"
 								},
 								{
 									"id": "miObL0JNGcQo15Id0",
-									"name": "Maestry",
+									"name": "Mastery",
 									"reference": "P60",
-									"cost": 40,
+									"cost_adj": "40%",
 									"disabled": true
 								}
 							],
@@ -629,7 +631,8 @@
 							"can_level": true,
 							"levels": 2,
 							"calc": {
-								"points": 4
+								"points": 4,
+								"current_level": 2
 							}
 						},
 						{
@@ -670,20 +673,20 @@
 									"id": "miLv-CK9lL_Ug1-4H",
 									"name": "Cast-Iron Stomach",
 									"reference": "B80",
-									"cost": -50
+									"cost_adj": "-50%"
 								},
 								{
 									"id": "mZmgdmVLjVf0BjY0R",
 									"name": "Food Only",
 									"reference": "B80",
-									"cost": -50,
+									"cost_adj": "-50%",
 									"disabled": true
 								},
 								{
 									"id": "mzg7NRECFDW0XoMlb",
 									"name": "Water Only",
 									"reference": "B80",
-									"cost": -50,
+									"cost_adj": "-50%",
 									"disabled": true
 								}
 							],
@@ -691,7 +694,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 1
+								"points": 1,
+								"current_level": 1
 							}
 						},
 						{
@@ -708,8 +712,7 @@
 									"id": "mqHFY9bCgwAbnyWUd",
 									"name": "No normal hearing",
 									"reference": "B89",
-									"cost": -5,
-									"cost_type": "points",
+									"cost_adj": "-5",
 									"disabled": true
 								}
 							],
@@ -731,7 +734,7 @@
 							"id": "tEJ_MhV63neRFyGsu",
 							"name": "Honesty",
 							"reference": "B138",
-							"notes": "Make a self-control roll when faced with the “need” to break unreasonable laws; if you fail, you must obey the law, whatever the consequences. If you manage to resist your urges and break the law, make a second self-control roll afterward. If you fail, you must turn yourself in to the authorities!",
+							"local_notes": "Make a self-control roll when faced with the “need” to break unreasonable laws; if you fail, you must obey the law, whatever the consequences. If you manage to resist your urges and break the law, make a second self-control roll afterward. If you fail, you must turn yourself in to the authorities!",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -763,14 +766,15 @@
 							"can_level": true,
 							"levels": 4,
 							"calc": {
-								"points": -20
+								"points": -20,
+								"current_level": 4
 							}
 						},
 						{
 							"id": "tW6yBqfhMmm8KCnxv",
 							"name": "Dependency (Sunlight)",
 							"reference": "B130",
-							"notes": "Sunlight: need at least 4 hours.per day of bright light or -I HTlhour; fatigue can only be\nrecovered when resting in the light",
+							"local_notes": "Sunlight: need at least 4 hours.per day of bright light or -I HTlhour; fatigue can only be\nrecovered when resting in the light",
 							"tags": [
 								"Disadvantage",
 								"Exotic",
@@ -781,109 +785,97 @@
 									"id": "md322LasYmztxS1XN",
 									"name": "Rarity: Rare",
 									"reference": "B130",
-									"cost": -30,
-									"cost_type": "points",
+									"cost_adj": "-30",
 									"disabled": true
 								},
 								{
 									"id": "mRPtWjl_WKvaCq-jc",
 									"name": "Rarity: Occasional",
 									"reference": "B130",
-									"cost": -20,
-									"cost_type": "points",
+									"cost_adj": "-20",
 									"disabled": true
 								},
 								{
 									"id": "mN6v5DoC1xItKec35",
 									"name": "Rarity: Common",
 									"reference": "B130",
-									"cost": -10,
-									"cost_type": "points",
+									"cost_adj": "-10",
 									"disabled": true
 								},
 								{
 									"id": "mtcO_3V9jXonFRiku",
 									"name": "Rarity: Very Common",
 									"reference": "B130",
-									"cost": -5,
-									"cost_type": "points"
+									"cost_adj": "-5"
 								},
 								{
 									"id": "mx7quzkPilueYvmCM",
 									"name": "Illegal",
 									"reference": "B130",
-									"cost": -5,
-									"cost_type": "points",
+									"cost_adj": "-5",
 									"disabled": true
 								},
 								{
 									"id": "mWJ0NBqb1xl7t2hG1",
 									"name": "Frequency: Constantly",
 									"reference": "B130",
-									"notes": "Lose 1 HP per minute without it",
-									"cost": 5,
-									"cost_type": "multiplier",
+									"local_notes": "Lose 1 HP per minute without it",
+									"cost_adj": "x5",
 									"disabled": true
 								},
 								{
 									"id": "meWspWb6dP8EgszTr",
 									"name": "Frequency: Hourly",
 									"reference": "B130",
-									"notes": "Lose 1 HP per 10 minutes after missing a hourly dose",
-									"cost": 4,
-									"cost_type": "multiplier",
+									"local_notes": "Lose 1 HP per 10 minutes after missing a hourly dose",
+									"cost_adj": "x4",
 									"disabled": true
 								},
 								{
 									"id": "mHjkJUr_bYRnzXHGO",
 									"name": "Frequency: Daily",
 									"reference": "B130",
-									"notes": "Lose 1 HP per hour after missing a daily dose",
-									"cost": 3,
-									"cost_type": "multiplier"
+									"local_notes": "Lose 1 HP per hour after missing a daily dose",
+									"cost_adj": "x3"
 								},
 								{
 									"id": "mQzDP1Mf9GpXoh4fG",
 									"name": "Frequency: Weekly",
 									"reference": "B130",
-									"notes": "Lose 1 HP per six hours after missing a weekly dose",
-									"cost": 2,
-									"cost_type": "multiplier",
+									"local_notes": "Lose 1 HP per six hours after missing a weekly dose",
+									"cost_adj": "x2",
 									"disabled": true
 								},
 								{
 									"id": "mOHCZvZ9bsP20_xeN",
 									"name": "Frequency: Monthly",
 									"reference": "B130",
-									"notes": "Lose 1 HP per day after missing a monthly dose",
-									"cost": 1,
-									"cost_type": "multiplier",
+									"local_notes": "Lose 1 HP per day after missing a monthly dose",
+									"cost_adj": "x1",
 									"disabled": true
 								},
 								{
 									"id": "mt4Ir4PWO2OirKFGY",
 									"name": "Frequency: Seasonally",
 									"reference": "B130",
-									"notes": "Lose 1 HP per 3 days after missing a seasonal dose",
-									"cost": 0.3333,
-									"cost_type": "multiplier",
+									"local_notes": "Lose 1 HP per 3 days after missing a seasonal dose",
+									"cost_adj": "x0.3333",
 									"disabled": true
 								},
 								{
 									"id": "m56c6G4aQEqaj37dm",
 									"name": "Frequency: Yearly",
 									"reference": "B130",
-									"notes": "Lose 1 HP per 2 weeks after missing a yearly dose",
-									"cost": 0.1,
-									"cost_type": "multiplier",
+									"local_notes": "Lose 1 HP per 2 weeks after missing a yearly dose",
+									"cost_adj": "x0.1",
 									"disabled": true
 								},
 								{
 									"id": "m376QE6Prwj5UoKa3",
 									"name": "Aging",
 									"reference": "B130",
-									"notes": "Age 2 years for each HP lost due to this dependency",
-									"cost": 30,
+									"local_notes": "Age 2 years for each HP lost due to this dependency",
+									"cost_adj": "30%",
 									"disabled": true
 								}
 							],
@@ -895,7 +887,7 @@
 							"id": "tSrLDARAmqcB4K9GM",
 							"name": "Racial Size Modifier",
 							"reference": "B19",
-							"notes": "(Longest dimension)",
+							"local_notes": "(Longest dimension)",
 							"tags": [
 								"Physical"
 							],
@@ -903,7 +895,7 @@
 								{
 									"id": "m59EAKXmS0gYRazJr",
 									"name": "SM -10",
-									"notes": "Horizontal - 0.05 Yard; Veritical - 1.8\"",
+									"local_notes": "Horizontal - 0.05 Yard; Veritical - 1.8\"",
 									"features": [
 										{
 											"type": "attribute_bonus",
@@ -916,7 +908,7 @@
 								{
 									"id": "mGpL5_hR88ILlC041",
 									"name": "SM -09",
-									"notes": "Horizontal - 0.07 Yard; Veritical - 2.5\"",
+									"local_notes": "Horizontal - 0.07 Yard; Veritical - 2.5\"",
 									"features": [
 										{
 											"type": "attribute_bonus",
@@ -929,7 +921,7 @@
 								{
 									"id": "mLtIfmOpWxKMkzbvR",
 									"name": "SM -08",
-									"notes": "Horizontal - 0.1 Yard; Veritical - 3.5\"",
+									"local_notes": "Horizontal - 0.1 Yard; Veritical - 3.5\"",
 									"features": [
 										{
 											"type": "attribute_bonus",
@@ -942,13 +934,13 @@
 								{
 									"id": "m6JW0pAkahJ5sUNq9",
 									"name": "SM -07",
-									"notes": "Horizontal - 0.15 Yard; Veritical - 5\"",
+									"local_notes": "Horizontal - 0.15 Yard; Veritical - 5\"",
 									"disabled": true
 								},
 								{
 									"id": "mpWj_oQGpQ8O-3t7k",
 									"name": "SM -06",
-									"notes": "Horizontal - 0.2 Yard; Veritical - 7\"",
+									"local_notes": "Horizontal - 0.2 Yard; Veritical - 7\"",
 									"features": [
 										{
 											"type": "attribute_bonus",
@@ -961,7 +953,7 @@
 								{
 									"id": "mj2AJRieP2HYPFKof",
 									"name": "SM -05",
-									"notes": "Horizontal - 0.3 Yard; Veritical - 10\"",
+									"local_notes": "Horizontal - 0.3 Yard; Veritical - 10\"",
 									"features": [
 										{
 											"type": "attribute_bonus",
@@ -974,7 +966,7 @@
 								{
 									"id": "mCtoaXPmZKRpXINSF",
 									"name": "SM -04",
-									"notes": "Horizontal - 0.5 Yard; Veritical - 18\"",
+									"local_notes": "Horizontal - 0.5 Yard; Veritical - 18\"",
 									"features": [
 										{
 											"type": "attribute_bonus",
@@ -987,7 +979,7 @@
 								{
 									"id": "m4-aqIpKI7mSShb0t",
 									"name": "SM -03",
-									"notes": "Horizontal - 0.7 Yard; Veritical - 2'",
+									"local_notes": "Horizontal - 0.7 Yard; Veritical - 2'",
 									"features": [
 										{
 											"type": "attribute_bonus",
@@ -999,7 +991,7 @@
 								{
 									"id": "mpuShJUKBLJwDOuC2",
 									"name": "SM -02",
-									"notes": "Horizontal - 1 Yard; Veritical - 3'",
+									"local_notes": "Horizontal - 1 Yard; Veritical - 3'",
 									"features": [
 										{
 											"type": "attribute_bonus",
@@ -1012,7 +1004,7 @@
 								{
 									"id": "mXNIbVovDwn4tuQct",
 									"name": "SM -01",
-									"notes": "Horizontal - 1.5 Yards; Veritical - 4.5'",
+									"local_notes": "Horizontal - 1.5 Yards; Veritical - 4.5'",
 									"features": [
 										{
 											"type": "attribute_bonus",
@@ -1025,7 +1017,7 @@
 								{
 									"id": "mhnfLZJwdvFOk-Kmp",
 									"name": "SM +0",
-									"notes": "Horizontal - 2 Yards; Veritical - 6'",
+									"local_notes": "Horizontal - 2 Yards; Veritical - 6'",
 									"features": [
 										{
 											"type": "attribute_bonus",
@@ -1038,7 +1030,7 @@
 								{
 									"id": "mLAQr1Z4iXGztccXQ",
 									"name": "SM +01",
-									"notes": "Horizontal - 3 Yards; Veritical - 9'",
+									"local_notes": "Horizontal - 3 Yards; Veritical - 9'",
 									"features": [
 										{
 											"type": "attribute_bonus",
@@ -1051,7 +1043,7 @@
 								{
 									"id": "mwu6-WTGejmVRTtFD",
 									"name": "SM +02",
-									"notes": "Horizontal - 5 Yards; Veritical - 15'",
+									"local_notes": "Horizontal - 5 Yards; Veritical - 15'",
 									"features": [
 										{
 											"type": "attribute_bonus",
@@ -1064,7 +1056,7 @@
 								{
 									"id": "mM4dGghSpmDRPJ5tc",
 									"name": "SM +03",
-									"notes": "Horizontal - 7 Yards; Veritical - 21'",
+									"local_notes": "Horizontal - 7 Yards; Veritical - 21'",
 									"features": [
 										{
 											"type": "attribute_bonus",
@@ -1077,7 +1069,7 @@
 								{
 									"id": "mfOzE1l8m1GjukPdK",
 									"name": "SM +04",
-									"notes": "Horizontal - 10 Yards; Veritical - 30'",
+									"local_notes": "Horizontal - 10 Yards; Veritical - 30'",
 									"features": [
 										{
 											"type": "attribute_bonus",
@@ -1090,7 +1082,7 @@
 								{
 									"id": "mWSzO56cYNf9Jr7TQ",
 									"name": "SM +05",
-									"notes": "Horizontal - 15 Yards; Veritical - 45'",
+									"local_notes": "Horizontal - 15 Yards; Veritical - 45'",
 									"features": [
 										{
 											"type": "attribute_bonus",
@@ -1103,7 +1095,7 @@
 								{
 									"id": "mIQ0xGzSzy_rexUkb",
 									"name": "SM +06",
-									"notes": "Horizontal - 20 Yards; Veritical - 60'",
+									"local_notes": "Horizontal - 20 Yards; Veritical - 60'",
 									"features": [
 										{
 											"type": "attribute_bonus",
@@ -1116,7 +1108,7 @@
 								{
 									"id": "mSodXUqTYRwVxwHfq",
 									"name": "SM +07",
-									"notes": "Horizontal - 30 Yards; Veritical - 90'",
+									"local_notes": "Horizontal - 30 Yards; Veritical - 90'",
 									"features": [
 										{
 											"type": "attribute_bonus",
@@ -1129,7 +1121,7 @@
 								{
 									"id": "mUS3_67gjLkXCWcNd",
 									"name": "SM +08",
-									"notes": "Horizontal - 50 Yards; Veritical - 150'",
+									"local_notes": "Horizontal - 50 Yards; Veritical - 150'",
 									"features": [
 										{
 											"type": "attribute_bonus",
@@ -1142,7 +1134,7 @@
 								{
 									"id": "mJ1xaiN5ysMJWOfDd",
 									"name": "SM +09",
-									"notes": "Horizontal - 70 Yards; Veritical - 210'",
+									"local_notes": "Horizontal - 70 Yards; Veritical - 210'",
 									"features": [
 										{
 											"type": "attribute_bonus",
@@ -1155,7 +1147,7 @@
 								{
 									"id": "m4dZsjhov_nLu2Guq",
 									"name": "SM +10",
-									"notes": "Horizontal - 100 Yards; Veritical - 300'",
+									"local_notes": "Horizontal - 100 Yards; Veritical - 300'",
 									"features": [
 										{
 											"type": "attribute_bonus",
@@ -1168,7 +1160,7 @@
 								{
 									"id": "mZL-dsMsEzSKN8pTT",
 									"name": "SM +11",
-									"notes": "Horizontal - 150 Yards; Veritical - 450'",
+									"local_notes": "Horizontal - 150 Yards; Veritical - 450'",
 									"disabled": true
 								}
 							],
@@ -1180,7 +1172,7 @@
 							"id": "tzomlspJFqvHflVyd",
 							"name": "Pacifism: Self-Defense Only",
 							"reference": "B148",
-							"notes": "You only fight to defend yourself or those in your care, using only as much force as necessary (no pre-emptive strikes allowed!). You must do your best to discourage others from starting fights.",
+							"local_notes": "You only fight to defend yourself or those in your care, using only as much force as necessary (no pre-emptive strikes allowed!). You must do your best to discourage others from starting fights.",
 							"tags": [
 								"Disadvantage",
 								"Mental"
@@ -1190,7 +1182,7 @@
 									"id": "mFec9_eM7CNSOB8Ps",
 									"name": "Species-Specific",
 									"reference": "UT32",
-									"cost": -80,
+									"cost_adj": "-80%",
 									"disabled": true
 								}
 							],
@@ -1212,7 +1204,7 @@
 							"id": "tuvfymCWUoo7267xi",
 							"name": "Mind Shield",
 							"reference": "PSI66",
-							"notes": "Sense and defense ability.You have a mental shield protecting you. ",
+							"local_notes": "Sense and defense ability.You have a mental shield protecting you. ",
 							"tags": [
 								"Mental",
 								"Psionics",
@@ -1224,7 +1216,7 @@
 									"id": "mw2VvTzkjnUJQa3nM",
 									"name": "Feedback",
 									"reference": "PSI67",
-									"cost": -25,
+									"cost_adj": "-25%",
 									"disabled": true
 								}
 							],
@@ -1232,14 +1224,15 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 4
+								"points": 4,
+								"current_level": 1
 							}
 						},
 						{
 							"id": "tP4T2exHrcg7TyVS2",
 							"name": "Pyrokinesis",
 							"reference": "PSI56",
-							"notes": "Telekinesis ability. You can increase temperatures.",
+							"local_notes": "Telekinesis ability. You can increase temperatures.",
 							"tags": [
 								"Mental",
 								"Psionics",
@@ -1249,23 +1242,123 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 14
+								"points": 14,
+								"current_level": 1
 							}
 						},
 						{
-							"id": "tIJO-ukisN3zbAlhz",
+							"id": "TC6H44bG8G2f8P6Gi",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Psionics/Psionics Traits.adq",
+								"id": "TW6J79gSfnUOz3jvo"
+							},
 							"name": "Telekinetic Control",
 							"reference": "PSI54",
-							"notes": "Telekinesis ability. Unified telekinetic abilities.",
+							"local_notes": "Telekinesis ability. Unified telekinetic abilities.",
 							"tags": [
 								"Mental",
 								"Psionics",
 								"Psychokinesis",
 								"Telekinesis"
 							],
-							"points_per_level": 8,
-							"can_level": true,
-							"levels": 1,
+							"children": [
+								{
+									"id": "t925Ot-54u7L1bdv6",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "tLVBokgcrQIUNKxpD"
+									},
+									"name": "Telekinesis",
+									"reference": "B92,P82,PSI17",
+									"tags": [
+										"Advantage",
+										"Exotic",
+										"Mental",
+										"Physical"
+									],
+									"replacements": {
+										"Attribute": "IQ",
+										"Attribute DX, IQ, or HT": "IQ"
+									},
+									"modifiers": [
+										{
+											"id": "m-lKRCT4ZI_C_T1Ub",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+												"id": "m6a1aTfBRAaUvv1sr"
+											},
+											"name": "Based on @Attribute@",
+											"reference": "B102",
+											"local_notes": "Must manually alter advantage for Attribute chosen",
+											"cost_adj": "20%"
+										},
+										{
+											"id": "mTP-QbRj2uAJVW8-d",
+											"name": "Cannot Affect Self",
+											"reference": "PSI17",
+											"cost_adj": "-20%"
+										},
+										{
+											"id": "mFHpLrE6bJSYHIPV3",
+											"name": "Cannot Punch",
+											"reference": "PSI17",
+											"cost_adj": "-10%"
+										},
+										{
+											"id": "mf7QLW8G4NvY6Maoi",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Power Ups/Power Ups 4 Enhancements Enhancement Modifiers.adm",
+												"id": "muVc5tb58HNp8GjPZ"
+											},
+											"name": "Increased Range, LOS",
+											"reference": "PU4:15",
+											"local_notes": "See book for level required",
+											"cost_adj": "10%",
+											"levels": 7
+										},
+										{
+											"id": "mT0WlMSakvFw58s2d",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Powers/Powers Modifiers.adm",
+												"id": "mmMw_n5pEdOb09BQb"
+											},
+											"name": "Psionic",
+											"reference": "P28",
+											"local_notes": "Has anti power, and technological countermeasures",
+											"cost_adj": "-10%"
+										},
+										{
+											"id": "mF9ZnyT3ufD7dGXCh",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Power Ups/Power Ups 8 Limitations Limitation Modifiers.adm",
+												"id": "mCD27yfxzVhAdITOD"
+											},
+											"name": "Requires (@Attribute DX, IQ, or HT@) Roll",
+											"reference": "PU8:17",
+											"cost_adj": "-10%"
+										},
+										{
+											"id": "mbSY8sMUwiL-i2J4I",
+											"name": "Includes TK Bullet at Level/3, TK Crush at Level/3 and Levitation at Level-5",
+											"cost_adj": "20%",
+											"use_level_from_trait": true
+										}
+									],
+									"points_per_level": 5,
+									"can_level": true,
+									"levels": 1,
+									"calc": {
+										"points": 8,
+										"current_level": 1
+									}
+								}
+							],
 							"calc": {
 								"points": 8
 							}
@@ -1274,7 +1367,7 @@
 							"id": "te5qettF5XZ_JBTxH",
 							"name": "Telereceive",
 							"reference": "PSI58",
-							"notes": "Communication ability. You can read another person's thoughts. ",
+							"local_notes": "Communication ability. You can read another person's thoughts. ",
 							"tags": [
 								"Communication",
 								"Mental",
@@ -1285,50 +1378,44 @@
 								{
 									"id": "mxKiOQfYafkzyEw8M",
 									"name": "Telereceive_1",
-									"notes": "Skin-to-skin contact",
-									"cost": 21,
-									"cost_type": "points"
+									"local_notes": "Skin-to-skin contact",
+									"cost_adj": "21"
 								},
 								{
 									"id": "mMlhuA52Jzj7XWaX6",
 									"name": "Telereceive_2",
-									"notes": "Any touch will suffice",
-									"cost": 36,
-									"cost_type": "points",
+									"local_notes": "Any touch will suffice",
+									"cost_adj": "36",
 									"disabled": true
 								},
 								{
 									"id": "mQUxunUYwTl3csNzr",
 									"name": "Telereceive_3",
-									"notes": "Telereceive at range; -1 penalty/yard distance",
-									"cost": 42,
-									"cost_type": "points",
+									"local_notes": "Telereceive at range; -1 penalty/yard distance",
+									"cost_adj": "42",
 									"disabled": true
 								},
 								{
 									"id": "ms26ymTW5Tmunwx-V",
 									"name": "Telereceive_4",
 									"reference": "BX550",
-									"notes": "Use range penalties p. B550",
-									"cost": 45,
-									"cost_type": "points",
+									"local_notes": "Use range penalties p. B550",
+									"cost_adj": "45",
 									"disabled": true
 								},
 								{
 									"id": "mD3btCEo507qzKN9P",
 									"name": "Telereceive_5",
 									"reference": "B241",
-									"notes": "Use long-distance modifiers p. B241",
-									"cost": 60,
-									"cost_type": "points",
+									"local_notes": "Use long-distance modifiers p. B241",
+									"cost_adj": "60",
 									"disabled": true
 								},
 								{
 									"id": "mvQEfHM_ZcXV5QQ2R",
 									"name": "Telereceive_6",
-									"notes": "No penalty for range",
-									"cost": 75,
-									"cost_type": "points",
+									"local_notes": "No penalty for range",
+									"cost_adj": "75",
 									"disabled": true
 								}
 							],
@@ -1340,7 +1427,7 @@
 							"id": "ttyHQl0hSRQ3aQgyN",
 							"name": "Telesend",
 							"reference": "PSI60",
-							"notes": "Communication ability. You can read project your thoughts into another's mind. ",
+							"local_notes": "Communication ability. You can read project your thoughts into another's mind. ",
 							"tags": [
 								"Communication",
 								"Mental",
@@ -1351,50 +1438,44 @@
 								{
 									"id": "mby7OtY6kBN_9CZdd",
 									"name": "Telesend_1",
-									"notes": "Skin-to-skin contact",
-									"cost": 9,
-									"cost_type": "points"
+									"local_notes": "Skin-to-skin contact",
+									"cost_adj": "9"
 								},
 								{
 									"id": "mlZQQTApfvLL5OBlG",
 									"name": "Telesend_2",
-									"notes": "Any touch will suffice",
-									"cost": 18,
-									"cost_type": "points",
+									"local_notes": "Any touch will suffice",
+									"cost_adj": "18",
 									"disabled": true
 								},
 								{
 									"id": "mmfJ_-YrPjRTAp9sw",
 									"name": "Telesend_3",
-									"notes": "Telesend at range; -1 penalty/yard distance",
-									"cost": 21,
-									"cost_type": "points",
+									"local_notes": "Telesend at range; -1 penalty/yard distance",
+									"cost_adj": "21",
 									"disabled": true
 								},
 								{
 									"id": "mYVrWn6Q13Q93gTsI",
 									"name": "Telesend_4",
 									"reference": "BX550",
-									"notes": "Use range penalties p. B550",
-									"cost": 24,
-									"cost_type": "points",
+									"local_notes": "Use range penalties p. B550",
+									"cost_adj": "24",
 									"disabled": true
 								},
 								{
 									"id": "mR2lsfTrzklB5Eyws",
 									"name": "Telesend_5",
 									"reference": "B241",
-									"notes": "Use long-distance modifiers p. B241",
-									"cost": 27,
-									"cost_type": "points",
+									"local_notes": "Use long-distance modifiers p. B241",
+									"cost_adj": "27",
 									"disabled": true
 								},
 								{
 									"id": "m2gOWk4mCPsuYCHsk",
 									"name": "Telesend_6",
-									"notes": "No penalty for range",
-									"cost": 42,
-									"cost_type": "points",
+									"local_notes": "No penalty for range",
+									"cost_adj": "42",
 									"disabled": true
 								}
 							],
@@ -1415,7 +1496,7 @@
 							"id": "tHhj4AiLSvyzAqMr_",
 							"name": "Attentive",
 							"reference": "B163",
-							"notes": "+1 bonus when working on lengthy tasks, but -3 to notice any important interruption",
+							"local_notes": "+1 bonus when working on lengthy tasks, but -3 to notice any important interruption",
 							"tags": [
 								"Mental",
 								"Quirk"
@@ -1509,7 +1590,12 @@
 					"points": 1
 				},
 				{
-					"id": "s6j6iT0dAgtiK9TGE",
+					"id": "sBQJEEvi_rrfRSFMp",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Psionics/Psionics Skills.skl",
+						"id": "sgGi8eYfH712r-OTz"
+					},
 					"name": "Telekinetic Control",
 					"reference": "PSI54",
 					"tags": [
@@ -1533,11 +1619,19 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "Telekinetic Control"
+									"qualifier": "Telekinesis"
 								},
 								"level": {
 									"compare": "at_least",
 									"qualifier": 1
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "Telekinetic Control"
 								}
 							}
 						]

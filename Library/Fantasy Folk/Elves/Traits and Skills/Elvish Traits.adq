@@ -5,7 +5,7 @@
 			"id": "tfKNwKM8Ars2G2gfE",
 			"name": "Attribute Substitution (Innate Attack based on Perception)",
 			"reference": "FFE17",
-			"notes": "@Innate Attack specialty@",
+			"local_notes": "@Innate Attack specialty@",
 			"tags": [
 				"Mental",
 				"Perk"
@@ -19,7 +19,7 @@
 			"id": "tAOleU4El-Zl3Tra7",
 			"name": "Code of Honor (Elven)",
 			"reference": "FFE18",
-			"notes": "Never allow needless harm to trees (“coral reefs,” for sea elves) or animals, and always seek to live with elegance and style. The world should be more beautiful and full of life for your efforts.",
+			"local_notes": "Never allow needless harm to trees (“coral reefs,” for sea elves) or animals, and always seek to live with elegance and style. The world should be more beautiful and full of life for your efforts.",
 			"tags": [
 				"Disadvantage",
 				"Mental"
@@ -43,111 +43,99 @@
 					"id": "mNDyspMq461lWKwBi",
 					"name": "Rarity: Rare",
 					"reference": "B130",
-					"cost": -30,
-					"cost_type": "points",
+					"cost_adj": "-30",
 					"disabled": true
 				},
 				{
 					"id": "mf79bJq_3eknMkmC9",
 					"name": "Rarity: Occasional",
 					"reference": "B130",
-					"cost": -20,
-					"cost_type": "points",
+					"cost_adj": "-20",
 					"disabled": true
 				},
 				{
 					"id": "m-gikTJXTeiu2LTAu",
 					"name": "Rarity: Common",
 					"reference": "B130",
-					"cost": -10,
-					"cost_type": "points",
+					"cost_adj": "-10",
 					"disabled": true
 				},
 				{
 					"id": "mJFY33VppZpjuBYyh",
 					"name": "Rarity: Very Common",
 					"reference": "B130",
-					"cost": -5,
-					"cost_type": "points",
+					"cost_adj": "-5",
 					"disabled": true
 				},
 				{
 					"id": "mtXJSGl4p-Ax_v1O7",
 					"name": "Illegal",
 					"reference": "B130",
-					"cost": -5,
-					"cost_type": "points",
+					"cost_adj": "-5",
 					"disabled": true
 				},
 				{
 					"id": "mI6ArhrT0J9Mfr2i9",
 					"name": "Frequency: Constantly",
 					"reference": "B130",
-					"notes": "Lose 1 HP per minute without it",
-					"cost": 5,
-					"cost_type": "multiplier",
+					"local_notes": "Lose 1 HP per minute without it",
+					"cost_adj": "x5",
 					"disabled": true
 				},
 				{
 					"id": "mVwk6zhWH4OgBHhPL",
 					"name": "Frequency: Hourly",
 					"reference": "B130",
-					"notes": "Lose 1 HP per 10 minutes after missing a hourly dose",
-					"cost": 4,
-					"cost_type": "multiplier",
+					"local_notes": "Lose 1 HP per 10 minutes after missing a hourly dose",
+					"cost_adj": "x4",
 					"disabled": true
 				},
 				{
 					"id": "mMRxzEICRSElL6E9W",
 					"name": "Frequency: Daily",
 					"reference": "B130",
-					"notes": "Lose 1 HP per hour after missing a daily dose",
-					"cost": 3,
-					"cost_type": "multiplier",
+					"local_notes": "Lose 1 HP per hour after missing a daily dose",
+					"cost_adj": "x3",
 					"disabled": true
 				},
 				{
 					"id": "m9V7Xlgpdf91qqz3T",
 					"name": "Frequency: Weekly",
 					"reference": "B130",
-					"notes": "Lose 1 HP per six hours after missing a weekly dose",
-					"cost": 2,
-					"cost_type": "multiplier",
+					"local_notes": "Lose 1 HP per six hours after missing a weekly dose",
+					"cost_adj": "x2",
 					"disabled": true
 				},
 				{
 					"id": "mMWYFL06VFIOpzPjz",
 					"name": "Frequency: Monthly",
 					"reference": "B130",
-					"notes": "Lose 1 HP per day after missing a monthly dose",
-					"cost": 1,
-					"cost_type": "multiplier",
+					"local_notes": "Lose 1 HP per day after missing a monthly dose",
+					"cost_adj": "x1",
 					"disabled": true
 				},
 				{
 					"id": "mWZc6MvbB1XEuHijd",
 					"name": "Frequency: Seasonally",
 					"reference": "B130",
-					"notes": "Lose 1 HP per 3 days after missing a seasonal dose",
-					"cost": 0.3333,
-					"cost_type": "multiplier",
+					"local_notes": "Lose 1 HP per 3 days after missing a seasonal dose",
+					"cost_adj": "x0.3333",
 					"disabled": true
 				},
 				{
 					"id": "mCH2i6l-ryWNU_qoJ",
 					"name": "Frequency: Yearly",
 					"reference": "B130",
-					"notes": "Lose 1 HP per 2 weeks after missing a yearly dose",
-					"cost": 0.1,
-					"cost_type": "multiplier",
+					"local_notes": "Lose 1 HP per 2 weeks after missing a yearly dose",
+					"cost_adj": "x0.1",
 					"disabled": true
 				},
 				{
 					"id": "mAhbuhl1c737jCDmI",
 					"name": "Aging",
 					"reference": "B130",
-					"notes": "Age 2 years for each HP lost due to this dependency",
-					"cost": 30,
+					"local_notes": "Age 2 years for each HP lost due to this dependency",
+					"cost_adj": "30%",
 					"disabled": true
 				}
 			],
@@ -166,14 +154,15 @@
 			"can_level": true,
 			"levels": 1,
 			"calc": {
-				"points": 0
+				"points": 0,
+				"current_level": 1
 			}
 		},
 		{
 			"id": "ti9PNCwNgEV9sWqsJ",
 			"name": "Elven Gear",
 			"reference": "FFE17",
-			"notes": "10% off final price of gear qualified as \"Elven\" (GM's decision)",
+			"local_notes": "10% off final price of gear qualified as \"Elven\" (GM's decision)",
 			"tags": [
 				"Perk",
 				"Social"
@@ -187,7 +176,7 @@
 			"id": "t40jTOx9d9SlKZ-g7",
 			"name": "Passing Appearance (Androgynous)",
 			"reference": "FFE17",
-			"notes": "Looks don't trigger intolerance or bias against your sex",
+			"local_notes": "Looks don't trigger intolerance or bias against your sex",
 			"tags": [
 				"Perk",
 				"Physical"
@@ -201,7 +190,7 @@
 			"id": "t8Ffx-_17095ps1bX",
 			"name": "Minor Claustrophobia",
 			"reference": "FFE19",
-			"notes": "Applies if no indoor plants or windows to see the outside",
+			"local_notes": "Applies if no indoor plants or windows to see the outside",
 			"tags": [
 				"Mental",
 				"Quirk"
@@ -333,18 +322,74 @@
 			"can_level": true,
 			"levels": 1,
 			"calc": {
-				"points": 5
+				"points": 5,
+				"current_level": 1
 			}
 		},
 		{
-			"id": "tU1jdpapbjmWMAeq4",
+			"id": "tCfUqfJ8YelOSeTu2",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Power Ups/Power Ups Traits.adq",
+				"id": "tmcxLSlmTsms7d0wG"
+			},
 			"name": "Talent (Forest Guardian)",
-			"reference": "FFE18",
-			"notes": "(Elves only)",
+			"reference": "PU3:10, DF3:7, DFA44, FFE18",
 			"tags": [
 				"Advantage",
+				"Exotic",
 				"Mental",
+				"Supernatural",
 				"Talent"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "ends_with",
+							"qualifier": "Elf"
+						}
+					}
+				]
+			},
+			"modifiers": [
+				{
+					"id": "MO0CzFu9WbgcZbonM",
+					"name": "Benefits",
+					"children": [
+						{
+							"id": "mjrYUUFut-J4S1zr9",
+							"name": "Reaction Bonus",
+							"use_level_from_trait": true,
+							"features": [
+								{
+									"type": "reaction_bonus",
+									"situation": "From druids, Faeries, and bunnies.",
+									"amount": 1,
+									"per_level": true
+								}
+							]
+						},
+						{
+							"id": "mZ_8ZDCcpuPH2OEVd",
+							"name": "Alternative Benefit",
+							"use_level_from_trait": true,
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "Bonus to notice intruders, etc in woodland where you've lived from 6-level months.",
+									"amount": 1,
+									"per_level": true
+								}
+							],
+							"disabled": true
+						}
+					]
+				}
 			],
 			"points_per_level": 5,
 			"features": [
@@ -405,18 +450,13 @@
 					},
 					"amount": 1,
 					"per_level": true
-				},
-				{
-					"type": "reaction_bonus",
-					"situation": "from druids, faeries and bunnies",
-					"amount": 1,
-					"per_level": true
 				}
 			],
 			"can_level": true,
 			"levels": 1,
 			"calc": {
-				"points": 5
+				"points": 5,
+				"current_level": 1
 			}
 		},
 		{
@@ -503,7 +543,8 @@
 			"can_level": true,
 			"levels": 1,
 			"calc": {
-				"points": 5
+				"points": 5,
+				"current_level": 1
 			}
 		},
 		{
@@ -520,15 +561,14 @@
 					"id": "mA4_RmEzItNKa21HO",
 					"name": "Unstable on solid ground",
 					"reference": "B93",
-					"cost": -5,
-					"cost_type": "points",
+					"cost_adj": "-5",
 					"disabled": true
 				},
 				{
 					"id": "mz9S9zrpyrkgbxunN",
 					"name": "Active",
 					"reference": "P84",
-					"cost": 300,
+					"cost_adj": "300%",
 					"disabled": true
 				}
 			],
@@ -541,7 +581,7 @@
 			"id": "t9Oew3smJi6NOur0c",
 			"name": "Terraphobia (Ground)",
 			"reference": "FFE19",
-			"notes": "You are afraid of the ground, and are uncomfortable even seeing it.  If there's a chance of an actual fall from height, self-control rolls are at -5.",
+			"local_notes": "You are afraid of the ground, and are uncomfortable even seeing it.  If there's a chance of an actual fall from height, self-control rolls are at -5.",
 			"tags": [
 				"Disadvantage",
 				"Mental"
@@ -584,7 +624,7 @@
 			"id": "t0uhuCo6SHIAwocrb",
 			"name": "Tree Walking",
 			"reference": "FFE18",
-			"notes": "Can use full Move over the tops of trees",
+			"local_notes": "Can use full Move over the tops of trees",
 			"tags": [
 				"Advantage",
 				"Exotic",
@@ -610,7 +650,7 @@
 			"id": "tPDWJPlciyMZk4Pzl",
 			"name": "Terrain Adaptation (Clouds)",
 			"reference": "B93,P83",
-			"notes": "No DX or Move penalty on magically firm but bumpy clouds",
+			"local_notes": "No DX or Move penalty on magically firm but bumpy clouds",
 			"tags": [
 				"Advantage",
 				"Exotic",

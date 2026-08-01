@@ -30,7 +30,8 @@
 					"can_level": true,
 					"levels": 1,
 					"calc": {
-						"points": -20
+						"points": -20,
+						"current_level": 1
 					}
 				},
 				{
@@ -54,7 +55,8 @@
 					"can_level": true,
 					"levels": 2,
 					"calc": {
-						"points": 20
+						"points": 20,
+						"current_level": 2
 					}
 				},
 				{
@@ -75,7 +77,7 @@
 					"id": "tWiocL0zr1MWfkwdE",
 					"name": "Cultural Familiarity (Aqualish)",
 					"reference": "B23",
-					"notes": "Do not suffer the normal -3 penalty for unfamiliarity",
+					"local_notes": "Do not suffer the normal -3 penalty for unfamiliarity",
 					"tags": [
 						"Advantage",
 						"Mental"
@@ -84,15 +86,13 @@
 						{
 							"id": "mSg9XXx4ilSzNzLaa",
 							"name": "Alien",
-							"cost": 1,
-							"cost_type": "points",
+							"cost_adj": "1",
 							"disabled": true
 						},
 						{
 							"id": "mBB8E99Pcv6s-x2mb",
 							"name": "Native",
-							"cost": -1,
-							"cost_type": "points"
+							"cost_adj": "-1"
 						}
 					],
 					"base_points": 1,
@@ -114,69 +114,68 @@
 							"id": "m5ueZsFSF3OrXk_pk",
 							"name": "Gills",
 							"reference": "B49",
-							"cost": -50
+							"cost_adj": "-50%"
 						},
 						{
 							"id": "m_bBClql4mYVk4sdx",
 							"name": "Gills",
 							"reference": "B49",
-							"notes": "Suffocates in air",
-							"cost": -20,
-							"cost_type": "points",
+							"local_notes": "Suffocates in air",
+							"cost_adj": "-20",
 							"disabled": true
 						},
 						{
 							"id": "m2Qnrzu2OcKJrD3nf",
 							"name": "Oxygen Absorption",
 							"reference": "B49",
-							"cost": -25,
+							"cost_adj": "-25%",
 							"disabled": true
 						},
 						{
 							"id": "mYdmKo109utvIiO4W",
 							"name": "Oxygen Storage",
 							"reference": "B49",
-							"notes": "Can hold breath 25 times as long as normal",
-							"cost": -50,
+							"local_notes": "Can hold breath 25 times as long as normal",
+							"cost_adj": "-50%",
 							"disabled": true
 						},
 						{
 							"id": "m3X8_MlxcNc6hOiqW",
 							"name": "Oxygen Storage",
 							"reference": "B49",
-							"notes": "Can hold breath 50 times as long as normal",
-							"cost": -40,
+							"local_notes": "Can hold breath 50 times as long as normal",
+							"cost_adj": "-40%",
 							"disabled": true
 						},
 						{
 							"id": "mjj-Jo5FbVeuZ1OqI",
 							"name": "Oxygen Storage",
 							"reference": "B49",
-							"notes": "Can hold breath 100 times as long as normal",
-							"cost": -30,
+							"local_notes": "Can hold breath 100 times as long as normal",
+							"cost_adj": "-30%",
 							"disabled": true
 						},
 						{
 							"id": "mxdmeDNs5lqEMzFZ1",
 							"name": "Oxygen Storage",
 							"reference": "B49",
-							"notes": "Can hold breath 200 times as long as normal",
-							"cost": -20,
+							"local_notes": "Can hold breath 200 times as long as normal",
+							"cost_adj": "-20%",
 							"disabled": true
 						},
 						{
 							"id": "mE2Kig4kNIMar6Yz5",
 							"name": "Oxygen Storage",
 							"reference": "B49",
-							"notes": "Can hold breath 300 times as long as normal",
-							"cost": -10,
+							"local_notes": "Can hold breath 300 times as long as normal",
+							"cost_adj": "-10%",
 							"disabled": true
 						},
 						{
 							"id": "mQr7W-GZ33c1TgB6p",
 							"name": "Oxygen Combustion",
 							"reference": "B49",
-							"cost": -50,
+							"cost_adj": "-50%",
 							"disabled": true
 						}
 					],
@@ -199,76 +198,67 @@
 							"id": "m9LWBfcOyv1EjXgJJ",
 							"name": "Native",
 							"reference": "B23",
-							"cost": -6,
-							"cost_type": "points"
+							"cost_adj": "-6"
 						},
 						{
 							"id": "mbIQyGqLnuavZKb09",
 							"name": "Spoken",
 							"reference": "B24",
-							"notes": "None",
-							"cost_type": "points",
+							"local_notes": "None",
 							"disabled": true
 						},
 						{
 							"id": "mBU8BZxNUJSJEYN6U",
 							"name": "Spoken",
 							"reference": "B24",
-							"notes": "Broken",
-							"cost": 1,
-							"cost_type": "points",
+							"local_notes": "Broken",
+							"cost_adj": "1",
 							"disabled": true
 						},
 						{
 							"id": "mo3B-dO7-9YsBG75a",
 							"name": "Spoken",
 							"reference": "B24",
-							"notes": "Accented",
-							"cost": 2,
-							"cost_type": "points",
+							"local_notes": "Accented",
+							"cost_adj": "2",
 							"disabled": true
 						},
 						{
 							"id": "m4JTPNAot2_9PC1Qv",
 							"name": "Spoken",
 							"reference": "B24",
-							"notes": "Native",
-							"cost": 3,
-							"cost_type": "points"
+							"local_notes": "Native",
+							"cost_adj": "3"
 						},
 						{
 							"id": "mEh2FlDpn4BQB54by",
 							"name": "Written",
 							"reference": "B24",
-							"notes": "None",
-							"cost_type": "points",
+							"local_notes": "None",
 							"disabled": true
 						},
 						{
 							"id": "m-hIa4CLIeMVb4DoF",
 							"name": "Written",
 							"reference": "B24",
-							"notes": "Broken",
-							"cost": 1,
-							"cost_type": "points",
+							"local_notes": "Broken",
+							"cost_adj": "1",
 							"disabled": true
 						},
 						{
 							"id": "mc_S64EaxWAOpS75r",
 							"name": "Written",
 							"reference": "B24",
-							"notes": "Accented",
-							"cost": 2,
-							"cost_type": "points",
+							"local_notes": "Accented",
+							"cost_adj": "2",
 							"disabled": true
 						},
 						{
 							"id": "mq_5gnHPhbKom2JXm",
 							"name": "Written",
 							"reference": "B24",
-							"notes": "Native",
-							"cost": 3,
-							"cost_type": "points"
+							"local_notes": "Native",
+							"cost_adj": "3"
 						}
 					],
 					"calc": {
@@ -322,7 +312,8 @@
 					"can_level": true,
 					"levels": 2,
 					"calc": {
-						"points": 4
+						"points": 4,
+						"current_level": 2
 					}
 				},
 				{
@@ -367,6 +358,7 @@
 									"weapons": [
 										{
 											"id": "w5i9zlllbpmhh6_LZ",
+											"sv": 1,
 											"damage": {
 												"type": "cr",
 												"st": "thr",
@@ -399,6 +391,7 @@
 										},
 										{
 											"id": "w7Q03hnWjYnkBy1em",
+											"sv": 1,
 											"damage": {
 												"type": "cr",
 												"st": "thr",
@@ -470,7 +463,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 2
+										"points": 2,
+										"current_level": 1
 									}
 								}
 							],
@@ -494,6 +488,7 @@
 									"weapons": [
 										{
 											"id": "wCnKxLg65v42CPwJD",
+											"sv": 1,
 											"damage": {
 												"type": "cr",
 												"st": "thr",
@@ -526,6 +521,7 @@
 										},
 										{
 											"id": "wju76A_-kfWSaaMhq",
+											"sv": 1,
 											"damage": {
 												"type": "cr",
 												"st": "thr",
@@ -597,7 +593,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 2
+										"points": 2,
+										"current_level": 1
 									}
 								}
 							],

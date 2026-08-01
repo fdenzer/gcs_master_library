@@ -128,7 +128,7 @@
 											"id": "moUzfipcbAeD85ft4",
 											"name": "Species-Specific",
 											"reference": "UT32",
-											"cost": -80,
+											"cost_adj": "-80%",
 											"disabled": true
 										}
 									],
@@ -150,7 +150,7 @@
 											"id": "mUI9Aqh3wgfJH6U2h",
 											"name": "Species-Specific",
 											"reference": "UT32",
-											"cost": -80,
+											"cost_adj": "-80%",
 											"disabled": true
 										}
 									],
@@ -172,7 +172,7 @@
 											"id": "meKVGhPTeXBevzRHA",
 											"name": "Species-Specific",
 											"reference": "UT32",
-											"cost": -80,
+											"cost_adj": "-80%",
 											"disabled": true
 										}
 									],
@@ -194,7 +194,7 @@
 											"id": "m93tRtaL-74_zQNAQ",
 											"name": "Species-Specific",
 											"reference": "UT32",
-											"cost": -80,
+											"cost_adj": "-80%",
 											"disabled": true
 										}
 									],
@@ -216,7 +216,7 @@
 											"id": "mp_44ZeAjowYbCSgr",
 											"name": "Species-Specific",
 											"reference": "UT32",
-											"cost": -80,
+											"cost_adj": "-80%",
 											"disabled": true
 										}
 									],
@@ -252,48 +252,42 @@
 											"id": "m7O-ZP5YsIEuC8LgD",
 											"name": "Friends and Companions",
 											"reference": "B153",
-											"cost": -5,
-											"cost_type": "points",
+											"cost_adj": "-5",
 											"disabled": true
 										},
 										{
 											"id": "mlVab91JU8uhNR5Sh",
 											"name": "@Small Group@",
 											"reference": "B153",
-											"cost": -5,
-											"cost_type": "points",
+											"cost_adj": "-5",
 											"disabled": true
 										},
 										{
 											"id": "mjtHEJME3m94SNfjm",
 											"name": "@Individual@",
 											"reference": "B153",
-											"cost": -2,
-											"cost_type": "points",
+											"cost_adj": "-2",
 											"disabled": true
 										},
 										{
 											"id": "m2_n1tfy8v-Qf8y0v",
 											"name": "@Large Group@",
 											"reference": "B153",
-											"cost": -10,
-											"cost_type": "points",
+											"cost_adj": "-10",
 											"disabled": true
 										},
 										{
 											"id": "mzcDVdBxx7SrJJNP0",
 											"name": "@Entire Race@",
 											"reference": "B153",
-											"cost": -15,
-											"cost_type": "points",
+											"cost_adj": "-15",
 											"disabled": true
 										},
 										{
 											"id": "mDihfeYct5i4WU8pM",
 											"name": "Every Living Being",
 											"reference": "B153",
-											"cost": -20,
-											"cost_type": "points",
+											"cost_adj": "-20",
 											"disabled": true
 										}
 									],
@@ -305,7 +299,7 @@
 									"id": "tdR9cC50I7fBDxrSh",
 									"name": "Social Stigma (Excommunicated)",
 									"reference": "B155",
-									"notes": "-3 Reaction",
+									"local_notes": "-3 Reaction",
 									"tags": [
 										"Disadvantage",
 										"Social"
@@ -328,24 +322,21 @@
 											"id": "mA96UqD96YQf3VONm",
 											"name": "Minor",
 											"reference": "B161",
-											"cost": -5,
-											"cost_type": "points",
+											"cost_adj": "-5",
 											"disabled": true
 										},
 										{
 											"id": "mfwhFvPbsXXy346YL",
 											"name": "Major",
 											"reference": "B161",
-											"cost": -10,
-											"cost_type": "points",
+											"cost_adj": "-10",
 											"disabled": true
 										},
 										{
 											"id": "m7jZblXkCusG0EgXp",
 											"name": "Great",
 											"reference": "B161",
-											"cost": -15,
-											"cost_type": "points",
+											"cost_adj": "-15",
 											"disabled": true
 										}
 									],
@@ -371,7 +362,7 @@
 							"id": "t645FupEQ3zv4w8a-",
 							"name": "Charisma",
 							"reference": "B41",
-							"notes": "+1/level to Influence rolls",
+							"local_notes": "+1/level to Influence rolls",
 							"tags": [
 								"Advantage",
 								"Mental"
@@ -422,7 +413,8 @@
 							"can_level": true,
 							"levels": 2,
 							"calc": {
-								"points": 10
+								"points": 10,
+								"current_level": 2
 							}
 						},
 						{
@@ -443,8 +435,7 @@
 											"id": "mUSgCUk7xhA497buJ",
 											"name": "Very",
 											"reference": "B40",
-											"cost": 10,
-											"cost_type": "points",
+											"cost_adj": "10",
 											"disabled": true
 										}
 									],
@@ -467,15 +458,15 @@
 											"id": "muv3YCIr9OJ4fd-FU",
 											"name": "Aware",
 											"reference": "P43",
-											"cost": 50,
+											"cost_adj": "50%",
 											"disabled": true
 										},
 										{
 											"id": "mvnPTSAA6baNtrQpj",
 											"name": "Specialized",
 											"reference": "P44",
-											"notes": "@Type@",
-											"cost": -50,
+											"local_notes": "@Type@",
+											"cost_adj": "-50%",
 											"disabled": true
 										}
 									],
@@ -498,29 +489,29 @@
 											"id": "munoMGDhrMz95qiGQ",
 											"name": "Manifestation",
 											"reference": "P60",
-											"cost": 100,
+											"cost_adj": "100%",
 											"disabled": true
 										},
 										{
 											"id": "mpB4XxPYVLnFS8Tc0",
 											"name": "Universal",
 											"reference": "P60",
-											"cost": 50,
+											"cost_adj": "50%",
 											"disabled": true
 										},
 										{
 											"id": "mEIJe28DHnvGn7B95",
 											"name": "Visual",
 											"reference": "P60",
-											"cost": 50,
+											"cost_adj": "50%",
 											"disabled": true
 										},
 										{
 											"id": "mWJGCcUpQ2M6w_MWf",
 											"name": "Specialized",
 											"reference": "P60",
-											"notes": "@Class of Spirits@",
-											"cost": -50,
+											"local_notes": "@Class of Spirits@",
+											"cost_adj": "-50%",
 											"disabled": true
 										}
 									],
@@ -542,7 +533,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 10
+										"points": 10,
+										"current_level": 1
 									}
 								}
 							],
@@ -567,230 +559,211 @@
 											"id": "m57JmTfaxwa2XSTrI",
 											"name": "Point total",
 											"reference": "B37",
-											"notes": "25% of your starting points",
-											"cost": 1,
-											"cost_type": "points",
+											"local_notes": "25% of your starting points",
+											"cost_adj": "1",
 											"disabled": true
 										},
 										{
 											"id": "mpn2oOs6WshYIccm7",
 											"name": "Point total",
 											"reference": "B37",
-											"notes": "50% of your starting points",
-											"cost": 2,
-											"cost_type": "points",
+											"local_notes": "50% of your starting points",
+											"cost_adj": "2",
 											"disabled": true
 										},
 										{
 											"id": "mmPotvszch6zj_u0h",
 											"name": "Point total",
 											"reference": "B37",
-											"notes": "75% of your starting points",
-											"cost": 3,
-											"cost_type": "points",
+											"local_notes": "75% of your starting points",
+											"cost_adj": "3",
 											"disabled": true
 										},
 										{
 											"id": "mHGIelOeRVyNnmG0I",
 											"name": "Point total",
 											"reference": "B37",
-											"notes": "100% of your starting points",
-											"cost": 5,
-											"cost_type": "points",
+											"local_notes": "100% of your starting points",
+											"cost_adj": "5",
 											"disabled": true
 										},
 										{
 											"id": "mUG_ZsZ0uX2wnVMMF",
 											"name": "Point total",
 											"reference": "B37",
-											"notes": "150% of your starting points",
-											"cost": 10,
-											"cost_type": "points",
+											"local_notes": "150% of your starting points",
+											"cost_adj": "10",
 											"disabled": true
 										},
 										{
 											"id": "mhbAhm1WZiUpBJNlh",
 											"name": "Appears constantly",
 											"reference": "B36",
-											"notes": "No roll required",
-											"cost": 4,
-											"cost_type": "multiplier",
+											"local_notes": "No roll required",
+											"cost_adj": "x4",
 											"disabled": true
 										},
 										{
 											"id": "msviEY_zZMChFtf-U",
 											"name": "Appears almost all the time",
 											"reference": "B36",
-											"notes": "15-",
-											"cost": 3,
-											"cost_type": "multiplier",
+											"local_notes": "15-",
+											"cost_adj": "x3",
 											"disabled": true
 										},
 										{
 											"id": "mfpQAyaPTioCtCHSA",
 											"name": "Appears quite often",
 											"reference": "B36",
-											"notes": "12-",
-											"cost": 2,
-											"cost_type": "multiplier",
+											"local_notes": "12-",
+											"cost_adj": "x2",
 											"disabled": true
 										},
 										{
 											"id": "m8TNAvh3CbFc1CEbl",
 											"name": "Appears fairly often",
 											"reference": "B36",
-											"notes": "9-",
-											"cost": 1,
-											"cost_type": "multiplier",
+											"local_notes": "9-",
+											"cost_adj": "x1",
 											"disabled": true
 										},
 										{
 											"id": "mZFdRn6Zqp2qhzwdL",
 											"name": "Appears quite rarely",
 											"reference": "B36",
-											"notes": "6-",
-											"cost": 0.5,
-											"cost_type": "multiplier",
+											"local_notes": "6-",
+											"cost_adj": "x0.5",
 											"disabled": true
 										},
 										{
 											"id": "mEJDLlW6DQwv8TYxS",
 											"name": "Group of 6-10",
 											"reference": "B37",
-											"cost": 6,
-											"cost_type": "multiplier",
+											"cost_adj": "x6",
 											"disabled": true
 										},
 										{
 											"id": "mh-M-dcm6hwTVQUGW",
 											"name": "Group of 11-20",
 											"reference": "B37",
-											"cost": 8,
-											"cost_type": "multiplier",
+											"cost_adj": "x8",
 											"disabled": true
 										},
 										{
 											"id": "mIcfGSVITYfWCyQg9",
 											"name": "Group of 21-50",
 											"reference": "B37",
-											"cost": 10,
-											"cost_type": "multiplier",
+											"cost_adj": "x10",
 											"disabled": true
 										},
 										{
 											"id": "mCwYtg2e35LM96ZUY",
 											"name": "Group of 51-100",
 											"reference": "B37",
-											"cost": 12,
-											"cost_type": "multiplier",
+											"cost_adj": "x12",
 											"disabled": true
 										},
 										{
 											"id": "m8yieBIsPu0IuRRSv",
 											"name": "Group of 101-1000",
 											"reference": "B37",
-											"cost": 18,
-											"cost_type": "multiplier",
+											"cost_adj": "x18",
 											"disabled": true
 										},
 										{
 											"id": "m4CBUhr9GlMGFct_B",
 											"name": "Group of 1001-10000",
 											"reference": "B37",
-											"cost": 24,
-											"cost_type": "multiplier",
+											"cost_adj": "x24",
 											"disabled": true
 										},
 										{
 											"id": "mi2MsKAXJjCGdNqCv",
 											"name": "Group of 10001-100000",
 											"reference": "B37",
-											"cost": 30,
-											"cost_type": "multiplier",
+											"cost_adj": "x30",
 											"disabled": true
 										},
 										{
 											"id": "mffSlj8wlyXEU48b_",
 											"name": "Group of 100001-1000000",
 											"reference": "B37",
-											"cost": 36,
-											"cost_type": "multiplier",
+											"cost_adj": "x36",
 											"disabled": true
 										},
 										{
 											"id": "mXiYl6XuXNt5M0itG",
 											"name": "Minion",
 											"reference": "B38",
-											"cost": 50,
+											"cost_adj": "50%",
 											"disabled": true
 										},
 										{
 											"id": "msNhu4eFTdsbpGj0r",
 											"name": "Minion",
 											"reference": "B38",
-											"notes": "IQ 0 or Slave Mentality",
+											"local_notes": "IQ 0 or Slave Mentality",
 											"disabled": true
 										},
 										{
 											"id": "mzJnhu7BZ2l541ZCv",
 											"name": "Special Abilities",
 											"reference": "B38",
-											"notes": "@Abilities@",
-											"cost": 50,
+											"local_notes": "@Abilities@",
+											"cost_adj": "50%",
 											"disabled": true
 										},
 										{
 											"id": "mTGMEi9kQcL3XH-Ll",
 											"name": "Summonable",
 											"reference": "B38",
-											"cost": 100,
+											"cost_adj": "100%",
 											"disabled": true
 										},
 										{
 											"id": "m8i3sbTsFdnv-_vb7",
 											"name": "Sympathy",
 											"reference": "B38",
-											"notes": "Death of one party reduces the other to 0 HP",
-											"cost": -25,
+											"local_notes": "Death of one party reduces the other to 0 HP",
+											"cost_adj": "-25%",
 											"disabled": true
 										},
 										{
 											"id": "mgaN5Vog-OTFJTBYH",
 											"name": "Sympathy",
 											"reference": "B38",
-											"notes": "Death of one party reduces the other to 0 HP and wounds affect ally but not you",
-											"cost": -5,
+											"local_notes": "Death of one party reduces the other to 0 HP and wounds affect ally but not you",
+											"cost_adj": "-5%",
 											"disabled": true
 										},
 										{
 											"id": "mULWWMvqkEkpm9iYw",
 											"name": "Sympathy",
 											"reference": "B38",
-											"notes": "Death of one party kills the other",
-											"cost": -50,
+											"local_notes": "Death of one party kills the other",
+											"cost_adj": "-50%",
 											"disabled": true
 										},
 										{
 											"id": "mNZq219VOoQ7LdMFe",
 											"name": "Sympathy",
 											"reference": "B38",
-											"notes": "Death of one party kills the other and wounds affect ally but not you",
-											"cost": -10,
+											"local_notes": "Death of one party kills the other and wounds affect ally but not you",
+											"cost_adj": "-10%",
 											"disabled": true
 										},
 										{
 											"id": "mijPB_FyMOMj8Gynk",
 											"name": "Unwilling",
 											"reference": "B38",
-											"cost": -50,
+											"cost_adj": "-50%",
 											"disabled": true
 										},
 										{
 											"id": "m-kWNl-j1lJxPcfHd",
 											"name": "Favor",
 											"reference": "B55",
-											"cost": 0.2,
-											"cost_type": "multiplier",
+											"cost_adj": "x0.2",
 											"disabled": true
 										}
 									],
@@ -811,47 +784,47 @@
 											"id": "mfqF2vClA5NZM562T",
 											"name": "Remote",
 											"reference": "P48",
-											"cost": 50,
+											"cost_adj": "50%",
 											"disabled": true
 										},
 										{
 											"id": "mkdinfrECUrfenC1X",
 											"name": "Specialized",
 											"reference": "B87",
-											"notes": "All aquatic animals",
-											"cost": -40,
+											"local_notes": "All aquatic animals",
+											"cost_adj": "-40%",
 											"disabled": true
 										},
 										{
 											"id": "mAnH4hhaavfgZA6cZ",
 											"name": "Specialized",
 											"reference": "B87",
-											"notes": "All land animals",
-											"cost": -40,
+											"local_notes": "All land animals",
+											"cost_adj": "-40%",
 											"disabled": true
 										},
 										{
 											"id": "mpYQP_ENSrLJRzFtV",
 											"name": "Specialized",
 											"reference": "B87",
-											"notes": "@One class: Mammals, Birds, etc.@",
-											"cost": -50,
+											"local_notes": "@One class: Mammals, Birds, etc.@",
+											"cost_adj": "-50%",
 											"disabled": true
 										},
 										{
 											"id": "mUwVQzonTLoKJAJWs",
 											"name": "Specialized",
 											"reference": "B87",
-											"notes": "@One family: Felines, Parrots, etc.@",
-											"cost": -60,
+											"local_notes": "@One family: Felines, Parrots, etc.@",
+											"cost_adj": "-60%",
 											"disabled": true
 										},
 										{
 											"id": "m-YPu50FiLEhk3jZY",
 											"name": "Specialized",
 											"reference": "B87",
-											"notes": "@One species: House Cats, Macaws, etc.@",
-											"cost": -80,
+											"local_notes": "@One species: House Cats, Macaws, etc.@",
+											"cost_adj": "-80%",
 											"disabled": true
 										}
 									],
@@ -864,7 +837,7 @@
 									"id": "t3WzhemvfY38AJg5b",
 									"name": "Charisma",
 									"reference": "B41",
-									"notes": "+1/level to Influence rolls",
+									"local_notes": "+1/level to Influence rolls",
 									"tags": [
 										"Advantage",
 										"Mental"
@@ -915,7 +888,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 5
+										"points": 5,
+										"current_level": 1
 									}
 								},
 								{
@@ -944,7 +918,7 @@
 											"id": "mf0dkG1WQMldO1y4l",
 											"name": "Remote",
 											"reference": "P48",
-											"cost": 50,
+											"cost_adj": "50%",
 											"disabled": true
 										}
 									],
@@ -995,7 +969,7 @@
 											"id": "mFhJAAq3AksZLJwPL",
 											"name": "Remote",
 											"reference": "P48",
-											"cost": 50,
+											"cost_adj": "50%",
 											"disabled": true
 										}
 									],
@@ -1045,7 +1019,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 2
+										"points": 2,
+										"current_level": 1
 									}
 								},
 								{
@@ -1076,77 +1051,68 @@
 											"id": "mc6GUDXfKso30IZXd",
 											"name": "Native",
 											"reference": "B23",
-											"cost": -6,
-											"cost_type": "points",
+											"cost_adj": "-6",
 											"disabled": true
 										},
 										{
 											"id": "m2c8Qiun1QZuVYEcd",
 											"name": "Spoken",
 											"reference": "B24",
-											"notes": "None",
-											"cost_type": "points",
+											"local_notes": "None",
 											"disabled": true
 										},
 										{
 											"id": "mqunWuwWIMiFoAFc2",
 											"name": "Spoken",
 											"reference": "B24",
-											"notes": "Broken",
-											"cost": 1,
-											"cost_type": "points",
+											"local_notes": "Broken",
+											"cost_adj": "1",
 											"disabled": true
 										},
 										{
 											"id": "mLbRV09p1j3x0ynBO",
 											"name": "Spoken",
 											"reference": "B24",
-											"notes": "Accented",
-											"cost": 2,
-											"cost_type": "points",
+											"local_notes": "Accented",
+											"cost_adj": "2",
 											"disabled": true
 										},
 										{
 											"id": "murkTh3B96reITuw4",
 											"name": "Spoken",
 											"reference": "B24",
-											"notes": "Native",
-											"cost": 3,
-											"cost_type": "points"
+											"local_notes": "Native",
+											"cost_adj": "3"
 										},
 										{
 											"id": "mMYqtruGAic9qWMX8",
 											"name": "Written",
 											"reference": "B24",
-											"notes": "None",
-											"cost_type": "points",
+											"local_notes": "None",
 											"disabled": true
 										},
 										{
 											"id": "mec3B-bZNmfF4-q2F",
 											"name": "Written",
 											"reference": "B24",
-											"notes": "Broken",
-											"cost": 1,
-											"cost_type": "points",
+											"local_notes": "Broken",
+											"cost_adj": "1",
 											"disabled": true
 										},
 										{
 											"id": "mVHFKV9Sg9_brf3yQ",
 											"name": "Written",
 											"reference": "B24",
-											"notes": "Accented",
-											"cost": 2,
-											"cost_type": "points",
+											"local_notes": "Accented",
+											"cost_adj": "2",
 											"disabled": true
 										},
 										{
 											"id": "myQ4NMZXfnJ2CpYcF",
 											"name": "Written",
 											"reference": "B24",
-											"notes": "Native",
-											"cost": 3,
-											"cost_type": "points"
+											"local_notes": "Native",
+											"cost_adj": "3"
 										}
 									],
 									"calc": {
@@ -1166,39 +1132,39 @@
 											"id": "mzzxogLQ2tPOHdr9B",
 											"name": "Remote",
 											"reference": "P48",
-											"cost": 50,
+											"cost_adj": "50%",
 											"disabled": true
 										},
 										{
 											"id": "mA_DZNItoirF6p4wv",
 											"name": "Specialized",
 											"reference": "P77",
-											"notes": "All terrestrial plants",
-											"cost": -40,
+											"local_notes": "All terrestrial plants",
+											"cost_adj": "-40%",
 											"disabled": true
 										},
 										{
 											"id": "mQD0CTmuXOp0Hmoww",
 											"name": "Specialized",
 											"reference": "P77",
-											"notes": "All aquatic plants",
-											"cost": -40,
+											"local_notes": "All aquatic plants",
+											"cost_adj": "-40%",
 											"disabled": true
 										},
 										{
 											"id": "mR-gACrWZT3Wv0jVP",
 											"name": "Specialized",
 											"reference": "P77",
-											"notes": "@Large Subset: Herbs, Trees@",
-											"cost": -50,
+											"local_notes": "@Large Subset: Herbs, Trees@",
+											"cost_adj": "-50%",
 											"disabled": true
 										},
 										{
 											"id": "mDx0TKYZ7WgbCtpIT",
 											"name": "Specialized",
 											"reference": "P77",
-											"notes": "@Small Subset: Evergreens, Medicinals@",
-											"cost": -60,
+											"local_notes": "@Small Subset: Evergreens, Medicinals@",
+											"cost_adj": "-60%",
 											"disabled": true
 										}
 									],
@@ -1220,7 +1186,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 10
+										"points": 10,
+										"current_level": 1
 									}
 								},
 								{
@@ -1241,7 +1208,7 @@
 									"id": "tPjU0YVWa02SgeVKs",
 									"name": "Rank",
 									"reference": "B29",
-									"notes": "Religious: ",
+									"local_notes": "Religious: ",
 									"tags": [
 										"Advantage",
 										"Physical"
@@ -1251,8 +1218,7 @@
 											"id": "mLWZqiPXkBwYYDpWA",
 											"name": "Replaces Status",
 											"reference": "B29",
-											"cost": 5,
-											"cost_type": "points",
+											"cost_adj": "5",
 											"affects": "levels_only",
 											"disabled": true
 										},
@@ -1260,8 +1226,7 @@
 											"id": "m6aBL09iiIxQZ-mjv",
 											"name": "Courtesy",
 											"reference": "B29",
-											"cost": -4,
-											"cost_type": "points",
+											"cost_adj": "-4",
 											"affects": "levels_only",
 											"disabled": true
 										}
@@ -1270,7 +1235,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 5
+										"points": 5,
+										"current_level": 1
 									}
 								},
 								{
@@ -1287,15 +1253,15 @@
 											"id": "mEDvmkEjR2dLKaWwY",
 											"name": "Specialized",
 											"reference": "B87",
-											"notes": "@Type: Angels, Demons, Elementals, Faerie, Ghosts, etc.@",
-											"cost": -50,
+											"local_notes": "@Type: Angels, Demons, Elementals, Faerie, Ghosts, etc.@",
+											"cost_adj": "-50%",
 											"disabled": true
 										},
 										{
 											"id": "m5VfyN3dlMJjSUyPK",
 											"name": "Remote",
 											"reference": "P48",
-											"cost": 50,
+											"cost_adj": "50%",
 											"disabled": true
 										}
 									],
@@ -1317,12 +1283,12 @@
 										{
 											"id": "mpFUD05TYql_v-trE",
 											"name": "Reaction Bonus",
-											"notes": "Coreligionists and sympathizers"
+											"local_notes": "Coreligionists and sympathizers"
 										},
 										{
 											"id": "mbW9tpmZ5w6I-McAy",
 											"name": "Alternate Benefit",
-											"notes": "Bonus to will to resist \"evil influences\"",
+											"local_notes": "Bonus to will to resist \"evil influences\"",
 											"disabled": true
 										}
 									],
@@ -1372,7 +1338,8 @@
 									"can_level": true,
 									"levels": 1,
 									"calc": {
-										"points": 5
+										"points": 5,
+										"current_level": 1
 									}
 								},
 								{
@@ -1389,14 +1356,14 @@
 											"id": "mEvAOO47pwI7YMFcY",
 											"name": "Chosen",
 											"reference": "P84",
-											"notes": "@Deity@",
+											"local_notes": "@Deity@",
 											"disabled": true
 										},
 										{
 											"id": "mCG2d9fivEV8vI6hO",
 											"name": "Turning",
 											"reference": "P84",
-											"cost": 65,
+											"cost_adj": "65%",
 											"disabled": true
 										}
 									],
@@ -1527,7 +1494,8 @@
 							"can_level": true,
 							"levels": 2,
 							"calc": {
-								"points": 40
+								"points": 40,
+								"current_level": 2
 							}
 						},
 						{
@@ -1551,7 +1519,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 10
+								"points": 10,
+								"current_level": 1
 							}
 						},
 						{
@@ -1575,7 +1544,8 @@
 							"can_level": true,
 							"levels": 2,
 							"calc": {
-								"points": 10
+								"points": 10,
+								"current_level": 2
 							}
 						}
 					],

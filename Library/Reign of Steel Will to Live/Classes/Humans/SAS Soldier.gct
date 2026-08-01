@@ -14,7 +14,7 @@
 							"id": "thN4MZE8W75IplJ6Z",
 							"name": "Combat Reflexes",
 							"reference": "B43",
-							"notes": "Never freeze; +6 on all IQ rolls to wake up or to recover from surprise or mental stun; Your side gets +1 to initiative rolls (+2 if you're the leader)",
+							"local_notes": "Never freeze; +6 on all IQ rolls to wake up or to recover from surprise or mental stun; Your side gets +1 to initiative rolls (+2 if you're the leader)",
 							"tags": [
 								"Advantage",
 								"Mental"
@@ -73,7 +73,7 @@
 							"id": "tR2PXH6D7FYlNvh-h",
 							"name": "High Pain Threshold",
 							"reference": "B59",
-							"notes": "Never suffer shock penalties when injured; +3 on all HT rolls to avoid knockdown and stunning; +3 to resist torture",
+							"local_notes": "Never suffer shock penalties when injured; +3 on all HT rolls to avoid knockdown and stunning; +3 to resist torture",
 							"tags": [
 								"Advantage",
 								"Physical"
@@ -97,77 +97,68 @@
 									"id": "mKyocxiimOShSPks3",
 									"name": "Native",
 									"reference": "B23",
-									"cost": -6,
-									"cost_type": "points",
+									"cost_adj": "-6",
 									"disabled": true
 								},
 								{
 									"id": "m8THJfkp684_1DlZU",
 									"name": "Spoken",
 									"reference": "B24",
-									"notes": "None",
-									"cost_type": "points",
+									"local_notes": "None",
 									"disabled": true
 								},
 								{
 									"id": "mVLqXNAxs9S_A3r_1",
 									"name": "Spoken",
 									"reference": "B24",
-									"notes": "Broken",
-									"cost": 1,
-									"cost_type": "points",
+									"local_notes": "Broken",
+									"cost_adj": "1",
 									"disabled": true
 								},
 								{
 									"id": "mRZZGLYhdZa-q6Rj4",
 									"name": "Spoken",
 									"reference": "B24",
-									"notes": "Accented",
-									"cost": 2,
-									"cost_type": "points"
+									"local_notes": "Accented",
+									"cost_adj": "2"
 								},
 								{
 									"id": "mfTMvlgDlSlHnh1dv",
 									"name": "Spoken",
 									"reference": "B24",
-									"notes": "Native",
-									"cost": 3,
-									"cost_type": "points",
+									"local_notes": "Native",
+									"cost_adj": "3",
 									"disabled": true
 								},
 								{
 									"id": "mAxtLp9G5bihk0b7a",
 									"name": "Written",
 									"reference": "B24",
-									"notes": "None",
-									"cost_type": "points",
+									"local_notes": "None",
 									"disabled": true
 								},
 								{
 									"id": "mWd-1l01EcRYIKRCu",
 									"name": "Written",
 									"reference": "B24",
-									"notes": "Broken",
-									"cost": 1,
-									"cost_type": "points",
+									"local_notes": "Broken",
+									"cost_adj": "1",
 									"disabled": true
 								},
 								{
 									"id": "mRqQL2gUcbCsHvEd3",
 									"name": "Written",
 									"reference": "B24",
-									"notes": "Accented",
-									"cost": 2,
-									"cost_type": "points",
+									"local_notes": "Accented",
+									"cost_adj": "2",
 									"disabled": true
 								},
 								{
 									"id": "m_Jrab4u1nreD1ArC",
 									"name": "Written",
 									"reference": "B24",
-									"notes": "Native",
-									"cost": 3,
-									"cost_type": "points"
+									"local_notes": "Native",
+									"cost_adj": "3"
 								}
 							],
 							"calc": {
@@ -178,7 +169,7 @@
 							"id": "tOQcjE1umaksaruyt",
 							"name": "Rank",
 							"reference": "B29",
-							"notes": "Military: ",
+							"local_notes": "Military: ",
 							"tags": [
 								"Advantage",
 								"Physical"
@@ -188,8 +179,7 @@
 									"id": "mwLmsg__Jv8kj9-SD",
 									"name": "Replaces Status",
 									"reference": "B29",
-									"cost": 5,
-									"cost_type": "points",
+									"cost_adj": "5",
 									"affects": "levels_only",
 									"disabled": true
 								},
@@ -197,8 +187,7 @@
 									"id": "md0E7myAaNNzEYSdi",
 									"name": "Courtesy",
 									"reference": "B29",
-									"cost": -4,
-									"cost_type": "points",
+									"cost_adj": "-4",
 									"affects": "levels_only",
 									"disabled": true
 								}
@@ -207,7 +196,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 5
+								"points": 5,
+								"current_level": 1
 							}
 						},
 						{
@@ -223,60 +213,53 @@
 									"id": "mNuA-LKUGHpWlj4O0",
 									"name": "Everyone in Zone London",
 									"reference": "B27",
-									"notes": "Almost everyone",
-									"cost": 1,
-									"cost_type": "multiplier"
+									"local_notes": "Almost everyone",
+									"cost_adj": "x1"
 								},
 								{
 									"id": "miVCLUCQbeOGpub5Q",
 									"name": "People Affected",
 									"reference": "B27",
-									"notes": "Almost everyone except @large class of people@",
-									"cost": 0.67,
-									"cost_type": "multiplier",
+									"local_notes": "Almost everyone except @large class of people@",
+									"cost_adj": "x0.67",
 									"disabled": true
 								},
 								{
 									"id": "mMeTG7c4vPVpz6m-7",
 									"name": "People Affected",
 									"reference": "B27",
-									"notes": "@Large class of people@",
-									"cost": 0.5,
-									"cost_type": "multiplier",
+									"local_notes": "@Large class of people@",
+									"cost_adj": "x0.5",
 									"disabled": true
 								},
 								{
 									"id": "m-m4mLZZ5t_PbAJQO",
 									"name": "People Affected",
 									"reference": "B27",
-									"notes": "@Small class of people@",
-									"cost": 0.33,
-									"cost_type": "multiplier",
+									"local_notes": "@Small class of people@",
+									"cost_adj": "x0.33",
 									"disabled": true
 								},
 								{
 									"id": "miP0DKWzYWOm0gO-V",
 									"name": "Recognized all the time",
 									"reference": "B28",
-									"cost": 1,
-									"cost_type": "multiplier"
+									"cost_adj": "x1"
 								},
 								{
 									"id": "mx9qDDCZM6FoBE7qg",
 									"name": "Recognized sometimes",
 									"reference": "B28",
-									"notes": "10-",
-									"cost": 0.5,
-									"cost_type": "multiplier",
+									"local_notes": "10-",
+									"cost_adj": "x0.5",
 									"disabled": true
 								},
 								{
 									"id": "m7N0JLLRiRQYBQrtg",
 									"name": "Recognized occasionally",
 									"reference": "B28",
-									"notes": "7-",
-									"cost": 0.33,
-									"cost_type": "multiplier",
+									"local_notes": "7-",
+									"cost_adj": "x0.33",
 									"disabled": true
 								}
 							],
@@ -285,7 +268,8 @@
 							"can_level": true,
 							"levels": 1,
 							"calc": {
-								"points": 5
+								"points": 5,
+								"current_level": 1
 							}
 						},
 						{
@@ -301,7 +285,7 @@
 									"id": "mAsqAbOJ_0SpmyjBc",
 									"name": "Familiar Horrors",
 									"reference": "H20",
-									"cost": 50,
+									"cost_adj": "50%",
 									"disabled": true
 								}
 							],
@@ -336,48 +320,41 @@
 						{
 							"id": "mAcF1hKBhVaSK1xQF",
 							"name": "FR: 6",
-							"cost": -2,
-							"cost_type": "points",
+							"cost_adj": "-2",
 							"disabled": true
 						},
 						{
 							"id": "mpUhXHHxi1vTGXypx",
 							"name": "FR: 9",
-							"cost": -5,
-							"cost_type": "points",
+							"cost_adj": "-5",
 							"disabled": true
 						},
 						{
 							"id": "mMhNyrYFzrpxhVvZJ",
 							"name": "FR: 12",
-							"cost": -10,
-							"cost_type": "points",
+							"cost_adj": "-10",
 							"disabled": true
 						},
 						{
 							"id": "mXTBtRwNqZ-maaxt7",
 							"name": "FR: 15",
-							"cost": -15,
-							"cost_type": "points"
+							"cost_adj": "-15"
 						},
 						{
 							"id": "mCP84keSx4XmCWEHx",
 							"name": "Extremely Hazardous",
-							"cost": -5,
-							"cost_type": "points"
+							"cost_adj": "-5"
 						},
 						{
 							"id": "miYH56AKERJliPQ6s",
 							"name": "Involuntary",
-							"cost": -5,
-							"cost_type": "points",
+							"cost_adj": "-5",
 							"disabled": true
 						},
 						{
 							"id": "m9ko231ltMWk-FDC4",
 							"name": "Nonhazardous",
-							"cost": 5,
-							"cost_type": "points",
+							"cost_adj": "5",
 							"disabled": true
 						}
 					],
@@ -412,47 +389,41 @@
 							"id": "mXXNaXSrcvsZ-oeil",
 							"name": "Friends and Companions",
 							"reference": "B153",
-							"cost": -5,
-							"cost_type": "points"
+							"cost_adj": "-5"
 						},
 						{
 							"id": "mdd34QYj4mINJG7M-",
 							"name": "@Small Group@",
 							"reference": "B153",
-							"cost": -5,
-							"cost_type": "points",
+							"cost_adj": "-5",
 							"disabled": true
 						},
 						{
 							"id": "mjFyOCu0Awx6j8kZh",
 							"name": "@Individual@",
 							"reference": "B153",
-							"cost": -2,
-							"cost_type": "points",
+							"cost_adj": "-2",
 							"disabled": true
 						},
 						{
 							"id": "mDlHpiwqMMCeYbbxX",
 							"name": "@Large Group@",
 							"reference": "B153",
-							"cost": -10,
-							"cost_type": "points",
+							"cost_adj": "-10",
 							"disabled": true
 						},
 						{
 							"id": "mLC7CavHzM0-13dU7",
 							"name": "@Entire Race@",
 							"reference": "B153",
-							"cost": -15,
-							"cost_type": "points",
+							"cost_adj": "-15",
 							"disabled": true
 						},
 						{
 							"id": "m88rqVmrmZ9vlVwi8",
 							"name": "Every Living Being",
 							"reference": "B153",
-							"cost": -20,
-							"cost_type": "points",
+							"cost_adj": "-20",
 							"disabled": true
 						}
 					],
@@ -490,7 +461,8 @@
 					"can_level": true,
 					"levels": 1,
 					"calc": {
-						"points": 5
+						"points": 5,
+						"current_level": 1
 					}
 				}
 			],
@@ -1431,7 +1403,7 @@
 					"id": "sKzWGm8KILRwtf3ef",
 					"name": "Judo",
 					"reference": "B203",
-					"notes": "Allows parrying two different attacks per turn, one with each hand.",
+					"local_notes": "Allows parrying two different attacks per turn, one with each hand.",
 					"tags": [
 						"Combat",
 						"Melee Combat",

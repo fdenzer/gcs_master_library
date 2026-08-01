@@ -50,7 +50,7 @@
 				"type": "integer",
 				"name": "ST",
 				"full_name": "Strength",
-				"attribute_base": "10",
+				"base": "10",
 				"cost_per_point": 10,
 				"cost_adj_percent_per_sm": 10
 			},
@@ -59,7 +59,7 @@
 				"type": "integer",
 				"name": "DX",
 				"full_name": "Dexterity",
-				"attribute_base": "10",
+				"base": "10",
 				"cost_per_point": 20
 			},
 			{
@@ -67,7 +67,7 @@
 				"type": "integer",
 				"name": "IQ",
 				"full_name": "Intelligence",
-				"attribute_base": "10",
+				"base": "10",
 				"cost_per_point": 20
 			},
 			{
@@ -75,21 +75,21 @@
 				"type": "integer",
 				"name": "HT",
 				"full_name": "Health",
-				"attribute_base": "10",
+				"base": "10",
 				"cost_per_point": 10
 			},
 			{
 				"id": "will",
 				"type": "integer",
 				"name": "Will",
-				"attribute_base": "$iq",
+				"base": "$iq",
 				"cost_per_point": 5
 			},
 			{
 				"id": "fright_check",
 				"type": "integer",
 				"name": "Fright Check",
-				"attribute_base": "$will",
+				"base": "$will",
 				"cost_per_point": 2
 			},
 			{
@@ -97,49 +97,49 @@
 				"type": "integer",
 				"name": "Per",
 				"full_name": "Perception",
-				"attribute_base": "$iq",
+				"base": "$iq",
 				"cost_per_point": 5
 			},
 			{
 				"id": "vision",
 				"type": "integer",
 				"name": "Vision",
-				"attribute_base": "$per",
+				"base": "$per",
 				"cost_per_point": 2
 			},
 			{
 				"id": "hearing",
 				"type": "integer",
 				"name": "Hearing",
-				"attribute_base": "$per",
+				"base": "$per",
 				"cost_per_point": 2
 			},
 			{
 				"id": "taste_smell",
 				"type": "integer",
 				"name": "Taste \u0026 Smell",
-				"attribute_base": "$per",
+				"base": "$per",
 				"cost_per_point": 2
 			},
 			{
 				"id": "touch",
 				"type": "integer",
 				"name": "Touch",
-				"attribute_base": "$per",
+				"base": "$per",
 				"cost_per_point": 2
 			},
 			{
 				"id": "basic_speed",
 				"type": "decimal",
 				"name": "Basic Speed",
-				"attribute_base": "($dx+$ht)/4",
+				"base": "($dx + $ht) / 4",
 				"cost_per_point": 20
 			},
 			{
 				"id": "basic_move",
 				"type": "integer",
 				"name": "Basic Move",
-				"attribute_base": "floor($basic_speed)",
+				"base": "Math.floor($basic_speed)",
 				"cost_per_point": 5
 			},
 			{
@@ -147,12 +147,12 @@
 				"type": "pool",
 				"name": "FP",
 				"full_name": "Fatigue Points",
-				"attribute_base": "$ht",
+				"base": "$ht",
 				"cost_per_point": 3,
 				"thresholds": [
 					{
 						"state": "Unconscious",
-						"expression": "-$fp",
+						"value": "-$fp",
 						"ops": [
 							"halve_move",
 							"halve_dodge",
@@ -161,7 +161,7 @@
 					},
 					{
 						"state": "Collapse",
-						"expression": "0",
+						"value": "0",
 						"explanation": "Roll vs. Will to do anything besides talk or rest; failure causes unconsciousness\nEach FP you lose below 0 also causes 1 HP of injury\nMove, Dodge and ST are halved (B426)",
 						"ops": [
 							"halve_move",
@@ -171,7 +171,7 @@
 					},
 					{
 						"state": "Tired",
-						"expression": "round($fp/3)",
+						"value": "Math.round($fp / 3)",
 						"explanation": "Move, Dodge and ST are halved (B426)",
 						"ops": [
 							"halve_move",
@@ -181,11 +181,11 @@
 					},
 					{
 						"state": "Tiring",
-						"expression": "$fp-1"
+						"value": "$fp - 1"
 					},
 					{
 						"state": "Rested",
-						"expression": "$fp"
+						"value": "$fp"
 					}
 				]
 			},
@@ -194,13 +194,13 @@
 				"type": "pool",
 				"name": "HP",
 				"full_name": "Hit Points",
-				"attribute_base": "$st",
+				"base": "$st",
 				"cost_per_point": 2,
 				"cost_adj_percent_per_sm": 10,
 				"thresholds": [
 					{
 						"state": "Dead",
-						"expression": "round(-$hp*5)",
+						"value": "Math.round(-$hp * 5)",
 						"ops": [
 							"halve_move",
 							"halve_dodge"
@@ -208,7 +208,7 @@
 					},
 					{
 						"state": "Dying #4",
-						"expression": "round(-$hp*4)",
+						"value": "Math.round(-$hp * 4)",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-4 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -217,7 +217,7 @@
 					},
 					{
 						"state": "Dying #3",
-						"expression": "round(-$hp*3)",
+						"value": "Math.round(-$hp * 3)",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-3 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -226,7 +226,7 @@
 					},
 					{
 						"state": "Dying #2",
-						"expression": "round(-$hp*2)",
+						"value": "Math.round(-$hp * 2)",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-2 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -235,7 +235,7 @@
 					},
 					{
 						"state": "Dying #1",
-						"expression": "-$hp",
+						"value": "-$hp",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-1 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -244,7 +244,7 @@
 					},
 					{
 						"state": "Collapse",
-						"expression": "0",
+						"value": "0",
 						"explanation": "Roll vs. HT every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -253,7 +253,7 @@
 					},
 					{
 						"state": "Reeling",
-						"expression": "round($hp/3)",
+						"value": "Math.round($hp / 3)",
 						"explanation": "Move and Dodge are halved (B419)",
 						"ops": [
 							"halve_move",
@@ -262,11 +262,11 @@
 					},
 					{
 						"state": "Wounded",
-						"expression": "$hp-1"
+						"value": "$hp - 1"
 					},
 					{
 						"state": "Healthy",
-						"expression": "$hp"
+						"value": "$hp"
 					}
 				]
 			}
@@ -463,8 +463,7 @@
 		"modifiers_display": "inline",
 		"notes_display": "inline",
 		"skill_level_adj_display": "tooltip",
-		"show_spell_adj": true,
-		"exclude_unspent_points_from_total": false
+		"show_spell_adj": true
 	},
 	"attributes": [
 		{
@@ -598,6 +597,7 @@
 			"weapons": [
 				{
 					"id": "wM2zvdMwtqQg-SnZh",
+					"sv": 1,
 					"damage": {
 						"type": "cr",
 						"st": "thr",
@@ -621,6 +621,7 @@
 				},
 				{
 					"id": "wKEuYxr_80aq2gMkH",
+					"sv": 1,
 					"damage": {
 						"type": "cr",
 						"st": "thr",
@@ -654,6 +655,7 @@
 				},
 				{
 					"id": "wnDOvRQ7YNf2EAEKI",
+					"sv": 1,
 					"damage": {
 						"type": "cr",
 						"st": "thr"
@@ -704,8 +706,8 @@
 					"id": "mJEN1ildUwwYeAdI-",
 					"name": "Divine",
 					"reference": "P26",
-					"notes": "Requires Holy",
-					"cost": -10
+					"local_notes": "Requires Holy",
+					"cost_adj": "-10%"
 				}
 			],
 			"points_per_level": 10,
@@ -724,7 +726,8 @@
 			"can_level": true,
 			"levels": 3,
 			"calc": {
-				"points": 27
+				"points": 27,
+				"current_level": 3
 			}
 		},
 		{
@@ -741,142 +744,142 @@
 					"id": "mKIPowNMz0EQ2lB3M",
 					"name": "Faith Healing",
 					"reference": "B59",
-					"cost": 20
+					"cost_adj": "20%"
 				},
 				{
 					"id": "myzY2fkTFZCcCkg2x",
 					"name": "Xenohealing",
 					"reference": "B59",
-					"notes": "All Mammals",
-					"cost": 20,
+					"local_notes": "All Mammals",
+					"cost_adj": "20%",
 					"disabled": true
 				},
 				{
 					"id": "moZVY8QtbZ80mXqCF",
 					"name": "Xenohealing",
 					"reference": "B59",
-					"notes": "All Earthly Life",
-					"cost": 40,
+					"local_notes": "All Earthly Life",
+					"cost_adj": "40%",
 					"disabled": true
 				},
 				{
 					"id": "mlQWjpZO36O5_Rhjz",
 					"name": "Xenohealing",
 					"reference": "B59",
-					"notes": "All Carbon-Based Life",
-					"cost": 60,
+					"local_notes": "All Carbon-Based Life",
+					"cost_adj": "60%",
 					"disabled": true
 				},
 				{
 					"id": "mNF67ZjswFMFFgbm3",
 					"name": "Xenohealing",
 					"reference": "B59",
-					"notes": "Anything Alive",
-					"cost": 80,
+					"local_notes": "Anything Alive",
+					"cost_adj": "80%",
 					"disabled": true
 				},
 				{
 					"id": "mHVHymM9j8rLgr-HV",
 					"name": "Xenohealing",
 					"reference": "B59",
-					"notes": "Anything Animate",
-					"cost": 100,
+					"local_notes": "Anything Animate",
+					"cost_adj": "100%",
 					"disabled": true
 				},
 				{
 					"id": "mfC8MRhuwYQnIFn5S",
 					"name": "Disease Only",
 					"reference": "B59",
-					"cost": -40,
+					"cost_adj": "-40%",
 					"disabled": true
 				},
 				{
 					"id": "mAYAqreQc4JAx5JP8",
 					"name": "Injuries Only",
 					"reference": "B59",
-					"cost": -20,
+					"cost_adj": "-20%",
 					"disabled": true
 				},
 				{
 					"id": "mfN-UAsROhuBkr0Dd",
 					"name": "Own Race Only",
 					"reference": "B59",
-					"cost": -20,
+					"cost_adj": "-20%",
 					"disabled": true
 				},
 				{
 					"id": "mxI04qt4yobsYdB7B",
 					"name": "Psychic Healing",
 					"reference": "B59",
-					"cost": -10,
+					"cost_adj": "-10%",
 					"disabled": true
 				},
 				{
 					"id": "mAFo16edb9j_ke7Wy",
 					"name": "Affects Self",
 					"reference": "P51",
-					"cost": 50,
+					"cost_adj": "50%",
 					"disabled": true
 				},
 				{
 					"id": "m7D77PulgH4p9RO-N",
 					"name": "Cure Affliction",
 					"reference": "P51",
-					"cost": 60,
+					"cost_adj": "60%",
 					"disabled": true
 				},
 				{
 					"id": "mnwt_Y8KsxfTAoBeX",
 					"name": "Affliction Only",
 					"reference": "P51",
-					"cost": -40,
+					"cost_adj": "-40%",
 					"disabled": true
 				},
 				{
 					"id": "mIWTg_5gHta0jr9Lh",
 					"name": "Capped",
 					"reference": "P51",
-					"notes": "2 FP",
-					"cost": -25,
+					"local_notes": "2 FP",
+					"cost_adj": "-25%",
 					"disabled": true
 				},
 				{
 					"id": "mYVKAbb5iF2HLaEHH",
 					"name": "Capped",
 					"reference": "P51",
-					"notes": "4 FP",
-					"cost": -20,
+					"local_notes": "4 FP",
+					"cost_adj": "-20%",
 					"disabled": true
 				},
 				{
 					"id": "mnFgZz1AbFHMSoE6N",
 					"name": "Capped",
 					"reference": "P51",
-					"notes": "6 FP",
-					"cost": -15,
+					"local_notes": "6 FP",
+					"cost_adj": "-15%",
 					"disabled": true
 				},
 				{
 					"id": "mBgnVuzsFn9njuitL",
 					"name": "Capped",
 					"reference": "P51",
-					"notes": "8 FP",
-					"cost": -10,
+					"local_notes": "8 FP",
+					"cost_adj": "-10%",
 					"disabled": true
 				},
 				{
 					"id": "mth8rXPqKBLdRVilW",
 					"name": "Capped",
 					"reference": "P51",
-					"notes": "10 FP",
-					"cost": -5,
+					"local_notes": "10 FP",
+					"cost_adj": "-5%",
 					"disabled": true
 				},
 				{
 					"id": "mNhuU1NWeuW1ZP4VR",
 					"name": "Empathic",
 					"reference": "P51",
-					"cost": -50,
+					"cost_adj": "-50%",
 					"disabled": true
 				}
 			],
@@ -1430,11 +1433,12 @@
 				"Melee Weapon",
 				"Missile Weapon"
 			],
-			"value": 50,
-			"weight": "5 lb",
+			"base_value": "50",
+			"base_weight": "5 lb",
 			"weapons": [
 				{
 					"id": "wRQqPwlcL5Ro-nQBN",
+					"sv": 1,
 					"damage": {
 						"type": "cr",
 						"st": "sw",
@@ -1472,6 +1476,7 @@
 				},
 				{
 					"id": "WfWThW4lkkPdCN2Mf",
+					"sv": 1,
 					"damage": {
 						"type": "cr",
 						"st": "sw",
@@ -1504,7 +1509,9 @@
 			"quantity": 1,
 			"equipped": true,
 			"calc": {
+				"value": 50,
 				"extended_value": 50,
+				"weight": "5 lb",
 				"extended_weight": "5 lb"
 			}
 		},
@@ -1516,11 +1523,12 @@
 			"tags": [
 				"Shield"
 			],
-			"value": 60,
-			"weight": "15 lb",
+			"base_value": "60",
+			"base_weight": "15 lb",
 			"weapons": [
 				{
 					"id": "wv1bT7pJKK-1vKDUM",
+					"sv": 1,
 					"damage": {
 						"type": "cr",
 						"st": "thr"
@@ -1576,7 +1584,9 @@
 			"quantity": 1,
 			"equipped": true,
 			"calc": {
+				"value": 60,
 				"extended_value": 60,
+				"weight": "15 lb",
 				"extended_weight": "15 lb"
 			}
 		},
@@ -1587,12 +1597,14 @@
 			"tags": [
 				"Esoteric Supplies"
 			],
-			"value": 50,
-			"weight": "1 lb",
+			"base_value": "50",
+			"base_weight": "1 lb",
 			"quantity": 1,
 			"equipped": true,
 			"calc": {
+				"value": 50,
 				"extended_value": 50,
+				"weight": "1 lb",
 				"extended_weight": "1 lb"
 			}
 		},
@@ -1611,8 +1623,8 @@
 					"tags": [
 						"Headgear"
 					],
-					"value": 20,
-					"weight": "0.5 lb",
+					"base_value": "20",
+					"base_weight": "0.5 lb",
 					"features": [
 						{
 							"type": "dr_bonus",
@@ -1632,7 +1644,9 @@
 					"quantity": 1,
 					"equipped": true,
 					"calc": {
+						"value": 20,
 						"extended_value": 20,
+						"weight": "0.5 lb",
 						"extended_weight": "0.5 lb"
 					}
 				},
@@ -1644,8 +1658,8 @@
 					"tags": [
 						"Limb Armor"
 					],
-					"value": 50,
-					"weight": "2 lb",
+					"base_value": "50",
+					"base_weight": "2 lb",
 					"features": [
 						{
 							"type": "dr_bonus",
@@ -1658,7 +1672,9 @@
 					"quantity": 1,
 					"equipped": true,
 					"calc": {
+						"value": 50,
 						"extended_value": 50,
+						"weight": "2 lb",
 						"extended_weight": "2 lb"
 					}
 				},
@@ -1666,12 +1682,12 @@
 					"id": "eDRI0p8lF4xW4Snne",
 					"description": "Leather Gloves",
 					"reference": "B284",
-					"notes": "Flexible",
+					"local_notes": "Flexible",
 					"tech_level": "1",
 					"tags": [
 						"Gloves"
 					],
-					"value": 30,
+					"base_value": "30",
 					"features": [
 						{
 							"type": "dr_bonus",
@@ -1684,7 +1700,9 @@
 					"quantity": 1,
 					"equipped": true,
 					"calc": {
+						"value": 30,
 						"extended_value": 30,
+						"weight": "0 lb",
 						"extended_weight": "0 lb"
 					}
 				},
@@ -1696,8 +1714,8 @@
 					"tags": [
 						"Body Armor"
 					],
-					"value": 100,
-					"weight": "10 lb",
+					"base_value": "100",
+					"base_weight": "10 lb",
 					"features": [
 						{
 							"type": "dr_bonus",
@@ -1724,7 +1742,9 @@
 					"quantity": 1,
 					"equipped": true,
 					"calc": {
+						"value": 100,
 						"extended_value": 100,
+						"weight": "10 lb",
 						"extended_weight": "10 lb"
 					}
 				},
@@ -1736,8 +1756,8 @@
 					"tags": [
 						"Limb Armor"
 					],
-					"value": 60,
-					"weight": "4 lb",
+					"base_value": "60",
+					"base_weight": "4 lb",
 					"features": [
 						{
 							"type": "dr_bonus",
@@ -1750,7 +1770,9 @@
 					"quantity": 1,
 					"equipped": true,
 					"calc": {
+						"value": 60,
 						"extended_value": 60,
+						"weight": "4 lb",
 						"extended_weight": "4 lb"
 					}
 				},
@@ -1758,13 +1780,13 @@
 					"id": "eyQRl8JJDi2EgEkKh",
 					"description": "Boots",
 					"reference": "B284",
-					"notes": "Flexible; Concealable",
+					"local_notes": "Flexible; Concealable",
 					"tech_level": "2",
 					"tags": [
 						"Footwear"
 					],
-					"value": 80,
-					"weight": "3 lb",
+					"base_value": "80",
+					"base_weight": "3 lb",
 					"features": [
 						{
 							"type": "dr_bonus",
@@ -1786,13 +1808,17 @@
 					"quantity": 1,
 					"equipped": true,
 					"calc": {
+						"value": 80,
 						"extended_value": 80,
+						"weight": "3 lb",
 						"extended_weight": "3 lb"
 					}
 				}
 			],
 			"calc": {
+				"value": 0,
 				"extended_value": 340,
+				"weight": "0 lb",
 				"extended_weight": "19.5 lb"
 			}
 		}
@@ -1800,17 +1826,17 @@
 	"notes": [
 		{
 			"id": "nsFciqMXpfbBRGvf_",
-			"text": "The healing cleric can defend himself in a pinch, but his primary\rpurpose is to patch up members of his party after a fight.",
+			"markdown": "The healing cleric can defend himself in a pinch, but his primary\rpurpose is to patch up members of his party after a fight.",
 			"reference": "DFA1:43"
 		},
 		{
 			"id": "nB0gHEu-DG7AaocZc",
-			"text": "In any group of henchmen where there isn’t\ralready a character better at it, at least one character in the\rgroup has one of the following support skills at skill level 12:\r• First Aid\r• Forced Entry\r• Navigation (Land)\r• Survival (Desert)",
+			"markdown": "In any group of henchmen where there isn’t\ralready a character better at it, at least one character in the\rgroup has one of the following support skills at skill level 12:\r• First Aid\r• Forced Entry\r• Navigation (Land)\r• Survival (Desert)",
 			"reference": "DFA1:43"
 		},
 		{
 			"id": "n6ZoXffKpODnQ1Koz",
-			"text": "Their equipment is not listed in detail, but they may also be\rassumed to be carrying rations, canteens, rope, torches or\rlanterns, and other bits of gear one might expect from prepared\rtravelers in the wilderness. Loadouts provides several\rkits for this purpose.",
+			"markdown": "Their equipment is not listed in detail, but they may also be\rassumed to be carrying rations, canteens, rope, torches or\rlanterns, and other bits of gear one might expect from prepared\rtravelers in the wilderness. Loadouts provides several\rkits for this purpose.",
 			"reference": "DFA1:43"
 		}
 	],
