@@ -1,4 +1,5 @@
 {
+	"file_type": "character",
 	"version": 5,
 	"id": "AFtvjw1Zs3XaUBHdE",
 	"total_points": 190,
@@ -24,16 +25,185 @@
 			"bottom_margin": "0.25 in",
 			"right_margin": "0.25 in"
 		},
-		"block_layout": [
-			"reactions conditional_modifiers",
-			"melee",
-			"ranged",
-			"traits skills",
-			"equipment",
-			"other_equipment",
-			"notes",
-			"spells"
-		],
+		"layout": {
+			"root": {
+				"type": "column",
+				"weight": 1,
+				"children": [
+					{
+						"type": "row",
+						"weight": 1,
+						"children": [
+							{
+								"type": "block",
+								"key": "portrait",
+								"weight": 1,
+								"square": true
+							},
+							{
+								"type": "column",
+								"weight": 4.3,
+								"children": [
+									{
+										"type": "row",
+										"weight": 1,
+										"children": [
+											{
+												"type": "block",
+												"key": "identity",
+												"weight": 1.6
+											},
+											{
+												"type": "block",
+												"key": "miscellaneous",
+												"weight": 1
+											}
+										]
+									},
+									{
+										"type": "block",
+										"key": "description",
+										"weight": 1
+									}
+								]
+							},
+							{
+								"type": "block",
+								"key": "points",
+								"weight": 1
+							}
+						]
+					},
+					{
+						"type": "row",
+						"weight": 1,
+						"children": [
+							{
+								"type": "column",
+								"weight": 1.5,
+								"children": [
+									{
+										"type": "row",
+										"weight": 1,
+										"children": [
+											{
+												"type": "column",
+												"weight": 1,
+												"children": [
+													{
+														"type": "block",
+														"key": "primary_attributes",
+														"weight": 1
+													},
+													{
+														"type": "block",
+														"key": "damage",
+														"weight": 1
+													}
+												]
+											},
+											{
+												"type": "block",
+												"key": "secondary_attributes",
+												"weight": 1
+											}
+										]
+									},
+									{
+										"type": "block",
+										"key": "point_pools",
+										"weight": 1
+									}
+								]
+							},
+							{
+								"type": "block",
+								"key": "body",
+								"weight": 1
+							},
+							{
+								"type": "column",
+								"weight": 1.6,
+								"children": [
+									{
+										"type": "block",
+										"key": "encumbrance",
+										"weight": 1
+									},
+									{
+										"type": "block",
+										"key": "lifting",
+										"weight": 1
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "row",
+						"weight": 1,
+						"children": [
+							{
+								"type": "block",
+								"key": "reactions",
+								"weight": 1
+							},
+							{
+								"type": "block",
+								"key": "conditional_modifiers",
+								"weight": 1
+							}
+						]
+					},
+					{
+						"type": "block",
+						"key": "melee",
+						"weight": 1
+					},
+					{
+						"type": "block",
+						"key": "ranged",
+						"weight": 1
+					},
+					{
+						"type": "row",
+						"weight": 1,
+						"children": [
+							{
+								"type": "block",
+								"key": "traits",
+								"weight": 1
+							},
+							{
+								"type": "block",
+								"key": "skills",
+								"weight": 1
+							}
+						]
+					},
+					{
+						"type": "block",
+						"key": "equipment",
+						"weight": 1
+					},
+					{
+						"type": "block",
+						"key": "other_equipment",
+						"weight": 1
+					},
+					{
+						"type": "block",
+						"key": "notes",
+						"weight": 1
+					},
+					{
+						"type": "block",
+						"key": "spells",
+						"weight": 1
+					}
+				]
+			}
+		},
 		"attributes": [
 			{
 				"id": "st",
@@ -107,7 +277,7 @@
 			{
 				"id": "taste_smell",
 				"type": "integer",
-				"name": "Taste \u0026 Smell",
+				"name": "Taste & Smell",
 				"base": "$per",
 				"cost_per_point": 2
 			},
@@ -141,8 +311,30 @@
 				"cost_per_point": 3,
 				"thresholds": [
 					{
+						"id": "lkee4SEnCl_38DKI8",
 						"state": "Unconscious",
 						"value": "-$fp",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"limitation": "lifting_only",
+								"attribute": "st",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge",
@@ -150,9 +342,31 @@
 						]
 					},
 					{
+						"id": "lGZs4ue_6exl139Zl",
 						"state": "Collapse",
 						"value": "0",
 						"explanation": "Roll vs. Will to do anything besides talk or rest; failure causes unconsciousness\nEach FP you lose below 0 also causes 1 HP of injury\nMove, Dodge and ST are halved (B426)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"limitation": "lifting_only",
+								"attribute": "st",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge",
@@ -160,9 +374,31 @@
 						]
 					},
 					{
+						"id": "ls_rU9vppWWATrVGm",
 						"state": "Tired",
 						"value": "Math.ceil($fp / 3) - 1",
 						"explanation": "Move, Dodge and ST are halved (B426)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"limitation": "lifting_only",
+								"attribute": "st",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge",
@@ -170,10 +406,12 @@
 						]
 					},
 					{
+						"id": "ltgyrGSItV7EPk_O6",
 						"state": "Tiring",
 						"value": "$fp - 1"
 					},
 					{
+						"id": "lF-XU7S85VvV62gAw",
 						"state": "Rested",
 						"value": "$fp"
 					}
@@ -189,72 +427,179 @@
 				"cost_adj_percent_per_sm": 10,
 				"thresholds": [
 					{
+						"id": "lsdyskiEkTIi1HxKP",
 						"state": "Dead",
 						"value": "Math.round(-$hp * 5)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge"
 						]
 					},
 					{
+						"id": "lQ1NcpI_YDPAlD1-4",
 						"state": "Dying #4",
 						"value": "Math.round(-$hp * 4)",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-4 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge"
 						]
 					},
 					{
+						"id": "lQ0VMRkVoOMMhDYPO",
 						"state": "Dying #3",
 						"value": "Math.round(-$hp * 3)",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-3 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge"
 						]
 					},
 					{
+						"id": "lwiB8CwYuwDPmAiCW",
 						"state": "Dying #2",
 						"value": "Math.round(-$hp * 2)",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-2 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge"
 						]
 					},
 					{
+						"id": "lUG4kbVjtlcgJKpmi",
 						"state": "Dying #1",
 						"value": "-$hp",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-1 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge"
 						]
 					},
 					{
+						"id": "lLeouTWpHAMOooohK",
 						"state": "Collapse",
 						"value": "0",
 						"explanation": "Roll vs. HT every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge"
 						]
 					},
 					{
+						"id": "lVZzA5xIaxp9BHLTr",
 						"state": "Reeling",
 						"value": "Math.ceil($hp / 3) - 1",
 						"explanation": "Move and Dodge are halved (B419)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge"
 						]
 					},
 					{
+						"id": "lmUzJmAV3gCe9uRL2",
 						"state": "Wounded",
 						"value": "$hp - 1"
 					},
 					{
+						"id": "lLFvjVr0EkMWe2bIo",
 						"state": "Healthy",
 						"value": "$hp"
 					}
@@ -269,6 +614,7 @@
 				"cost_per_point": 3,
 				"thresholds": [
 					{
+						"id": "lV_HLoEnxdaegsWH0",
 						"state": "",
 						"value": "0"
 					}
@@ -467,7 +813,9 @@
 		"modifiers_display": "inline",
 		"notes_display": "inline",
 		"skill_level_adj_display": "tooltip",
-		"show_spell_adj": true
+		"show_spell_adj": true,
+		"buy_percent": 100,
+		"sell_percent": 50
 	},
 	"attributes": [
 		{
@@ -475,6 +823,7 @@
 			"adj": 2,
 			"calc": {
 				"value": 12,
+				"current": 12,
 				"points": 20
 			}
 		},
@@ -483,6 +832,7 @@
 			"adj": 0,
 			"calc": {
 				"value": 10,
+				"current": 10,
 				"points": 0
 			}
 		},
@@ -491,6 +841,7 @@
 			"adj": -4,
 			"calc": {
 				"value": 6,
+				"current": 6,
 				"points": -80
 			}
 		},
@@ -499,6 +850,7 @@
 			"adj": 2,
 			"calc": {
 				"value": 12,
+				"current": 12,
 				"points": 20
 			}
 		},
@@ -507,6 +859,7 @@
 			"adj": 5,
 			"calc": {
 				"value": 11,
+				"current": 11,
 				"points": 25
 			}
 		},
@@ -515,6 +868,7 @@
 			"adj": 0,
 			"calc": {
 				"value": 13,
+				"current": 13,
 				"points": 0
 			}
 		},
@@ -523,6 +877,7 @@
 			"adj": 5,
 			"calc": {
 				"value": 11,
+				"current": 11,
 				"points": 25
 			}
 		},
@@ -531,6 +886,7 @@
 			"adj": 0,
 			"calc": {
 				"value": 11,
+				"current": 11,
 				"points": 0
 			}
 		},
@@ -539,6 +895,7 @@
 			"adj": 0,
 			"calc": {
 				"value": 11,
+				"current": 11,
 				"points": 0
 			}
 		},
@@ -547,6 +904,7 @@
 			"adj": 0,
 			"calc": {
 				"value": 11,
+				"current": 11,
 				"points": 0
 			}
 		},
@@ -555,6 +913,7 @@
 			"adj": 0,
 			"calc": {
 				"value": 11,
+				"current": 11,
 				"points": 0
 			}
 		},
@@ -563,6 +922,7 @@
 			"adj": 0,
 			"calc": {
 				"value": 5.5,
+				"current": 5.5,
 				"points": 0
 			}
 		},
@@ -571,6 +931,7 @@
 			"adj": 0,
 			"calc": {
 				"value": 5,
+				"current": 5,
 				"points": 0
 			}
 		},
@@ -920,6 +1281,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 28,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -989,6 +1351,7 @@
 			"levels": 4,
 			"calc": {
 				"points": 20,
+				"level": 4,
 				"current_level": 4
 			}
 		},
@@ -999,7 +1362,7 @@
 			"container_type": "ancestry",
 			"children": [
 				{
-					"id": "tiG82bjwByzttGTco",
+					"id": "tfz-dExSJa4bRLZ2F",
 					"source": {
 						"library": "richardwilkes/gcs_master_library",
 						"path": "Basic Set/Basic Set Traits.adq",
@@ -1365,7 +1728,7 @@
 					}
 				},
 				{
-					"id": "tYfMINyzLE9Xb_km7",
+					"id": "tV_qWVl1Bazxax3Sb",
 					"source": {
 						"library": "richardwilkes/gcs_master_library",
 						"path": "Basic Set/Basic Set Traits.adq",
@@ -1416,15 +1779,24 @@
 								},
 								{
 									"type": "skill",
-									"name": "Brawling"
+									"name": {
+										"compare": "is",
+										"qualifier": "Brawling"
+									}
 								},
 								{
 									"type": "skill",
-									"name": "Boxing"
+									"name": {
+										"compare": "is",
+										"qualifier": "Boxing"
+									}
 								},
 								{
 									"type": "skill",
-									"name": "Karate"
+									"name": {
+										"compare": "is",
+										"qualifier": "Karate"
+									}
 								}
 							],
 							"calc": {
@@ -1450,12 +1822,18 @@
 								},
 								{
 									"type": "skill",
-									"name": "Brawling",
+									"name": {
+										"compare": "is",
+										"qualifier": "Brawling"
+									},
 									"modifier": -2
 								},
 								{
 									"type": "skill",
-									"name": "Karate",
+									"name": {
+										"compare": "is",
+										"qualifier": "Karate"
+									},
 									"modifier": -2
 								}
 							],
@@ -1784,11 +2162,12 @@
 					"levels": 2,
 					"calc": {
 						"points": 10,
+						"level": 2,
 						"current_level": 2
 					}
 				},
 				{
-					"id": "t1pZHy8gdOnyC9pBM",
+					"id": "tp4oOofhnBnkZ1gVN",
 					"source": {
 						"library": "richardwilkes/gcs_master_library",
 						"path": "Basic Set/Basic Set Traits.adq",
@@ -1878,7 +2257,7 @@
 					}
 				},
 				{
-					"id": "tJgWR9H_wo89aXAmB",
+					"id": "tzyK5A92UA4Mau1YJ",
 					"source": {
 						"library": "richardwilkes/gcs_master_library",
 						"path": "Basic Set/Basic Set Traits.adq",
@@ -1897,7 +2276,7 @@
 					}
 				},
 				{
-					"id": "tR_D2UT6q8jjTZUQ8",
+					"id": "tvcyJNr91bwqHDLZx",
 					"source": {
 						"library": "richardwilkes/gcs_master_library",
 						"path": "Basic Set/Basic Set Traits.adq",
@@ -1995,7 +2374,7 @@
 							"id": "men5ZZzbAttBHN_8w",
 							"name": "Homogenous",
 							"reference": "B60",
-							"local_notes": "Altered wound modifiers: imp \u0026 pi++ are x1/2, pi+ is x1/3, pi is x1/5, pi- is x1/10",
+							"local_notes": "Altered wound modifiers: imp & pi++ are x1/2, pi+ is x1/3, pi is x1/5, pi- is x1/10",
 							"cost_adj": "40",
 							"disabled": true
 						},
@@ -2049,7 +2428,7 @@
 							"id": "mbj8Akq-z03juhduR",
 							"name": "Unliving",
 							"reference": "B61",
-							"local_notes": "Altered wound modifiers: imp \u0026 pi++ are x1, pi+ is x1/2, pi is x1/3, pi- is x1/5",
+							"local_notes": "Altered wound modifiers: imp & pi++ are x1, pi+ is x1/2, pi is x1/3, pi- is x1/5",
 							"cost_adj": "20"
 						}
 					],
@@ -2075,72 +2454,182 @@
 					"levels": 5,
 					"calc": {
 						"points": 5,
+						"level": 5,
 						"current_level": 5
 					}
 				},
 				{
-					"id": "tI_iWjhUIG2-bnYS-",
+					"id": "tOv7JsX6uTFH6zoxi",
 					"source": {
 						"library": "richardwilkes/gcs_master_library",
 						"path": "Basic Set/Basic Set Traits.adq",
 						"id": "tJTfFdHM7YI5IZR7I"
 					},
 					"name": "Resistant",
-					"reference": "B81,P71,MA47",
+					"reference": "B80,P71,MA47",
 					"tags": [
 						"Advantage",
 						"Physical"
 					],
+					"nameables": {
+						"Resistant To": {
+							"label": "Resistant To",
+							"tooltip": "Noxious items or substances that are not direct, physical attacks.",
+							"free_form": true,
+							"not_blank": true
+						}
+					},
 					"replacements": {
-						"Very Common: Metabolic Hazards, etc.": "Metabolic Hazards"
+						"Resistant To": "Metabolic Hazards"
 					},
 					"modifiers": [
 						{
-							"id": "msPl03FrW5rK7Rxhc",
-							"name": "@Very Common: Metabolic Hazards, etc.@",
-							"reference": "B80",
-							"cost_adj": "30"
+							"id": "MqRrol5pZ2bHjLCER",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "MGyIDWYhCz-5AW2gB"
+							},
+							"name": "Rarity",
+							"choice": {
+								"type": "count",
+								"qualifier": {
+									"compare": "is",
+									"qualifier": 1
+								}
+							},
+							"children": [
+								{
+									"id": "msPl03FrW5rK7Rxhc",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "miasoV5-gol3CAou-"
+									},
+									"name": "Very Common",
+									"reference": "B81",
+									"local_notes": "Metabolic Hazards, etc.",
+									"cost_adj": "30",
+									"hide_notes": true
+								},
+								{
+									"id": "mAcqhfXH8-p-Va8qX",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m3m13i8k5rmxUHN5m"
+									},
+									"name": "Common",
+									"reference": "B81",
+									"local_notes": "Poison, Sickness, etc.",
+									"cost_adj": "15",
+									"hide_notes": true,
+									"disabled": true
+								},
+								{
+									"id": "mL9lELxwDb9DrgTNi",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mfbcooS3fbRASV2Gt"
+									},
+									"name": "Occasional",
+									"reference": "B81",
+									"local_notes": "Disease, Ingested Poison, etc.",
+									"cost_adj": "10",
+									"hide_notes": true,
+									"disabled": true
+								},
+								{
+									"id": "myJekqwuoWQNkTRDq",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mwrT9N1v1hBCk-C4B"
+									},
+									"name": "Rare",
+									"reference": "B81",
+									"local_notes": "Acceleration, Altitude Sickness, Bends, Seasickness, Space Sickness, Nanomachines, etc.",
+									"cost_adj": "5",
+									"hide_notes": true,
+									"disabled": true
+								}
+							]
 						},
 						{
-							"id": "mAcqhfXH8-p-Va8qX",
-							"name": "@Common: Poison, Sickness, etc.@",
-							"reference": "B81",
-							"cost_adj": "15",
-							"disabled": true
-						},
+							"id": "M4sVCZD4xifVX6CMk",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "Mc2JdY_D7kro2JsLp"
+							},
+							"name": "Degree of Resistance",
+							"choice": {
+								"type": "count",
+								"qualifier": {
+									"compare": "is",
+									"qualifier": 1
+								}
+							},
+							"children": [
+								{
+									"id": "mhngL1AhLaG9VXkHE",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mZzoDVp-MnRjRY1o4"
+									},
+									"name": "Immunity",
+									"reference": "B81",
+									"cost_adj": "x1",
+									"show_in_title": true
+								},
+								{
+									"id": "mxX3pSeABXvLrr2lx",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mrAskBA4fL3noeEyO"
+									},
+									"name": "+8 to all HT rolls to resist",
+									"reference": "B81",
+									"cost_adj": "x0.5",
+									"features": [
+										{
+											"type": "conditional_modifier",
+											"situation": "to all HT rolls to resist @Resistant To@",
+											"amount": 8
+										}
+									],
+									"disabled": true
+								},
+								{
+									"id": "m5q41GN8Zdql5cN9j",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mM9ODq9EsPHF6Xd-3"
+									},
+									"name": "+3 to all HT rolls to resist",
+									"reference": "B81",
+									"cost_adj": "x1/3",
+									"features": [
+										{
+											"type": "conditional_modifier",
+											"situation": "to all HT rolls to resist @Resistant To@",
+											"amount": 3
+										}
+									],
+									"disabled": true
+								}
+							]
+						}
+					],
+					"features": [
 						{
-							"id": "mL9lELxwDb9DrgTNi",
-							"name": "@Occasional: Disease, Ingested Poison, etc.@",
-							"reference": "B81",
-							"cost_adj": "10",
-							"disabled": true
-						},
-						{
-							"id": "myJekqwuoWQNkTRDq",
-							"name": "@Rare: Acceleration, Altitude Sickness, Bends, Seasickness, Space Sickness, Nanomachines, etc.@",
-							"reference": "B81",
-							"cost_adj": "5",
-							"disabled": true
-						},
-						{
-							"id": "mhngL1AhLaG9VXkHE",
-							"name": "Immunity",
-							"reference": "B81",
-							"cost_adj": "x1"
-						},
-						{
-							"id": "mxX3pSeABXvLrr2lx",
-							"name": "+8 to all HT rolls to resist",
-							"reference": "B81",
-							"cost_adj": "x0.5",
-							"disabled": true
-						},
-						{
-							"id": "m5q41GN8Zdql5cN9j",
-							"name": "+3 to all HT rolls to resist",
-							"reference": "B81",
-							"cost_adj": "x0.33",
-							"disabled": true
+							"type": "title_note",
+							"text": "@Resistant To@",
+							"before_built_in": true
 						}
 					],
 					"round_down": true,
@@ -2149,7 +2638,7 @@
 					}
 				},
 				{
-					"id": "tTKxQm8NwYNVB5PhQ",
+					"id": "t_ipCK9AZ_fjF3S60",
 					"source": {
 						"library": "richardwilkes/gcs_master_library",
 						"path": "Basic Set/Basic Set Traits.adq",
@@ -2240,12 +2729,18 @@
 				},
 				{
 					"type": "skill",
-					"name": "Two-Handed Axe/Mace",
+					"name": {
+						"compare": "is",
+						"qualifier": "Two-Handed Axe/Mace"
+					},
 					"modifier": -3
 				},
 				{
 					"type": "skill",
-					"name": "Flail",
+					"name": {
+						"compare": "is",
+						"qualifier": "Flail"
+					},
 					"modifier": -4
 				}
 			],
@@ -2263,7 +2758,7 @@
 			}
 		},
 		{
-			"id": "snH7vtw76EQWHj5u4",
+			"id": "s22a_-JPZvpsThuYW",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
 				"path": "Basic Set/Basic Set Skills.skl",
@@ -2300,7 +2795,7 @@
 			}
 		},
 		{
-			"id": "syeWm89jeM2Vx2tGr",
+			"id": "sc-KVJbTGHhPdX22S",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
 				"path": "Basic Set/Basic Set Skills.skl",
@@ -2361,55 +2856,106 @@
 				},
 				{
 					"type": "skill",
-					"name": "Naturalist",
+					"name": {
+						"compare": "is",
+						"qualifier": "Naturalist"
+					},
 					"modifier": -3
 				},
 				{
 					"type": "skill",
-					"name": "Survival",
-					"specialization": "Arctic",
+					"name": {
+						"compare": "is",
+						"qualifier": "Survival"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Arctic"
+					},
 					"modifier": -3
 				},
 				{
 					"type": "skill",
-					"name": "Survival",
-					"specialization": "Desert",
+					"name": {
+						"compare": "is",
+						"qualifier": "Survival"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Desert"
+					},
 					"modifier": -3
 				},
 				{
 					"type": "skill",
-					"name": "Survival",
-					"specialization": "Island/Beach",
+					"name": {
+						"compare": "is",
+						"qualifier": "Survival"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Island/Beach"
+					},
 					"modifier": -3
 				},
 				{
 					"type": "skill",
-					"name": "Survival",
-					"specialization": "Jungle",
+					"name": {
+						"compare": "is",
+						"qualifier": "Survival"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Jungle"
+					},
 					"modifier": -3
 				},
 				{
 					"type": "skill",
-					"name": "Survival",
-					"specialization": "Mountain",
+					"name": {
+						"compare": "is",
+						"qualifier": "Survival"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Mountain"
+					},
 					"modifier": -3
 				},
 				{
 					"type": "skill",
-					"name": "Survival",
-					"specialization": "Plains",
+					"name": {
+						"compare": "is",
+						"qualifier": "Survival"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Plains"
+					},
 					"modifier": -3
 				},
 				{
 					"type": "skill",
-					"name": "Survival",
-					"specialization": "Swamplands",
+					"name": {
+						"compare": "is",
+						"qualifier": "Survival"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Swamplands"
+					},
 					"modifier": -3
 				},
 				{
 					"type": "skill",
-					"name": "Survival",
-					"specialization": "Woodlands",
+					"name": {
+						"compare": "is",
+						"qualifier": "Survival"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Woodlands"
+					},
 					"modifier": -3
 				}
 			],
@@ -2463,16 +3009,25 @@
 						},
 						{
 							"type": "skill",
-							"name": "Axe/Mace"
+							"name": {
+								"compare": "is",
+								"qualifier": "Axe/Mace"
+							}
 						},
 						{
 							"type": "skill",
-							"name": "Flail",
+							"name": {
+								"compare": "is",
+								"qualifier": "Flail"
+							},
 							"modifier": -4
 						},
 						{
 							"type": "skill",
-							"name": "Two-Handed Axe/Mace",
+							"name": {
+								"compare": "is",
+								"qualifier": "Two-Handed Axe/Mace"
+							},
 							"modifier": -3
 						}
 					],

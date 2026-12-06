@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "B75WqMNWjs3hh5TnC",
 	"traits": [
@@ -30,6 +31,7 @@
 							"levels": 5,
 							"calc": {
 								"points": 50,
+								"level": 5,
 								"current_level": 5
 							}
 						},
@@ -52,6 +54,7 @@
 							"levels": 5,
 							"calc": {
 								"points": 50,
+								"level": 5,
 								"current_level": 5
 							}
 						},
@@ -75,6 +78,7 @@
 							"levels": 10,
 							"calc": {
 								"points": -100,
+								"level": 10,
 								"current_level": 10
 							}
 						},
@@ -98,6 +102,7 @@
 							"levels": 10,
 							"calc": {
 								"points": -100,
+								"level": 10,
 								"current_level": 10
 							}
 						}
@@ -324,7 +329,11 @@
 									"selection_type": "skills_with_name",
 									"name": {
 										"compare": "is",
-										"qualifier": "Sleep (Telepathy)"
+										"qualifier": "Sleep"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Telepathy"
 									},
 									"amount": 1,
 									"per_level": true
@@ -528,6 +537,7 @@
 							"levels": 24,
 							"calc": {
 								"points": 120,
+								"level": 24,
 								"current_level": 24
 							}
 						},
@@ -790,7 +800,11 @@
 									"selection_type": "skills_with_name",
 									"name": {
 										"compare": "is",
-										"qualifier": "True Sight (ESP)"
+										"qualifier": "True Sight"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "ESP"
 									},
 									"amount": 1,
 									"per_level": true
@@ -1014,6 +1028,7 @@
 							"levels": 18,
 							"calc": {
 								"points": 90,
+								"level": 18,
 								"current_level": 18
 							}
 						},
@@ -1055,6 +1070,7 @@
 							"levels": 5,
 							"calc": {
 								"points": 25,
+								"level": 5,
 								"current_level": 5
 							}
 						},
@@ -1096,7 +1112,10 @@
 									"reference": "B87",
 									"local_notes": "@One class: Mammals, Birds, etc.@",
 									"cost_adj": "-50%",
-									"disabled": true
+									"disabled": true,
+									"calc": {
+										"resolved_notes": "@One class@"
+									}
 								},
 								{
 									"id": "mn9BYELBUekngDbvw",
@@ -1104,7 +1123,10 @@
 									"reference": "B87",
 									"local_notes": "@One family: Felines, Parrots, etc.@",
 									"cost_adj": "-60%",
-									"disabled": true
+									"disabled": true,
+									"calc": {
+										"resolved_notes": "@One family@"
+									}
 								},
 								{
 									"id": "mM3s1oQW6uw6fQX8d",
@@ -1112,7 +1134,10 @@
 									"reference": "B87",
 									"local_notes": "@One species: House Cats, Macaws, etc.@",
 									"cost_adj": "-80%",
-									"disabled": true
+									"disabled": true,
+									"calc": {
+										"resolved_notes": "@One species@"
+									}
 								}
 							],
 							"base_points": 5,
@@ -1219,6 +1244,7 @@
 							"levels": 2,
 							"calc": {
 								"points": 2,
+								"level": 2,
 								"current_level": 2
 							}
 						},
@@ -1236,6 +1262,7 @@
 							"levels": 6,
 							"calc": {
 								"points": 12,
+								"level": 6,
 								"current_level": 6
 							}
 						}
@@ -1561,6 +1588,7 @@
 							"levels": 16,
 							"calc": {
 								"points": 80,
+								"level": 16,
 								"current_level": 16
 							}
 						},
@@ -1685,7 +1713,7 @@
 									"id": "mH-Em2D2ILpqsqW8r",
 									"name": "Homogenous",
 									"reference": "B60",
-									"local_notes": "Altered wound modifiers: imp \u0026 pi++ are x1/2, pi+ is x1/3, pi is x1/5, pi- is x1/10",
+									"local_notes": "Altered wound modifiers: imp & pi++ are x1/2, pi+ is x1/3, pi is x1/5, pi- is x1/10",
 									"cost_adj": "40"
 								},
 								{
@@ -1739,7 +1767,7 @@
 									"id": "mt0dgqTBOeljSuSUY",
 									"name": "Unliving",
 									"reference": "B61",
-									"local_notes": "Altered wound modifiers: imp \u0026 pi++ are x1, pi+ is x1/2, pi is x1/3, pi- is x1/5",
+									"local_notes": "Altered wound modifiers: imp & pi++ are x1, pi+ is x1/2, pi is x1/3, pi- is x1/5",
 									"cost_adj": "20",
 									"disabled": true
 								}
@@ -1763,6 +1791,7 @@
 							"levels": 3,
 							"calc": {
 								"points": 15,
+								"level": 3,
 								"current_level": 3
 							}
 						},
@@ -1931,6 +1960,7 @@
 							"levels": 6,
 							"calc": {
 								"points": -600,
+								"level": 6,
 								"current_level": 6
 							}
 						}
@@ -2134,7 +2164,10 @@
 					"difficulty": "h",
 					"default": {
 						"type": "skill",
-						"name": "Telesend",
+						"name": {
+							"compare": "is",
+							"qualifier": "Telesend"
+						},
 						"modifier": -5
 					},
 					"limit": 0,
@@ -2157,12 +2190,18 @@
 						},
 						{
 							"type": "skill",
-							"name": "Body Language",
+							"name": {
+								"compare": "is",
+								"qualifier": "Body Language"
+							},
 							"modifier": -4
 						},
 						{
 							"type": "skill",
-							"name": "Psychology",
+							"name": {
+								"compare": "is",
+								"qualifier": "Psychology"
+							},
 							"modifier": -4
 						}
 					],

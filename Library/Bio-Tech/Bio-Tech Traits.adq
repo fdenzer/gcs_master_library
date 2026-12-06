@@ -1,4 +1,5 @@
 {
+	"file_type": "trait_list",
 	"version": 5,
 	"rows": [
 		{
@@ -299,6 +300,7 @@
 							"reference": "B109,P106",
 							"local_notes": "Set level to 50, plus 1 per percentage point of Affliction enhancements included (Stunning is the default, at +0%)",
 							"cost_adj": "1%",
+							"hide_notes": true,
 							"levels": 50
 						},
 						{
@@ -353,15 +355,24 @@
 								},
 								{
 									"type": "skill",
-									"name": "Brawling"
+									"name": {
+										"compare": "is",
+										"qualifier": "Brawling"
+									}
 								},
 								{
 									"type": "skill",
-									"name": "Boxing"
+									"name": {
+										"compare": "is",
+										"qualifier": "Boxing"
+									}
 								},
 								{
 									"type": "skill",
-									"name": "Karate"
+									"name": {
+										"compare": "is",
+										"qualifier": "Karate"
+									}
 								}
 							],
 							"calc": {
@@ -373,6 +384,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 7,
+						"level": 1,
 						"current_level": 1
 					}
 				}
@@ -395,7 +407,7 @@
 						"path": "Basic Set/Basic Set Traits.adq",
 						"id": "tAZ31tXG_HzDmVCRp"
 					},
-					"name": "Acute Taste \u0026 Smell",
+					"name": "Acute Taste & Smell",
 					"reference": "B35",
 					"tags": [
 						"Advantage",
@@ -414,6 +426,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 2,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -452,6 +465,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 2,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -550,6 +564,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 6,
+						"level": 1,
 						"current_level": 1
 					}
 				}
@@ -619,6 +634,7 @@
 					"levels": 4,
 					"calc": {
 						"points": 18,
+						"level": 4,
 						"current_level": 4
 					}
 				}
@@ -740,6 +756,7 @@
 							"levels": 5,
 							"calc": {
 								"points": 9,
+								"level": 5,
 								"current_level": 5
 							}
 						},
@@ -809,6 +826,7 @@
 							"levels": 5,
 							"calc": {
 								"points": 15,
+								"level": 5,
 								"current_level": 5
 							}
 						}
@@ -1124,6 +1142,7 @@
 							"reference": "B110,P99",
 							"local_notes": "1 point per level",
 							"cost_adj": "-1%",
+							"hide_notes": true,
 							"levels": 20
 						},
 						{
@@ -1168,6 +1187,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 28,
+						"level": 1,
 						"current_level": 1
 					}
 				}
@@ -1507,6 +1527,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 29,
+						"level": 1,
 						"current_level": 1
 					}
 				}
@@ -1559,6 +1580,7 @@
 							"reference": "B110,P99",
 							"local_notes": "1 point per level",
 							"cost_adj": "-1%",
+							"hide_notes": true,
 							"levels": 40
 						},
 						{
@@ -1647,6 +1669,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 2,
+						"level": 1,
 						"current_level": 1
 					}
 				}
@@ -1691,6 +1714,7 @@
 							"reference": "B110,P99",
 							"local_notes": "1 point per level",
 							"cost_adj": "-1%",
+							"hide_notes": true,
 							"levels": 5
 						},
 						{
@@ -1765,6 +1789,7 @@
 					"levels": 4,
 					"calc": {
 						"points": 15,
+						"level": 4,
 						"current_level": 4
 					}
 				}
@@ -2082,6 +2107,7 @@
 							"reference": "B109",
 							"local_notes": "1 point per level",
 							"cost_adj": "1%",
+							"hide_notes": true,
 							"levels": 60
 						}
 					],
@@ -2101,12 +2127,21 @@
 							"defaults": [
 								{
 									"type": "skill",
-									"name": "Innate Attack",
-									"specialization": "@Attack Type@"
+									"name": {
+										"compare": "is",
+										"qualifier": "Innate Attack"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "@Attack Type@"
+									}
 								},
 								{
 									"type": "skill",
-									"name": "Innate Attack",
+									"name": {
+										"compare": "is",
+										"qualifier": "Innate Attack"
+									},
 									"modifier": -2
 								},
 								{
@@ -2123,6 +2158,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 7,
+						"level": 1,
 						"current_level": 1
 					}
 				}
@@ -2678,6 +2714,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 15,
+						"level": 1,
 						"current_level": 1
 					}
 				}
@@ -3022,6 +3059,7 @@
 							"reference": "B109",
 							"local_notes": "1 point per level",
 							"cost_adj": "1%",
+							"hide_notes": true,
 							"levels": 60
 						}
 					],
@@ -3043,13 +3081,22 @@
 								},
 								{
 									"type": "skill",
-									"name": "Innate Attack",
+									"name": {
+										"compare": "is",
+										"qualifier": "Innate Attack"
+									},
 									"modifier": -2
 								},
 								{
 									"type": "skill",
-									"name": "Innate Attack",
-									"specialization": "Breath"
+									"name": {
+										"compare": "is",
+										"qualifier": "Innate Attack"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Breath"
+									}
 								}
 							],
 							"calc": {
@@ -3061,6 +3108,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 6,
+						"level": 1,
 						"current_level": 1
 					}
 				}
@@ -3170,6 +3218,7 @@
 					"levels": 2,
 					"calc": {
 						"points": 4,
+						"level": 2,
 						"current_level": 2
 					}
 				}
@@ -3271,6 +3320,7 @@
 					"levels": 2,
 					"calc": {
 						"points": 14,
+						"level": 2,
 						"current_level": 2
 					}
 				},
@@ -3311,6 +3361,7 @@
 							"reference": "B110,P99",
 							"local_notes": "1 point per level",
 							"cost_adj": "-1%",
+							"hide_notes": true,
 							"levels": 10
 						}
 					],
@@ -3352,6 +3403,7 @@
 					"can_level": true,
 					"calc": {
 						"points": 0,
+						"level": 0,
 						"current_level": 0
 					}
 				},
@@ -3468,6 +3520,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 10,
+						"level": 1,
 						"current_level": 1
 					}
 				}
@@ -3567,6 +3620,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 10,
+						"level": 1,
 						"current_level": 1
 					}
 				}
@@ -3688,7 +3742,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Brawling"
+									"name": {
+										"compare": "is",
+										"qualifier": "Brawling"
+									}
 								}
 							],
 							"calc": {
@@ -3995,12 +4052,21 @@
 							"defaults": [
 								{
 									"type": "skill",
-									"name": "Innate Attack",
-									"specialization": "@Attack Type@"
+									"name": {
+										"compare": "is",
+										"qualifier": "Innate Attack"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "@Attack Type@"
+									}
 								},
 								{
 									"type": "skill",
-									"name": "Innate Attack",
+									"name": {
+										"compare": "is",
+										"qualifier": "Innate Attack"
+									},
 									"modifier": -2
 								},
 								{
@@ -4017,6 +4083,7 @@
 					"levels": 2,
 					"calc": {
 						"points": 10,
+						"level": 2,
 						"current_level": 2
 					}
 				}
@@ -4080,9 +4147,6 @@
 				{
 					"id": "T5zT0SaOIgWuqlwxF",
 					"name": "Variant Humans also often have this:",
-					"template_picker": {
-						"type": "count"
-					},
 					"children": [
 						{
 							"id": "tp82IAm8qLJUY1xCc",
@@ -4113,6 +4177,7 @@
 									"reference": "B110,P99",
 									"local_notes": "1 point per level",
 									"cost_adj": "-1%",
+									"hide_notes": true,
 									"levels": 80
 								}
 							],
@@ -4222,9 +4287,6 @@
 				{
 					"id": "TJS7OFkRiuuewXa9J",
 					"name": "If it enhances his ability as a lover, this will grant a racial bonus to Erotic Art skill",
-					"template_picker": {
-						"type": "count"
-					},
 					"children": [
 						{
 							"id": "t4ugN6CK3pv_xqsh3",
@@ -4260,6 +4322,7 @@
 							"can_level": true,
 							"calc": {
 								"points": 0,
+								"level": 0,
 								"current_level": 0
 							}
 						}
@@ -4291,9 +4354,6 @@
 				{
 					"id": "T-imAaguHik-a32Cb",
 					"name": "A \"drone\" sex may be neutered or sexless",
-					"template_picker": {
-						"type": "count"
-					},
 					"children": [
 						{
 							"id": "tuLU4XuXNnnbtrWR7",
@@ -4788,58 +4848,171 @@
 						"id": "tJTfFdHM7YI5IZR7I"
 					},
 					"name": "Resistant",
-					"reference": "B81,P71,MA47",
+					"reference": "B80,P71,MA47",
 					"tags": [
 						"Advantage",
 						"Physical"
 					],
+					"nameables": {
+						"Resistant To": {
+							"label": "Resistant To",
+							"tooltip": "Noxious items or substances that are not direct, physical attacks.",
+							"free_form": true,
+							"not_blank": true
+						}
+					},
+					"replacements": {
+						"Resistant To": "Disease"
+					},
 					"modifiers": [
 						{
-							"id": "mgtHLWq57587wI0ty",
-							"name": "@Very Common: Metabolic Hazards, etc.@",
-							"reference": "B80",
-							"cost_adj": "30",
-							"disabled": true
+							"id": "M63QUcdS2ZFEwD01D",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "MGyIDWYhCz-5AW2gB"
+							},
+							"name": "Rarity",
+							"choice": {
+								"type": "count",
+								"qualifier": {
+									"compare": "is",
+									"qualifier": 1
+								}
+							},
+							"children": [
+								{
+									"id": "mgtHLWq57587wI0ty",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "miasoV5-gol3CAou-"
+									},
+									"name": "Very Common",
+									"reference": "B81",
+									"local_notes": "Metabolic Hazards, etc.",
+									"cost_adj": "30",
+									"hide_notes": true,
+									"disabled": true
+								},
+								{
+									"id": "mU2cGoxOJBIlIzmKQ",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m3m13i8k5rmxUHN5m"
+									},
+									"name": "Common",
+									"reference": "B81",
+									"local_notes": "Poison, Sickness, etc.",
+									"cost_adj": "15",
+									"hide_notes": true,
+									"disabled": true
+								},
+								{
+									"id": "mFuoRFBJqLxGoRum-",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mfbcooS3fbRASV2Gt"
+									},
+									"name": "Occasional",
+									"reference": "B81",
+									"local_notes": "Disease, Ingested Poison, etc.",
+									"cost_adj": "10",
+									"hide_notes": true
+								},
+								{
+									"id": "m5J27lbWi5xfJF6TL",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mwrT9N1v1hBCk-C4B"
+									},
+									"name": "Rare",
+									"reference": "B81",
+									"local_notes": "Acceleration, Altitude Sickness, Bends, Seasickness, Space Sickness, Nanomachines, etc.",
+									"cost_adj": "5",
+									"hide_notes": true,
+									"disabled": true
+								}
+							]
 						},
 						{
-							"id": "mU2cGoxOJBIlIzmKQ",
-							"name": "@Common: Poison, Sickness, etc.@",
-							"reference": "B81",
-							"cost_adj": "15",
-							"disabled": true
-						},
+							"id": "MEWlBMk5rQTA1sEwN",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "Mc2JdY_D7kro2JsLp"
+							},
+							"name": "Degree of Resistance",
+							"choice": {
+								"type": "count",
+								"qualifier": {
+									"compare": "is",
+									"qualifier": 1
+								}
+							},
+							"children": [
+								{
+									"id": "mpTa_JRbPM_krP25r",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mZzoDVp-MnRjRY1o4"
+									},
+									"name": "Immunity",
+									"reference": "B81",
+									"cost_adj": "x1",
+									"show_in_title": true,
+									"disabled": true
+								},
+								{
+									"id": "mVxLSZlGk57K_VOul",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mrAskBA4fL3noeEyO"
+									},
+									"name": "+8 to all HT rolls to resist",
+									"reference": "B81",
+									"cost_adj": "x0.5",
+									"features": [
+										{
+											"type": "conditional_modifier",
+											"situation": "to all HT rolls to resist @Resistant To@",
+											"amount": 8
+										}
+									],
+									"disabled": true
+								},
+								{
+									"id": "mpQu8yJUgMPTMGPav",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mM9ODq9EsPHF6Xd-3"
+									},
+									"name": "+3 to all HT rolls to resist",
+									"reference": "B81",
+									"cost_adj": "x1/3",
+									"features": [
+										{
+											"type": "conditional_modifier",
+											"situation": "to all HT rolls to resist @Resistant To@",
+											"amount": 3
+										}
+									]
+								}
+							]
+						}
+					],
+					"preconfigured": true,
+					"features": [
 						{
-							"id": "mFuoRFBJqLxGoRum-",
-							"name": "Disease",
-							"reference": "B81",
-							"cost_adj": "10"
-						},
-						{
-							"id": "m5J27lbWi5xfJF6TL",
-							"name": "@Rare: Acceleration, Altitude Sickness, Bends, Seasickness, Space Sickness, Nanomachines, etc.@",
-							"reference": "B81",
-							"cost_adj": "5",
-							"disabled": true
-						},
-						{
-							"id": "mpTa_JRbPM_krP25r",
-							"name": "Immunity",
-							"reference": "B81",
-							"cost_adj": "x1",
-							"disabled": true
-						},
-						{
-							"id": "mVxLSZlGk57K_VOul",
-							"name": "+8 to all HT rolls to resist",
-							"reference": "B81",
-							"cost_adj": "x0.5",
-							"disabled": true
-						},
-						{
-							"id": "mpQu8yJUgMPTMGPav",
-							"name": "+3 to all HT rolls to resist",
-							"reference": "B81",
-							"cost_adj": "x0.33"
+							"type": "title_note",
+							"text": "@Resistant To@",
+							"before_built_in": true
 						}
 					],
 					"round_down": true,
@@ -4869,58 +5042,171 @@
 						"id": "tJTfFdHM7YI5IZR7I"
 					},
 					"name": "Resistant",
-					"reference": "B81,P71,MA47",
+					"reference": "B80,P71,MA47",
 					"tags": [
 						"Advantage",
 						"Physical"
 					],
+					"nameables": {
+						"Resistant To": {
+							"label": "Resistant To",
+							"tooltip": "Noxious items or substances that are not direct, physical attacks.",
+							"free_form": true,
+							"not_blank": true
+						}
+					},
+					"replacements": {
+						"Resistant To": "Disease"
+					},
 					"modifiers": [
 						{
-							"id": "mpNQseGBQK1t6LInJ",
-							"name": "@Very Common: Metabolic Hazards, etc.@",
-							"reference": "B80",
-							"cost_adj": "30",
-							"disabled": true
+							"id": "McoeDklUwEC-oFPua",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "MGyIDWYhCz-5AW2gB"
+							},
+							"name": "Rarity",
+							"choice": {
+								"type": "count",
+								"qualifier": {
+									"compare": "is",
+									"qualifier": 1
+								}
+							},
+							"children": [
+								{
+									"id": "mpNQseGBQK1t6LInJ",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "miasoV5-gol3CAou-"
+									},
+									"name": "Very Common",
+									"reference": "B81",
+									"local_notes": "Metabolic Hazards, etc.",
+									"cost_adj": "30",
+									"hide_notes": true,
+									"disabled": true
+								},
+								{
+									"id": "mu13vB6qdjFGOxbEw",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m3m13i8k5rmxUHN5m"
+									},
+									"name": "Common",
+									"reference": "B81",
+									"local_notes": "Poison, Sickness, etc.",
+									"cost_adj": "15",
+									"hide_notes": true,
+									"disabled": true
+								},
+								{
+									"id": "mK96vKeZSuOGPA0Un",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mfbcooS3fbRASV2Gt"
+									},
+									"name": "Occasional",
+									"reference": "B81",
+									"local_notes": "Disease, Ingested Poison, etc.",
+									"cost_adj": "10",
+									"hide_notes": true
+								},
+								{
+									"id": "mugi-BrN6ZId8dzt-",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mwrT9N1v1hBCk-C4B"
+									},
+									"name": "Rare",
+									"reference": "B81",
+									"local_notes": "Acceleration, Altitude Sickness, Bends, Seasickness, Space Sickness, Nanomachines, etc.",
+									"cost_adj": "5",
+									"hide_notes": true,
+									"disabled": true
+								}
+							]
 						},
 						{
-							"id": "mu13vB6qdjFGOxbEw",
-							"name": "@Common: Poison, Sickness, etc.@",
-							"reference": "B81",
-							"cost_adj": "15",
-							"disabled": true
-						},
+							"id": "MvQsAWvdyzpm-tmVC",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "Mc2JdY_D7kro2JsLp"
+							},
+							"name": "Degree of Resistance",
+							"choice": {
+								"type": "count",
+								"qualifier": {
+									"compare": "is",
+									"qualifier": 1
+								}
+							},
+							"children": [
+								{
+									"id": "m72AB1gPFeI2PY6e1",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mZzoDVp-MnRjRY1o4"
+									},
+									"name": "Immunity",
+									"reference": "B81",
+									"cost_adj": "x1",
+									"show_in_title": true,
+									"disabled": true
+								},
+								{
+									"id": "mK_pMbPxKG631mt-o",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mrAskBA4fL3noeEyO"
+									},
+									"name": "+8 to all HT rolls to resist",
+									"reference": "B81",
+									"cost_adj": "x0.5",
+									"features": [
+										{
+											"type": "conditional_modifier",
+											"situation": "to all HT rolls to resist @Resistant To@",
+											"amount": 8
+										}
+									]
+								},
+								{
+									"id": "mca5XbGN_2t1Nrq62",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mM9ODq9EsPHF6Xd-3"
+									},
+									"name": "+3 to all HT rolls to resist",
+									"reference": "B81",
+									"cost_adj": "x1/3",
+									"features": [
+										{
+											"type": "conditional_modifier",
+											"situation": "to all HT rolls to resist @Resistant To@",
+											"amount": 3
+										}
+									],
+									"disabled": true
+								}
+							]
+						}
+					],
+					"preconfigured": true,
+					"features": [
 						{
-							"id": "mK96vKeZSuOGPA0Un",
-							"name": "Disease",
-							"reference": "B81",
-							"cost_adj": "10"
-						},
-						{
-							"id": "mugi-BrN6ZId8dzt-",
-							"name": "@Rare: Acceleration, Altitude Sickness, Bends, Seasickness, Space Sickness, Nanomachines, etc.@",
-							"reference": "B81",
-							"cost_adj": "5",
-							"disabled": true
-						},
-						{
-							"id": "m72AB1gPFeI2PY6e1",
-							"name": "Immunity",
-							"reference": "B81",
-							"cost_adj": "x1",
-							"disabled": true
-						},
-						{
-							"id": "mK_pMbPxKG631mt-o",
-							"name": "+8 to all HT rolls to resist",
-							"reference": "B81",
-							"cost_adj": "x0.5"
-						},
-						{
-							"id": "mca5XbGN_2t1Nrq62",
-							"name": "+3 to all HT rolls to resist",
-							"reference": "B81",
-							"cost_adj": "x0.33",
-							"disabled": true
+							"type": "title_note",
+							"text": "@Resistant To@",
+							"before_built_in": true
 						}
 					],
 					"round_down": true,
@@ -4950,58 +5236,171 @@
 						"id": "tJTfFdHM7YI5IZR7I"
 					},
 					"name": "Resistant",
-					"reference": "B81,P71,MA47",
+					"reference": "B80,P71,MA47",
 					"tags": [
 						"Advantage",
 						"Physical"
 					],
+					"nameables": {
+						"Resistant To": {
+							"label": "Resistant To",
+							"tooltip": "Noxious items or substances that are not direct, physical attacks.",
+							"free_form": true,
+							"not_blank": true
+						}
+					},
+					"replacements": {
+						"Resistant To": "Disease"
+					},
 					"modifiers": [
 						{
-							"id": "mg6_7ofsNTla0o1MT",
-							"name": "@Very Common: Metabolic Hazards, etc.@",
-							"reference": "B80",
-							"cost_adj": "30",
-							"disabled": true
+							"id": "MXt0AY4ID9oLPRYuN",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "MGyIDWYhCz-5AW2gB"
+							},
+							"name": "Rarity",
+							"choice": {
+								"type": "count",
+								"qualifier": {
+									"compare": "is",
+									"qualifier": 1
+								}
+							},
+							"children": [
+								{
+									"id": "mg6_7ofsNTla0o1MT",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "miasoV5-gol3CAou-"
+									},
+									"name": "Very Common",
+									"reference": "B81",
+									"local_notes": "Metabolic Hazards, etc.",
+									"cost_adj": "30",
+									"hide_notes": true,
+									"disabled": true
+								},
+								{
+									"id": "mqMYDfkvD2xwQCRJR",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m3m13i8k5rmxUHN5m"
+									},
+									"name": "Common",
+									"reference": "B81",
+									"local_notes": "Poison, Sickness, etc.",
+									"cost_adj": "15",
+									"hide_notes": true,
+									"disabled": true
+								},
+								{
+									"id": "m6KhjvIzYA73z_23D",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mfbcooS3fbRASV2Gt"
+									},
+									"name": "Occasional",
+									"reference": "B81",
+									"local_notes": "Disease, Ingested Poison, etc.",
+									"cost_adj": "10",
+									"hide_notes": true
+								},
+								{
+									"id": "mzp2phPZ1ma2McAX5",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mwrT9N1v1hBCk-C4B"
+									},
+									"name": "Rare",
+									"reference": "B81",
+									"local_notes": "Acceleration, Altitude Sickness, Bends, Seasickness, Space Sickness, Nanomachines, etc.",
+									"cost_adj": "5",
+									"hide_notes": true,
+									"disabled": true
+								}
+							]
 						},
 						{
-							"id": "mqMYDfkvD2xwQCRJR",
-							"name": "@Common: Poison, Sickness, etc.@",
-							"reference": "B81",
-							"cost_adj": "15",
-							"disabled": true
-						},
+							"id": "MpXSKGEu_IRckW_hv",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "Mc2JdY_D7kro2JsLp"
+							},
+							"name": "Degree of Resistance",
+							"choice": {
+								"type": "count",
+								"qualifier": {
+									"compare": "is",
+									"qualifier": 1
+								}
+							},
+							"children": [
+								{
+									"id": "muKqMIQKJOzxgvbUS",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mZzoDVp-MnRjRY1o4"
+									},
+									"name": "Immunity",
+									"reference": "B81",
+									"cost_adj": "x1",
+									"show_in_title": true
+								},
+								{
+									"id": "m8_52_U6rT1A4E2p8",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mrAskBA4fL3noeEyO"
+									},
+									"name": "+8 to all HT rolls to resist",
+									"reference": "B81",
+									"cost_adj": "x0.5",
+									"features": [
+										{
+											"type": "conditional_modifier",
+											"situation": "to all HT rolls to resist @Resistant To@",
+											"amount": 8
+										}
+									],
+									"disabled": true
+								},
+								{
+									"id": "mXvPMzvq69z5FeuND",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mM9ODq9EsPHF6Xd-3"
+									},
+									"name": "+3 to all HT rolls to resist",
+									"reference": "B81",
+									"cost_adj": "x1/3",
+									"features": [
+										{
+											"type": "conditional_modifier",
+											"situation": "to all HT rolls to resist @Resistant To@",
+											"amount": 3
+										}
+									],
+									"disabled": true
+								}
+							]
+						}
+					],
+					"preconfigured": true,
+					"features": [
 						{
-							"id": "m6KhjvIzYA73z_23D",
-							"name": "Disease",
-							"reference": "B81",
-							"cost_adj": "10"
-						},
-						{
-							"id": "mzp2phPZ1ma2McAX5",
-							"name": "@Rare: Acceleration, Altitude Sickness, Bends, Seasickness, Space Sickness, Nanomachines, etc.@",
-							"reference": "B81",
-							"cost_adj": "5",
-							"disabled": true
-						},
-						{
-							"id": "muKqMIQKJOzxgvbUS",
-							"name": "Immunity",
-							"reference": "B81",
-							"cost_adj": "x1"
-						},
-						{
-							"id": "m8_52_U6rT1A4E2p8",
-							"name": "+8 to all HT rolls to resist",
-							"reference": "B81",
-							"cost_adj": "x0.5",
-							"disabled": true
-						},
-						{
-							"id": "mXvPMzvq69z5FeuND",
-							"name": "+3 to all HT rolls to resist",
-							"reference": "B81",
-							"cost_adj": "x0.33",
-							"disabled": true
+							"type": "title_note",
+							"text": "@Resistant To@",
+							"before_built_in": true
 						}
 					],
 					"round_down": true,
@@ -5053,58 +5452,171 @@
 						"id": "tJTfFdHM7YI5IZR7I"
 					},
 					"name": "Resistant",
-					"reference": "B81,P71,MA47",
+					"reference": "B80,P71,MA47",
 					"tags": [
 						"Advantage",
 						"Physical"
 					],
+					"nameables": {
+						"Resistant To": {
+							"label": "Resistant To",
+							"tooltip": "Noxious items or substances that are not direct, physical attacks.",
+							"free_form": true,
+							"not_blank": true
+						}
+					},
+					"replacements": {
+						"Resistant To": "Known Bacteria"
+					},
 					"modifiers": [
 						{
-							"id": "mC7tgc4FgAZ9T2jOt",
-							"name": "@Very Common: Metabolic Hazards, etc.@",
-							"reference": "B80",
-							"cost_adj": "30",
-							"disabled": true
+							"id": "McL3CVuJAN8PBZMVX",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "MGyIDWYhCz-5AW2gB"
+							},
+							"name": "Rarity",
+							"choice": {
+								"type": "count",
+								"qualifier": {
+									"compare": "is",
+									"qualifier": 1
+								}
+							},
+							"children": [
+								{
+									"id": "mC7tgc4FgAZ9T2jOt",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "miasoV5-gol3CAou-"
+									},
+									"name": "Very Common",
+									"reference": "B81",
+									"local_notes": "Metabolic Hazards, etc.",
+									"cost_adj": "30",
+									"hide_notes": true,
+									"disabled": true
+								},
+								{
+									"id": "m6TMOd-xR3jhIpv4n",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m3m13i8k5rmxUHN5m"
+									},
+									"name": "Common",
+									"reference": "B81",
+									"local_notes": "Poison, Sickness, etc.",
+									"cost_adj": "15",
+									"hide_notes": true,
+									"disabled": true
+								},
+								{
+									"id": "mHTQP-2OqSeRt9LNX",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mfbcooS3fbRASV2Gt"
+									},
+									"name": "Occasional",
+									"reference": "B81",
+									"local_notes": "Disease, Ingested Poison, etc.",
+									"cost_adj": "10",
+									"hide_notes": true,
+									"disabled": true
+								},
+								{
+									"id": "mrs312Hn55oyxMVlw",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mwrT9N1v1hBCk-C4B"
+									},
+									"name": "Rare",
+									"reference": "B81",
+									"local_notes": "Acceleration, Altitude Sickness, Bends, Seasickness, Space Sickness, Nanomachines, etc.",
+									"cost_adj": "5",
+									"hide_notes": true
+								}
+							]
 						},
 						{
-							"id": "m6TMOd-xR3jhIpv4n",
-							"name": "@Common: Poison, Sickness, etc.@",
-							"reference": "B81",
-							"cost_adj": "15",
-							"disabled": true
-						},
+							"id": "M8csW7-Mb66V96FyP",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "Mc2JdY_D7kro2JsLp"
+							},
+							"name": "Degree of Resistance",
+							"choice": {
+								"type": "count",
+								"qualifier": {
+									"compare": "is",
+									"qualifier": 1
+								}
+							},
+							"children": [
+								{
+									"id": "mA_2kBQ6Lnv8MYRP5",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mZzoDVp-MnRjRY1o4"
+									},
+									"name": "Immunity",
+									"reference": "B81",
+									"cost_adj": "x1",
+									"show_in_title": true
+								},
+								{
+									"id": "mX1jfJWJnzWxw4sQF",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mrAskBA4fL3noeEyO"
+									},
+									"name": "+8 to all HT rolls to resist",
+									"reference": "B81",
+									"cost_adj": "x0.5",
+									"features": [
+										{
+											"type": "conditional_modifier",
+											"situation": "to all HT rolls to resist @Resistant To@",
+											"amount": 8
+										}
+									],
+									"disabled": true
+								},
+								{
+									"id": "mOTb2h5c86ID1Ok5I",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mM9ODq9EsPHF6Xd-3"
+									},
+									"name": "+3 to all HT rolls to resist",
+									"reference": "B81",
+									"cost_adj": "x1/3",
+									"features": [
+										{
+											"type": "conditional_modifier",
+											"situation": "to all HT rolls to resist @Resistant To@",
+											"amount": 3
+										}
+									],
+									"disabled": true
+								}
+							]
+						}
+					],
+					"preconfigured": true,
+					"features": [
 						{
-							"id": "mHTQP-2OqSeRt9LNX",
-							"name": "@Occasional: Disease, Ingested Poison, etc.@",
-							"reference": "B81",
-							"cost_adj": "10",
-							"disabled": true
-						},
-						{
-							"id": "mrs312Hn55oyxMVlw",
-							"name": "Known Bacteria",
-							"reference": "B81",
-							"cost_adj": "5"
-						},
-						{
-							"id": "mA_2kBQ6Lnv8MYRP5",
-							"name": "Immunity",
-							"reference": "B81",
-							"cost_adj": "x1"
-						},
-						{
-							"id": "mX1jfJWJnzWxw4sQF",
-							"name": "+8 to all HT rolls to resist",
-							"reference": "B81",
-							"cost_adj": "x0.5",
-							"disabled": true
-						},
-						{
-							"id": "mOTb2h5c86ID1Ok5I",
-							"name": "+3 to all HT rolls to resist",
-							"reference": "B81",
-							"cost_adj": "x0.33",
-							"disabled": true
+							"type": "title_note",
+							"text": "@Resistant To@",
+							"before_built_in": true
 						}
 					],
 					"round_down": true,
@@ -5153,58 +5665,171 @@
 						"id": "tJTfFdHM7YI5IZR7I"
 					},
 					"name": "Resistant",
-					"reference": "B81,P71,MA47",
+					"reference": "B80,P71,MA47",
 					"tags": [
 						"Advantage",
 						"Physical"
 					],
+					"nameables": {
+						"Resistant To": {
+							"label": "Resistant To",
+							"tooltip": "Noxious items or substances that are not direct, physical attacks.",
+							"free_form": true,
+							"not_blank": true
+						}
+					},
+					"replacements": {
+						"Resistant To": "Metabolic Hazards"
+					},
 					"modifiers": [
 						{
-							"id": "mjfzddK-fAA0hjxPV",
-							"name": "Metabolic Hazards",
-							"reference": "B80",
-							"cost_adj": "30"
+							"id": "MN_u1ixqB5XRHhE0W",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "MGyIDWYhCz-5AW2gB"
+							},
+							"name": "Rarity",
+							"choice": {
+								"type": "count",
+								"qualifier": {
+									"compare": "is",
+									"qualifier": 1
+								}
+							},
+							"children": [
+								{
+									"id": "mjfzddK-fAA0hjxPV",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "miasoV5-gol3CAou-"
+									},
+									"name": "Very Common",
+									"reference": "B81",
+									"local_notes": "Metabolic Hazards, etc.",
+									"cost_adj": "30",
+									"hide_notes": true
+								},
+								{
+									"id": "mcivW2c5tjih2A4Bw",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m3m13i8k5rmxUHN5m"
+									},
+									"name": "Common",
+									"reference": "B81",
+									"local_notes": "Poison, Sickness, etc.",
+									"cost_adj": "15",
+									"hide_notes": true,
+									"disabled": true
+								},
+								{
+									"id": "m5HZE_h95x2Chy8ce",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mfbcooS3fbRASV2Gt"
+									},
+									"name": "Occasional",
+									"reference": "B81",
+									"local_notes": "Disease, Ingested Poison, etc.",
+									"cost_adj": "10",
+									"hide_notes": true,
+									"disabled": true
+								},
+								{
+									"id": "mK2A4eyethccA4DKj",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mwrT9N1v1hBCk-C4B"
+									},
+									"name": "Rare",
+									"reference": "B81",
+									"local_notes": "Acceleration, Altitude Sickness, Bends, Seasickness, Space Sickness, Nanomachines, etc.",
+									"cost_adj": "5",
+									"hide_notes": true,
+									"disabled": true
+								}
+							]
 						},
 						{
-							"id": "mcivW2c5tjih2A4Bw",
-							"name": "@Common: Poison, Sickness, etc.@",
-							"reference": "B81",
-							"cost_adj": "15",
-							"disabled": true
-						},
+							"id": "MpwrbuoWYlQy31TIS",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "Mc2JdY_D7kro2JsLp"
+							},
+							"name": "Degree of Resistance",
+							"choice": {
+								"type": "count",
+								"qualifier": {
+									"compare": "is",
+									"qualifier": 1
+								}
+							},
+							"children": [
+								{
+									"id": "mdmAUg3MfG7ZpdU-R",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mZzoDVp-MnRjRY1o4"
+									},
+									"name": "Immunity",
+									"reference": "B81",
+									"cost_adj": "x1",
+									"show_in_title": true,
+									"disabled": true
+								},
+								{
+									"id": "m3fDQ5kfyORTLrOWS",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mrAskBA4fL3noeEyO"
+									},
+									"name": "+8 to all HT rolls to resist",
+									"reference": "B81",
+									"cost_adj": "x0.5",
+									"features": [
+										{
+											"type": "conditional_modifier",
+											"situation": "to all HT rolls to resist @Resistant To@",
+											"amount": 8
+										}
+									]
+								},
+								{
+									"id": "msKqK1NvtcxRhGE2i",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mM9ODq9EsPHF6Xd-3"
+									},
+									"name": "+3 to all HT rolls to resist",
+									"reference": "B81",
+									"cost_adj": "x1/3",
+									"features": [
+										{
+											"type": "conditional_modifier",
+											"situation": "to all HT rolls to resist @Resistant To@",
+											"amount": 3
+										}
+									],
+									"disabled": true
+								}
+							]
+						}
+					],
+					"preconfigured": true,
+					"features": [
 						{
-							"id": "m5HZE_h95x2Chy8ce",
-							"name": "@Occasional: Disease, Ingested Poison, etc.@",
-							"reference": "B81",
-							"cost_adj": "10",
-							"disabled": true
-						},
-						{
-							"id": "mK2A4eyethccA4DKj",
-							"name": "@Rare: Acceleration, Altitude Sickness, Bends, Seasickness, Space Sickness, Nanomachines, etc.@",
-							"reference": "B81",
-							"cost_adj": "5",
-							"disabled": true
-						},
-						{
-							"id": "mdmAUg3MfG7ZpdU-R",
-							"name": "Immunity",
-							"reference": "B81",
-							"cost_adj": "x1",
-							"disabled": true
-						},
-						{
-							"id": "m3fDQ5kfyORTLrOWS",
-							"name": "+8 to all HT rolls to resist",
-							"reference": "B81",
-							"cost_adj": "x0.5"
-						},
-						{
-							"id": "msKqK1NvtcxRhGE2i",
-							"name": "+3 to all HT rolls to resist",
-							"reference": "B81",
-							"cost_adj": "x0.33",
-							"disabled": true
+							"type": "title_note",
+							"text": "@Resistant To@",
+							"before_built_in": true
 						}
 					],
 					"round_down": true,
@@ -5234,58 +5859,171 @@
 						"id": "tJTfFdHM7YI5IZR7I"
 					},
 					"name": "Resistant",
-					"reference": "B81,P71,MA47",
+					"reference": "B80,P71,MA47",
 					"tags": [
 						"Advantage",
 						"Physical"
 					],
+					"nameables": {
+						"Resistant To": {
+							"label": "Resistant To",
+							"tooltip": "Noxious items or substances that are not direct, physical attacks.",
+							"free_form": true,
+							"not_blank": true
+						}
+					},
+					"replacements": {
+						"Resistant To": "Cancers"
+					},
 					"modifiers": [
 						{
-							"id": "mcQOfPXZBjflh3hOh",
-							"name": "@Very Common: Metabolic Hazards, etc.@",
-							"reference": "B80",
-							"cost_adj": "30",
-							"disabled": true
+							"id": "MsUU5Vrv_rRV_LniD",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "MGyIDWYhCz-5AW2gB"
+							},
+							"name": "Rarity",
+							"choice": {
+								"type": "count",
+								"qualifier": {
+									"compare": "is",
+									"qualifier": 1
+								}
+							},
+							"children": [
+								{
+									"id": "mcQOfPXZBjflh3hOh",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "miasoV5-gol3CAou-"
+									},
+									"name": "Very Common",
+									"reference": "B81",
+									"local_notes": "Metabolic Hazards, etc.",
+									"cost_adj": "30",
+									"hide_notes": true,
+									"disabled": true
+								},
+								{
+									"id": "mhkhcD95AL4pnbUJx",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m3m13i8k5rmxUHN5m"
+									},
+									"name": "Common",
+									"reference": "B81",
+									"local_notes": "Poison, Sickness, etc.",
+									"cost_adj": "15",
+									"hide_notes": true,
+									"disabled": true
+								},
+								{
+									"id": "mpy2uJK6aY5dotMoP",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mfbcooS3fbRASV2Gt"
+									},
+									"name": "Occasional",
+									"reference": "B81",
+									"local_notes": "Disease, Ingested Poison, etc.",
+									"cost_adj": "10",
+									"hide_notes": true,
+									"disabled": true
+								},
+								{
+									"id": "mm88ElMp6slMyu5G7",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mwrT9N1v1hBCk-C4B"
+									},
+									"name": "Rare",
+									"reference": "B81",
+									"local_notes": "Acceleration, Altitude Sickness, Bends, Seasickness, Space Sickness, Nanomachines, etc.",
+									"cost_adj": "5",
+									"hide_notes": true
+								}
+							]
 						},
 						{
-							"id": "mhkhcD95AL4pnbUJx",
-							"name": "@Common: Poison, Sickness, etc.@",
-							"reference": "B81",
-							"cost_adj": "15",
-							"disabled": true
-						},
+							"id": "MY9O34S1eoSiRS6tN",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "Mc2JdY_D7kro2JsLp"
+							},
+							"name": "Degree of Resistance",
+							"choice": {
+								"type": "count",
+								"qualifier": {
+									"compare": "is",
+									"qualifier": 1
+								}
+							},
+							"children": [
+								{
+									"id": "mU301K1M6v79fzan6",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mZzoDVp-MnRjRY1o4"
+									},
+									"name": "Immunity",
+									"reference": "B81",
+									"cost_adj": "x1",
+									"show_in_title": true
+								},
+								{
+									"id": "mgHXPL9BgwNeRhEL7",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mrAskBA4fL3noeEyO"
+									},
+									"name": "+8 to all HT rolls to resist",
+									"reference": "B81",
+									"cost_adj": "x0.5",
+									"features": [
+										{
+											"type": "conditional_modifier",
+											"situation": "to all HT rolls to resist @Resistant To@",
+											"amount": 8
+										}
+									],
+									"disabled": true
+								},
+								{
+									"id": "mDKB0QY3o7viceKKV",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mM9ODq9EsPHF6Xd-3"
+									},
+									"name": "+3 to all HT rolls to resist",
+									"reference": "B81",
+									"cost_adj": "x1/3",
+									"features": [
+										{
+											"type": "conditional_modifier",
+											"situation": "to all HT rolls to resist @Resistant To@",
+											"amount": 3
+										}
+									],
+									"disabled": true
+								}
+							]
+						}
+					],
+					"preconfigured": true,
+					"features": [
 						{
-							"id": "mpy2uJK6aY5dotMoP",
-							"name": "@Occasional: Disease, Ingested Poison, etc.@",
-							"reference": "B81",
-							"cost_adj": "10",
-							"disabled": true
-						},
-						{
-							"id": "mm88ElMp6slMyu5G7",
-							"name": "Cancers",
-							"reference": "B81",
-							"cost_adj": "5"
-						},
-						{
-							"id": "mU301K1M6v79fzan6",
-							"name": "Immunity",
-							"reference": "B81",
-							"cost_adj": "x1"
-						},
-						{
-							"id": "mgHXPL9BgwNeRhEL7",
-							"name": "+8 to all HT rolls to resist",
-							"reference": "B81",
-							"cost_adj": "x0.5",
-							"disabled": true
-						},
-						{
-							"id": "mDKB0QY3o7viceKKV",
-							"name": "+3 to all HT rolls to resist",
-							"reference": "B81",
-							"cost_adj": "x0.33",
-							"disabled": true
+							"type": "title_note",
+							"text": "@Resistant To@",
+							"before_built_in": true
 						}
 					],
 					"round_down": true,
@@ -5312,6 +6050,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 2,
+						"level": 1,
 						"current_level": 1
 					}
 				}
@@ -5337,58 +6076,171 @@
 						"id": "tJTfFdHM7YI5IZR7I"
 					},
 					"name": "Resistant",
-					"reference": "B81,P71,MA47",
+					"reference": "B80,P71,MA47",
 					"tags": [
 						"Advantage",
 						"Physical"
 					],
+					"nameables": {
+						"Resistant To": {
+							"label": "Resistant To",
+							"tooltip": "Noxious items or substances that are not direct, physical attacks.",
+							"free_form": true,
+							"not_blank": true
+						}
+					},
+					"replacements": {
+						"Resistant To": "Bio-Nanomachines"
+					},
 					"modifiers": [
 						{
-							"id": "mFrXAN6nI4zQcgcQc",
-							"name": "@Very Common: Metabolic Hazards, etc.@",
-							"reference": "B80",
-							"cost_adj": "30",
-							"disabled": true
+							"id": "MzwdLQnqgc8vb2GcS",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "MGyIDWYhCz-5AW2gB"
+							},
+							"name": "Rarity",
+							"choice": {
+								"type": "count",
+								"qualifier": {
+									"compare": "is",
+									"qualifier": 1
+								}
+							},
+							"children": [
+								{
+									"id": "mFrXAN6nI4zQcgcQc",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "miasoV5-gol3CAou-"
+									},
+									"name": "Very Common",
+									"reference": "B81",
+									"local_notes": "Metabolic Hazards, etc.",
+									"cost_adj": "30",
+									"hide_notes": true,
+									"disabled": true
+								},
+								{
+									"id": "msT3BkC8Dy5Dm1tLZ",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m3m13i8k5rmxUHN5m"
+									},
+									"name": "Common",
+									"reference": "B81",
+									"local_notes": "Poison, Sickness, etc.",
+									"cost_adj": "15",
+									"hide_notes": true,
+									"disabled": true
+								},
+								{
+									"id": "mkDXkYRevW8qRS3Q6",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mfbcooS3fbRASV2Gt"
+									},
+									"name": "Occasional",
+									"reference": "B81",
+									"local_notes": "Disease, Ingested Poison, etc.",
+									"cost_adj": "10",
+									"hide_notes": true,
+									"disabled": true
+								},
+								{
+									"id": "mFS4K0-LQRmjMv2Ws",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mwrT9N1v1hBCk-C4B"
+									},
+									"name": "Rare",
+									"reference": "B81",
+									"local_notes": "Acceleration, Altitude Sickness, Bends, Seasickness, Space Sickness, Nanomachines, etc.",
+									"cost_adj": "5",
+									"hide_notes": true
+								}
+							]
 						},
 						{
-							"id": "msT3BkC8Dy5Dm1tLZ",
-							"name": "@Common: Poison, Sickness, etc.@",
-							"reference": "B81",
-							"cost_adj": "15",
-							"disabled": true
-						},
+							"id": "Mnn7tjvfQBP32rozg",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "Mc2JdY_D7kro2JsLp"
+							},
+							"name": "Degree of Resistance",
+							"choice": {
+								"type": "count",
+								"qualifier": {
+									"compare": "is",
+									"qualifier": 1
+								}
+							},
+							"children": [
+								{
+									"id": "m0nrTNjqmREHNtBQj",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mZzoDVp-MnRjRY1o4"
+									},
+									"name": "Immunity",
+									"reference": "B81",
+									"cost_adj": "x1",
+									"show_in_title": true,
+									"disabled": true
+								},
+								{
+									"id": "mAzyCXc3-qbyO7CKK",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mrAskBA4fL3noeEyO"
+									},
+									"name": "+8 to all HT rolls to resist",
+									"reference": "B81",
+									"cost_adj": "x0.5",
+									"features": [
+										{
+											"type": "conditional_modifier",
+											"situation": "to all HT rolls to resist @Resistant To@",
+											"amount": 8
+										}
+									]
+								},
+								{
+									"id": "mVaRW6LmvMBQW-JaZ",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mM9ODq9EsPHF6Xd-3"
+									},
+									"name": "+3 to all HT rolls to resist",
+									"reference": "B81",
+									"cost_adj": "x1/3",
+									"features": [
+										{
+											"type": "conditional_modifier",
+											"situation": "to all HT rolls to resist @Resistant To@",
+											"amount": 3
+										}
+									],
+									"disabled": true
+								}
+							]
+						}
+					],
+					"preconfigured": true,
+					"features": [
 						{
-							"id": "mkDXkYRevW8qRS3Q6",
-							"name": "@Occasional: Disease, Ingested Poison, etc.@",
-							"reference": "B81",
-							"cost_adj": "10",
-							"disabled": true
-						},
-						{
-							"id": "mFS4K0-LQRmjMv2Ws",
-							"name": "Bio-Nanomachines",
-							"reference": "B81",
-							"cost_adj": "5"
-						},
-						{
-							"id": "m0nrTNjqmREHNtBQj",
-							"name": "Immunity",
-							"reference": "B81",
-							"cost_adj": "x1",
-							"disabled": true
-						},
-						{
-							"id": "mAzyCXc3-qbyO7CKK",
-							"name": "+8 to all HT rolls to resist",
-							"reference": "B81",
-							"cost_adj": "x0.5"
-						},
-						{
-							"id": "mVaRW6LmvMBQW-JaZ",
-							"name": "+3 to all HT rolls to resist",
-							"reference": "B81",
-							"cost_adj": "x0.33",
-							"disabled": true
+							"type": "title_note",
+							"text": "@Resistant To@",
+							"before_built_in": true
 						}
 					],
 					"round_down": true,
@@ -5542,58 +6394,171 @@
 						"id": "tJTfFdHM7YI5IZR7I"
 					},
 					"name": "Resistant",
-					"reference": "B81,P71,MA47",
+					"reference": "B80,P71,MA47",
 					"tags": [
 						"Advantage",
 						"Physical"
 					],
+					"nameables": {
+						"Resistant To": {
+							"label": "Resistant To",
+							"tooltip": "Noxious items or substances that are not direct, physical attacks.",
+							"free_form": true,
+							"not_blank": true
+						}
+					},
+					"replacements": {
+						"Resistant To": "Known Viruses"
+					},
 					"modifiers": [
 						{
-							"id": "mRUG8iGfxmSBK5kmw",
-							"name": "@Very Common: Metabolic Hazards, etc.@",
-							"reference": "B80",
-							"cost_adj": "30",
-							"disabled": true
+							"id": "Mt90PBtyDTVWucwnC",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "MGyIDWYhCz-5AW2gB"
+							},
+							"name": "Rarity",
+							"choice": {
+								"type": "count",
+								"qualifier": {
+									"compare": "is",
+									"qualifier": 1
+								}
+							},
+							"children": [
+								{
+									"id": "mRUG8iGfxmSBK5kmw",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "miasoV5-gol3CAou-"
+									},
+									"name": "Very Common",
+									"reference": "B81",
+									"local_notes": "Metabolic Hazards, etc.",
+									"cost_adj": "30",
+									"hide_notes": true,
+									"disabled": true
+								},
+								{
+									"id": "mUKwm22RvOIaXmlGX",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "m3m13i8k5rmxUHN5m"
+									},
+									"name": "Common",
+									"reference": "B81",
+									"local_notes": "Poison, Sickness, etc.",
+									"cost_adj": "15",
+									"hide_notes": true,
+									"disabled": true
+								},
+								{
+									"id": "mxL5GyXCKykIERrPn",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mfbcooS3fbRASV2Gt"
+									},
+									"name": "Occasional",
+									"reference": "B81",
+									"local_notes": "Disease, Ingested Poison, etc.",
+									"cost_adj": "10",
+									"hide_notes": true,
+									"disabled": true
+								},
+								{
+									"id": "mYok_OJgn4aOjnift",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mwrT9N1v1hBCk-C4B"
+									},
+									"name": "Rare",
+									"reference": "B81",
+									"local_notes": "Acceleration, Altitude Sickness, Bends, Seasickness, Space Sickness, Nanomachines, etc.",
+									"cost_adj": "5",
+									"hide_notes": true
+								}
+							]
 						},
 						{
-							"id": "mUKwm22RvOIaXmlGX",
-							"name": "@Common: Poison, Sickness, etc.@",
-							"reference": "B81",
-							"cost_adj": "15",
-							"disabled": true
-						},
+							"id": "M7Qy3HFZl0GfAVCl8",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "Mc2JdY_D7kro2JsLp"
+							},
+							"name": "Degree of Resistance",
+							"choice": {
+								"type": "count",
+								"qualifier": {
+									"compare": "is",
+									"qualifier": 1
+								}
+							},
+							"children": [
+								{
+									"id": "mC18jUOyfoedasY1E",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mZzoDVp-MnRjRY1o4"
+									},
+									"name": "Immunity",
+									"reference": "B81",
+									"cost_adj": "x1",
+									"show_in_title": true
+								},
+								{
+									"id": "mv9S43zXVhL99nRqM",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mrAskBA4fL3noeEyO"
+									},
+									"name": "+8 to all HT rolls to resist",
+									"reference": "B81",
+									"cost_adj": "x0.5",
+									"features": [
+										{
+											"type": "conditional_modifier",
+											"situation": "to all HT rolls to resist @Resistant To@",
+											"amount": 8
+										}
+									],
+									"disabled": true
+								},
+								{
+									"id": "mXRjW-oEJKxJv5rjf",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "mM9ODq9EsPHF6Xd-3"
+									},
+									"name": "+3 to all HT rolls to resist",
+									"reference": "B81",
+									"cost_adj": "x1/3",
+									"features": [
+										{
+											"type": "conditional_modifier",
+											"situation": "to all HT rolls to resist @Resistant To@",
+											"amount": 3
+										}
+									],
+									"disabled": true
+								}
+							]
+						}
+					],
+					"preconfigured": true,
+					"features": [
 						{
-							"id": "mxL5GyXCKykIERrPn",
-							"name": "@Occasional: Disease, Ingested Poison, etc.@",
-							"reference": "B81",
-							"cost_adj": "10",
-							"disabled": true
-						},
-						{
-							"id": "mYok_OJgn4aOjnift",
-							"name": "Known Viruses",
-							"reference": "B81",
-							"cost_adj": "5"
-						},
-						{
-							"id": "mC18jUOyfoedasY1E",
-							"name": "Immunity",
-							"reference": "B81",
-							"cost_adj": "x1"
-						},
-						{
-							"id": "mv9S43zXVhL99nRqM",
-							"name": "+8 to all HT rolls to resist",
-							"reference": "B81",
-							"cost_adj": "x0.5",
-							"disabled": true
-						},
-						{
-							"id": "mXRjW-oEJKxJv5rjf",
-							"name": "+3 to all HT rolls to resist",
-							"reference": "B81",
-							"cost_adj": "x0.33",
-							"disabled": true
+							"type": "title_note",
+							"text": "@Resistant To@",
+							"before_built_in": true
 						}
 					],
 					"round_down": true,
@@ -6105,6 +7070,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 2,
+						"level": 1,
 						"current_level": 1
 					}
 				}
@@ -6155,6 +7121,7 @@
 					"levels": 2,
 					"calc": {
 						"points": 14,
+						"level": 2,
 						"current_level": 2
 					}
 				}
@@ -6199,6 +7166,7 @@
 					"levels": 2,
 					"calc": {
 						"points": 6,
+						"level": 2,
 						"current_level": 2
 					}
 				},
@@ -6794,6 +7762,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 0,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -6923,6 +7892,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 3,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -6992,6 +7962,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				}
@@ -7107,6 +8078,7 @@
 					"levels": 4,
 					"calc": {
 						"points": 20,
+						"level": 4,
 						"current_level": 4
 					}
 				}
@@ -7133,6 +8105,7 @@
 					"levels": 3,
 					"calc": {
 						"points": 0,
+						"level": 3,
 						"current_level": 3
 					}
 				},

@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BjV0Zs9MCYV43ivO1",
 	"traits": [
@@ -37,6 +38,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 5,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -110,7 +112,10 @@
 									"reference": "B87",
 									"local_notes": "@Type: Angels, Demons, Elementals, Faerie, Ghosts, etc.@",
 									"cost_adj": "-50%",
-									"disabled": true
+									"disabled": true,
+									"calc": {
+										"resolved_notes": "@Type@"
+									}
 								},
 								{
 									"id": "mF7LYI3_OzYS4eWB9",
@@ -276,6 +281,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 10,
+								"level": 1,
 								"current_level": 1
 							}
 						}
@@ -449,6 +455,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 10,
+						"level": 1,
 						"current_level": 1
 					}
 				}
@@ -497,7 +504,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Writing",
+							"name": {
+								"compare": "is",
+								"qualifier": "Writing"
+							},
 							"modifier": -3
 						}
 					],

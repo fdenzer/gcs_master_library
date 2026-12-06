@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "Bl3sFWezYn0vlRql3",
 	"traits": [
@@ -33,6 +34,7 @@
 							"levels": 2,
 							"calc": {
 								"points": 40,
+								"level": 2,
 								"current_level": 2
 							}
 						}
@@ -83,6 +85,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 5,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -116,6 +119,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 1,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -275,7 +279,7 @@
 									"id": "mvQgiIm5OckuzAAAo",
 									"name": "Minion",
 									"reference": "B38",
-									"local_notes": "IQ 0 or Slave Mentality",
+									"local_notes": "IQ 0 or Heteronomy",
 									"disabled": true
 								},
 								{
@@ -746,6 +750,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 5,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -1238,6 +1243,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 1,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -1409,6 +1415,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 5,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -1689,6 +1696,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 15,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -1706,6 +1714,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 5,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -1741,7 +1750,7 @@
 						}
 					],
 					"calc": {
-						"points": 136
+						"points": 30
 					}
 				},
 				{
@@ -2021,7 +2030,7 @@
 									"id": "mrhCvxoQpxjmGWFVm",
 									"name": "Powerful Individual",
 									"reference": "B135",
-									"local_notes": "\\\u003e150% of your starting points",
+									"local_notes": "\\>150% of your starting points",
 									"cost_adj": "-20",
 									"disabled": true
 								},
@@ -2678,6 +2687,7 @@
 							"levels": 1,
 							"calc": {
 								"points": -5,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -3056,12 +3066,12 @@
 						}
 					],
 					"calc": {
-						"points": -491
+						"points": -30
 					}
 				}
 			],
 			"calc": {
-				"points": -315
+				"points": 40
 			}
 		}
 	],
@@ -3091,7 +3101,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Diplomacy",
+									"name": {
+										"compare": "is",
+										"qualifier": "Diplomacy"
+									},
 									"modifier": -5
 								}
 							],
@@ -3114,17 +3127,26 @@
 								},
 								{
 									"type": "skill",
-									"name": "Acting",
+									"name": {
+										"compare": "is",
+										"qualifier": "Acting"
+									},
 									"modifier": -5
 								},
 								{
 									"type": "skill",
-									"name": "Performance",
+									"name": {
+										"compare": "is",
+										"qualifier": "Performance"
+									},
 									"modifier": -2
 								},
 								{
 									"type": "skill",
-									"name": "Politics",
+									"name": {
+										"compare": "is",
+										"qualifier": "Politics"
+									},
 									"modifier": -5
 								}
 							],
@@ -3152,12 +3174,18 @@
 								},
 								{
 									"type": "skill",
-									"name": "Performance",
+									"name": {
+										"compare": "is",
+										"qualifier": "Performance"
+									},
 									"modifier": -2
 								},
 								{
 									"type": "skill",
-									"name": "Public Speaking",
+									"name": {
+										"compare": "is",
+										"qualifier": "Public Speaking"
+									},
 									"modifier": -5
 								}
 							],
@@ -3175,7 +3203,10 @@
 							"defaults": [
 								{
 									"type": "skill",
-									"name": "Merchant",
+									"name": {
+										"compare": "is",
+										"qualifier": "Merchant"
+									},
 									"modifier": -3
 								},
 								{
@@ -3222,7 +3253,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Games",
+									"name": {
+										"compare": "is",
+										"qualifier": "Games"
+									},
 									"modifier": -3
 								}
 							],
@@ -3254,18 +3288,30 @@
 										},
 										{
 											"type": "skill",
-											"name": "Finance",
+											"name": {
+												"compare": "is",
+												"qualifier": "Finance"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Mathematics",
-											"specialization": "Statistics",
+											"name": {
+												"compare": "is",
+												"qualifier": "Mathematics"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Statistics"
+											},
 											"modifier": -5
 										},
 										{
 											"type": "skill",
-											"name": "Merchant",
+											"name": {
+												"compare": "is",
+												"qualifier": "Merchant"
+											},
 											"modifier": -5
 										}
 									],
@@ -3288,17 +3334,26 @@
 										},
 										{
 											"type": "skill",
-											"name": "Finance",
+											"name": {
+												"compare": "is",
+												"qualifier": "Finance"
+											},
 											"modifier": -3
 										},
 										{
 											"type": "skill",
-											"name": "Market Analysis",
+											"name": {
+												"compare": "is",
+												"qualifier": "Market Analysis"
+											},
 											"modifier": -5
 										},
 										{
 											"type": "skill",
-											"name": "Merchant",
+											"name": {
+												"compare": "is",
+												"qualifier": "Merchant"
+											},
 											"modifier": -6
 										}
 									],
@@ -3342,17 +3397,26 @@
 									"defaults": [
 										{
 											"type": "skill",
-											"name": "Accounting",
+											"name": {
+												"compare": "is",
+												"qualifier": "Accounting"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Economics",
+											"name": {
+												"compare": "is",
+												"qualifier": "Economics"
+											},
 											"modifier": -3
 										},
 										{
 											"type": "skill",
-											"name": "Merchant",
+											"name": {
+												"compare": "is",
+												"qualifier": "Merchant"
+											},
 											"modifier": -6
 										}
 									],
@@ -3393,7 +3457,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Strategy",
+											"name": {
+												"compare": "is",
+												"qualifier": "Strategy"
+											},
 											"modifier": -6
 										}
 									],
@@ -3415,12 +3482,18 @@
 										},
 										{
 											"type": "skill",
-											"name": "Economics",
+											"name": {
+												"compare": "is",
+												"qualifier": "Economics"
+											},
 											"modifier": -5
 										},
 										{
 											"type": "skill",
-											"name": "Merchant",
+											"name": {
+												"compare": "is",
+												"qualifier": "Merchant"
+											},
 											"modifier": -4
 										}
 									],
@@ -3442,7 +3515,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Sociology",
+											"name": {
+												"compare": "is",
+												"qualifier": "Sociology"
+											},
 											"modifier": -4
 										}
 									],
@@ -3472,7 +3548,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Writing",
+									"name": {
+										"compare": "is",
+										"qualifier": "Writing"
+									},
 									"modifier": -3
 								}
 							],
@@ -3594,7 +3673,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Diplomacy",
+											"name": {
+												"compare": "is",
+												"qualifier": "Diplomacy"
+											},
 											"modifier": -5
 										}
 									],
@@ -3617,17 +3699,26 @@
 										},
 										{
 											"type": "skill",
-											"name": "Acting",
+											"name": {
+												"compare": "is",
+												"qualifier": "Acting"
+											},
 											"modifier": -5
 										},
 										{
 											"type": "skill",
-											"name": "Performance",
+											"name": {
+												"compare": "is",
+												"qualifier": "Performance"
+											},
 											"modifier": -2
 										},
 										{
 											"type": "skill",
-											"name": "Politics",
+											"name": {
+												"compare": "is",
+												"qualifier": "Politics"
+											},
 											"modifier": -5
 										}
 									],
@@ -3649,12 +3740,18 @@
 										},
 										{
 											"type": "skill",
-											"name": "Performance",
+											"name": {
+												"compare": "is",
+												"qualifier": "Performance"
+											},
 											"modifier": -2
 										},
 										{
 											"type": "skill",
-											"name": "Public Speaking",
+											"name": {
+												"compare": "is",
+												"qualifier": "Public Speaking"
+											},
 											"modifier": -5
 										}
 									],
@@ -3672,7 +3769,10 @@
 									"defaults": [
 										{
 											"type": "skill",
-											"name": "Merchant",
+											"name": {
+												"compare": "is",
+												"qualifier": "Merchant"
+											},
 											"modifier": -3
 										},
 										{
@@ -3719,7 +3819,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Games",
+											"name": {
+												"compare": "is",
+												"qualifier": "Games"
+											},
 											"modifier": -3
 										}
 									],
@@ -3740,18 +3843,30 @@
 										},
 										{
 											"type": "skill",
-											"name": "Finance",
+											"name": {
+												"compare": "is",
+												"qualifier": "Finance"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Mathematics",
-											"specialization": "Statistics",
+											"name": {
+												"compare": "is",
+												"qualifier": "Mathematics"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Statistics"
+											},
 											"modifier": -5
 										},
 										{
 											"type": "skill",
-											"name": "Merchant",
+											"name": {
+												"compare": "is",
+												"qualifier": "Merchant"
+											},
 											"modifier": -5
 										}
 									],
@@ -3774,17 +3889,26 @@
 										},
 										{
 											"type": "skill",
-											"name": "Finance",
+											"name": {
+												"compare": "is",
+												"qualifier": "Finance"
+											},
 											"modifier": -3
 										},
 										{
 											"type": "skill",
-											"name": "Market Analysis",
+											"name": {
+												"compare": "is",
+												"qualifier": "Market Analysis"
+											},
 											"modifier": -5
 										},
 										{
 											"type": "skill",
-											"name": "Merchant",
+											"name": {
+												"compare": "is",
+												"qualifier": "Merchant"
+											},
 											"modifier": -6
 										}
 									],
@@ -3828,17 +3952,26 @@
 									"defaults": [
 										{
 											"type": "skill",
-											"name": "Accounting",
+											"name": {
+												"compare": "is",
+												"qualifier": "Accounting"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Economics",
+											"name": {
+												"compare": "is",
+												"qualifier": "Economics"
+											},
 											"modifier": -3
 										},
 										{
 											"type": "skill",
-											"name": "Merchant",
+											"name": {
+												"compare": "is",
+												"qualifier": "Merchant"
+											},
 											"modifier": -6
 										}
 									],
@@ -3879,7 +4012,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Strategy",
+											"name": {
+												"compare": "is",
+												"qualifier": "Strategy"
+											},
 											"modifier": -6
 										}
 									],
@@ -3901,12 +4037,18 @@
 										},
 										{
 											"type": "skill",
-											"name": "Economics",
+											"name": {
+												"compare": "is",
+												"qualifier": "Economics"
+											},
 											"modifier": -5
 										},
 										{
 											"type": "skill",
-											"name": "Merchant",
+											"name": {
+												"compare": "is",
+												"qualifier": "Merchant"
+											},
 											"modifier": -4
 										}
 									],
@@ -3928,7 +4070,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Sociology",
+											"name": {
+												"compare": "is",
+												"qualifier": "Sociology"
+											},
 											"modifier": -4
 										}
 									],

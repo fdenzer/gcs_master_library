@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BVB75X3usC8m1SZTL",
 	"traits": [
@@ -29,6 +30,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -55,6 +57,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -71,6 +74,7 @@
 					"levels": 2,
 					"calc": {
 						"points": 2,
+						"level": 2,
 						"current_level": 2
 					}
 				}
@@ -103,7 +107,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Survival",
+							"name": {
+								"compare": "is",
+								"qualifier": "Survival"
+							},
 							"modifier": -2
 						}
 					],
@@ -144,25 +151,46 @@
 						},
 						{
 							"type": "skill",
-							"name": "Cartography",
+							"name": {
+								"compare": "is",
+								"qualifier": "Cartography"
+							},
 							"modifier": -4
 						},
 						{
 							"type": "skill",
-							"name": "Mathematics",
-							"specialization": "Surveying",
+							"name": {
+								"compare": "is",
+								"qualifier": "Mathematics"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Surveying"
+							},
 							"modifier": -4
 						},
 						{
 							"type": "skill",
-							"name": "Navigation",
-							"specialization": "Air",
+							"name": {
+								"compare": "is",
+								"qualifier": "Navigation"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Air"
+							},
 							"modifier": -2
 						},
 						{
 							"type": "skill",
-							"name": "Navigation",
-							"specialization": "Sea",
+							"name": {
+								"compare": "is",
+								"qualifier": "Navigation"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Sea"
+							},
 							"modifier": -2
 						}
 					],
@@ -188,7 +216,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Shadowing",
+							"name": {
+								"compare": "is",
+								"qualifier": "Shadowing"
+							},
 							"modifier": -5
 						}
 					],
@@ -237,7 +268,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Artillery",
+									"name": {
+										"compare": "is",
+										"qualifier": "Artillery"
+									},
 									"modifier": -5
 								}
 							],
@@ -260,7 +294,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Naturalist",
+									"name": {
+										"compare": "is",
+										"qualifier": "Naturalist"
+									},
 									"modifier": -5
 								}
 							],

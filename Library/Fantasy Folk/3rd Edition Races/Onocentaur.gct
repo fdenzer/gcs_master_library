@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "B3s3lKw2YqkNwPWeV",
 	"traits": [
@@ -37,6 +38,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 0,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -63,6 +65,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 9,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -90,6 +93,7 @@
 					"levels": 10,
 					"calc": {
 						"points": 15,
+						"level": 10,
 						"current_level": 10
 					}
 				},
@@ -115,6 +119,7 @@
 					"levels": 2,
 					"calc": {
 						"points": 20,
+						"level": 2,
 						"current_level": 2
 					}
 				},
@@ -139,6 +144,7 @@
 					"levels": 2,
 					"calc": {
 						"points": 4,
+						"level": 2,
 						"current_level": 2
 					}
 				},
@@ -165,6 +171,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -183,6 +190,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 20,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -227,12 +235,18 @@
 								},
 								{
 									"type": "skill",
-									"name": "Brawling",
+									"name": {
+										"compare": "is",
+										"qualifier": "Brawling"
+									},
 									"modifier": -2
 								},
 								{
 									"type": "skill",
-									"name": "Karate",
+									"name": {
+										"compare": "is",
+										"qualifier": "Karate"
+									},
 									"modifier": -2
 								}
 							],
@@ -359,14 +373,26 @@
 				},
 				{
 					"type": "skill",
-					"name": "Animal Handling",
-					"specialization": "Equines",
+					"name": {
+						"compare": "is",
+						"qualifier": "Animal Handling"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Equines"
+					},
 					"modifier": -4
 				},
 				{
 					"type": "skill",
-					"name": "Riding",
-					"specialization": "Equines",
+					"name": {
+						"compare": "is",
+						"qualifier": "Riding"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Equines"
+					},
 					"modifier": -2
 				}
 			],

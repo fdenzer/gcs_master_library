@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BRXLmiGa0Nl3hCZ_v",
 	"traits": [
@@ -345,7 +346,11 @@
 									"selection_type": "skills_with_name",
 									"name": {
 										"compare": "is",
-										"qualifier": "Sleep (Telepathy)"
+										"qualifier": "Sleep"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Telepathy"
 									},
 									"amount": 1,
 									"per_level": true
@@ -549,6 +554,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 5,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -661,6 +667,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 8,
+										"level": 1,
 										"current_level": 1
 									}
 								}
@@ -1105,6 +1112,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 5,
+								"level": 1,
 								"current_level": 1
 							}
 						}
@@ -1208,6 +1216,7 @@
 							"levels": 2,
 							"calc": {
 								"points": 8,
+								"level": 2,
 								"current_level": 2
 							}
 						},
@@ -1540,6 +1549,7 @@
 							"levels": 10,
 							"calc": {
 								"points": 40,
+								"level": 10,
 								"current_level": 10
 							}
 						},
@@ -1562,6 +1572,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 10,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -1584,6 +1595,7 @@
 							"levels": 3,
 							"calc": {
 								"points": -30,
+								"level": 3,
 								"current_level": 3
 							}
 						}
@@ -1987,6 +1999,7 @@
 							"levels": 3,
 							"calc": {
 								"points": 3,
+								"level": 3,
 								"current_level": 3
 							}
 						},
@@ -2198,7 +2211,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Brawling"
+											"name": {
+												"compare": "is",
+												"qualifier": "Brawling"
+											}
 										}
 									],
 									"calc": {
@@ -2248,7 +2264,10 @@
 									"reference": "B87",
 									"local_notes": "@One class: Mammals, Birds, etc.@",
 									"cost_adj": "-50%",
-									"disabled": true
+									"disabled": true,
+									"calc": {
+										"resolved_notes": "@One class@"
+									}
 								},
 								{
 									"id": "mw1w3KbecbsXmPIGJ",
@@ -2256,7 +2275,10 @@
 									"reference": "B87",
 									"local_notes": "@One family: Felines, Parrots, etc.@",
 									"cost_adj": "-60%",
-									"disabled": true
+									"disabled": true,
+									"calc": {
+										"resolved_notes": "@One family@"
+									}
 								},
 								{
 									"id": "mGPTizDTnO313ofuP",
@@ -2264,7 +2286,10 @@
 									"reference": "B87",
 									"local_notes": "@One species: House Cats, Macaws, etc.@",
 									"cost_adj": "-80%",
-									"disabled": true
+									"disabled": true,
+									"calc": {
+										"resolved_notes": "@One species@"
+									}
 								}
 							],
 							"base_points": 5,
@@ -2319,12 +2344,18 @@
 						},
 						{
 							"type": "skill",
-							"name": "Body Language",
+							"name": {
+								"compare": "is",
+								"qualifier": "Body Language"
+							},
 							"modifier": -4
 						},
 						{
 							"type": "skill",
-							"name": "Psychology",
+							"name": {
+								"compare": "is",
+								"qualifier": "Psychology"
+							},
 							"modifier": -4
 						}
 					],

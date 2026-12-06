@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BBRSVSuX0KWdwzAX5",
 	"traits": [
@@ -58,6 +59,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 10,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -96,6 +98,7 @@
 					"levels": 3,
 					"calc": {
 						"points": 60,
+						"level": 3,
 						"current_level": 3
 					}
 				},
@@ -126,6 +129,7 @@
 					"levels": 4,
 					"calc": {
 						"points": 80,
+						"level": 4,
 						"current_level": 4
 					}
 				},
@@ -156,6 +160,7 @@
 					"levels": 3,
 					"calc": {
 						"points": 30,
+						"level": 3,
 						"current_level": 3
 					}
 				}
@@ -196,6 +201,7 @@
 					"levels": 2,
 					"calc": {
 						"points": 10,
+						"level": 2,
 						"current_level": 2
 					}
 				},
@@ -235,6 +241,7 @@
 					"levels": 5,
 					"calc": {
 						"points": 10,
+						"level": 5,
 						"current_level": 5
 					}
 				},
@@ -266,6 +273,7 @@
 					"levels": 3,
 					"calc": {
 						"points": 9,
+						"level": 3,
 						"current_level": 3
 					}
 				},
@@ -296,6 +304,7 @@
 					"levels": 2,
 					"calc": {
 						"points": 10,
+						"level": 2,
 						"current_level": 2
 					}
 				}
@@ -346,6 +355,7 @@
 					"levels": 7,
 					"calc": {
 						"points": 70,
+						"level": 7,
 						"current_level": 7
 					}
 				},
@@ -493,6 +503,7 @@
 					"levels": 2,
 					"calc": {
 						"points": 4,
+						"level": 2,
 						"current_level": 2
 					}
 				},
@@ -546,6 +557,7 @@
 					"levels": 2,
 					"calc": {
 						"points": 10,
+						"level": 2,
 						"current_level": 2
 					}
 				},
@@ -850,6 +862,7 @@
 					"levels": 4,
 					"calc": {
 						"points": 6,
+						"level": 4,
 						"current_level": 4
 					}
 				},
@@ -993,6 +1006,7 @@
 									"levels": 2,
 									"calc": {
 										"points": 4,
+										"level": 2,
 										"current_level": 2
 									}
 								},
@@ -1037,6 +1051,7 @@
 									"levels": 2,
 									"calc": {
 										"points": 24,
+										"level": 2,
 										"current_level": 2
 									}
 								},
@@ -1097,6 +1112,7 @@
 									"levels": 10,
 									"calc": {
 										"points": 30,
+										"level": 10,
 										"current_level": 10
 									}
 								},
@@ -1370,6 +1386,7 @@
 									"levels": 8,
 									"calc": {
 										"points": 32,
+										"level": 8,
 										"current_level": 8
 									}
 								},
@@ -1553,12 +1570,21 @@
 											"defaults": [
 												{
 													"type": "skill",
-													"name": "Innate Attack",
-													"specialization": "@Attack Type@"
+													"name": {
+														"compare": "is",
+														"qualifier": "Innate Attack"
+													},
+													"specialization": {
+														"compare": "is",
+														"qualifier": "@Attack Type@"
+													}
 												},
 												{
 													"type": "skill",
-													"name": "Innate Attack",
+													"name": {
+														"compare": "is",
+														"qualifier": "Innate Attack"
+													},
 													"modifier": -2
 												},
 												{
@@ -1575,6 +1601,7 @@
 									"levels": 3,
 									"calc": {
 										"points": 29,
+										"level": 3,
 										"current_level": 3
 									}
 								},
@@ -1587,7 +1614,7 @@
 									},
 									"name": "Payload",
 									"reference": "B74",
-									"local_notes": "\u003cscript\u003e\nif(entity.exists) {\n  measure.formatWeight(\n    self.level * entity.encumbrance.basicLift / 10,\n    entity.displayWeightUnits,\n  )\n} else {\n  \"Payload will be calculated when added to a character sheet\"\n}\n\u003c/script\u003e",
+									"local_notes": "<script>\nif(entity.exists) {\n  measure.formatWeight(\n    self.level * entity.encumbrance.basicLift / 10,\n    entity.displayWeightUnits,\n  )\n} else {\n  \"Payload will be calculated when added to a character sheet\"\n}\n</script>",
 									"tags": [
 										"Advantage",
 										"Exotic",
@@ -1608,6 +1635,7 @@
 									"calc": {
 										"points": 1,
 										"resolved_notes": "Payload will be calculated when added to a character sheet",
+										"level": 1,
 										"current_level": 1
 									}
 								}
@@ -1646,6 +1674,7 @@
 									"levels": 5,
 									"calc": {
 										"points": 10,
+										"level": 5,
 										"current_level": 5
 									}
 								},
@@ -1753,6 +1782,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 5,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -1791,6 +1821,7 @@
 									"levels": 2,
 									"calc": {
 										"points": 2,
+										"level": 2,
 										"current_level": 2
 									}
 								},
@@ -1821,6 +1852,7 @@
 									"levels": 6,
 									"calc": {
 										"points": 30,
+										"level": 6,
 										"current_level": 6
 									}
 								}
@@ -1930,6 +1962,7 @@
 					"levels": 4,
 					"calc": {
 						"points": -6,
+						"level": 4,
 						"current_level": 4
 					}
 				},
@@ -2281,7 +2314,7 @@
 											"id": "mwne19H9_X6E2qTGt",
 											"name": "Powerful Individual",
 											"reference": "B135",
-											"local_notes": "\u003e150% of your starting points",
+											"local_notes": ">150% of your starting points",
 											"cost_adj": "-20",
 											"disabled": true
 										},
@@ -2765,12 +2798,12 @@
 						}
 					],
 					"calc": {
-						"points": -95
+						"points": -20
 					}
 				}
 			],
 			"calc": {
-				"points": -141
+				"points": -66
 			}
 		}
 	],
@@ -2802,13 +2835,22 @@
 						},
 						{
 							"type": "skill",
-							"name": "Beam Weapons",
+							"name": {
+								"compare": "is",
+								"qualifier": "Beam Weapons"
+							},
 							"modifier": -4
 						},
 						{
 							"type": "skill",
-							"name": "Guns",
-							"specialization": "Pistol",
+							"name": {
+								"compare": "is",
+								"qualifier": "Guns"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Pistol"
+							},
 							"modifier": -4
 						}
 					],
@@ -2888,19 +2930,34 @@
 						},
 						{
 							"type": "skill",
-							"name": "Electronics Repair",
-							"specialization": "Parachronic",
+							"name": {
+								"compare": "is",
+								"qualifier": "Electronics Repair"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Parachronic"
+							},
 							"modifier": -5
 						},
 						{
 							"type": "skill",
-							"name": "Engineer",
-							"specialization": "Electronics",
+							"name": {
+								"compare": "is",
+								"qualifier": "Engineer"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Electronics"
+							},
 							"modifier": -5
 						},
 						{
 							"type": "skill",
-							"name": "Electronics Operation",
+							"name": {
+								"compare": "is",
+								"qualifier": "Electronics Operation"
+							},
 							"modifier": -4
 						}
 					],
@@ -2929,19 +2986,34 @@
 						},
 						{
 							"type": "skill",
-							"name": "Electronics Operation",
-							"specialization": "Parachronic",
+							"name": {
+								"compare": "is",
+								"qualifier": "Electronics Operation"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Parachronic"
+							},
 							"modifier": -3
 						},
 						{
 							"type": "skill",
-							"name": "Engineer",
-							"specialization": "Electronics",
+							"name": {
+								"compare": "is",
+								"qualifier": "Engineer"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Electronics"
+							},
 							"modifier": -3
 						},
 						{
 							"type": "skill",
-							"name": "Electronics Repair",
+							"name": {
+								"compare": "is",
+								"qualifier": "Electronics Repair"
+							},
 							"modifier": -4
 						}
 					],
@@ -2969,15 +3041,24 @@
 						},
 						{
 							"type": "skill",
-							"name": "Esoteric Medicine"
+							"name": {
+								"compare": "is",
+								"qualifier": "Esoteric Medicine"
+							}
 						},
 						{
 							"type": "skill",
-							"name": "Physician"
+							"name": {
+								"compare": "is",
+								"qualifier": "Physician"
+							}
 						},
 						{
 							"type": "skill",
-							"name": "Veterinary",
+							"name": {
+								"compare": "is",
+								"qualifier": "Veterinary"
+							},
 							"modifier": -4
 						}
 					],
@@ -3007,56 +3088,110 @@
 						},
 						{
 							"type": "skill",
-							"name": "Guns",
-							"specialization": "Grenade Launcher",
+							"name": {
+								"compare": "is",
+								"qualifier": "Guns"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Grenade Launcher"
+							},
 							"modifier": -4
 						},
 						{
 							"type": "skill",
-							"name": "Guns",
-							"specialization": "Gyroc",
+							"name": {
+								"compare": "is",
+								"qualifier": "Guns"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Gyroc"
+							},
 							"modifier": -4
 						},
 						{
 							"type": "skill",
-							"name": "Guns",
-							"specialization": "Light Anti-Armor Weapon",
+							"name": {
+								"compare": "is",
+								"qualifier": "Guns"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Light Anti-Armor Weapon"
+							},
 							"modifier": -4
 						},
 						{
 							"type": "skill",
-							"name": "Guns",
-							"specialization": "Light Machine Gun",
+							"name": {
+								"compare": "is",
+								"qualifier": "Guns"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Light Machine Gun"
+							},
 							"modifier": -2
 						},
 						{
 							"type": "skill",
-							"name": "Guns",
-							"specialization": "Musket",
+							"name": {
+								"compare": "is",
+								"qualifier": "Guns"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Musket"
+							},
 							"modifier": -2
 						},
 						{
 							"type": "skill",
-							"name": "Beam Weapons",
-							"specialization": "Pistol",
+							"name": {
+								"compare": "is",
+								"qualifier": "Beam Weapons"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Pistol"
+							},
 							"modifier": -4
 						},
 						{
 							"type": "skill",
-							"name": "Guns",
-							"specialization": "Rifle",
+							"name": {
+								"compare": "is",
+								"qualifier": "Guns"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Rifle"
+							},
 							"modifier": -2
 						},
 						{
 							"type": "skill",
-							"name": "Guns",
-							"specialization": "Shotgun",
+							"name": {
+								"compare": "is",
+								"qualifier": "Guns"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Shotgun"
+							},
 							"modifier": -2
 						},
 						{
 							"type": "skill",
-							"name": "Guns",
-							"specialization": "Submachine Gun",
+							"name": {
+								"compare": "is",
+								"qualifier": "Guns"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Submachine Gun"
+							},
 							"modifier": -2
 						}
 					],
@@ -3120,12 +3255,18 @@
 						},
 						{
 							"type": "skill",
-							"name": "Performance",
+							"name": {
+								"compare": "is",
+								"qualifier": "Performance"
+							},
 							"modifier": -2
 						},
 						{
 							"type": "skill",
-							"name": "Public Speaking",
+							"name": {
+								"compare": "is",
+								"qualifier": "Public Speaking"
+							},
 							"modifier": -5
 						}
 					],
@@ -3248,7 +3389,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Politics",
+							"name": {
+								"compare": "is",
+								"qualifier": "Politics"
+							},
 							"modifier": -6
 						}
 					],
@@ -3277,7 +3421,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Makeup",
+							"name": {
+								"compare": "is",
+								"qualifier": "Makeup"
+							},
 							"modifier": -3
 						}
 					],
@@ -3309,13 +3456,22 @@
 						},
 						{
 							"type": "skill",
-							"name": "Driving",
-							"specialization": "Heavy Wheeled",
+							"name": {
+								"compare": "is",
+								"qualifier": "Driving"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Heavy Wheeled"
+							},
 							"modifier": -2
 						},
 						{
 							"type": "skill",
-							"name": "Driving",
+							"name": {
+								"compare": "is",
+								"qualifier": "Driving"
+							},
 							"modifier": -4
 						}
 					],
@@ -3346,19 +3502,34 @@
 						},
 						{
 							"type": "skill",
-							"name": "Electronics Operation",
-							"specialization": "Security",
+							"name": {
+								"compare": "is",
+								"qualifier": "Electronics Operation"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Security"
+							},
 							"modifier": -5
 						},
 						{
 							"type": "skill",
-							"name": "Engineer",
-							"specialization": "Electronics",
+							"name": {
+								"compare": "is",
+								"qualifier": "Engineer"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Electronics"
+							},
 							"modifier": -5
 						},
 						{
 							"type": "skill",
-							"name": "Electronics Operation",
+							"name": {
+								"compare": "is",
+								"qualifier": "Electronics Operation"
+							},
 							"modifier": -4
 						}
 					],
@@ -3388,19 +3559,34 @@
 						},
 						{
 							"type": "skill",
-							"name": "Electronics Repair",
-							"specialization": "Surveillance",
+							"name": {
+								"compare": "is",
+								"qualifier": "Electronics Repair"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Surveillance"
+							},
 							"modifier": -5
 						},
 						{
 							"type": "skill",
-							"name": "Engineer",
-							"specialization": "Electronics",
+							"name": {
+								"compare": "is",
+								"qualifier": "Engineer"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Electronics"
+							},
 							"modifier": -5
 						},
 						{
 							"type": "skill",
-							"name": "Electronics Operation",
+							"name": {
+								"compare": "is",
+								"qualifier": "Electronics Operation"
+							},
 							"modifier": -4
 						}
 					],
@@ -3429,7 +3615,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Counterfeiting",
+							"name": {
+								"compare": "is",
+								"qualifier": "Counterfeiting"
+							},
 							"modifier": -2
 						}
 					],
@@ -3458,7 +3647,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Sleight of Hand",
+							"name": {
+								"compare": "is",
+								"qualifier": "Sleight of Hand"
+							},
 							"modifier": -3
 						}
 					],
@@ -3486,7 +3678,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Strategy",
+							"name": {
+								"compare": "is",
+								"qualifier": "Strategy"
+							},
 							"modifier": -6
 						}
 					],
@@ -3515,12 +3710,18 @@
 						},
 						{
 							"type": "skill",
-							"name": "Intimidation",
+							"name": {
+								"compare": "is",
+								"qualifier": "Intimidation"
+							},
 							"modifier": -3
 						},
 						{
 							"type": "skill",
-							"name": "Psychology",
+							"name": {
+								"compare": "is",
+								"qualifier": "Psychology"
+							},
 							"modifier": -4
 						}
 					],
@@ -3549,7 +3750,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Acting",
+							"name": {
+								"compare": "is",
+								"qualifier": "Acting"
+							},
 							"modifier": -3
 						}
 					],
@@ -3573,17 +3777,26 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Force Sword",
+							"name": {
+								"compare": "is",
+								"qualifier": "Force Sword"
+							},
 							"modifier": -3
 						},
 						{
 							"type": "skill",
-							"name": "Main-Gauche",
+							"name": {
+								"compare": "is",
+								"qualifier": "Main-Gauche"
+							},
 							"modifier": -3
 						},
 						{
 							"type": "skill",
-							"name": "Shortsword",
+							"name": {
+								"compare": "is",
+								"qualifier": "Shortsword"
+							},
 							"modifier": -3
 						},
 						{
@@ -3614,12 +3827,18 @@
 						},
 						{
 							"type": "skill",
-							"name": "Finance",
+							"name": {
+								"compare": "is",
+								"qualifier": "Finance"
+							},
 							"modifier": -6
 						},
 						{
 							"type": "skill",
-							"name": "Market Analysis",
+							"name": {
+								"compare": "is",
+								"qualifier": "Market Analysis"
+							},
 							"modifier": -4
 						}
 					],
@@ -3649,7 +3868,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Shadowing",
+							"name": {
+								"compare": "is",
+								"qualifier": "Shadowing"
+							},
 							"modifier": -5
 						}
 					],
@@ -3676,31 +3898,58 @@
 						},
 						{
 							"type": "skill",
-							"name": "Piloting",
-							"specialization": "Glider",
+							"name": {
+								"compare": "is",
+								"qualifier": "Piloting"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Glider"
+							},
 							"modifier": -2
 						},
 						{
 							"type": "skill",
-							"name": "Piloting",
-							"specialization": "Heavy Airplane",
+							"name": {
+								"compare": "is",
+								"qualifier": "Piloting"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Heavy Airplane"
+							},
 							"modifier": -2
 						},
 						{
 							"type": "skill",
-							"name": "Piloting",
-							"specialization": "High-Performance Airplane",
+							"name": {
+								"compare": "is",
+								"qualifier": "Piloting"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "High-Performance Airplane"
+							},
 							"modifier": -2
 						},
 						{
 							"type": "skill",
-							"name": "Piloting",
+							"name": {
+								"compare": "is",
+								"qualifier": "Piloting"
+							},
 							"modifier": -4
 						},
 						{
 							"type": "skill",
-							"name": "Piloting",
-							"specialization": "Ultralight",
+							"name": {
+								"compare": "is",
+								"qualifier": "Piloting"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Ultralight"
+							},
 							"modifier": -2
 						}
 					],
@@ -3728,8 +3977,14 @@
 						},
 						{
 							"type": "skill",
-							"name": "Animal Handling",
-							"specialization": "Equines",
+							"name": {
+								"compare": "is",
+								"qualifier": "Animal Handling"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Equines"
+							},
 							"modifier": -3
 						}
 					],
@@ -3756,8 +4011,14 @@
 						},
 						{
 							"type": "skill",
-							"name": "Animal Handling",
-							"specialization": "Camel",
+							"name": {
+								"compare": "is",
+								"qualifier": "Animal Handling"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Camel"
+							},
 							"modifier": -3
 						}
 					],
@@ -3785,27 +4046,42 @@
 						},
 						{
 							"type": "skill",
-							"name": "Broadsword",
+							"name": {
+								"compare": "is",
+								"qualifier": "Broadsword"
+							},
 							"modifier": -4
 						},
 						{
 							"type": "skill",
-							"name": "Shortsword",
+							"name": {
+								"compare": "is",
+								"qualifier": "Shortsword"
+							},
 							"modifier": -4
 						},
 						{
 							"type": "skill",
-							"name": "Main-Gauche",
+							"name": {
+								"compare": "is",
+								"qualifier": "Main-Gauche"
+							},
 							"modifier": -3
 						},
 						{
 							"type": "skill",
-							"name": "Rapier",
+							"name": {
+								"compare": "is",
+								"qualifier": "Rapier"
+							},
 							"modifier": -3
 						},
 						{
 							"type": "skill",
-							"name": "Smallsword",
+							"name": {
+								"compare": "is",
+								"qualifier": "Smallsword"
+							},
 							"modifier": -3
 						}
 					],
@@ -3832,7 +4108,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Criminology",
+							"name": {
+								"compare": "is",
+								"qualifier": "Criminology"
+							},
 							"modifier": -5
 						}
 					],
@@ -3913,49 +4192,94 @@
 						},
 						{
 							"type": "skill",
-							"name": "Naturalist",
+							"name": {
+								"compare": "is",
+								"qualifier": "Naturalist"
+							},
 							"modifier": -3
 						},
 						{
 							"type": "skill",
-							"name": "Survival",
-							"specialization": "Arctic",
+							"name": {
+								"compare": "is",
+								"qualifier": "Survival"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Arctic"
+							},
 							"modifier": -3
 						},
 						{
 							"type": "skill",
-							"name": "Survival",
-							"specialization": "Island/Beach",
+							"name": {
+								"compare": "is",
+								"qualifier": "Survival"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Island/Beach"
+							},
 							"modifier": -3
 						},
 						{
 							"type": "skill",
-							"name": "Survival",
-							"specialization": "Jungle",
+							"name": {
+								"compare": "is",
+								"qualifier": "Survival"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Jungle"
+							},
 							"modifier": -3
 						},
 						{
 							"type": "skill",
-							"name": "Survival",
-							"specialization": "Mountain",
+							"name": {
+								"compare": "is",
+								"qualifier": "Survival"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Mountain"
+							},
 							"modifier": -3
 						},
 						{
 							"type": "skill",
-							"name": "Survival",
-							"specialization": "Plains",
+							"name": {
+								"compare": "is",
+								"qualifier": "Survival"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Plains"
+							},
 							"modifier": -3
 						},
 						{
 							"type": "skill",
-							"name": "Survival",
-							"specialization": "Swampland",
+							"name": {
+								"compare": "is",
+								"qualifier": "Survival"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Swampland"
+							},
 							"modifier": -3
 						},
 						{
 							"type": "skill",
-							"name": "Survival",
-							"specialization": "Woodlands",
+							"name": {
+								"compare": "is",
+								"qualifier": "Survival"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Woodlands"
+							},
 							"modifier": -3
 						}
 					],
@@ -3982,7 +4306,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Strategy",
+							"name": {
+								"compare": "is",
+								"qualifier": "Strategy"
+							},
 							"modifier": -6
 						}
 					],
@@ -4011,13 +4338,22 @@
 						},
 						{
 							"type": "skill",
-							"name": "Spear Thrower",
+							"name": {
+								"compare": "is",
+								"qualifier": "Spear Thrower"
+							},
 							"modifier": -4
 						},
 						{
 							"type": "skill",
-							"name": "Thrown Weapon",
-							"specialization": "Harpoon",
+							"name": {
+								"compare": "is",
+								"qualifier": "Thrown Weapon"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Harpoon"
+							},
 							"modifier": -2
 						}
 					],
@@ -4046,7 +4382,10 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Merchant",
+							"name": {
+								"compare": "is",
+								"qualifier": "Merchant"
+							},
 							"modifier": -3
 						},
 						{
@@ -4101,12 +4440,18 @@
 						},
 						{
 							"type": "skill",
-							"name": "Physics",
+							"name": {
+								"compare": "is",
+								"qualifier": "Physics"
+							},
 							"modifier": -5
 						},
 						{
 							"type": "skill",
-							"name": "Engineer",
+							"name": {
+								"compare": "is",
+								"qualifier": "Engineer"
+							},
 							"modifier": -5
 						}
 					],
@@ -4178,7 +4523,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Writing",
+							"name": {
+								"compare": "is",
+								"qualifier": "Writing"
+							},
 							"modifier": -3
 						}
 					],
@@ -4301,7 +4649,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Games",
+							"name": {
+								"compare": "is",
+								"qualifier": "Games"
+							},
 							"modifier": -3
 						}
 					],

@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BxAzoZE7cAfFK8trj",
 	"traits": [
@@ -82,6 +83,7 @@
 									"levels": 1,
 									"calc": {
 										"points": -1,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -486,6 +488,7 @@
 							"levels": 2,
 							"calc": {
 								"points": 5,
+								"level": 2,
 								"current_level": 2
 							}
 						},
@@ -663,6 +666,7 @@
 											"levels": 10,
 											"calc": {
 												"points": 10,
+												"level": 10,
 												"current_level": 10
 											}
 										}
@@ -736,6 +740,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 5,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -811,6 +816,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 2,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -841,6 +847,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 1,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -937,6 +944,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 20,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -962,6 +970,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 10,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -1011,6 +1020,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 10,
+								"level": 1,
 								"current_level": 1
 							}
 						}
@@ -1050,8 +1060,14 @@
 								},
 								{
 									"type": "skill",
-									"name": "Savoir-Faire",
-									"specialization": "High Society",
+									"name": {
+										"compare": "is",
+										"qualifier": "Savoir-Faire"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "High Society"
+									},
 									"modifier": -3
 								}
 							],
@@ -1200,8 +1216,14 @@
 										},
 										{
 											"type": "skill",
-											"name": "Animal Handling",
-											"specialization": "Raptors",
+											"name": {
+												"compare": "is",
+												"qualifier": "Animal Handling"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Raptors"
+											},
 											"modifier": -3
 										}
 									],
@@ -1223,7 +1245,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Naturalist",
+											"name": {
+												"compare": "is",
+												"qualifier": "Naturalist"
+											},
 											"modifier": -5
 										}
 									],
@@ -1242,14 +1267,26 @@
 									"defaults": [
 										{
 											"type": "skill",
-											"name": "Ritual Magic",
-											"specialization": "@Specialty@",
+											"name": {
+												"compare": "is",
+												"qualifier": "Ritual Magic"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "@Specialty@"
+											},
 											"modifier": -6
 										},
 										{
 											"type": "skill",
-											"name": "Theology",
-											"specialization": "@Specialty@",
+											"name": {
+												"compare": "is",
+												"qualifier": "Theology"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "@Specialty@"
+											},
 											"modifier": -4
 										}
 									],
@@ -1271,7 +1308,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Strategy",
+											"name": {
+												"compare": "is",
+												"qualifier": "Strategy"
+											},
 											"modifier": -6
 										}
 									],
@@ -1302,7 +1342,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Games",
+									"name": {
+										"compare": "is",
+										"qualifier": "Games"
+									},
 									"modifier": -3
 								}
 							],
@@ -1329,12 +1372,18 @@
 										},
 										{
 											"type": "skill",
-											"name": "Two-Handed Axe/Mace",
+											"name": {
+												"compare": "is",
+												"qualifier": "Two-Handed Axe/Mace"
+											},
 											"modifier": -3
 										},
 										{
 											"type": "skill",
-											"name": "Flail",
+											"name": {
+												"compare": "is",
+												"qualifier": "Flail"
+											},
 											"modifier": -4
 										}
 									],
@@ -1353,27 +1402,42 @@
 									"defaults": [
 										{
 											"type": "skill",
-											"name": "Force Sword",
+											"name": {
+												"compare": "is",
+												"qualifier": "Force Sword"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Rapier",
+											"name": {
+												"compare": "is",
+												"qualifier": "Rapier"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Saber",
+											"name": {
+												"compare": "is",
+												"qualifier": "Saber"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Shortsword",
+											"name": {
+												"compare": "is",
+												"qualifier": "Shortsword"
+											},
 											"modifier": -2
 										},
 										{
 											"type": "skill",
-											"name": "Two-Handed Sword",
+											"name": {
+												"compare": "is",
+												"qualifier": "Two-Handed Sword"
+											},
 											"modifier": -4
 										},
 										{
@@ -1408,7 +1472,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Spear",
+									"name": {
+										"compare": "is",
+										"qualifier": "Spear"
+									},
 									"modifier": -3
 								}
 							],
@@ -1444,8 +1511,14 @@
 								},
 								{
 									"type": "skill",
-									"name": "Animal Handling",
-									"specialization": "Equines",
+									"name": {
+										"compare": "is",
+										"qualifier": "Animal Handling"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Equines"
+									},
 									"modifier": -3
 								}
 							],

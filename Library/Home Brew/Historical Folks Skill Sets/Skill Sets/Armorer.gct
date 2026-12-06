@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "ByEbrQMPLaGMJtIIy",
 	"traits": [
@@ -159,6 +160,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -202,6 +204,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -332,6 +335,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 10,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -441,6 +445,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -457,6 +462,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 1,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -553,6 +559,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -573,7 +580,7 @@
 				}
 			],
 			"calc": {
-				"points": 56
+				"points": 10
 			}
 		}
 	],
@@ -596,8 +603,14 @@
 				},
 				{
 					"type": "skill",
-					"name": "Engineer",
-					"specialization": "Body Armor",
+					"name": {
+						"compare": "is",
+						"qualifier": "Engineer"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Body Armor"
+					},
 					"modifier": -4
 				}
 			],
@@ -622,8 +635,14 @@
 				},
 				{
 					"type": "skill",
-					"name": "Engineer",
-					"specialization": "Melee Weapons",
+					"name": {
+						"compare": "is",
+						"qualifier": "Engineer"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Melee Weapons"
+					},
 					"modifier": -4
 				}
 			],
@@ -648,8 +667,14 @@
 				},
 				{
 					"type": "skill",
-					"name": "Engineer",
-					"specialization": "Missile Weapons",
+					"name": {
+						"compare": "is",
+						"qualifier": "Engineer"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Missile Weapons"
+					},
 					"modifier": -4
 				}
 			],
@@ -672,7 +697,10 @@
 				},
 				{
 					"type": "skill",
-					"name": "Mechanic",
+					"name": {
+						"compare": "is",
+						"qualifier": "Mechanic"
+					},
 					"modifier": -5
 				}
 			],

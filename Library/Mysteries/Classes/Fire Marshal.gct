@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BH1KNrEWR0-kkhYtg",
 	"traits": [
@@ -28,6 +29,7 @@
 					"levels": 2,
 					"calc": {
 						"points": 40,
+						"level": 2,
 						"current_level": 2
 					}
 				}
@@ -106,6 +108,7 @@
 					"levels": 2,
 					"calc": {
 						"points": 10,
+						"level": 2,
 						"current_level": 2
 					}
 				},
@@ -134,6 +137,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 2,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -158,12 +162,13 @@
 							"levels": 1,
 							"calc": {
 								"points": 2,
+								"level": 1,
 								"current_level": 1
 							}
 						},
 						{
 							"id": "tPi4F5a7Jg8H4dCkR",
-							"name": "Acute Taste \u0026 Smell",
+							"name": "Acute Taste & Smell",
 							"reference": "B35",
 							"tags": [
 								"Advantage",
@@ -182,6 +187,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 2,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -206,6 +212,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 2,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -516,6 +523,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 5,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -541,6 +549,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 5,
+								"level": 1,
 								"current_level": 1
 							}
 						}
@@ -1045,8 +1054,14 @@
 						},
 						{
 							"type": "skill",
-							"name": "Engineer",
-							"specialization": "Civil",
+							"name": {
+								"compare": "is",
+								"qualifier": "Engineer"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Civil"
+							},
 							"modifier": -4
 						}
 					],
@@ -1068,7 +1083,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Alchemy",
+							"name": {
+								"compare": "is",
+								"qualifier": "Alchemy"
+							},
 							"modifier": -3
 						}
 					],
@@ -1092,7 +1110,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Psychology",
+							"name": {
+								"compare": "is",
+								"qualifier": "Psychology"
+							},
 							"modifier": -4
 						}
 					],
@@ -1118,25 +1139,46 @@
 						},
 						{
 							"type": "skill",
-							"name": "Engineer",
-							"specialization": "Combat",
+							"name": {
+								"compare": "is",
+								"qualifier": "Engineer"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Combat"
+							},
 							"modifier": -3
 						},
 						{
 							"type": "skill",
-							"name": "Engineer",
-							"specialization": "Mining",
+							"name": {
+								"compare": "is",
+								"qualifier": "Engineer"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Mining"
+							},
 							"modifier": -3
 						},
 						{
 							"type": "skill",
-							"name": "Explosives",
-							"specialization": "Underwater Demolition",
+							"name": {
+								"compare": "is",
+								"qualifier": "Explosives"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Underwater Demolition"
+							},
 							"modifier": -2
 						},
 						{
 							"type": "skill",
-							"name": "Explosives",
+							"name": {
+								"compare": "is",
+								"qualifier": "Explosives"
+							},
 							"modifier": -4
 						}
 					],
@@ -1160,12 +1202,18 @@
 						},
 						{
 							"type": "skill",
-							"name": "Chemistry",
+							"name": {
+								"compare": "is",
+								"qualifier": "Chemistry"
+							},
 							"modifier": -3
 						},
 						{
 							"type": "skill",
-							"name": "Explosives",
+							"name": {
+								"compare": "is",
+								"qualifier": "Explosives"
+							},
 							"modifier": -4
 						}
 					],
@@ -1187,7 +1235,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Criminology",
+							"name": {
+								"compare": "is",
+								"qualifier": "Criminology"
+							},
 							"modifier": -4
 						}
 					],
@@ -1211,12 +1262,18 @@
 						},
 						{
 							"type": "skill",
-							"name": "Intimidation",
+							"name": {
+								"compare": "is",
+								"qualifier": "Intimidation"
+							},
 							"modifier": -3
 						},
 						{
 							"type": "skill",
-							"name": "Psychology",
+							"name": {
+								"compare": "is",
+								"qualifier": "Psychology"
+							},
 							"modifier": -4
 						}
 					],
@@ -1297,8 +1354,14 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Geography",
-							"specialization": "@Specialty@",
+							"name": {
+								"compare": "is",
+								"qualifier": "Geography"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "@Specialty@"
+							},
 							"modifier": -3
 						}
 					],
@@ -1321,12 +1384,18 @@
 						},
 						{
 							"type": "skill",
-							"name": "Body Language",
+							"name": {
+								"compare": "is",
+								"qualifier": "Body Language"
+							},
 							"modifier": -4
 						},
 						{
 							"type": "skill",
-							"name": "Psychology",
+							"name": {
+								"compare": "is",
+								"qualifier": "Psychology"
+							},
 							"modifier": -4
 						}
 					],
@@ -1350,7 +1419,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Acting",
+							"name": {
+								"compare": "is",
+								"qualifier": "Acting"
+							},
 							"modifier": -5
 						}
 					],
@@ -1392,7 +1464,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Acting",
+							"name": {
+								"compare": "is",
+								"qualifier": "Acting"
+							},
 							"modifier": -3
 						}
 					],
@@ -1414,7 +1489,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Sociology",
+							"name": {
+								"compare": "is",
+								"qualifier": "Sociology"
+							},
 							"modifier": -4
 						}
 					],
@@ -1484,15 +1562,24 @@
 								},
 								{
 									"type": "skill",
-									"name": "Esoteric Medicine"
+									"name": {
+										"compare": "is",
+										"qualifier": "Esoteric Medicine"
+									}
 								},
 								{
 									"type": "skill",
-									"name": "Physician"
+									"name": {
+										"compare": "is",
+										"qualifier": "Physician"
+									}
 								},
 								{
 									"type": "skill",
-									"name": "Veterinary",
+									"name": {
+										"compare": "is",
+										"qualifier": "Veterinary"
+									},
 									"modifier": -4
 								}
 							],
@@ -1511,7 +1598,10 @@
 							"defaults": [
 								{
 									"type": "skill",
-									"name": "Merchant",
+									"name": {
+										"compare": "is",
+										"qualifier": "Merchant"
+									},
 									"modifier": -3
 								},
 								{
@@ -1538,17 +1628,26 @@
 								},
 								{
 									"type": "skill",
-									"name": "Acting",
+									"name": {
+										"compare": "is",
+										"qualifier": "Acting"
+									},
 									"modifier": -5
 								},
 								{
 									"type": "skill",
-									"name": "Performance",
+									"name": {
+										"compare": "is",
+										"qualifier": "Performance"
+									},
 									"modifier": -2
 								},
 								{
 									"type": "skill",
-									"name": "Politics",
+									"name": {
+										"compare": "is",
+										"qualifier": "Politics"
+									},
 									"modifier": -5
 								}
 							],
@@ -1571,7 +1670,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Politics",
+									"name": {
+										"compare": "is",
+										"qualifier": "Politics"
+									},
 									"modifier": -6
 								}
 							],
@@ -1641,7 +1743,7 @@
 	"equipment": [
 		{
 			"id": "eU9BTfXvI18Bmec2g",
-			"description": "Glock 22, .40 S\u0026W",
+			"description": "Glock 22, .40 S&W",
 			"reference": "MYST117",
 			"tech_level": "8",
 			"legality_class": "3",
@@ -1673,60 +1775,117 @@
 						},
 						{
 							"type": "skill",
-							"name": "Guns",
-							"specialization": "Pistol"
+							"name": {
+								"compare": "is",
+								"qualifier": "Guns"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Pistol"
+							}
 						},
 						{
 							"type": "skill",
-							"name": "Guns",
-							"specialization": "Rifle",
+							"name": {
+								"compare": "is",
+								"qualifier": "Guns"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Rifle"
+							},
 							"modifier": -2
 						},
 						{
 							"type": "skill",
-							"name": "Guns",
-							"specialization": "Shotgun",
+							"name": {
+								"compare": "is",
+								"qualifier": "Guns"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Shotgun"
+							},
 							"modifier": -2
 						},
 						{
 							"type": "skill",
-							"name": "Guns",
-							"specialization": "Light Machine Gun",
+							"name": {
+								"compare": "is",
+								"qualifier": "Guns"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Light Machine Gun"
+							},
 							"modifier": -2
 						},
 						{
 							"type": "skill",
-							"name": "Guns",
-							"specialization": "Submachine Gun",
+							"name": {
+								"compare": "is",
+								"qualifier": "Guns"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Submachine Gun"
+							},
 							"modifier": -2
 						},
 						{
 							"type": "skill",
-							"name": "Guns",
-							"specialization": "Musket",
+							"name": {
+								"compare": "is",
+								"qualifier": "Guns"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Musket"
+							},
 							"modifier": -2
 						},
 						{
 							"type": "skill",
-							"name": "Guns",
-							"specialization": "Grenade Launcher",
+							"name": {
+								"compare": "is",
+								"qualifier": "Guns"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Grenade Launcher"
+							},
 							"modifier": -4
 						},
 						{
 							"type": "skill",
-							"name": "Guns",
-							"specialization": "Gyroc",
+							"name": {
+								"compare": "is",
+								"qualifier": "Guns"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Gyroc"
+							},
 							"modifier": -4
 						},
 						{
 							"type": "skill",
-							"name": "Guns",
-							"specialization": "Light Anti-Armor Weapon",
+							"name": {
+								"compare": "is",
+								"qualifier": "Guns"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Light Anti-Armor Weapon"
+							},
 							"modifier": -4
 						},
 						{
 							"type": "skill",
-							"name": "Gun!"
+							"name": {
+								"compare": "is",
+								"qualifier": "Gun!"
+							}
 						}
 					],
 					"calc": {
@@ -1744,7 +1903,7 @@
 		},
 		{
 			"id": "e4OFJV0kMWoiepS3o",
-			"description": "Handcuffs, S\u0026W Model 10 Nickel Plated",
+			"description": "Handcuffs, S&W Model 10 Nickel Plated",
 			"reference": "MYST116",
 			"local_notes": "Holdout +2. -5 to Escape skill.",
 			"tech_level": "7",

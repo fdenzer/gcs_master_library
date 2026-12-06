@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BAJIqjbWG889Fiv-5",
 	"traits": [
@@ -110,6 +111,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -215,6 +217,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 10,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -329,12 +332,13 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				}
 			],
 			"calc": {
-				"points": 35
+				"points": 10
 			}
 		}
 	],
@@ -355,12 +359,18 @@
 				},
 				{
 					"type": "skill",
-					"name": "Finance",
+					"name": {
+						"compare": "is",
+						"qualifier": "Finance"
+					},
 					"modifier": -6
 				},
 				{
 					"type": "skill",
-					"name": "Market Analysis",
+					"name": {
+						"compare": "is",
+						"qualifier": "Market Analysis"
+					},
 					"modifier": -4
 				}
 			],
@@ -392,18 +402,30 @@
 						},
 						{
 							"type": "skill",
-							"name": "Finance",
+							"name": {
+								"compare": "is",
+								"qualifier": "Finance"
+							},
 							"modifier": -4
 						},
 						{
 							"type": "skill",
-							"name": "Mathematics",
-							"specialization": "Statistics",
+							"name": {
+								"compare": "is",
+								"qualifier": "Mathematics"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Statistics"
+							},
 							"modifier": -5
 						},
 						{
 							"type": "skill",
-							"name": "Merchant",
+							"name": {
+								"compare": "is",
+								"qualifier": "Merchant"
+							},
 							"modifier": -5
 						}
 					],
@@ -421,7 +443,10 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Merchant",
+							"name": {
+								"compare": "is",
+								"qualifier": "Merchant"
+							},
 							"modifier": -3
 						},
 						{
@@ -466,7 +491,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Politics",
+							"name": {
+								"compare": "is",
+								"qualifier": "Politics"
+							},
 							"modifier": -6
 						}
 					],
@@ -490,7 +518,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Acting",
+							"name": {
+								"compare": "is",
+								"qualifier": "Acting"
+							},
 							"modifier": -5
 						}
 					],
@@ -513,7 +544,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Games",
+							"name": {
+								"compare": "is",
+								"qualifier": "Games"
+							},
 							"modifier": -3
 						}
 					],
@@ -564,8 +598,14 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Geography",
-							"specialization": "@Specialty@",
+							"name": {
+								"compare": "is",
+								"qualifier": "Geography"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "@Specialty@"
+							},
 							"modifier": -3
 						}
 					],
@@ -619,7 +659,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Artist",
+									"name": {
+										"compare": "is",
+										"qualifier": "Artist"
+									},
 									"modifier": -6
 								}
 							],
@@ -643,7 +686,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Artist",
+									"name": {
+										"compare": "is",
+										"qualifier": "Artist"
+									},
 									"modifier": -6
 								}
 							],
@@ -667,7 +713,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Artist",
+									"name": {
+										"compare": "is",
+										"qualifier": "Artist"
+									},
 									"modifier": -6
 								}
 							],
@@ -691,24 +740,42 @@
 								},
 								{
 									"type": "skill",
-									"name": "Carpentry",
+									"name": {
+										"compare": "is",
+										"qualifier": "Carpentry"
+									},
 									"modifier": -3
 								},
 								{
 									"type": "skill",
-									"name": "Artist",
-									"specialization": "Interior Decorating",
+									"name": {
+										"compare": "is",
+										"qualifier": "Artist"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Interior Decorating"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Artist",
-									"specialization": "Scene Design",
+									"name": {
+										"compare": "is",
+										"qualifier": "Artist"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Scene Design"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Artist",
+									"name": {
+										"compare": "is",
+										"qualifier": "Artist"
+									},
 									"modifier": -6
 								}
 							],
@@ -745,14 +812,26 @@
 								},
 								{
 									"type": "skill",
-									"name": "Smith",
-									"specialization": "Copper",
+									"name": {
+										"compare": "is",
+										"qualifier": "Smith"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Copper"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Smith",
-									"specialization": "Lead \u0026 Tin",
+									"name": {
+										"compare": "is",
+										"qualifier": "Smith"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Lead & Tin"
+									},
 									"modifier": -4
 								}
 							],
@@ -910,12 +989,18 @@
 								},
 								{
 									"type": "skill",
-									"name": "Jeweler",
+									"name": {
+										"compare": "is",
+										"qualifier": "Jeweler"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Smith",
+									"name": {
+										"compare": "is",
+										"qualifier": "Smith"
+									},
 									"modifier": -4
 								}
 							],
@@ -938,7 +1023,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Smith",
+									"name": {
+										"compare": "is",
+										"qualifier": "Smith"
+									},
 									"modifier": -4
 								}
 							],
@@ -952,7 +1040,7 @@
 							"tags": [
 								"Craft"
 							],
-							"specialization": "Lead \u0026 Tin",
+							"specialization": "Lead & Tin",
 							"difficulty": "iq/a",
 							"defaults": [
 								{
@@ -961,12 +1049,18 @@
 								},
 								{
 									"type": "skill",
-									"name": "Jeweler",
+									"name": {
+										"compare": "is",
+										"qualifier": "Jeweler"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Smith",
+									"name": {
+										"compare": "is",
+										"qualifier": "Smith"
+									},
 									"modifier": -4
 								}
 							],
@@ -994,12 +1088,18 @@
 						},
 						{
 							"type": "skill",
-							"name": "Research",
+							"name": {
+								"compare": "is",
+								"qualifier": "Research"
+							},
 							"modifier": -4
 						},
 						{
 							"type": "skill",
-							"name": "Current Affairs",
+							"name": {
+								"compare": "is",
+								"qualifier": "Current Affairs"
+							},
 							"modifier": -4
 						}
 					],
@@ -1023,17 +1123,26 @@
 						},
 						{
 							"type": "skill",
-							"name": "Finance",
+							"name": {
+								"compare": "is",
+								"qualifier": "Finance"
+							},
 							"modifier": -3
 						},
 						{
 							"type": "skill",
-							"name": "Market Analysis",
+							"name": {
+								"compare": "is",
+								"qualifier": "Market Analysis"
+							},
 							"modifier": -5
 						},
 						{
 							"type": "skill",
-							"name": "Merchant",
+							"name": {
+								"compare": "is",
+								"qualifier": "Merchant"
+							},
 							"modifier": -6
 						}
 					],
@@ -1074,8 +1183,14 @@
 						},
 						{
 							"type": "skill",
-							"name": "Animal Handling",
-							"specialization": "Equines",
+							"name": {
+								"compare": "is",
+								"qualifier": "Animal Handling"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Equines"
+							},
 							"modifier": -5
 						}
 					],
@@ -1097,7 +1212,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Diplomacy",
+							"name": {
+								"compare": "is",
+								"qualifier": "Diplomacy"
+							},
 							"modifier": -5
 						}
 					],
@@ -1118,12 +1236,18 @@
 						},
 						{
 							"type": "skill",
-							"name": "Economics",
+							"name": {
+								"compare": "is",
+								"qualifier": "Economics"
+							},
 							"modifier": -5
 						},
 						{
 							"type": "skill",
-							"name": "Merchant",
+							"name": {
+								"compare": "is",
+								"qualifier": "Merchant"
+							},
 							"modifier": -4
 						}
 					],
@@ -1163,19 +1287,34 @@
 						},
 						{
 							"type": "skill",
-							"name": "Animal Handling",
-							"specialization": "@Specialty@",
+							"name": {
+								"compare": "is",
+								"qualifier": "Animal Handling"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "@Specialty@"
+							},
 							"modifier": -4
 						},
 						{
 							"type": "skill",
-							"name": "Riding",
-							"specialization": "@Specialty@",
+							"name": {
+								"compare": "is",
+								"qualifier": "Riding"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "@Specialty@"
+							},
 							"modifier": -2
 						},
 						{
 							"type": "skill",
-							"name": "Teamster",
+							"name": {
+								"compare": "is",
+								"qualifier": "Teamster"
+							},
 							"modifier": -3
 						}
 					],

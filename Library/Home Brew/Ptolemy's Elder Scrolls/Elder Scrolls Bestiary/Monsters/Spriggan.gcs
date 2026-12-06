@@ -1,4 +1,5 @@
 {
+	"file_type": "character",
 	"version": 5,
 	"id": "AFtvjw1Zs3XaUBHdE",
 	"total_points": 391,
@@ -24,16 +25,185 @@
 			"bottom_margin": "0.25 in",
 			"right_margin": "0.25 in"
 		},
-		"block_layout": [
-			"reactions conditional_modifiers",
-			"melee",
-			"ranged",
-			"traits skills",
-			"equipment",
-			"other_equipment",
-			"notes",
-			"spells"
-		],
+		"layout": {
+			"root": {
+				"type": "column",
+				"weight": 1,
+				"children": [
+					{
+						"type": "row",
+						"weight": 1,
+						"children": [
+							{
+								"type": "block",
+								"key": "portrait",
+								"weight": 1,
+								"square": true
+							},
+							{
+								"type": "column",
+								"weight": 4.3,
+								"children": [
+									{
+										"type": "row",
+										"weight": 1,
+										"children": [
+											{
+												"type": "block",
+												"key": "identity",
+												"weight": 1.6
+											},
+											{
+												"type": "block",
+												"key": "miscellaneous",
+												"weight": 1
+											}
+										]
+									},
+									{
+										"type": "block",
+										"key": "description",
+										"weight": 1
+									}
+								]
+							},
+							{
+								"type": "block",
+								"key": "points",
+								"weight": 1
+							}
+						]
+					},
+					{
+						"type": "row",
+						"weight": 1,
+						"children": [
+							{
+								"type": "column",
+								"weight": 1.5,
+								"children": [
+									{
+										"type": "row",
+										"weight": 1,
+										"children": [
+											{
+												"type": "column",
+												"weight": 1,
+												"children": [
+													{
+														"type": "block",
+														"key": "primary_attributes",
+														"weight": 1
+													},
+													{
+														"type": "block",
+														"key": "damage",
+														"weight": 1
+													}
+												]
+											},
+											{
+												"type": "block",
+												"key": "secondary_attributes",
+												"weight": 1
+											}
+										]
+									},
+									{
+										"type": "block",
+										"key": "point_pools",
+										"weight": 1
+									}
+								]
+							},
+							{
+								"type": "block",
+								"key": "body",
+								"weight": 1
+							},
+							{
+								"type": "column",
+								"weight": 1.6,
+								"children": [
+									{
+										"type": "block",
+										"key": "encumbrance",
+										"weight": 1
+									},
+									{
+										"type": "block",
+										"key": "lifting",
+										"weight": 1
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "row",
+						"weight": 1,
+						"children": [
+							{
+								"type": "block",
+								"key": "reactions",
+								"weight": 1
+							},
+							{
+								"type": "block",
+								"key": "conditional_modifiers",
+								"weight": 1
+							}
+						]
+					},
+					{
+						"type": "block",
+						"key": "melee",
+						"weight": 1
+					},
+					{
+						"type": "block",
+						"key": "ranged",
+						"weight": 1
+					},
+					{
+						"type": "row",
+						"weight": 1,
+						"children": [
+							{
+								"type": "block",
+								"key": "traits",
+								"weight": 1
+							},
+							{
+								"type": "block",
+								"key": "skills",
+								"weight": 1
+							}
+						]
+					},
+					{
+						"type": "block",
+						"key": "equipment",
+						"weight": 1
+					},
+					{
+						"type": "block",
+						"key": "other_equipment",
+						"weight": 1
+					},
+					{
+						"type": "block",
+						"key": "notes",
+						"weight": 1
+					},
+					{
+						"type": "block",
+						"key": "spells",
+						"weight": 1
+					}
+				]
+			}
+		},
 		"attributes": [
 			{
 				"id": "st",
@@ -107,7 +277,7 @@
 			{
 				"id": "taste_smell",
 				"type": "integer",
-				"name": "Taste \u0026 Smell",
+				"name": "Taste & Smell",
 				"base": "$per",
 				"cost_per_point": 2
 			},
@@ -141,8 +311,30 @@
 				"cost_per_point": 3,
 				"thresholds": [
 					{
+						"id": "ljPnR2iI_Jo43tiPA",
 						"state": "Unconscious",
 						"value": "-$fp",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"limitation": "lifting_only",
+								"attribute": "st",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge",
@@ -150,9 +342,31 @@
 						]
 					},
 					{
+						"id": "lv8rzRsiIIewVQFJg",
 						"state": "Collapse",
 						"value": "0",
 						"explanation": "Roll vs. Will to do anything besides talk or rest; failure causes unconsciousness\nEach FP you lose below 0 also causes 1 HP of injury\nMove, Dodge and ST are halved (B426)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"limitation": "lifting_only",
+								"attribute": "st",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge",
@@ -160,9 +374,31 @@
 						]
 					},
 					{
+						"id": "lKANxpvIUx9M9KDqp",
 						"state": "Tired",
 						"value": "Math.ceil($fp / 3) - 1",
 						"explanation": "Move, Dodge and ST are halved (B426)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"limitation": "lifting_only",
+								"attribute": "st",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge",
@@ -170,10 +406,12 @@
 						]
 					},
 					{
+						"id": "lhKy6Oyzs7ygIdzaR",
 						"state": "Tiring",
 						"value": "$fp - 1"
 					},
 					{
+						"id": "l_YWdgYBo3IOm1d_I",
 						"state": "Rested",
 						"value": "$fp"
 					}
@@ -189,72 +427,179 @@
 				"cost_adj_percent_per_sm": 10,
 				"thresholds": [
 					{
+						"id": "lAJ5Zvwmiu37vogxg",
 						"state": "Dead",
 						"value": "Math.round(-$hp * 5)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge"
 						]
 					},
 					{
+						"id": "lewuU18IXtJXwzrnC",
 						"state": "Dying #4",
 						"value": "Math.round(-$hp * 4)",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-4 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge"
 						]
 					},
 					{
+						"id": "lOnlL9u3BdU3aIQUm",
 						"state": "Dying #3",
 						"value": "Math.round(-$hp * 3)",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-3 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge"
 						]
 					},
 					{
+						"id": "lQnA1xnXfs5jAT7DA",
 						"state": "Dying #2",
 						"value": "Math.round(-$hp * 2)",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-2 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge"
 						]
 					},
 					{
+						"id": "lSs0k-e1INVMdKCse",
 						"state": "Dying #1",
 						"value": "-$hp",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-1 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge"
 						]
 					},
 					{
+						"id": "l_OyBNzpNBVHxl9ZH",
 						"state": "Collapse",
 						"value": "0",
 						"explanation": "Roll vs. HT every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge"
 						]
 					},
 					{
+						"id": "lzLHqnib4ExOJKBQn",
 						"state": "Reeling",
 						"value": "Math.ceil($hp / 3) - 1",
 						"explanation": "Move and Dodge are halved (B419)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge"
 						]
 					},
 					{
+						"id": "lEhbdOLD6YKIcd9cp",
 						"state": "Wounded",
 						"value": "$hp - 1"
 					},
 					{
+						"id": "lEyOThh2EReFBitgU",
 						"state": "Healthy",
 						"value": "$hp"
 					}
@@ -269,6 +614,7 @@
 				"cost_per_point": 3,
 				"thresholds": [
 					{
+						"id": "lxKUHFjKMaMWAMAuS",
 						"state": "",
 						"value": "0"
 					}
@@ -467,7 +813,9 @@
 		"modifiers_display": "inline",
 		"notes_display": "inline",
 		"skill_level_adj_display": "tooltip",
-		"show_spell_adj": true
+		"show_spell_adj": true,
+		"buy_percent": 100,
+		"sell_percent": 50
 	},
 	"attributes": [
 		{
@@ -475,6 +823,7 @@
 			"adj": 5,
 			"calc": {
 				"value": 15,
+				"current": 15,
 				"points": 50
 			}
 		},
@@ -483,6 +832,7 @@
 			"adj": 3,
 			"calc": {
 				"value": 13,
+				"current": 13,
 				"points": 60
 			}
 		},
@@ -491,6 +841,7 @@
 			"adj": -1,
 			"calc": {
 				"value": 9,
+				"current": 9,
 				"points": -20
 			}
 		},
@@ -499,6 +850,7 @@
 			"adj": 3,
 			"calc": {
 				"value": 13,
+				"current": 13,
 				"points": 30
 			}
 		},
@@ -507,6 +859,7 @@
 			"adj": 3,
 			"calc": {
 				"value": 12,
+				"current": 12,
 				"points": 15
 			}
 		},
@@ -515,6 +868,7 @@
 			"adj": 0,
 			"calc": {
 				"value": 14,
+				"current": 14,
 				"points": 0
 			}
 		},
@@ -523,6 +877,7 @@
 			"adj": 4,
 			"calc": {
 				"value": 13,
+				"current": 13,
 				"points": 20
 			}
 		},
@@ -531,6 +886,7 @@
 			"adj": 0,
 			"calc": {
 				"value": 13,
+				"current": 13,
 				"points": 0
 			}
 		},
@@ -539,6 +895,7 @@
 			"adj": 0,
 			"calc": {
 				"value": 13,
+				"current": 13,
 				"points": 0
 			}
 		},
@@ -547,6 +904,7 @@
 			"adj": 0,
 			"calc": {
 				"value": 13,
+				"current": 13,
 				"points": 0
 			}
 		},
@@ -555,6 +913,7 @@
 			"adj": 0,
 			"calc": {
 				"value": 13,
+				"current": 13,
 				"points": 0
 			}
 		},
@@ -563,6 +922,7 @@
 			"adj": 0,
 			"calc": {
 				"value": 6.5,
+				"current": 6.5,
 				"points": 0
 			}
 		},
@@ -571,6 +931,7 @@
 			"adj": 0,
 			"calc": {
 				"value": 6,
+				"current": 6,
 				"points": 0
 			}
 		},
@@ -710,7 +1071,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Brawling"
+									"name": {
+										"compare": "is",
+										"qualifier": "Brawling"
+									}
 								}
 							],
 							"calc": {
@@ -990,6 +1354,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 4,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -1272,12 +1637,21 @@
 							"defaults": [
 								{
 									"type": "skill",
-									"name": "Innate Attack",
-									"specialization": "Projectile"
+									"name": {
+										"compare": "is",
+										"qualifier": "Innate Attack"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Projectile"
+									}
 								},
 								{
 									"type": "skill",
-									"name": "Innate Attack",
+									"name": {
+										"compare": "is",
+										"qualifier": "Innate Attack"
+									},
 									"modifier": -2
 								},
 								{
@@ -1295,6 +1669,7 @@
 					"levels": 2,
 					"calc": {
 						"points": 8,
+						"level": 2,
 						"current_level": 2
 					}
 				},
@@ -1735,7 +2110,7 @@
 							"id": "mOxZ-xfeVCI-QwGvy",
 							"name": "Minion",
 							"reference": "B38",
-							"local_notes": "IQ 0 or Slave Mentality",
+							"local_notes": "IQ 0 or Heteronomy",
 							"disabled": true
 						},
 						{
@@ -1912,7 +2287,10 @@
 					"reference": "B87",
 					"local_notes": "@One family: Felines, Parrots, etc.@",
 					"cost_adj": "-60%",
-					"disabled": true
+					"disabled": true,
+					"calc": {
+						"resolved_notes": "@One family@"
+					}
 				},
 				{
 					"id": "mA5rVyFRmgQYX99YG",
@@ -1920,7 +2298,10 @@
 					"reference": "B87",
 					"local_notes": "@One species: House Cats, Macaws, etc.@",
 					"cost_adj": "-80%",
-					"disabled": true
+					"disabled": true,
+					"calc": {
+						"resolved_notes": "@One species@"
+					}
 				}
 			],
 			"base_points": 5,
@@ -2242,6 +2623,7 @@
 			"levels": 4,
 			"calc": {
 				"points": 16,
+				"level": 4,
 				"current_level": 4
 			}
 		},
@@ -2392,7 +2774,7 @@
 					"id": "m7cEuMo20NkiVFkE-",
 					"name": "Homogenous",
 					"reference": "B60",
-					"local_notes": "Altered wound modifiers: imp \u0026 pi++ are x1/2, pi+ is x1/3, pi is x1/5, pi- is x1/10",
+					"local_notes": "Altered wound modifiers: imp & pi++ are x1/2, pi+ is x1/3, pi is x1/5, pi- is x1/10",
 					"cost_adj": "40",
 					"disabled": true
 				},
@@ -2446,12 +2828,163 @@
 					"id": "mPQyfVINVrb3p3bYQ",
 					"name": "Unliving",
 					"reference": "B61",
-					"local_notes": "Altered wound modifiers: imp \u0026 pi++ are x1, pi+ is x1/2, pi is x1/3, pi- is x1/5",
+					"local_notes": "Altered wound modifiers: imp & pi++ are x1, pi+ is x1/2, pi is x1/3, pi- is x1/5",
 					"cost_adj": "20"
 				}
 			],
 			"calc": {
 				"points": 30
+			}
+		},
+		{
+			"id": "t7DQFqkl5WVvyxG6D",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Home Brew/Ptolemy's Elder Scrolls/Elder Scrolls Traits.adq",
+				"id": "tVT_aIeNx21qiDMom"
+			},
+			"name": "Language: Spriggan",
+			"reference": "B24",
+			"tags": [
+				"Advantage",
+				"Language",
+				"Mental"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": false,
+						"name": {
+							"compare": "is",
+							"qualifier": "Language Talent"
+						},
+						"level": {
+							"compare": "at_least"
+						}
+					}
+				]
+			},
+			"replacements": {
+				"Language": "Reachman"
+			},
+			"modifiers": [
+				{
+					"id": "me9JEr4wE1d9hQft6",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Home Brew/Ptolemy's Elder Scrolls/Elder Scrolls Traits.adq",
+						"id": "m0P6rbgihBtoBIMzu"
+					},
+					"name": "Native",
+					"reference": "B23",
+					"cost_adj": "-6"
+				},
+				{
+					"id": "m1KQC51brDNf1r3CH",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Home Brew/Ptolemy's Elder Scrolls/Elder Scrolls Traits.adq",
+						"id": "m57XpdKD4D6NL9sYE"
+					},
+					"name": "Spoken",
+					"reference": "B24",
+					"local_notes": "None",
+					"disabled": true
+				},
+				{
+					"id": "mqocgv5QnfsI8WyT9",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Home Brew/Ptolemy's Elder Scrolls/Elder Scrolls Traits.adq",
+						"id": "mVxC6cupz1g8p1DHF"
+					},
+					"name": "Spoken",
+					"reference": "B24",
+					"local_notes": "Broken",
+					"cost_adj": "1",
+					"disabled": true
+				},
+				{
+					"id": "m-d-LyzSMJu5xj_UQ",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Home Brew/Ptolemy's Elder Scrolls/Elder Scrolls Traits.adq",
+						"id": "mVeamZGieFykul9k9"
+					},
+					"name": "Spoken",
+					"reference": "B24",
+					"local_notes": "Accented",
+					"cost_adj": "2",
+					"disabled": true
+				},
+				{
+					"id": "mwf410EPrKJeIMsIl",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Home Brew/Ptolemy's Elder Scrolls/Elder Scrolls Traits.adq",
+						"id": "mds-UN_2y_SA5Ft0y"
+					},
+					"name": "Spoken",
+					"reference": "B24",
+					"local_notes": "Native",
+					"cost_adj": "3"
+				},
+				{
+					"id": "my-V4DKrIXiwnRPLZ",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Home Brew/Ptolemy's Elder Scrolls/Elder Scrolls Traits.adq",
+						"id": "mNM5EuDo3zlYNbU2_"
+					},
+					"name": "Written",
+					"reference": "B24",
+					"local_notes": "None",
+					"disabled": true
+				},
+				{
+					"id": "mLtZDDV9-_nNIATRy",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Home Brew/Ptolemy's Elder Scrolls/Elder Scrolls Traits.adq",
+						"id": "mFW_dLxgPWB5f-rHE"
+					},
+					"name": "Written",
+					"reference": "B24",
+					"local_notes": "Broken",
+					"cost_adj": "1",
+					"disabled": true
+				},
+				{
+					"id": "msRfZDopk6vUknwbT",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Home Brew/Ptolemy's Elder Scrolls/Elder Scrolls Traits.adq",
+						"id": "mhfo6g9vN4xxk8FvZ"
+					},
+					"name": "Written",
+					"reference": "B24",
+					"local_notes": "Accented",
+					"cost_adj": "2",
+					"disabled": true
+				},
+				{
+					"id": "mobTRe6vIWsJtCqJ3",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Home Brew/Ptolemy's Elder Scrolls/Elder Scrolls Traits.adq",
+						"id": "mH-D9Yf48fXZJoDhJ"
+					},
+					"name": "Written",
+					"reference": "B24",
+					"local_notes": "Native",
+					"cost_adj": "3"
+				}
+			],
+			"calc": {
+				"points": 0
 			}
 		},
 		{
@@ -2472,6 +3005,7 @@
 			"levels": 9,
 			"calc": {
 				"points": 9,
+				"level": 9,
 				"current_level": 9
 			}
 		},
@@ -2583,7 +3117,10 @@
 					"reference": "B87",
 					"local_notes": "@One family: Felines, Parrots, etc.@",
 					"cost_adj": "-60%",
-					"disabled": true
+					"disabled": true,
+					"calc": {
+						"resolved_notes": "@One family@"
+					}
 				},
 				{
 					"id": "m2YTtt3DeYChKl92W",
@@ -2591,7 +3128,10 @@
 					"reference": "B87",
 					"local_notes": "@One species: House Cats, Macaws, etc.@",
 					"cost_adj": "-80%",
-					"disabled": true
+					"disabled": true,
+					"calc": {
+						"resolved_notes": "@One species@"
+					}
 				},
 				{
 					"id": "mJHlBLVGU6cUncbl5",
@@ -2687,62 +3227,236 @@
 				"Physical"
 			],
 			"replacements": {
-				"Very common attack": "Fire"
+				"Attack Form": "Fire"
 			},
 			"modifiers": [
 				{
-					"id": "miqBMfC-NfS48tudy",
-					"name": "@Rare attack@",
-					"reference": "B161",
-					"cost_adj": "-5",
-					"disabled": true
+					"id": "MQsNJlw7o5Qqdm7DK",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "MmwqWrfMAqRDdavTi"
+					},
+					"name": "Rarity",
+					"choice": {
+						"type": "count",
+						"qualifier": {
+							"compare": "is",
+							"qualifier": 1
+						}
+					},
+					"children": [
+						{
+							"id": "mA9z69qAFzOtVNXZY",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mfk6rSJWt4pIzdJ01"
+							},
+							"name": "Rare",
+							"reference": "B161,B46",
+							"local_notes": "Very narrow: dragon fire, piercing lead, an uncommon substance (silver, etc.), etc.",
+							"nameables": {
+								"Attack Form": {
+									"label": "Attack Form",
+									"tooltip": "The attack form that does extra damage to you.",
+									"options": [
+										"Charged Particle Beams",
+										"Dragon's Fire",
+										"Piercing Lead",
+										"Ultraviolet Lasers",
+										"Silver",
+										"Blessed Weapons"
+									],
+									"free_form": true,
+									"not_blank": true
+								}
+							},
+							"cost_adj": "-5",
+							"hide_notes": true,
+							"disabled": true
+						},
+						{
+							"id": "mFn1sUXJLMDV4VokS",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "macTZ6qZnx5YsgWhf"
+							},
+							"name": "Occasional",
+							"reference": "B161,B46",
+							"local_notes": "Fairly specific: one common substance (steel, lead, etc.), one exotic class (lasers, disintegrators, etc.), or a narrower Common class",
+							"nameables": {
+								"Attack Form": {
+									"label": "Attack Form",
+									"tooltip": "The attack form that does extra damage to you.",
+									"options": [
+										"Steel",
+										"Lead",
+										"Particle Beams",
+										"Lasers",
+										"Disintegrators",
+										"Shaped Charges",
+										"Magical Electricity",
+										"Piercing Metal"
+									],
+									"free_form": true,
+									"not_blank": true
+								}
+							},
+							"cost_adj": "-10",
+							"hide_notes": true,
+							"disabled": true
+						},
+						{
+							"id": "mvL88mPDoIOIvAt-2",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mVQCV3j1Qd8i0iIic"
+							},
+							"name": "Common",
+							"reference": "B161,B46",
+							"local_notes": "Broad: one damage type (burning, crushing, etc.), a class of substances (metal, stone, wood, etc.), or acid, cold, electricity, fire, etc.",
+							"nameables": {
+								"Attack Form": {
+									"label": "Attack Form",
+									"tooltip": "The attack form that does extra damage to you.",
+									"options": [
+										"Burning",
+										"Corrosion",
+										"Crushing",
+										"Cutting",
+										"Impaling",
+										"Piercing",
+										"Toxic",
+										"Metal",
+										"Stone",
+										"Water",
+										"Wood",
+										"Flesh",
+										"Acid",
+										"Cold",
+										"Electricity",
+										"Heat & Fire",
+										"Magical Energy"
+									],
+									"free_form": true,
+									"not_blank": true
+								}
+							},
+							"cost_adj": "-15",
+							"hide_notes": true,
+							"disabled": true
+						},
+						{
+							"id": "maFxLQY5SmEsN-kvu",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "m0k_B7kxaUb7C7jQ_"
+							},
+							"name": "Very Common",
+							"reference": "B161,B46",
+							"local_notes": "Very broad: melee, ranged, physical or energy attacks, or one power source (magic, psionics, etc.)",
+							"nameables": {
+								"Attack Form": {
+									"label": "Attack Form",
+									"tooltip": "The attack form that does extra damage to you.",
+									"options": [
+										"Ranged Attacks",
+										"Melee Attacks",
+										"Physical Attacks",
+										"Energy Attacks",
+										"Chi",
+										"Magic",
+										"Psionics"
+									],
+									"free_form": true,
+									"not_blank": true
+								}
+							},
+							"cost_adj": "-20",
+							"hide_notes": true
+						}
+					]
 				},
 				{
-					"id": "mLTyUL2qpTNF2K2Js",
-					"name": "@Occasional attack@",
-					"reference": "B161",
-					"cost_adj": "-10",
-					"disabled": true
+					"id": "MUDjhtNxWu2DYkOmU",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "MamCAhXrCzdeu1OTV"
+					},
+					"name": "Wounding Multiplier",
+					"choice": {
+						"type": "count",
+						"qualifier": {
+							"compare": "is",
+							"qualifier": 1
+						}
+					},
+					"children": [
+						{
+							"id": "mxKvwRjnT_tgnQMRi",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mxpugsJd-GlgrAJXL"
+							},
+							"name": "x2",
+							"reference": "B161",
+							"cost_adj": "x2",
+							"show_in_title": true
+						},
+						{
+							"id": "mWnGgeT7tIJCHUe2n",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "m64VC6Q-jCWRXz6m4"
+							},
+							"name": "x3",
+							"reference": "B161",
+							"cost_adj": "x3",
+							"show_in_title": true,
+							"disabled": true
+						},
+						{
+							"id": "mxamXbLeHzdi6JxSH",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "mKWWc-wDXwKFD4tb6"
+							},
+							"name": "x4",
+							"reference": "B161",
+							"cost_adj": "x4",
+							"show_in_title": true,
+							"disabled": true
+						}
+					]
 				},
 				{
-					"id": "mPEH82KGPRp8Wer9b",
-					"name": "@Common attack@",
-					"reference": "B161",
-					"cost_adj": "-15",
-					"disabled": true
-				},
-				{
-					"id": "mTSLCfZETuCvw03Ls",
-					"name": "@Very common attack@",
-					"reference": "B161",
-					"cost_adj": "-20"
-				},
-				{
-					"id": "mSBI29B1PUEaG9Yd_",
-					"name": "Wounding x2",
-					"reference": "B161",
-					"cost_adj": "x2"
-				},
-				{
-					"id": "mLgipCdsU2tCL3_SU",
-					"name": "Wounding x3",
-					"reference": "B161",
-					"cost_adj": "x3",
-					"disabled": true
-				},
-				{
-					"id": "mLdOs_aNOibynHmww",
-					"name": "Wounding x4",
-					"reference": "B161",
-					"cost_adj": "x4",
-					"disabled": true
-				},
-				{
-					"id": "mf_o6JjxiceHavgTl",
+					"id": "mZFOjPoGO0ZWPVs6_",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "mZcBVnYnVWOlrg7X7"
+					},
 					"name": "Fatigue Only",
 					"reference": "B161",
+					"local_notes": "Extra FP loss instead of HP injury, from FP-draining attacks or mundane causes like hot weather",
 					"cost_adj": "-50%",
+					"hide_notes": true,
 					"disabled": true
+				}
+			],
+			"features": [
+				{
+					"type": "title_note",
+					"text": "@Attack Form@",
+					"before_built_in": true
 				}
 			],
 			"calc": {
@@ -3041,7 +3755,7 @@
 	],
 	"skills": [
 		{
-			"id": "sV0Y_Bx7wAthKM8gL",
+			"id": "s3x_-5Gw_Kfm2q4v5",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
 				"path": "Basic Set/Basic Set Skills.skl",
@@ -3100,7 +3814,10 @@
 				},
 				{
 					"type": "skill",
-					"name": "Innate Attack",
+					"name": {
+						"compare": "is",
+						"qualifier": "Innate Attack"
+					},
 					"modifier": -2
 				}
 			],
@@ -3118,7 +3835,7 @@
 			}
 		},
 		{
-			"id": "s0NhbMis4ZcmNCDg3",
+			"id": "sdRyCASTaRR5sqD15",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
 				"path": "Basic Set/Basic Set Skills.skl",
@@ -3169,7 +3886,7 @@
 		}
 	],
 	"created_date": "2023-11-26T21:44:08-05:00",
-	"modified_date": "2026-03-29T18:47:33-04:00",
+	"modified_date": "2026-11-06T19:35:20-05:00",
 	"calc": {
 		"swing": "2d+1",
 		"thrust": "1d+1",

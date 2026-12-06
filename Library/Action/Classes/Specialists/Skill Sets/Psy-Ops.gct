@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BJkFOiahrA8Id1H0O",
 	"traits": [
@@ -29,6 +30,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				}
@@ -88,12 +90,18 @@
 						},
 						{
 							"type": "skill",
-							"name": "Merchant",
+							"name": {
+								"compare": "is",
+								"qualifier": "Merchant"
+							},
 							"modifier": -5
 						},
 						{
 							"type": "skill",
-							"name": "Psychology",
+							"name": {
+								"compare": "is",
+								"qualifier": "Psychology"
+							},
 							"modifier": -4
 						}
 					],
@@ -116,7 +124,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Sociology",
+							"name": {
+								"compare": "is",
+								"qualifier": "Sociology"
+							},
 							"modifier": -4
 						}
 					],

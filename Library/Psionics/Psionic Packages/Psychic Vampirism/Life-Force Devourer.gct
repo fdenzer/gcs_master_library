@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BGih6CzNlXOf9RECh",
 	"traits": [
@@ -11,6 +12,7 @@
 					"id": "TIJPb_28bTVi5ydNE",
 					"name": "Alternative Abilities",
 					"container_type": "alternative_abilities",
+					"alternative_slots": 1,
 					"children": [
 						{
 							"id": "tGZ_TyQ7NxxCYFv6i",
@@ -59,6 +61,7 @@
 							"levels": 2,
 							"calc": {
 								"points": 29,
+								"level": 2,
 								"current_level": 2
 							}
 						}
@@ -68,7 +71,7 @@
 					}
 				},
 				{
-					"id": "tiMOyfmvC751FSzGp",
+					"id": "tho577dgThow5iE-e",
 					"source": {
 						"library": "richardwilkes/gcs_master_library",
 						"path": "Psionics/Psionics Traits.adq",
@@ -194,7 +197,10 @@
 					"difficulty": "h",
 					"default": {
 						"type": "skill",
-						"name": "Steal Life",
+						"name": {
+							"compare": "is",
+							"qualifier": "Steal Life"
+						},
 						"modifier": -7
 					},
 					"limit": 0,

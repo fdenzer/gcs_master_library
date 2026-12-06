@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BFn5LPG_I7VJR8PeM",
 	"traits": [
@@ -162,6 +163,7 @@
 					"levels": 4,
 					"calc": {
 						"points": 8,
+						"level": 4,
 						"current_level": 4
 					}
 				},
@@ -209,6 +211,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 6,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -517,6 +520,7 @@
 					"levels": 60,
 					"calc": {
 						"points": 180,
+						"level": 60,
 						"current_level": 60
 					}
 				},
@@ -687,6 +691,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 20,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -798,6 +803,7 @@
 					"levels": 6,
 					"calc": {
 						"points": 68,
+						"level": 6,
 						"current_level": 6
 					}
 				},
@@ -858,6 +864,7 @@
 							"levels": 2,
 							"calc": {
 								"points": 26,
+								"level": 2,
 								"current_level": 2
 							}
 						},
@@ -886,6 +893,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 28,
+								"level": 1,
 								"current_level": 1
 							}
 						}
@@ -908,6 +916,7 @@
 					"levels": 10,
 					"calc": {
 						"points": 10,
+						"level": 10,
 						"current_level": 10
 					}
 				},
@@ -925,6 +934,7 @@
 					"levels": 3,
 					"calc": {
 						"points": 12,
+						"level": 3,
 						"current_level": 3
 					}
 				},
@@ -987,6 +997,7 @@
 					"levels": 3,
 					"calc": {
 						"points": 6,
+						"level": 3,
 						"current_level": 3
 					}
 				},
@@ -1484,6 +1495,7 @@
 					"levels": 2,
 					"calc": {
 						"points": 2,
+						"level": 2,
 						"current_level": 2
 					}
 				},
@@ -1628,6 +1640,7 @@
 					"levels": 2,
 					"calc": {
 						"points": -40,
+						"level": 2,
 						"current_level": 2
 					}
 				},
@@ -1661,6 +1674,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 20,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -1686,6 +1700,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 10,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -1735,6 +1750,7 @@
 					"levels": 15,
 					"calc": {
 						"points": 150,
+						"level": 15,
 						"current_level": 15
 					}
 				}
@@ -1774,6 +1790,7 @@
 					"levels": 1,
 					"calc": {
 						"points": -5,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -2206,6 +2223,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 15,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -3014,6 +3032,7 @@
 					"levels": 4,
 					"calc": {
 						"points": 20,
+						"level": 4,
 						"current_level": 4
 					}
 				}
@@ -3069,7 +3088,10 @@
 				},
 				{
 					"type": "skill",
-					"name": "Survival",
+					"name": {
+						"compare": "is",
+						"qualifier": "Survival"
+					},
 					"modifier": -2
 				}
 			],
@@ -3091,19 +3113,34 @@
 				},
 				{
 					"type": "skill",
-					"name": "Electronics Repair",
-					"specialization": "Sensors",
+					"name": {
+						"compare": "is",
+						"qualifier": "Electronics Repair"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Sensors"
+					},
 					"modifier": -5
 				},
 				{
 					"type": "skill",
-					"name": "Engineer",
-					"specialization": "Electronics",
+					"name": {
+						"compare": "is",
+						"qualifier": "Engineer"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Electronics"
+					},
 					"modifier": -5
 				},
 				{
 					"type": "skill",
-					"name": "Electronics Operation",
+					"name": {
+						"compare": "is",
+						"qualifier": "Electronics Operation"
+					},
 					"modifier": -4
 				}
 			],
@@ -3128,7 +3165,10 @@
 				},
 				{
 					"type": "skill",
-					"name": "Innate Attack",
+					"name": {
+						"compare": "is",
+						"qualifier": "Innate Attack"
+					},
 					"modifier": -2
 				}
 			],
@@ -3151,7 +3191,10 @@
 				},
 				{
 					"type": "skill",
-					"name": "Strategy",
+					"name": {
+						"compare": "is",
+						"qualifier": "Strategy"
+					},
 					"modifier": -6
 				}
 			],
@@ -3175,12 +3218,18 @@
 				},
 				{
 					"type": "skill",
-					"name": "Intimidation",
+					"name": {
+						"compare": "is",
+						"qualifier": "Intimidation"
+					},
 					"modifier": -3
 				},
 				{
 					"type": "skill",
-					"name": "Psychology",
+					"name": {
+						"compare": "is",
+						"qualifier": "Psychology"
+					},
 					"modifier": -4
 				}
 			],
@@ -3204,7 +3253,10 @@
 				},
 				{
 					"type": "skill",
-					"name": "Liquid Projector",
+					"name": {
+						"compare": "is",
+						"qualifier": "Liquid Projector"
+					},
 					"modifier": -4
 				}
 			],
@@ -3272,7 +3324,10 @@
 				},
 				{
 					"type": "skill",
-					"name": "Naturalist",
+					"name": {
+						"compare": "is",
+						"qualifier": "Naturalist"
+					},
 					"modifier": -5
 				}
 			],
@@ -3294,7 +3349,10 @@
 				},
 				{
 					"type": "skill",
-					"name": "Strategy",
+					"name": {
+						"compare": "is",
+						"qualifier": "Strategy"
+					},
 					"modifier": -6
 				}
 			],

@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "B9DdXqYN5kqduo1NA",
 	"traits": [
@@ -38,7 +39,10 @@
 							"reference": "B87",
 							"local_notes": "@One class: Mammals, Birds, etc.@",
 							"cost_adj": "-50%",
-							"disabled": true
+							"disabled": true,
+							"calc": {
+								"resolved_notes": "@One class@"
+							}
 						},
 						{
 							"id": "m16ywuX2cXh64fmJZ",
@@ -183,6 +187,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 2,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -210,7 +215,10 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Brawling"
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							}
 						},
 						{
 							"type": "dx"
@@ -227,7 +235,7 @@
 		},
 		{
 			"id": "tcC4yFNt7ctuMHhld",
-			"name": "Acute Taste \u0026 Smell",
+			"name": "Acute Taste & Smell",
 			"reference": "B35",
 			"tags": [
 				"Advantage",
@@ -246,6 +254,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 2,
+				"level": 1,
 				"current_level": 1
 			}
 		},

@@ -1,4 +1,5 @@
 {
+	"file_type": "trait_list",
 	"version": 5,
 	"rows": [
 		{
@@ -59,8 +60,8 @@
 			"reference": "B100, PU2:13",
 			"reference_highlight": "Perks",
 			"tags": [
-				"Physical",
-				"Perk"
+				"Perk",
+				"Physical"
 			],
 			"base_points": 1,
 			"calc": {
@@ -73,8 +74,8 @@
 			"reference": "B100, PU2:17",
 			"reference_highlight": "Perks",
 			"tags": [
-				"Social",
-				"Perk"
+				"Perk",
+				"Social"
 			],
 			"base_points": 1,
 			"calc": {
@@ -87,8 +88,8 @@
 			"reference": "B100, PU2:19",
 			"reference_highlight": "Perks",
 			"tags": [
-				"Supernatural",
-				"Perk"
+				"Perk",
+				"Supernatural"
 			],
 			"base_points": 1,
 			"calc": {
@@ -129,8 +130,8 @@
 			"reference": "B162, PU6:32",
 			"reference_highlight": "Quirks",
 			"tags": [
-				"Social",
-				"Quirk"
+				"Quirk",
+				"Social"
 			],
 			"base_points": -1,
 			"calc": {
@@ -143,8 +144,8 @@
 			"reference": "B162, PU6:33",
 			"reference_highlight": "Quirks",
 			"tags": [
-				"Supernatural",
-				"Quirk"
+				"Quirk",
+				"Supernatural"
 			],
 			"base_points": -1,
 			"calc": {
@@ -182,6 +183,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -426,6 +428,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 2,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -442,12 +445,13 @@
 			"levels": 1,
 			"calc": {
 				"points": 2,
+				"level": 1,
 				"current_level": 1
 			}
 		},
 		{
 			"id": "tAZ31tXG_HzDmVCRp",
-			"name": "Acute Taste \u0026 Smell",
+			"name": "Acute Taste & Smell",
 			"reference": "B35",
 			"tags": [
 				"Advantage",
@@ -466,6 +470,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 2,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -490,6 +495,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 2,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -514,6 +520,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 2,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -1404,13 +1411,16 @@
 					"damage": {
 						"type": "aff"
 					},
-					"usage_notes": "Resist at \u003cscript\u003eformatNum(1-self.attachedTo.level, false, true)\u003c/script\u003e",
+					"usage_notes": "Resist at <script>formatNum(1-self.attachedTo.level, false, true)</script>",
 					"reach": "C",
 					"parry": "0",
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Brawling"
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							}
 						},
 						{
 							"type": "dx"
@@ -1427,7 +1437,7 @@
 					"damage": {
 						"type": "aff"
 					},
-					"usage_notes": "Resist at \u003cscript\u003eformatNum(1-self.attachedTo.level, false, true)\u003c/script\u003e",
+					"usage_notes": "Resist at <script>formatNum(1-self.attachedTo.level, false, true)</script>",
 					"accuracy": "3",
 					"range": "10/100",
 					"rate_of_fire": "1",
@@ -1435,12 +1445,21 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Innate Attack",
-							"specialization": "@Attack Type@"
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "@Attack Type@"
+							}
 						},
 						{
 							"type": "skill",
-							"name": "Innate Attack",
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
 							"modifier": -2
 						},
 						{
@@ -1457,6 +1476,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 10,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -1701,52 +1721,10 @@
 					]
 				},
 				{
-					"id": "MRrRjoHLw87w71H83",
-					"name": "Frequency of Appearance",
-					"reference": "B37",
-					"children": [
-						{
-							"id": "madigFjYNvmTkDfKC",
-							"name": "Appears quite rarely (6-)",
-							"reference": "B36",
-							"cost_adj": "x0.5",
-							"disabled": true
-						},
-						{
-							"id": "mbQPnNWN2WvMH7bCl",
-							"name": "Appears fairly often (9-)",
-							"reference": "B36",
-							"cost_adj": "x1",
-							"disabled": true
-						},
-						{
-							"id": "m81E5PCSZ8yi2osUJ",
-							"name": "Appears quite often (12-)",
-							"reference": "B36",
-							"cost_adj": "x2",
-							"disabled": true
-						},
-						{
-							"id": "mGGMJGnxLvqbHmLjX",
-							"name": "Appears almost all the time (15-)",
-							"reference": "B36",
-							"cost_adj": "x3",
-							"disabled": true
-						},
-						{
-							"id": "mfDcsFyAJVRIys3_x",
-							"name": "Appears constantly",
-							"reference": "B36",
-							"cost_adj": "x4",
-							"disabled": true
-						}
-					]
-				},
-				{
 					"id": "mVzdHYM_kPEXr0ON7",
 					"name": "Minion",
 					"reference": "B38",
-					"local_notes": "IQ 0 or Slave Mentality",
+					"local_notes": "IQ 0 or Heteronomy",
 					"disabled": true
 				},
 				{
@@ -1859,6 +1837,7 @@
 					"disabled": true
 				}
 			],
+			"frequency": 9,
 			"calc": {
 				"points": 0
 			}
@@ -1893,13 +1872,15 @@
 			"levels": 1,
 			"calc": {
 				"points": 100,
+				"level": 1,
 				"current_level": 1
 			}
 		},
 		{
 			"id": "tqyRvrXKWtUMlIEQe",
-			"name": "Alternate Form",
+			"name": "Alternate Form (@Form@)",
 			"reference": "B83",
+			"local_notes": "<script>entity.exists ? \"\" : \"Set levels equal to how much more the form costs than your base form, if it's your most expensive form\"</script>",
 			"tags": [
 				"Advantage",
 				"Exotic",
@@ -1907,7 +1888,16 @@
 			],
 			"modifiers": [
 				{
-					"id": "mpY0iLP8m3hJ-j7E9",
+					"id": "mhWix3XezU6yjuhRe",
+					"name": "Only one alternate form",
+					"reference": "B84",
+					"reference_highlight": "If you have a single Alternate Form",
+					"cost_adj": "-10%",
+					"affects": "levels_only",
+					"disabled": true
+				},
+				{
+					"id": "mz87VPNn5Q7CVrEob",
 					"name": "Cosmetic",
 					"reference": "B84",
 					"cost_adj": "-50%",
@@ -1915,7 +1905,7 @@
 					"disabled": true
 				},
 				{
-					"id": "mj2U1G7sRgp1zkjUN",
+					"id": "m9Fel4NlgxR0_3TRc",
 					"name": "Absorptive Change",
 					"reference": "P75",
 					"local_notes": "@Level of Absorptive Change. 1 None, 2, Light, 3, Medium, 4, Heavy, 5, Extra Heavy@",
@@ -1925,7 +1915,7 @@
 					"disabled": true
 				},
 				{
-					"id": "mdvgQf0f9_TxkwZ5r",
+					"id": "mLt6pWvn-Zo3LlEfa",
 					"name": "Active Change",
 					"reference": "P75",
 					"cost_adj": "20%",
@@ -1933,7 +1923,7 @@
 					"disabled": true
 				},
 				{
-					"id": "mbZxWjs2_ZxgMnaD9",
+					"id": "m0r1LFX4nWKS8Gbpo",
 					"name": "Non-Reciprocal Damage",
 					"reference": "P75",
 					"cost_adj": "50%",
@@ -1941,7 +1931,7 @@
 					"disabled": true
 				},
 				{
-					"id": "moVGKg9uVbnXH0Wm2",
+					"id": "mq6kg6TTUqUu4QCtX",
 					"name": "Once On, Stays On",
 					"reference": "P75",
 					"cost_adj": "50%",
@@ -1949,7 +1939,7 @@
 					"disabled": true
 				},
 				{
-					"id": "mT7eUx78V4f089O2U",
+					"id": "mTzNRvbg6L5qeZzWr",
 					"name": "Reciprocal Rest",
 					"reference": "P75",
 					"cost_adj": "30%",
@@ -1957,7 +1947,7 @@
 					"disabled": true
 				},
 				{
-					"id": "mRjnWuIqlekfi_j3E",
+					"id": "mZdOX58LdojEAftgW",
 					"name": "Projected Form",
 					"reference": "P75",
 					"cost_adj": "-50%",
@@ -1965,7 +1955,7 @@
 					"disabled": true
 				},
 				{
-					"id": "mB20loMWhiD_uU5_M",
+					"id": "mp7YPYBQH0LtrfqCU",
 					"name": "Takes Extra Time",
 					"reference": "B115",
 					"cost_adj": "-10%",
@@ -1975,8 +1965,13 @@
 				}
 			],
 			"base_points": 15,
+			"points_per_level": 1,
+			"can_level": true,
 			"calc": {
-				"points": 15
+				"points": 15,
+				"resolved_notes": "Set levels equal to how much more the form costs than your base form, if it's your most expensive form",
+				"level": 0,
+				"current_level": 0
 			}
 		},
 		{
@@ -2092,7 +2087,10 @@
 					"reference": "B87",
 					"local_notes": "@One class: Mammals, Birds, etc.@",
 					"cost_adj": "-50%",
-					"disabled": true
+					"disabled": true,
+					"calc": {
+						"resolved_notes": "@One class@"
+					}
 				},
 				{
 					"id": "mPb5yzAX_9PswxxPo",
@@ -2100,7 +2098,10 @@
 					"reference": "B87",
 					"local_notes": "@One family: Felines, Parrots, etc.@",
 					"cost_adj": "-60%",
-					"disabled": true
+					"disabled": true,
+					"calc": {
+						"resolved_notes": "@One family@"
+					}
 				},
 				{
 					"id": "mw40SoSKMsftC66E0",
@@ -2108,7 +2109,10 @@
 					"reference": "B87",
 					"local_notes": "@One species: House Cats, Macaws, etc.@",
 					"cost_adj": "-80%",
-					"disabled": true
+					"disabled": true,
+					"calc": {
+						"resolved_notes": "@One species@"
+					}
 				}
 			],
 			"base_points": 5,
@@ -2499,6 +2503,7 @@
 			"reference": "B40",
 			"tags": [
 				"Advantage",
+				"Exotic",
 				"Physical"
 			],
 			"modifiers": [
@@ -2524,6 +2529,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 16,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -2534,6 +2540,7 @@
 			"local_notes": "Only applies to efforts to lift, throw, or attack with those arms or hands. If a task requires multiple hands and they don't have the same ST, use the average ST.",
 			"tags": [
 				"Advantage",
+				"Exotic",
 				"Physical"
 			],
 			"modifiers": [
@@ -2574,6 +2581,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -2770,6 +2778,7 @@
 			"levels": 1,
 			"calc": {
 				"points": -5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -2851,6 +2860,7 @@
 			"levels": 1,
 			"calc": {
 				"points": -5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -3364,7 +3374,10 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Brawling"
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							}
 						},
 						{
 							"type": "dx"
@@ -3389,12 +3402,21 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Innate Attack",
-							"specialization": "@Attack Type@"
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "@Attack Type@"
+							}
 						},
 						{
 							"type": "skill",
-							"name": "Innate Attack",
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
 							"modifier": -2
 						},
 						{
@@ -3411,6 +3433,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 2,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -3442,6 +3465,7 @@
 			"local_notes": "Cannot target hit locations",
 			"tags": [
 				"Disadvantage",
+				"Language",
 				"Physical"
 			],
 			"base_points": -50,
@@ -3481,6 +3505,7 @@
 			"reference": "B42,MA42",
 			"tags": [
 				"Advantage",
+				"Exotic",
 				"Physical"
 			],
 			"base_points": 3,
@@ -3503,15 +3528,24 @@
 						},
 						{
 							"type": "skill",
-							"name": "Brawling"
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							}
 						},
 						{
 							"type": "skill",
-							"name": "Boxing"
+							"name": {
+								"compare": "is",
+								"qualifier": "Boxing"
+							}
 						},
 						{
 							"type": "skill",
-							"name": "Karate"
+							"name": {
+								"compare": "is",
+								"qualifier": "Karate"
+							}
 						}
 					],
 					"calc": {
@@ -3535,12 +3569,18 @@
 						},
 						{
 							"type": "skill",
-							"name": "Brawling",
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							},
 							"modifier": -2
 						},
 						{
 							"type": "skill",
-							"name": "Karate",
+							"name": {
+								"compare": "is",
+								"qualifier": "Karate"
+							},
 							"modifier": -2
 						}
 					],
@@ -3621,6 +3661,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 2,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -3749,6 +3790,7 @@
 			"reference": "B125",
 			"tags": [
 				"Disadvantage",
+				"Language",
 				"Physical"
 			],
 			"prereqs": {
@@ -3776,6 +3818,7 @@
 			"reference": "B125",
 			"tags": [
 				"Disadvantage",
+				"Language",
 				"Physical"
 			],
 			"base_points": -25,
@@ -3871,6 +3914,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -3972,6 +4016,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -4416,9 +4461,10 @@
 		},
 		{
 			"id": "tYKd1V2ZzpN6-3H8E",
-			"name": "Code of Honor",
-			"reference": "B163,MA53",
-			"local_notes": "@Subject@",
+			"name": "Code of Honor (@Minor Subject@)",
+			"reference": "B163,MA53,PU6:9",
+			"reference_highlight": "Code of Honor",
+			"local_notes": "@Principles@",
 			"tags": [
 				"Mental",
 				"Quirk"
@@ -4426,6 +4472,65 @@
 			"base_points": -1,
 			"calc": {
 				"points": -1
+			}
+		},
+		{
+			"id": "tKWwWUMDgTp70GYlR",
+			"name": "Code of Honor (@Subject@)",
+			"reference": "B127",
+			"reference_highlight": "Code of Honor",
+			"local_notes": "@Principles@",
+			"tags": [
+				"Disadvantage",
+				"Mental"
+			],
+			"modifiers": [
+				{
+					"id": "Mb1BdGql9yg_by--f",
+					"name": "How broad and strict is it?",
+					"choice": {
+						"type": "count",
+						"qualifier": {
+							"compare": "is",
+							"qualifier": 1
+						}
+					},
+					"children": [
+						{
+							"id": "m2rf34k5yeCQqMji2",
+							"name": "Informal and only among peers",
+							"cost_adj": "-5",
+							"disabled": true
+						},
+						{
+							"id": "mAEgU2711Zpm_uS8L",
+							"name": "Informal and all the time",
+							"cost_adj": "-10",
+							"disabled": true
+						},
+						{
+							"id": "myFM2877k24e5JaNk",
+							"name": "Formal and only among peers",
+							"cost_adj": "-10",
+							"disabled": true
+						},
+						{
+							"id": "mgI2zAIkeS7izvlJ0",
+							"name": "Formal and all the time",
+							"cost_adj": "-15",
+							"disabled": true
+						},
+						{
+							"id": "myh1R4dJZNubgzsVo",
+							"name": "Formal and requires suicide if broken",
+							"cost_adj": "-15",
+							"disabled": true
+						}
+					]
+				}
+			],
+			"calc": {
+				"points": -15
 			}
 		},
 		{
@@ -4928,6 +5033,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 50,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -5185,48 +5291,6 @@
 					]
 				},
 				{
-					"id": "MwV7dfV_hDV9XQgl7",
-					"name": "Frequency of Appearance",
-					"children": [
-						{
-							"id": "mjWhsKejGYnoCUrf3",
-							"name": "Appears quite rarely",
-							"reference": "B36",
-							"reference_highlight": "Frequency of Appearance",
-							"local_notes": "6-",
-							"cost_adj": "x0.5",
-							"disabled": true
-						},
-						{
-							"id": "mzUYek2sNYafWOURZ",
-							"name": "Appears fairly often",
-							"reference": "B36",
-							"reference_highlight": "Frequency of Appearance",
-							"local_notes": "9-",
-							"cost_adj": "x1",
-							"disabled": true
-						},
-						{
-							"id": "mOyhsphtnkOWc3Sis",
-							"name": "Appears quite often",
-							"reference": "B36",
-							"reference_highlight": "Frequency of Appearance",
-							"local_notes": "12-",
-							"cost_adj": "x2",
-							"disabled": true
-						},
-						{
-							"id": "mOCL6qg1BYO3O1en3",
-							"name": "Appears almost all the time",
-							"reference": "B36",
-							"reference_highlight": "Frequency of Appearance",
-							"local_notes": "15-",
-							"cost_adj": "x3",
-							"disabled": true
-						}
-					]
-				},
-				{
 					"id": "MJreCiI-WxLQwDkxP",
 					"name": "Reliability",
 					"children": [
@@ -5275,6 +5339,7 @@
 					"disabled": true
 				}
 			],
+			"frequency": 9,
 			"calc": {
 				"points": 0
 			}
@@ -5670,7 +5735,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Brawling"
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							}
 						}
 					],
 					"calc": {
@@ -5856,7 +5924,10 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Brawling"
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							}
 						},
 						{
 							"type": "dx"
@@ -5948,10 +6019,13 @@
 							"id": "mTxwPrj2QOL79_Emh",
 							"name": "Hardened",
 							"reference": "B47",
-							"local_notes": "Reduces armor divisor by @Hardened level@ step(s): \"ignores DR\"→100→10→5→3→2→\"no divisor\"",
+							"local_notes": "Reduces armor divisor by <script>self.level === 1 ? \"1 step\" : `${self.level} steps`</script>: \"ignores DR\"→100→10→5→3→2→\"no divisor\"",
 							"cost_adj": "20%",
 							"levels": 1,
-							"disabled": true
+							"disabled": true,
+							"calc": {
+								"resolved_notes": "Reduces armor divisor by 1 step: \"ignores DR\"→100→10→5→3→2→\"no divisor\""
+							}
 						},
 						{
 							"id": "moRQ906qHeIUxEtDH",
@@ -6004,36 +6078,158 @@
 							"disabled": true
 						},
 						{
-							"id": "mriC_suSIQRyOEPIf",
+							"id": "MvMp2tCZ2tV5m7tOj",
 							"name": "Bane",
 							"reference": "H14",
-							"local_notes": "@Very Common@",
-							"cost_adj": "-15%",
-							"disabled": true
-						},
-						{
-							"id": "mGhdjo4vkF4K3wlU4",
-							"name": "Bane",
-							"reference": "H14",
-							"local_notes": "@Common@",
-							"cost_adj": "-10%",
-							"disabled": true
-						},
-						{
-							"id": "mKFXBIZdlnqy30umW",
-							"name": "Bane",
-							"reference": "H14",
-							"local_notes": "@Occasional@",
-							"cost_adj": "-5%",
-							"disabled": true
-						},
-						{
-							"id": "m82EYyrIt9oPcHoUi",
-							"name": "Bane",
-							"reference": "H14",
-							"local_notes": "@Rare@",
-							"cost_adj": "-1",
-							"disabled": true
+							"choice": {
+								"type": "count",
+								"qualifier": {
+									"compare": "at_most",
+									"qualifier": 1
+								}
+							},
+							"children": [
+								{
+									"id": "mriC_suSIQRyOEPIf",
+									"name": "Very Common",
+									"reference": "H14,B46",
+									"local_notes": "Very broad: melee, ranged, physical or energy attacks, or one power source (magic, psionics, etc.)",
+									"nameables": {
+										"Bane": {
+											"label": "Bane",
+											"tooltip": "The attack or material your DR doesn't protect against.",
+											"options": [
+												"Ranged Attacks",
+												"Melee Attacks",
+												"Physical Attacks",
+												"Energy Attacks",
+												"Chi",
+												"Magic",
+												"Psionics"
+											],
+											"free_form": true,
+											"not_blank": true
+										}
+									},
+									"cost_adj": "-15%",
+									"features": [
+										{
+											"type": "title_note",
+											"text": "Bane, @Bane@"
+										}
+									],
+									"hide_notes": true,
+									"disabled": true
+								},
+								{
+									"id": "mGhdjo4vkF4K3wlU4",
+									"name": "Common",
+									"reference": "H14,B46",
+									"local_notes": "Broad: one damage type (burning, crushing, etc.), a class of substances (metal, stone, wood, etc.), or acid, cold, electricity, fire, etc.",
+									"nameables": {
+										"Bane": {
+											"label": "Bane",
+											"tooltip": "The attack or material your DR doesn't protect against.",
+											"options": [
+												"Burning",
+												"Corrosion",
+												"Crushing",
+												"Cutting",
+												"Impaling",
+												"Piercing",
+												"Toxic",
+												"Metal",
+												"Stone",
+												"Water",
+												"Wood",
+												"Flesh",
+												"Acid",
+												"Cold",
+												"Electricity",
+												"Heat & Fire",
+												"Magical Energy",
+												"Silver or Wolfsbane"
+											],
+											"free_form": true,
+											"not_blank": true
+										}
+									},
+									"cost_adj": "-10%",
+									"features": [
+										{
+											"type": "title_note",
+											"text": "Bane, @Bane@"
+										}
+									],
+									"hide_notes": true,
+									"disabled": true
+								},
+								{
+									"id": "mKFXBIZdlnqy30umW",
+									"name": "Occasional",
+									"reference": "H14,B46",
+									"local_notes": "Fairly specific: one common substance (steel, lead, etc.), one exotic class (lasers, disintegrators, etc.), or a narrower Common class",
+									"nameables": {
+										"Bane": {
+											"label": "Bane",
+											"tooltip": "The attack or material your DR doesn't protect against.",
+											"options": [
+												"Steel",
+												"Lead",
+												"Particle Beams",
+												"Lasers",
+												"Disintegrators",
+												"Shaped Charges",
+												"Magical Electricity",
+												"Piercing Metal"
+											],
+											"free_form": true,
+											"not_blank": true
+										}
+									},
+									"cost_adj": "-5%",
+									"features": [
+										{
+											"type": "title_note",
+											"text": "Bane, @Bane@"
+										}
+									],
+									"hide_notes": true,
+									"disabled": true
+								},
+								{
+									"id": "m82EYyrIt9oPcHoUi",
+									"name": "Rare",
+									"reference": "H14,B46",
+									"local_notes": "Very narrow: dragon fire, piercing lead, an uncommon substance (silver, etc.), etc.; only worth a quirk",
+									"nameables": {
+										"Bane": {
+											"label": "Bane",
+											"tooltip": "The attack or material your DR doesn't protect against.",
+											"options": [
+												"Charged Particle Beams",
+												"Dragon's Fire",
+												"Piercing Lead",
+												"Ultraviolet Lasers",
+												"Silver",
+												"Blessed Weapons",
+												"Wolfsbane"
+											],
+											"free_form": true,
+											"not_blank": true
+										}
+									},
+									"cost_adj": "-1",
+									"features": [
+										{
+											"type": "title_note",
+											"text": "Bane, @Bane@"
+										}
+									],
+									"hide_notes": true,
+									"disabled": true
+								}
+							]
 						},
 						{
 							"id": "mh0D3QvmBdTb2Fj35",
@@ -6066,36 +6262,156 @@
 							"disabled": true
 						},
 						{
-							"id": "mHX9jNBEFXDMx9Udj",
+							"id": "M8CPPzMyBRQQc7zy5",
 							"name": "Limited",
 							"reference": "B46",
-							"local_notes": "@Very Common Attack Form@",
-							"cost_adj": "-20%",
-							"disabled": true
-						},
-						{
-							"id": "mydbXeU0Gp6_5IXwP",
-							"name": "Limited",
-							"reference": "B46",
-							"local_notes": "@Common Attack Form@",
-							"cost_adj": "-40%",
-							"disabled": true
-						},
-						{
-							"id": "mEhEeAZtQ31RY7uEQ",
-							"name": "Limited",
-							"reference": "B46",
-							"local_notes": "@Occasional Attack Form@",
-							"cost_adj": "-60%",
-							"disabled": true
-						},
-						{
-							"id": "mjfZ7ao6KmZfLqHZL",
-							"name": "Limited",
-							"reference": "B46",
-							"local_notes": "@Rare Attack Form@",
-							"cost_adj": "-80%",
-							"disabled": true
+							"choice": {
+								"type": "count",
+								"qualifier": {
+									"compare": "at_most",
+									"qualifier": 1
+								}
+							},
+							"children": [
+								{
+									"id": "mHX9jNBEFXDMx9Udj",
+									"name": "Very Common",
+									"reference": "B46",
+									"local_notes": "Very broad: melee, ranged, physical or energy attacks, or one power source (magic, psionics, etc.)",
+									"nameables": {
+										"Attack Form": {
+											"label": "Attack Form",
+											"tooltip": "The attack form your DR protects against.",
+											"options": [
+												"Ranged Attacks",
+												"Melee Attacks",
+												"Physical Attacks",
+												"Energy Attacks",
+												"Chi",
+												"Magic",
+												"Psionics"
+											],
+											"free_form": true,
+											"not_blank": true
+										}
+									},
+									"cost_adj": "-20%",
+									"features": [
+										{
+											"type": "title_note",
+											"text": "Limited, @Attack Form@"
+										}
+									],
+									"hide_notes": true,
+									"disabled": true
+								},
+								{
+									"id": "mydbXeU0Gp6_5IXwP",
+									"name": "Common",
+									"reference": "B46",
+									"local_notes": "Broad: one damage type (burning, crushing, etc.), a class of substances (metal, stone, wood, etc.), or acid, cold, electricity, fire, etc.",
+									"nameables": {
+										"Attack Form": {
+											"label": "Attack Form",
+											"tooltip": "The attack form your DR protects against.",
+											"options": [
+												"Burning",
+												"Corrosion",
+												"Crushing",
+												"Cutting",
+												"Impaling",
+												"Piercing",
+												"Toxic",
+												"Metal",
+												"Stone",
+												"Water",
+												"Wood",
+												"Flesh",
+												"Acid",
+												"Cold",
+												"Electricity",
+												"Heat & Fire",
+												"Magical Energy"
+											],
+											"free_form": true,
+											"not_blank": true
+										}
+									},
+									"cost_adj": "-40%",
+									"features": [
+										{
+											"type": "title_note",
+											"text": "Limited, @Attack Form@"
+										}
+									],
+									"hide_notes": true,
+									"disabled": true
+								},
+								{
+									"id": "mEhEeAZtQ31RY7uEQ",
+									"name": "Occasional",
+									"reference": "B46",
+									"local_notes": "Fairly specific: one common substance (steel, lead, etc.), one exotic class (lasers, disintegrators, etc.), or a narrower Common class",
+									"nameables": {
+										"Attack Form": {
+											"label": "Attack Form",
+											"tooltip": "The attack form your DR protects against.",
+											"options": [
+												"Steel",
+												"Lead",
+												"Particle Beams",
+												"Lasers",
+												"Disintegrators",
+												"Shaped Charges",
+												"Magical Electricity",
+												"Piercing Metal"
+											],
+											"free_form": true,
+											"not_blank": true
+										}
+									},
+									"cost_adj": "-60%",
+									"features": [
+										{
+											"type": "title_note",
+											"text": "Limited, @Attack Form@"
+										}
+									],
+									"hide_notes": true,
+									"disabled": true
+								},
+								{
+									"id": "mjfZ7ao6KmZfLqHZL",
+									"name": "Rare",
+									"reference": "B46",
+									"local_notes": "Very narrow: dragon fire, piercing lead, an uncommon substance (silver, etc.), etc.",
+									"nameables": {
+										"Attack Form": {
+											"label": "Attack Form",
+											"tooltip": "The attack form your DR protects against.",
+											"options": [
+												"Charged Particle Beams",
+												"Dragon's Fire",
+												"Piercing Lead",
+												"Ultraviolet Lasers",
+												"Silver",
+												"Blessed Weapons"
+											],
+											"free_form": true,
+											"not_blank": true
+										}
+									},
+									"cost_adj": "-80%",
+									"features": [
+										{
+											"type": "title_note",
+											"text": "Limited, @Attack Form@"
+										}
+									],
+									"hide_notes": true,
+									"disabled": true
+								}
+							]
 						},
 						{
 							"id": "mWmUeD6W1op93mlr8",
@@ -6145,6 +6461,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -6310,6 +6627,7 @@
 			"reference": "B129",
 			"tags": [
 				"Disadvantage",
+				"Language",
 				"Physical"
 			],
 			"base_points": -20,
@@ -6330,6 +6648,7 @@
 			"levels": 1,
 			"calc": {
 				"points": -1,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -6348,6 +6667,7 @@
 			"levels": 1,
 			"calc": {
 				"points": -2,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -6373,6 +6693,7 @@
 			"levels": 1,
 			"calc": {
 				"points": -5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -6391,6 +6712,7 @@
 			"levels": 1,
 			"calc": {
 				"points": -5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -6416,6 +6738,7 @@
 			"levels": 1,
 			"calc": {
 				"points": -5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -6441,6 +6764,7 @@
 			"levels": 1,
 			"calc": {
 				"points": -20,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -6466,6 +6790,7 @@
 			"levels": 1,
 			"calc": {
 				"points": -10,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -6491,6 +6816,7 @@
 			"levels": 1,
 			"calc": {
 				"points": -20,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -6517,6 +6843,7 @@
 			"levels": 1,
 			"calc": {
 				"points": -5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -6541,6 +6868,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 0,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -6566,6 +6894,7 @@
 			"levels": 1,
 			"calc": {
 				"points": -10,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -6605,6 +6934,7 @@
 			"levels": 1,
 			"calc": {
 				"points": -5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -6883,44 +7213,6 @@
 					]
 				},
 				{
-					"id": "MxT6Har4nLjV_1Ork",
-					"name": "Frequency of Appearance",
-					"children": [
-						{
-							"id": "mpsbRoNl12zVOoa-I",
-							"name": "Appears quite rarely",
-							"reference": "B36",
-							"local_notes": "6-",
-							"cost_adj": "x0.5",
-							"disabled": true
-						},
-						{
-							"id": "mlXoKswOhZbxuwvK8",
-							"name": "Appears fairly often",
-							"reference": "B36",
-							"local_notes": "9-",
-							"cost_adj": "x1",
-							"disabled": true
-						},
-						{
-							"id": "moMKwUAPfELXesi-5",
-							"name": "Appears quite often",
-							"reference": "B36",
-							"local_notes": "12-",
-							"cost_adj": "x2",
-							"disabled": true
-						},
-						{
-							"id": "mvv9VZ5qY_hXgz58S",
-							"name": "Appears almost all the time",
-							"reference": "B36",
-							"local_notes": "15-",
-							"cost_adj": "x3",
-							"disabled": true
-						}
-					]
-				},
-				{
 					"id": "mCe6pU7XMOjr45QKq",
 					"name": "Group",
 					"reference": "B131",
@@ -6928,6 +7220,7 @@
 					"disabled": true
 				}
 			],
+			"frequency": 9,
 			"calc": {
 				"points": 0
 			}
@@ -7710,6 +8003,7 @@
 			"levels": 1,
 			"calc": {
 				"points": -10,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -7812,6 +8106,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 35,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -7960,6 +8255,7 @@
 			"levels": 1,
 			"calc": {
 				"points": -2,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -8184,7 +8480,7 @@
 							"id": "mnmgUy__PpxcSuWvG",
 							"name": "Powerful Individual",
 							"reference": "B135",
-							"local_notes": "\\\u003e150% of your starting points",
+							"local_notes": "\\>150% of your starting points",
 							"cost_adj": "-20",
 							"disabled": true
 						},
@@ -8279,46 +8575,9 @@
 							"disabled": true
 						}
 					]
-				},
-				{
-					"id": "MMqU1hSLGjuouNY42",
-					"name": "Frequency of Appearance",
-					"children": [
-						{
-							"id": "mK05ZLdZeX4fjc7_y",
-							"name": "Appears quite rarely",
-							"reference": "B36",
-							"local_notes": "6-",
-							"cost_adj": "x0.5",
-							"disabled": true
-						},
-						{
-							"id": "mDmFOcAvOHA_34J4o",
-							"name": "Appears fairly often",
-							"reference": "B36",
-							"local_notes": "9-",
-							"cost_adj": "x1",
-							"disabled": true
-						},
-						{
-							"id": "moGIZ2LAqFeADib-4",
-							"name": "Appears quite often",
-							"reference": "B36",
-							"local_notes": "12-",
-							"cost_adj": "x2",
-							"disabled": true
-						},
-						{
-							"id": "mSQSe0Q5hBEvdko4J",
-							"name": "Appears almost all the time",
-							"reference": "B36",
-							"local_notes": "15-",
-							"cost_adj": "x3",
-							"disabled": true
-						}
-					]
 				}
 			],
+			"frequency": 9,
 			"calc": {
 				"points": 0
 			}
@@ -8344,6 +8603,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -8368,6 +8628,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 15,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -8441,6 +8702,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 20,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -8469,6 +8731,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -8493,6 +8756,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 10,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -8516,6 +8780,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -8612,6 +8877,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -8673,6 +8939,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 2,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -8758,6 +9025,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 10,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -8853,6 +9121,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 0,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -8886,6 +9155,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 25,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -8911,6 +9181,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 3,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -8936,6 +9207,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 3,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -8945,6 +9217,7 @@
 			"reference": "B54",
 			"tags": [
 				"Advantage",
+				"Exotic",
 				"Physical"
 			],
 			"modifiers": [
@@ -8969,6 +9242,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 15,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -9025,6 +9299,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 2,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -9184,6 +9459,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 25,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -9201,6 +9477,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -9218,6 +9495,7 @@
 			"levels": 1,
 			"calc": {
 				"points": -2,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -9318,7 +9596,10 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Brawling"
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							}
 						},
 						{
 							"type": "dx"
@@ -9455,6 +9736,7 @@
 			"levels": 1,
 			"calc": {
 				"points": -2,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -9493,6 +9775,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 2,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -9518,6 +9801,7 @@
 			"levels": 1,
 			"calc": {
 				"points": -3,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -9543,6 +9827,7 @@
 			"levels": 1,
 			"calc": {
 				"points": -2,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -10089,6 +10374,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 1,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -10212,6 +10498,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -10309,6 +10596,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -10381,6 +10669,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 10,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -10697,6 +10986,7 @@
 			"levels": 1,
 			"calc": {
 				"points": -5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -10746,6 +11036,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 2,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -10770,6 +11061,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 2,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -11065,6 +11357,19 @@
 			}
 		},
 		{
+			"id": "tcy9AWlzMa9O75YZO",
+			"name": "Heteronomy",
+			"reference": "B138,B154",
+			"tags": [
+				"Disadvantage",
+				"Mental"
+			],
+			"base_points": -40,
+			"calc": {
+				"points": -40
+			}
+		},
+		{
 			"id": "t7x0UhMbIv9VWYd8n",
 			"name": "Hidebound",
 			"reference": "B138",
@@ -11209,6 +11514,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -11251,6 +11557,7 @@
 			"can_level": true,
 			"calc": {
 				"points": 0,
+				"level": 0,
 				"current_level": 0
 			}
 		},
@@ -11267,6 +11574,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -11292,6 +11600,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -11336,6 +11645,7 @@
 			"reference": "B42",
 			"tags": [
 				"Advantage",
+				"Exotic",
 				"Physical"
 			],
 			"base_points": 3,
@@ -11357,12 +11667,18 @@
 						},
 						{
 							"type": "skill",
-							"name": "Brawling",
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							},
 							"modifier": -2
 						},
 						{
 							"type": "skill",
-							"name": "Karate",
+							"name": {
+								"compare": "is",
+								"qualifier": "Karate"
+							},
 							"modifier": -2
 						}
 					],
@@ -11759,7 +12075,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Brawling"
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							}
 						}
 					],
 					"calc": {
@@ -11850,7 +12169,7 @@
 				"prereqs": [
 					{
 						"type": "script_prereq",
-						"script": "if (entity.exists) {\n  var points = 0;\n  for (const skill of entity.findSkills(\"@Skill@\")) {\n    points += skill.points;\n  }\n  if (points \u003e 0) {\n    \"No points are invested in @Skill@\"\n  } else {\n    \"\"\n  }\n} else {\n  \"\"\n}"
+						"script": "if (entity.exists) {\n  var points = 0;\n  for (const skill of entity.findSkills(\"@Skill@\")) {\n    points += skill.points;\n  }\n  if (points > 0) {\n    \"No points are invested in @Skill@\"\n  } else {\n    \"\"\n  }\n} else {\n  \"\"\n}"
 					}
 				]
 			},
@@ -11893,6 +12212,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 2,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -11918,6 +12238,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -11944,6 +12265,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -11969,6 +12291,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -12037,6 +12360,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 20,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -12062,6 +12386,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 10,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -12087,6 +12412,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 20,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -12183,6 +12509,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -12207,6 +12534,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 0,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -12256,6 +12584,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 10,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -12281,6 +12610,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -12334,6 +12664,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 1,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -12410,7 +12741,7 @@
 					"id": "mWZ94aEkMmxYd7uwx",
 					"name": "Homogenous",
 					"reference": "B60",
-					"local_notes": "Altered wound modifiers: imp \u0026 pi++ are x1/2, pi+ is x1/3, pi is x1/5, pi- is x1/10",
+					"local_notes": "Altered wound modifiers: imp & pi++ are x1/2, pi+ is x1/3, pi is x1/5, pi- is x1/10",
 					"cost_adj": "40",
 					"disabled": true
 				},
@@ -12466,7 +12797,7 @@
 					"id": "m_m2GNV0JSNZjPj-C",
 					"name": "Unliving",
 					"reference": "B61",
-					"local_notes": "Altered wound modifiers: imp \u0026 pi++ are x1, pi+ is x1/2, pi is x1/3, pi- is x1/5",
+					"local_notes": "Altered wound modifiers: imp & pi++ are x1, pi+ is x1/2, pi is x1/3, pi- is x1/5",
 					"cost_adj": "20",
 					"disabled": true
 				}
@@ -12639,35 +12970,95 @@
 					"disabled": true
 				},
 				{
-					"id": "mCdfnqcl1gP0yf8-L",
-					"name": "Armor Divisor",
+					"id": "mnNGBXD2TNm7BN2vd",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+						"id": "mA3P30XALk8RFhXPu"
+					},
+					"name": "Armor Divisor (2)",
 					"reference": "B102",
-					"local_notes": "2",
 					"cost_adj": "50%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "2",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "m36KtcANTlvPiA6qq",
-					"name": "Armor Divisor",
+					"id": "mG-ftSc6B5xqiRDml",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+						"id": "mQfaGES8eczw5tTm8"
+					},
+					"name": "Armor Divisor (3)",
 					"reference": "B102",
-					"local_notes": "3",
 					"cost_adj": "100%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "3",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "mnB_tw7d-l330Zi6H",
-					"name": "Armor Divisor",
+					"id": "m6dMtz3yps52Q-jbu",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+						"id": "mPgo9nVLD1zpboOGa"
+					},
+					"name": "Armor Divisor (5)",
 					"reference": "B102",
-					"local_notes": "5",
 					"cost_adj": "150%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "5",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "mU1u4xn3cfKdH85SV",
-					"name": "Armor Divisor",
+					"id": "mbAmidnkpiUD-Cbgk",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+						"id": "mvK1VHqf6irw2gc9u"
+					},
+					"name": "Armor Divisor (10)",
 					"reference": "B102",
-					"local_notes": "10",
 					"cost_adj": "200%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "10",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
@@ -12685,27 +13076,72 @@
 					"disabled": true
 				},
 				{
-					"id": "mTft-5H6Y9OplBu7D",
-					"name": "Armor Divisor",
+					"id": "mmGOXx0kCC3MWZ9l-",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
+						"id": "mMxeLBDhFxzj_SAXu"
+					},
+					"name": "Armor Divisor (0.5)",
 					"reference": "B110",
-					"local_notes": "0.5",
 					"cost_adj": "-30%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "0.5",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "ma_klqNJVEOCMn6uB",
-					"name": "Armor Divisor",
+					"id": "m3DIDwwfR0DmqsfWy",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
+						"id": "miemwwFj1CggW6Wbg"
+					},
+					"name": "Armor Divisor (0.2)",
 					"reference": "B110",
-					"local_notes": "0.2",
 					"cost_adj": "-50%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "0.2",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "mIfDfgo5kq_kDAEq1",
-					"name": "Armor Divisor",
+					"id": "moRDuZSEIbpLQNYwp",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
+						"id": "mamiwClCwXH9ZrOKV"
+					},
+					"name": "Armor Divisor (0.1)",
 					"reference": "B110",
-					"local_notes": "0.1",
 					"cost_adj": "-70%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "0.1",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
@@ -13026,7 +13462,10 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Brawling"
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							}
 						},
 						{
 							"type": "dx"
@@ -13051,12 +13490,21 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Innate Attack",
-							"specialization": "@Attack Type@"
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "@Attack Type@"
+							}
 						},
 						{
 							"type": "skill",
-							"name": "Innate Attack",
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
 							"modifier": -2
 						},
 						{
@@ -13073,6 +13521,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -13233,35 +13682,95 @@
 					"disabled": true
 				},
 				{
-					"id": "m5GuWY19QPO3Pm96o",
-					"name": "Armor Divisor",
+					"id": "m5vHtkl2acrGpq0OQ",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+						"id": "mA3P30XALk8RFhXPu"
+					},
+					"name": "Armor Divisor (2)",
 					"reference": "B102",
-					"local_notes": "2",
 					"cost_adj": "50%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "2",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "mZf445X2oOEPzxGwj",
-					"name": "Armor Divisor",
+					"id": "mo7hv3CgXaoHKGJRm",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+						"id": "mQfaGES8eczw5tTm8"
+					},
+					"name": "Armor Divisor (3)",
 					"reference": "B102",
-					"local_notes": "3",
 					"cost_adj": "100%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "3",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "mgsoCvmVnyPFwk1cp",
-					"name": "Armor Divisor",
+					"id": "m0K1b7HxPS17ihCHC",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+						"id": "mPgo9nVLD1zpboOGa"
+					},
+					"name": "Armor Divisor (5)",
 					"reference": "B102",
-					"local_notes": "5",
 					"cost_adj": "150%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "5",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "md3L5cVvhHkQW9tqf",
-					"name": "Armor Divisor",
+					"id": "mAlmt3kk272WoV7GJ",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+						"id": "mvK1VHqf6irw2gc9u"
+					},
+					"name": "Armor Divisor (10)",
 					"reference": "B102",
-					"local_notes": "10",
 					"cost_adj": "200%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "10",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
@@ -13279,27 +13788,72 @@
 					"disabled": true
 				},
 				{
-					"id": "mTDYbKvWuGzcCdJb6",
-					"name": "Armor Divisor",
+					"id": "mtosHORdwsuB8pev0",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
+						"id": "mMxeLBDhFxzj_SAXu"
+					},
+					"name": "Armor Divisor (0.5)",
 					"reference": "B110",
-					"local_notes": "0.5",
 					"cost_adj": "-30%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "0.5",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "mY6bCwrJf86tVT14o",
-					"name": "Armor Divisor",
+					"id": "mAGBK2D5XCfdoXAXI",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
+						"id": "miemwwFj1CggW6Wbg"
+					},
+					"name": "Armor Divisor (0.2)",
 					"reference": "B110",
-					"local_notes": "0.2",
 					"cost_adj": "-50%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "0.2",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "mS_GtoDMiYb8p4kDQ",
-					"name": "Armor Divisor",
+					"id": "mZLFCVT1Pl1cP84Wt",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
+						"id": "mamiwClCwXH9ZrOKV"
+					},
+					"name": "Armor Divisor (0.1)",
 					"reference": "B110",
-					"local_notes": "0.1",
 					"cost_adj": "-70%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "0.1",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
@@ -13620,7 +14174,10 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Brawling"
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							}
 						},
 						{
 							"type": "dx"
@@ -13645,12 +14202,21 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Innate Attack",
-							"specialization": "@Attack Type@"
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "@Attack Type@"
+							}
 						},
 						{
 							"type": "skill",
-							"name": "Innate Attack",
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
 							"modifier": -2
 						},
 						{
@@ -13667,6 +14233,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 10,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -13713,35 +14280,95 @@
 					"disabled": true
 				},
 				{
-					"id": "mufsJBiZzf5IjzR0b",
-					"name": "Armor Divisor",
+					"id": "mnwoRf3R3NjjpQPjj",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+						"id": "mA3P30XALk8RFhXPu"
+					},
+					"name": "Armor Divisor (2)",
 					"reference": "B102",
-					"local_notes": "2",
 					"cost_adj": "50%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "2",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "m5b7nK5vwgCgftcWF",
-					"name": "Armor Divisor",
+					"id": "my6xqgVVypUrdQy-f",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+						"id": "mQfaGES8eczw5tTm8"
+					},
+					"name": "Armor Divisor (3)",
 					"reference": "B102",
-					"local_notes": "3",
 					"cost_adj": "100%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "3",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "mc9PHiyAK8S5ryDPe",
-					"name": "Armor Divisor",
+					"id": "m--00SDzPYbtGQnWu",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+						"id": "mPgo9nVLD1zpboOGa"
+					},
+					"name": "Armor Divisor (5)",
 					"reference": "B102",
-					"local_notes": "5",
 					"cost_adj": "150%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "5",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "mURBLObjiIgSKfea1",
-					"name": "Armor Divisor",
+					"id": "mDyKYgtLrhSW9c0au",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+						"id": "mvK1VHqf6irw2gc9u"
+					},
+					"name": "Armor Divisor (10)",
 					"reference": "B102",
-					"local_notes": "10",
 					"cost_adj": "200%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "10",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
@@ -13759,27 +14386,72 @@
 					"disabled": true
 				},
 				{
-					"id": "meAxa0r3sIB3ZIK_x",
-					"name": "Armor Divisor",
+					"id": "mUnwzluyTNX92IDbc",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
+						"id": "mMxeLBDhFxzj_SAXu"
+					},
+					"name": "Armor Divisor (0.5)",
 					"reference": "B110",
-					"local_notes": "0.5",
 					"cost_adj": "-30%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "0.5",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "m5RsTVhzkaXlwWwaB",
-					"name": "Armor Divisor",
+					"id": "m6OSBBDdcgXX9hRC5",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
+						"id": "miemwwFj1CggW6Wbg"
+					},
+					"name": "Armor Divisor (0.2)",
 					"reference": "B110",
-					"local_notes": "0.2",
 					"cost_adj": "-50%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "0.2",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "mjDZfbPm-YMZcqpcW",
-					"name": "Armor Divisor",
+					"id": "mazrGnh2VF_-UHUrh",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
+						"id": "mamiwClCwXH9ZrOKV"
+					},
+					"name": "Armor Divisor (0.1)",
 					"reference": "B110",
-					"local_notes": "0.1",
 					"cost_adj": "-70%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "0.1",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
@@ -14121,7 +14793,10 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Brawling"
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							}
 						},
 						{
 							"type": "dx"
@@ -14146,12 +14821,21 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Innate Attack",
-							"specialization": "@Attack Type@"
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "@Attack Type@"
+							}
 						},
 						{
 							"type": "skill",
-							"name": "Innate Attack",
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
 							"modifier": -2
 						},
 						{
@@ -14168,6 +14852,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -14222,35 +14907,95 @@
 					"disabled": true
 				},
 				{
-					"id": "mKY5zCDesYeBjwpGz",
-					"name": "Armor Divisor",
+					"id": "mvBobP8XDZG1TB-ZP",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+						"id": "mA3P30XALk8RFhXPu"
+					},
+					"name": "Armor Divisor (2)",
 					"reference": "B102",
-					"local_notes": "2",
 					"cost_adj": "50%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "2",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "mG-biplgqOBuZPahp",
-					"name": "Armor Divisor",
+					"id": "mdTvw2vylpMOxuk4E",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+						"id": "mQfaGES8eczw5tTm8"
+					},
+					"name": "Armor Divisor (3)",
 					"reference": "B102",
-					"local_notes": "3",
 					"cost_adj": "100%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "3",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "mDjWKbbHSfvnQ4jBX",
-					"name": "Armor Divisor",
+					"id": "m4pDsnBtl456ndbpt",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+						"id": "mPgo9nVLD1zpboOGa"
+					},
+					"name": "Armor Divisor (5)",
 					"reference": "B102",
-					"local_notes": "5",
 					"cost_adj": "150%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "5",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "m710r4aGoUCwpswuL",
-					"name": "Armor Divisor",
+					"id": "mLOtldQgFjm7oYpaY",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+						"id": "mvK1VHqf6irw2gc9u"
+					},
+					"name": "Armor Divisor (10)",
 					"reference": "B102",
-					"local_notes": "10",
 					"cost_adj": "200%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "10",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
@@ -14268,27 +15013,72 @@
 					"disabled": true
 				},
 				{
-					"id": "mg5k67_c3C2EAY3T4",
-					"name": "Armor Divisor",
+					"id": "m1fMRVUvcICWstdp8",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
+						"id": "mMxeLBDhFxzj_SAXu"
+					},
+					"name": "Armor Divisor (0.5)",
 					"reference": "B110",
-					"local_notes": "0.5",
 					"cost_adj": "-30%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "0.5",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "mLngN-GRNsR5NKBqj",
-					"name": "Armor Divisor",
+					"id": "m9f5D5ZTTqwAB5W71",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
+						"id": "miemwwFj1CggW6Wbg"
+					},
+					"name": "Armor Divisor (0.2)",
 					"reference": "B110",
-					"local_notes": "0.2",
 					"cost_adj": "-50%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "0.2",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "mZGkM1p-gx6HPqsLU",
-					"name": "Armor Divisor",
+					"id": "mwdD9N5202npLSHmT",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
+						"id": "mamiwClCwXH9ZrOKV"
+					},
+					"name": "Armor Divisor (0.1)",
 					"reference": "B110",
-					"local_notes": "0.1",
 					"cost_adj": "-70%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "0.1",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
@@ -14623,7 +15413,10 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Brawling"
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							}
 						},
 						{
 							"type": "dx"
@@ -14648,12 +15441,21 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Innate Attack",
-							"specialization": "@Attack Type@"
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "@Attack Type@"
+							}
 						},
 						{
 							"type": "skill",
-							"name": "Innate Attack",
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
 							"modifier": -2
 						},
 						{
@@ -14670,6 +15472,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 7,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -14822,35 +15625,95 @@
 					"disabled": true
 				},
 				{
-					"id": "mPv-u7CWo5qF4Eb_t",
-					"name": "Armor Divisor",
+					"id": "m8olRNS7VbKhdS622",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+						"id": "mA3P30XALk8RFhXPu"
+					},
+					"name": "Armor Divisor (2)",
 					"reference": "B102",
-					"local_notes": "2",
 					"cost_adj": "50%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "2",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "mOySosS0cYLCW7E8q",
-					"name": "Armor Divisor",
+					"id": "mPsyrZWmydy_uy84t",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+						"id": "mQfaGES8eczw5tTm8"
+					},
+					"name": "Armor Divisor (3)",
 					"reference": "B102",
-					"local_notes": "3",
 					"cost_adj": "100%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "3",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "mm7ocj4qIKnWvfsAF",
-					"name": "Armor Divisor",
+					"id": "mztlWj4BMtPBDh8Q2",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+						"id": "mPgo9nVLD1zpboOGa"
+					},
+					"name": "Armor Divisor (5)",
 					"reference": "B102",
-					"local_notes": "5",
 					"cost_adj": "150%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "5",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "mH3NcScTtHEYwOkR3",
-					"name": "Armor Divisor",
+					"id": "mMo1xRqDI_wGfoKSE",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+						"id": "mvK1VHqf6irw2gc9u"
+					},
+					"name": "Armor Divisor (10)",
 					"reference": "B102",
-					"local_notes": "10",
 					"cost_adj": "200%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "10",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
@@ -14868,27 +15731,72 @@
 					"disabled": true
 				},
 				{
-					"id": "m4-jPkLgNtG6XKwSB",
-					"name": "Armor Divisor",
+					"id": "miPSQt2KBBg3YO5VL",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
+						"id": "mMxeLBDhFxzj_SAXu"
+					},
+					"name": "Armor Divisor (0.5)",
 					"reference": "B110",
-					"local_notes": "0.5",
 					"cost_adj": "-30%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "0.5",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "md7qFeKrzJ6gHkBKG",
-					"name": "Armor Divisor",
+					"id": "mWEfyN55Naz_P3e7m",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
+						"id": "miemwwFj1CggW6Wbg"
+					},
+					"name": "Armor Divisor (0.2)",
 					"reference": "B110",
-					"local_notes": "0.2",
 					"cost_adj": "-50%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "0.2",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "mPqn1oQLC1ysWKnZQ",
-					"name": "Armor Divisor",
+					"id": "m3O7gSYzJ3iAwXtfN",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
+						"id": "mamiwClCwXH9ZrOKV"
+					},
+					"name": "Armor Divisor (0.1)",
 					"reference": "B110",
-					"local_notes": "0.1",
 					"cost_adj": "-70%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "0.1",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
@@ -15249,7 +16157,10 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Brawling"
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							}
 						},
 						{
 							"type": "dx"
@@ -15274,12 +16185,21 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Innate Attack",
-							"specialization": "@Attack Type@"
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "@Attack Type@"
+							}
 						},
 						{
 							"type": "skill",
-							"name": "Innate Attack",
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
 							"modifier": -2
 						},
 						{
@@ -15296,6 +16216,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 10,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -15349,35 +16270,95 @@
 					"disabled": true
 				},
 				{
-					"id": "moTf8WrXxJ67BQoC4",
-					"name": "Armor Divisor",
+					"id": "mVQwMhNnNsMnRUWHw",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+						"id": "mA3P30XALk8RFhXPu"
+					},
+					"name": "Armor Divisor (2)",
 					"reference": "B102",
-					"local_notes": "2",
 					"cost_adj": "50%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "2",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "mQkKH-f7naQtCNJLM",
-					"name": "Armor Divisor",
+					"id": "mVNs5-LFWLYejUtM4",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+						"id": "mQfaGES8eczw5tTm8"
+					},
+					"name": "Armor Divisor (3)",
 					"reference": "B102",
-					"local_notes": "3",
 					"cost_adj": "100%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "3",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "mPikWxbGuNSi0fEGO",
-					"name": "Armor Divisor",
+					"id": "m-M1qoEK344Uwhtz5",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+						"id": "mPgo9nVLD1zpboOGa"
+					},
+					"name": "Armor Divisor (5)",
 					"reference": "B102",
-					"local_notes": "5",
 					"cost_adj": "150%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "5",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "mTE11dsjRtaUrK-Hl",
-					"name": "Armor Divisor",
+					"id": "mc9ByGQAGkCV4Eima",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+						"id": "mvK1VHqf6irw2gc9u"
+					},
+					"name": "Armor Divisor (10)",
 					"reference": "B102",
-					"local_notes": "10",
 					"cost_adj": "200%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "10",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
@@ -15395,27 +16376,72 @@
 					"disabled": true
 				},
 				{
-					"id": "muPZfIEvEEhqHc6Sj",
-					"name": "Armor Divisor",
+					"id": "mCUIV-6CVRZjkg9OK",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
+						"id": "mMxeLBDhFxzj_SAXu"
+					},
+					"name": "Armor Divisor (0.5)",
 					"reference": "B110",
-					"local_notes": "0.5",
 					"cost_adj": "-30%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "0.5",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "m_GC3dwLVgklBSn7R",
-					"name": "Armor Divisor",
+					"id": "msUNbx611OcIV7UUj",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
+						"id": "miemwwFj1CggW6Wbg"
+					},
+					"name": "Armor Divisor (0.2)",
 					"reference": "B110",
-					"local_notes": "0.2",
 					"cost_adj": "-50%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "0.2",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "msJJk_O9COsPiiXA7",
-					"name": "Armor Divisor",
+					"id": "m4N7UhfI-3fKNHKE6",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
+						"id": "mamiwClCwXH9ZrOKV"
+					},
+					"name": "Armor Divisor (0.1)",
 					"reference": "B110",
-					"local_notes": "0.1",
 					"cost_adj": "-70%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "0.1",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
@@ -15750,7 +16776,10 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Brawling"
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							}
 						},
 						{
 							"type": "dx"
@@ -15775,12 +16804,21 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Innate Attack",
-							"specialization": "@Attack Type@"
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "@Attack Type@"
+							}
 						},
 						{
 							"type": "skill",
-							"name": "Innate Attack",
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
 							"modifier": -2
 						},
 						{
@@ -15797,6 +16835,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 8,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -15850,35 +16889,95 @@
 					"disabled": true
 				},
 				{
-					"id": "m89tMT72-4RaFkh5C",
-					"name": "Armor Divisor",
+					"id": "mDdYlJjsCpMeMf866",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+						"id": "mA3P30XALk8RFhXPu"
+					},
+					"name": "Armor Divisor (2)",
 					"reference": "B102",
-					"local_notes": "2",
 					"cost_adj": "50%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "2",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "mJ2rdbwaatLHe2MEf",
-					"name": "Armor Divisor",
+					"id": "mFMMXUw94zXkSRCQW",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+						"id": "mQfaGES8eczw5tTm8"
+					},
+					"name": "Armor Divisor (3)",
 					"reference": "B102",
-					"local_notes": "3",
 					"cost_adj": "100%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "3",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "miD2IQf3yC_8wOhih",
-					"name": "Armor Divisor",
+					"id": "m247zetIXzjf5hQ3n",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+						"id": "mPgo9nVLD1zpboOGa"
+					},
+					"name": "Armor Divisor (5)",
 					"reference": "B102",
-					"local_notes": "5",
 					"cost_adj": "150%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "5",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "mDnXVZF1PUXBKfLAm",
-					"name": "Armor Divisor",
+					"id": "mZ5xwGfhkyF6SO8iT",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+						"id": "mvK1VHqf6irw2gc9u"
+					},
+					"name": "Armor Divisor (10)",
 					"reference": "B102",
-					"local_notes": "10",
 					"cost_adj": "200%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "10",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
@@ -15896,27 +16995,72 @@
 					"disabled": true
 				},
 				{
-					"id": "mWdDf6R3V6TGXBDH2",
-					"name": "Armor Divisor",
+					"id": "mq0r8uTgXVlD8ve4O",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
+						"id": "mMxeLBDhFxzj_SAXu"
+					},
+					"name": "Armor Divisor (0.5)",
 					"reference": "B110",
-					"local_notes": "0.5",
 					"cost_adj": "-30%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "0.5",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "mbvRTC6-LX4oVypI0",
-					"name": "Armor Divisor",
+					"id": "mt_BKXNWhIS2uDrAw",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
+						"id": "miemwwFj1CggW6Wbg"
+					},
+					"name": "Armor Divisor (0.2)",
 					"reference": "B110",
-					"local_notes": "0.2",
 					"cost_adj": "-50%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "0.2",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "mnwCU4U6P8oROpotL",
-					"name": "Armor Divisor",
+					"id": "mdNJs8peRHhLFEGZR",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
+						"id": "mamiwClCwXH9ZrOKV"
+					},
+					"name": "Armor Divisor (0.1)",
 					"reference": "B110",
-					"local_notes": "0.1",
 					"cost_adj": "-70%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "0.1",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
@@ -16251,7 +17395,10 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Brawling"
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							}
 						},
 						{
 							"type": "dx"
@@ -16276,12 +17423,21 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Innate Attack",
-							"specialization": "@Attack Type@"
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "@Attack Type@"
+							}
 						},
 						{
 							"type": "skill",
-							"name": "Innate Attack",
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
 							"modifier": -2
 						},
 						{
@@ -16298,6 +17454,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 8,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -16352,35 +17509,95 @@
 					"disabled": true
 				},
 				{
-					"id": "mHYyZHNZu6KDd2_W5",
-					"name": "Armor Divisor",
+					"id": "mmP8X5NSYwX3N3CDr",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+						"id": "mA3P30XALk8RFhXPu"
+					},
+					"name": "Armor Divisor (2)",
 					"reference": "B102",
-					"local_notes": "2",
 					"cost_adj": "50%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "2",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "mJcxqBXFp0uMWUev-",
-					"name": "Armor Divisor",
+					"id": "m6id1-Uf-z-lyIfH9",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+						"id": "mQfaGES8eczw5tTm8"
+					},
+					"name": "Armor Divisor (3)",
 					"reference": "B102",
-					"local_notes": "3",
 					"cost_adj": "100%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "3",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "mRoX_9sQ6R6tPCm1N",
-					"name": "Armor Divisor",
+					"id": "mwt__Gtm9PaGb7bTs",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+						"id": "mPgo9nVLD1zpboOGa"
+					},
+					"name": "Armor Divisor (5)",
 					"reference": "B102",
-					"local_notes": "5",
 					"cost_adj": "150%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "5",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "mNEKjs7sDgWpktCyP",
-					"name": "Armor Divisor",
+					"id": "mdiy3Q92R5joDpyig",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+						"id": "mvK1VHqf6irw2gc9u"
+					},
+					"name": "Armor Divisor (10)",
 					"reference": "B102",
-					"local_notes": "10",
 					"cost_adj": "200%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "10",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
@@ -16398,27 +17615,72 @@
 					"disabled": true
 				},
 				{
-					"id": "mgzZOZyZ7lo9C2rv0",
-					"name": "Armor Divisor",
+					"id": "mqjXByXxYD-bji69-",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
+						"id": "mMxeLBDhFxzj_SAXu"
+					},
+					"name": "Armor Divisor (0.5)",
 					"reference": "B110",
-					"local_notes": "0.5",
 					"cost_adj": "-30%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "0.5",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "mkNa05azQAlsH3Xq0",
-					"name": "Armor Divisor",
+					"id": "m59EfOFHjCZpZdiDB",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
+						"id": "miemwwFj1CggW6Wbg"
+					},
+					"name": "Armor Divisor (0.2)",
 					"reference": "B110",
-					"local_notes": "0.2",
 					"cost_adj": "-50%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "0.2",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "mz3Bv-WjZj8oYG5tE",
-					"name": "Armor Divisor",
+					"id": "mTuaUHqaB46KZmh71",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
+						"id": "mamiwClCwXH9ZrOKV"
+					},
+					"name": "Armor Divisor (0.1)",
 					"reference": "B110",
-					"local_notes": "0.1",
 					"cost_adj": "-70%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "0.1",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
@@ -16767,7 +18029,10 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Brawling"
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							}
 						},
 						{
 							"type": "dx"
@@ -16792,12 +18057,21 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Innate Attack",
-							"specialization": "@Attack Type@"
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "@Attack Type@"
+							}
 						},
 						{
 							"type": "skill",
-							"name": "Innate Attack",
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
 							"modifier": -2
 						},
 						{
@@ -16814,6 +18088,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 6,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -16868,35 +18143,95 @@
 					"disabled": true
 				},
 				{
-					"id": "mwR1k2YxGfvtMKbxp",
-					"name": "Armor Divisor",
+					"id": "mL8o1TTfXfg-sJ3Bf",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+						"id": "mA3P30XALk8RFhXPu"
+					},
+					"name": "Armor Divisor (2)",
 					"reference": "B102",
-					"local_notes": "2",
 					"cost_adj": "50%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "2",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "mgHdx2cIQUg49Dqv6",
-					"name": "Armor Divisor",
+					"id": "mlp7uqyr4xO5n6Q1l",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+						"id": "mQfaGES8eczw5tTm8"
+					},
+					"name": "Armor Divisor (3)",
 					"reference": "B102",
-					"local_notes": "3",
 					"cost_adj": "100%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "3",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "mufI6LorMtOohIIls",
-					"name": "Armor Divisor",
+					"id": "mCIe0DOJ_mVrkVCzB",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+						"id": "mPgo9nVLD1zpboOGa"
+					},
+					"name": "Armor Divisor (5)",
 					"reference": "B102",
-					"local_notes": "5",
 					"cost_adj": "150%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "5",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "my-OQyZcBx3OGZUp7",
-					"name": "Armor Divisor",
+					"id": "mC7oOKLxVF61dCXf2",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+						"id": "mvK1VHqf6irw2gc9u"
+					},
+					"name": "Armor Divisor (10)",
 					"reference": "B102",
-					"local_notes": "10",
 					"cost_adj": "200%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "10",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
@@ -16914,27 +18249,72 @@
 					"disabled": true
 				},
 				{
-					"id": "mh8cixcXqCsqT5Kaq",
-					"name": "Armor Divisor",
+					"id": "mVeHXxx2fc1CthDMT",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
+						"id": "mMxeLBDhFxzj_SAXu"
+					},
+					"name": "Armor Divisor (0.5)",
 					"reference": "B110",
-					"local_notes": "0.5",
 					"cost_adj": "-30%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "0.5",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "mVca5c-XisaoPWToC",
-					"name": "Armor Divisor",
+					"id": "mtpqYPddizf8wLKgB",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
+						"id": "miemwwFj1CggW6Wbg"
+					},
+					"name": "Armor Divisor (0.2)",
 					"reference": "B110",
-					"local_notes": "0.2",
 					"cost_adj": "-50%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "0.2",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "mhtYc2tQ6fsbgbXrz",
-					"name": "Armor Divisor",
+					"id": "mHQ2d8QG7SwZw79JT",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
+						"id": "mamiwClCwXH9ZrOKV"
+					},
+					"name": "Armor Divisor (0.1)",
 					"reference": "B110",
-					"local_notes": "0.1",
 					"cost_adj": "-70%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "0.1",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
@@ -17283,7 +18663,10 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Brawling"
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							}
 						},
 						{
 							"type": "dx"
@@ -17308,12 +18691,21 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Innate Attack",
-							"specialization": "@Attack Type@"
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "@Attack Type@"
+							}
 						},
 						{
 							"type": "skill",
-							"name": "Innate Attack",
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
 							"modifier": -2
 						},
 						{
@@ -17330,6 +18722,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -17384,35 +18777,95 @@
 					"disabled": true
 				},
 				{
-					"id": "mvlAk0LQGFpuYIt5U",
-					"name": "Armor Divisor",
+					"id": "myxaDZIi11j-aqrM3",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+						"id": "mA3P30XALk8RFhXPu"
+					},
+					"name": "Armor Divisor (2)",
 					"reference": "B102",
-					"local_notes": "2",
 					"cost_adj": "50%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "2",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "mL-eaP_LQ_YNOQVAC",
-					"name": "Armor Divisor",
+					"id": "mIT9VhhJ3iJLs7xjE",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+						"id": "mQfaGES8eczw5tTm8"
+					},
+					"name": "Armor Divisor (3)",
 					"reference": "B102",
-					"local_notes": "3",
 					"cost_adj": "100%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "3",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "m1noh1i4Py_1RtSvT",
-					"name": "Armor Divisor",
+					"id": "mweB7dMhxaC7D1NPO",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+						"id": "mPgo9nVLD1zpboOGa"
+					},
+					"name": "Armor Divisor (5)",
 					"reference": "B102",
-					"local_notes": "5",
 					"cost_adj": "150%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "5",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "mb4aM0seLjemfePdo",
-					"name": "Armor Divisor",
+					"id": "mYQg8Ja6sFRtD12Kq",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+						"id": "mvK1VHqf6irw2gc9u"
+					},
+					"name": "Armor Divisor (10)",
 					"reference": "B102",
-					"local_notes": "10",
 					"cost_adj": "200%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "10",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
@@ -17430,27 +18883,72 @@
 					"disabled": true
 				},
 				{
-					"id": "mnX-0fD8HcqcxEtHc",
-					"name": "Armor Divisor",
+					"id": "mLdUv11p__6t15wn1",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
+						"id": "mMxeLBDhFxzj_SAXu"
+					},
+					"name": "Armor Divisor (0.5)",
 					"reference": "B110",
-					"local_notes": "0.5",
 					"cost_adj": "-30%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "0.5",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "mVdpMLJEBu6hUzARc",
-					"name": "Armor Divisor",
+					"id": "mc13LULC71gLO_doH",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
+						"id": "miemwwFj1CggW6Wbg"
+					},
+					"name": "Armor Divisor (0.2)",
 					"reference": "B110",
-					"local_notes": "0.2",
 					"cost_adj": "-50%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "0.2",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "m8eAL19iDJqEzTywd",
-					"name": "Armor Divisor",
+					"id": "mydr-gubg8H25HLI2",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
+						"id": "mamiwClCwXH9ZrOKV"
+					},
+					"name": "Armor Divisor (0.1)",
 					"reference": "B110",
-					"local_notes": "0.1",
 					"cost_adj": "-70%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "0.1",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
@@ -17785,7 +19283,10 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Brawling"
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							}
 						},
 						{
 							"type": "dx"
@@ -17810,12 +19311,21 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Innate Attack",
-							"specialization": "@Attack Type@"
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "@Attack Type@"
+							}
 						},
 						{
 							"type": "skill",
-							"name": "Innate Attack",
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
 							"modifier": -2
 						},
 						{
@@ -17832,6 +19342,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 3,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -17999,35 +19510,95 @@
 					"disabled": true
 				},
 				{
-					"id": "m4HyWhiseZaIb9UdV",
-					"name": "Armor Divisor",
+					"id": "mRdoc9nsY_A02G2fs",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+						"id": "mA3P30XALk8RFhXPu"
+					},
+					"name": "Armor Divisor (2)",
 					"reference": "B102",
-					"local_notes": "2",
 					"cost_adj": "50%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "2",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "msts5eVC8FoFnLwYk",
-					"name": "Armor Divisor",
+					"id": "mrX75kbIKqFxEw7uL",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+						"id": "mQfaGES8eczw5tTm8"
+					},
+					"name": "Armor Divisor (3)",
 					"reference": "B102",
-					"local_notes": "3",
 					"cost_adj": "100%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "3",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "mZzkaN9q_f0937_1E",
-					"name": "Armor Divisor",
+					"id": "mC_M3cTam9CYcVe38",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+						"id": "mPgo9nVLD1zpboOGa"
+					},
+					"name": "Armor Divisor (5)",
 					"reference": "B102",
-					"local_notes": "5",
 					"cost_adj": "150%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "5",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "mYixtoAg88OGj2Zhs",
-					"name": "Armor Divisor",
+					"id": "mLUzIHXYdfNZtyqwC",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+						"id": "mvK1VHqf6irw2gc9u"
+					},
+					"name": "Armor Divisor (10)",
 					"reference": "B102",
-					"local_notes": "10",
 					"cost_adj": "200%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "10",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
@@ -18045,27 +19616,72 @@
 					"disabled": true
 				},
 				{
-					"id": "mbQ_7002sXC6wJE_6",
-					"name": "Armor Divisor",
+					"id": "mclhbNs4d3eeOaLCR",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
+						"id": "mMxeLBDhFxzj_SAXu"
+					},
+					"name": "Armor Divisor (0.5)",
 					"reference": "B110",
-					"local_notes": "0.5",
 					"cost_adj": "-30%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "0.5",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "m3M7G0NRLdx3cnDgw",
-					"name": "Armor Divisor",
+					"id": "m3peJcAYf511RT9-F",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
+						"id": "miemwwFj1CggW6Wbg"
+					},
+					"name": "Armor Divisor (0.2)",
 					"reference": "B110",
-					"local_notes": "0.2",
 					"cost_adj": "-50%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "0.2",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
-					"id": "m4LkAI2DssHZL3HBX",
-					"name": "Armor Divisor",
+					"id": "me5nPAtxhgqp-mfIS",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Limitation Modifiers.adm",
+						"id": "mamiwClCwXH9ZrOKV"
+					},
+					"name": "Armor Divisor (0.1)",
 					"reference": "B110",
-					"local_notes": "0.1",
 					"cost_adj": "-70%",
+					"features": [
+						{
+							"type": "selector_override",
+							"field": "weapon_armor_divisor",
+							"value": "0.1",
+							"selection_type": "this_weapon",
+							"name": {
+								"compare": "is"
+							}
+						}
+					],
 					"disabled": true
 				},
 				{
@@ -18386,7 +20002,10 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Brawling"
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							}
 						},
 						{
 							"type": "dx"
@@ -18411,12 +20030,21 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Innate Attack",
-							"specialization": "@Attack Type@"
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "@Attack Type@"
+							}
 						},
 						{
 							"type": "skill",
-							"name": "Innate Attack",
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
 							"modifier": -2
 						},
 						{
@@ -18433,6 +20061,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 4,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -18957,6 +20586,16 @@
 				"Mental",
 				"Supernatural"
 			],
+			"nameables": {
+				"World/Time/Spirit": {
+					"label": "World/Time/Spirit",
+					"options": [
+						"World",
+						"Time",
+						"Spirit"
+					]
+				}
+			},
 			"modifiers": [
 				{
 					"id": "mFafrCnMP6NJug7HF",
@@ -19134,9 +20773,12 @@
 				},
 				{
 					"id": "mO2WGk4OEcwGLOWjw",
-					"name": "Special Portal",
+					"name": "Special Portal, @Portal@",
 					"reference": "P58",
-					"local_notes": "@Portal@",
+					"local_notes": "1 level per % limitation, higher levels for rarer portals",
+					"cost_adj": "-1%",
+					"hide_notes": true,
+					"levels": 1,
 					"disabled": true
 				},
 				{
@@ -19671,7 +21313,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Brawling"
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							}
 						}
 					],
 					"calc": {
@@ -19726,6 +21371,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -19785,6 +21431,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 2,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -19871,6 +21518,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 3,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -19997,6 +21645,7 @@
 			"reference": "B43",
 			"tags": [
 				"Advantage",
+				"Exotic",
 				"Physical"
 			],
 			"base_points": 11,
@@ -20019,15 +21668,24 @@
 						},
 						{
 							"type": "skill",
-							"name": "Brawling"
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							}
 						},
 						{
 							"type": "skill",
-							"name": "Boxing"
+							"name": {
+								"compare": "is",
+								"qualifier": "Boxing"
+							}
 						},
 						{
 							"type": "skill",
-							"name": "Karate"
+							"name": {
+								"compare": "is",
+								"qualifier": "Karate"
+							}
 						}
 					],
 					"calc": {
@@ -20052,15 +21710,24 @@
 						},
 						{
 							"type": "skill",
-							"name": "Brawling"
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							}
 						},
 						{
 							"type": "skill",
-							"name": "Boxing"
+							"name": {
+								"compare": "is",
+								"qualifier": "Boxing"
+							}
 						},
 						{
 							"type": "skill",
-							"name": "Karate"
+							"name": {
+								"compare": "is",
+								"qualifier": "Karate"
+							}
 						}
 					],
 					"calc": {
@@ -20349,6 +22016,7 @@
 			"levels": 1,
 			"calc": {
 				"points": -5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -20365,6 +22033,7 @@
 			"levels": 1,
 			"calc": {
 				"points": -5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -20533,6 +22202,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 15,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -20542,7 +22212,8 @@
 			"reference": "B67",
 			"tags": [
 				"Advantage",
-				"Physical"
+				"Physical",
+				"Supernatural"
 			],
 			"modifiers": [
 				{
@@ -20572,6 +22243,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 2,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -20618,6 +22290,7 @@
 			"levels": 1,
 			"calc": {
 				"points": -3,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -20834,6 +22507,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 10,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -20875,6 +22549,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 50,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -20994,6 +22669,7 @@
 			"reference": "B68,P60",
 			"tags": [
 				"Advantage",
+				"Exotic",
 				"Physical"
 			],
 			"modifiers": [
@@ -21017,6 +22693,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -21034,6 +22711,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -21596,6 +23274,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 4,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -21912,6 +23591,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 8,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -22002,6 +23682,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 10,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -22091,6 +23772,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 10,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -22181,6 +23863,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 8,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -22288,6 +23971,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 101,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -22395,7 +24079,7 @@
 			"id": "tc2Bw-0JpkS5K2zxY",
 			"name": "Multimillionaire",
 			"reference": "B25, DFRC2:49, DW33",
-			"local_notes": "Starting wealth is \u003cscript\u003e\n// Partial Multimillionaire Levels (SS2:26) allows Multimillionaire level to be any multiple of 0.2.\nlet whole = Math.trunc(self.level), partial = Math.round((self.level - whole)* 10) || 1;\nformatNum(10 ** ( whole + 2) * partial, true, false)\n\u003c/script\u003ex normal",
+			"local_notes": "Starting wealth is <script>\n// Partial Multimillionaire Levels (SS2:26) allows Multimillionaire level to be any multiple of 0.2.\nlet whole = Math.trunc(self.level), partial = Math.round((self.level - whole)* 10) || 1;\nformatNum(10 ** ( whole + 2) * partial, true, false)\n</script>x normal",
 			"tags": [
 				"Advantage",
 				"Social",
@@ -22407,7 +24091,7 @@
 				"prereqs": [
 					{
 						"type": "script_prereq",
-						"script": "const statusModifier = self.findActiveModifier(\"Wealth grants Status\");\nif (statusModifier \u0026\u0026 statusModifier.level == 2 \u0026\u0026 (self.level \u003c 1 || self.level \u003e= 2)) {\n  \"Multimillionaire level must be at least 1 and less than 2 for Wealth grants Status 2\"\n} else if (statusModifier \u0026\u0026 statusModifier.level == 3 \u0026\u0026 self.level \u003c 2) {\n  \"Multimillionaire level must be at least 2 for Wealth grants Status 3\"\n} else { \n  \"\"\n}"
+						"script": "const statusModifier = self.findActiveModifier(\"Wealth grants Status\");\nif (statusModifier && statusModifier.level == 2 && (self.level < 1 || self.level >= 2)) {\n  \"Multimillionaire level must be at least 1 and less than 2 for Wealth grants Status 2\"\n} else if (statusModifier && statusModifier.level == 3 && self.level < 2) {\n  \"Multimillionaire level must be at least 2 for Wealth grants Status 3\"\n} else { \n  \"\"\n}"
 					},
 					{
 						"type": "trait_prereq",
@@ -22532,6 +24216,7 @@
 			"calc": {
 				"points": 75,
 				"resolved_notes": "Starting wealth is 1,000x normal",
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -22883,6 +24568,148 @@
 			}
 		},
 		{
+			"id": "txou0zNYypZbr_rAm",
+			"name": "Neurological Disorder (Overwhelming)",
+			"reference": "B144",
+			"reference_highlight": "Overwhelming",
+			"tags": [
+				"Disadvantage",
+				"Physical"
+			],
+			"base_points": -55,
+			"features": [
+				{
+					"type": "skill_bonus",
+					"selection_type": "skills_with_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "artist"
+					},
+					"amount": -6
+				},
+				{
+					"type": "skill_bonus",
+					"selection_type": "skills_with_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "jeweler"
+					},
+					"amount": -6
+				},
+				{
+					"type": "skill_bonus",
+					"selection_type": "skills_with_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "knot-tying"
+					},
+					"amount": -6
+				},
+				{
+					"type": "skill_bonus",
+					"selection_type": "skills_with_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "leatherworking"
+					},
+					"amount": -6
+				},
+				{
+					"type": "skill_bonus",
+					"selection_type": "skills_with_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "lockpicking"
+					},
+					"amount": -6
+				},
+				{
+					"type": "skill_bonus",
+					"selection_type": "skills_with_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "pickpocket"
+					},
+					"amount": -6
+				},
+				{
+					"type": "skill_bonus",
+					"selection_type": "skills_with_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "sewing"
+					},
+					"amount": -6
+				},
+				{
+					"type": "skill_bonus",
+					"selection_type": "skills_with_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "sleight of hand"
+					},
+					"amount": -6
+				},
+				{
+					"type": "skill_bonus",
+					"selection_type": "skills_with_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "surgery"
+					},
+					"amount": -6
+				},
+				{
+					"type": "skill_bonus",
+					"selection_type": "skills_with_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "acting"
+					},
+					"amount": -6
+				},
+				{
+					"type": "skill_bonus",
+					"selection_type": "skills_with_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "leadership"
+					},
+					"amount": -6
+				},
+				{
+					"type": "skill_bonus",
+					"selection_type": "skills_with_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "performance"
+					},
+					"amount": -6
+				},
+				{
+					"type": "skill_bonus",
+					"selection_type": "skills_with_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "public speaking"
+					},
+					"amount": -6
+				},
+				{
+					"type": "skill_bonus",
+					"selection_type": "skills_with_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "sex appeal"
+					},
+					"amount": -6
+				}
+			],
+			"calc": {
+				"points": -55
+			}
+		},
+		{
 			"id": "tW7ZO9gfM4YWHhGj6",
 			"name": "Neurological Disorder (Severe)",
 			"reference": "B144",
@@ -23149,6 +24976,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 1,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -23201,6 +25029,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 1,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -23264,6 +25093,7 @@
 			"reference": "B145",
 			"tags": [
 				"Disadvantage",
+				"Exotic",
 				"Physical"
 			],
 			"base_points": -30,
@@ -23454,6 +25284,7 @@
 			"reference": "B145",
 			"tags": [
 				"Disadvantage",
+				"Exotic",
 				"Physical"
 			],
 			"base_points": -50,
@@ -23568,6 +25399,7 @@
 			"levels": 1,
 			"calc": {
 				"points": -2,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -23789,6 +25621,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 2,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -23845,31 +25678,22 @@
 				"Disadvantage",
 				"Physical"
 			],
-			"modifiers": [
+			"points_per_level": -5,
+			"max_levels": "3",
+			"features": [
 				{
-					"id": "mG7GbghWRcQJL-HUB",
-					"name": "-1 Reaction",
-					"reference": "B22",
-					"cost_adj": "-5",
-					"disabled": true
-				},
-				{
-					"id": "mkNRsiallgEB-ngpc",
-					"name": "-2 Reaction",
-					"reference": "B22",
-					"cost_adj": "-10",
-					"disabled": true
-				},
-				{
-					"id": "m8wl3WMu3K-ZqgQOg",
-					"name": "-3 Reaction",
-					"reference": "B22",
-					"cost_adj": "-15",
-					"disabled": true
+					"type": "reaction_bonus",
+					"situation": "from people who notice your odious personal habit.",
+					"amount": -1,
+					"per_level": true
 				}
 			],
+			"can_level": true,
+			"levels": 1,
 			"calc": {
-				"points": 0
+				"points": -5,
+				"level": 1,
+				"current_level": 1
 			}
 		},
 		{
@@ -24201,6 +26025,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 4,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -24308,44 +26133,6 @@
 					]
 				},
 				{
-					"id": "MGLNAdpFy9ctMywFi",
-					"name": "Frequency of Appearance",
-					"children": [
-						{
-							"id": "mZxqi4X0ICPREzdK_",
-							"name": "Appears quite rarely",
-							"reference": "B36",
-							"local_notes": "6-",
-							"cost_adj": "x0.5",
-							"disabled": true
-						},
-						{
-							"id": "mFq4QVMocJ4PXdFU2",
-							"name": "Appears fairly often",
-							"reference": "B36",
-							"local_notes": "9-",
-							"cost_adj": "x1",
-							"disabled": true
-						},
-						{
-							"id": "muMC0hhEQnSd7AqNN",
-							"name": "Appears quite often",
-							"reference": "B36",
-							"local_notes": "12-",
-							"cost_adj": "x2",
-							"disabled": true
-						},
-						{
-							"id": "m3ozVVsAKM1oBWRmd",
-							"name": "Appears almost all the time",
-							"reference": "B36",
-							"local_notes": "15-",
-							"cost_adj": "x3",
-							"disabled": true
-						}
-					]
-				},
-				{
 					"id": "mnv8XKe5NxlEXdF-d",
 					"name": "Equipment",
 					"reference": "B73",
@@ -24413,6 +26200,7 @@
 					"disabled": true
 				}
 			],
+			"frequency": 9,
 			"calc": {
 				"points": 0
 			}
@@ -24421,7 +26209,7 @@
 			"id": "t7a13kFVl53ZfbkrK",
 			"name": "Payload",
 			"reference": "B74",
-			"local_notes": "\u003cscript\u003e\nif(entity.exists) {\n  measure.formatWeight(\n    self.level * entity.encumbrance.basicLift / 10,\n    entity.displayWeightUnits,\n  )\n} else {\n  \"Payload will be calculated when added to a character sheet\"\n}\n\u003c/script\u003e",
+			"local_notes": "<script>\nif(entity.exists) {\n  measure.formatWeight(\n    self.level * entity.encumbrance.basicLift / 10,\n    entity.displayWeightUnits,\n  )\n} else {\n  \"Payload will be calculated when added to a character sheet\"\n}\n</script>",
 			"tags": [
 				"Advantage",
 				"Exotic",
@@ -24442,6 +26230,7 @@
 			"calc": {
 				"points": 1,
 				"resolved_notes": "Payload will be calculated when added to a character sheet",
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -24451,7 +26240,7 @@
 			"reference": "B74,P66",
 			"tags": [
 				"Advantage",
-				"Physical"
+				"Physical Exotic"
 			],
 			"modifiers": [
 				{
@@ -24460,7 +26249,10 @@
 					"reference": "B74",
 					"local_notes": "@Common substance: Plastic, Stone, Wood, etc.@",
 					"cost_adj": "-30%",
-					"disabled": true
+					"disabled": true,
+					"calc": {
+						"resolved_notes": "@Common substance@"
+					}
 				},
 				{
 					"id": "mQ4yxsIJwb6o3orOx",
@@ -24468,7 +26260,10 @@
 					"reference": "B74",
 					"local_notes": "@Less common substance: Brick, Asphalt, etc.@",
 					"cost_adj": "-20%",
-					"disabled": true
+					"disabled": true,
+					"calc": {
+						"resolved_notes": "@Less common substance@"
+					}
 				},
 				{
 					"id": "mFn1dAN0j-nfAbTM6",
@@ -24484,7 +26279,10 @@
 					"reference": "B74",
 					"local_notes": "@Common substance: Brick, Metal, Wood, etc.@",
 					"cost_adj": "-40%",
-					"disabled": true
+					"disabled": true,
+					"calc": {
+						"resolved_notes": "@Common substance@"
+					}
 				},
 				{
 					"id": "mDWpQc14R-p5S8i_x",
@@ -24492,7 +26290,10 @@
 					"reference": "B74",
 					"local_notes": "@Uncommon substance: ice, adobe, etc.@",
 					"cost_adj": "-60%",
-					"disabled": true
+					"disabled": true,
+					"calc": {
+						"resolved_notes": "@Uncommon substance@"
+					}
 				},
 				{
 					"id": "m5r8rs0QH8TOXhcDq",
@@ -24500,7 +26301,10 @@
 					"reference": "B74",
 					"local_notes": "@Absurd substance: chocolate, silk, etc.@",
 					"cost_adj": "-80%",
-					"disabled": true
+					"disabled": true,
+					"calc": {
+						"resolved_notes": "@Absurd substance@"
+					}
 				}
 			],
 			"points_per_level": 10,
@@ -24508,6 +26312,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 10,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -24868,7 +26673,10 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Brawling"
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							}
 						},
 						{
 							"type": "dx"
@@ -25263,6 +27071,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 10,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -25337,16 +27146,20 @@
 			"id": "tAZ2CavSLHdVMI5HJ",
 			"name": "Pressure Support",
 			"reference": "B77",
+			"local_notes": "<script>\nswitch (self.level) {\n    case 1:\n        \"Can survive pressures up to 10 times your normal.\";\n        break;\n    case 2:\n        \"Can survive pressures up to 100 times your normal.\";\n        break;\n    case 3:\n        \"Immune to the effects of high pressure.\";\n        break;\n}\n</script>",
 			"tags": [
 				"Advantage",
 				"Exotic",
 				"Physical"
 			],
 			"points_per_level": 5,
+			"max_levels": "3",
 			"can_level": true,
 			"levels": 1,
 			"calc": {
 				"points": 5,
+				"resolved_notes": "Can survive pressures up to 10 times your normal.",
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -25708,6 +27521,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 2,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -25742,6 +27556,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 2,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -25953,6 +27768,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 2,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -26162,65 +27978,129 @@
 		{
 			"id": "tJTfFdHM7YI5IZR7I",
 			"name": "Resistant",
-			"reference": "B81,P71,MA47",
+			"reference": "B80,P71,MA47",
 			"tags": [
 				"Advantage",
 				"Physical"
 			],
+			"nameables": {
+				"Resistant To": {
+					"label": "Resistant To",
+					"tooltip": "Noxious items or substances that are not direct, physical attacks.",
+					"free_form": true,
+					"not_blank": true
+				}
+			},
 			"modifiers": [
 				{
-					"id": "miasoV5-gol3CAou-",
-					"name": "@Very Common: Metabolic Hazards, etc.@",
-					"reference": "B80",
-					"cost_adj": "30",
-					"disabled": true
+					"id": "MGyIDWYhCz-5AW2gB",
+					"name": "Rarity",
+					"choice": {
+						"type": "count",
+						"qualifier": {
+							"compare": "is",
+							"qualifier": 1
+						}
+					},
+					"children": [
+						{
+							"id": "miasoV5-gol3CAou-",
+							"name": "Very Common",
+							"reference": "B81",
+							"local_notes": "Metabolic Hazards, etc.",
+							"cost_adj": "30",
+							"hide_notes": true,
+							"disabled": true
+						},
+						{
+							"id": "m3m13i8k5rmxUHN5m",
+							"name": "Common",
+							"reference": "B81",
+							"local_notes": "Poison, Sickness, etc.",
+							"cost_adj": "15",
+							"hide_notes": true,
+							"disabled": true
+						},
+						{
+							"id": "mfbcooS3fbRASV2Gt",
+							"name": "Occasional",
+							"reference": "B81",
+							"local_notes": "Disease, Ingested Poison, etc.",
+							"cost_adj": "10",
+							"hide_notes": true,
+							"disabled": true
+						},
+						{
+							"id": "mwrT9N1v1hBCk-C4B",
+							"name": "Rare",
+							"reference": "B81",
+							"local_notes": "Acceleration, Altitude Sickness, Bends, Seasickness, Space Sickness, Nanomachines, etc.",
+							"cost_adj": "5",
+							"hide_notes": true,
+							"disabled": true
+						}
+					]
 				},
 				{
-					"id": "m3m13i8k5rmxUHN5m",
-					"name": "@Common: Poison, Sickness, etc.@",
-					"reference": "B81",
-					"cost_adj": "15",
-					"disabled": true
-				},
+					"id": "Mc2JdY_D7kro2JsLp",
+					"name": "Degree of Resistance",
+					"choice": {
+						"type": "count",
+						"qualifier": {
+							"compare": "is",
+							"qualifier": 1
+						}
+					},
+					"children": [
+						{
+							"id": "mZzoDVp-MnRjRY1o4",
+							"name": "Immunity",
+							"reference": "B81",
+							"cost_adj": "x1",
+							"show_in_title": true,
+							"disabled": true
+						},
+						{
+							"id": "mrAskBA4fL3noeEyO",
+							"name": "+8 to all HT rolls to resist",
+							"reference": "B81",
+							"cost_adj": "x0.5",
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "to all HT rolls to resist @Resistant To@",
+									"amount": 8
+								}
+							],
+							"disabled": true
+						},
+						{
+							"id": "mM9ODq9EsPHF6Xd-3",
+							"name": "+3 to all HT rolls to resist",
+							"reference": "B81",
+							"cost_adj": "x1/3",
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "to all HT rolls to resist @Resistant To@",
+									"amount": 3
+								}
+							],
+							"disabled": true
+						}
+					]
+				}
+			],
+			"features": [
 				{
-					"id": "mfbcooS3fbRASV2Gt",
-					"name": "@Occasional: Disease, Ingested Poison, etc.@",
-					"reference": "B81",
-					"cost_adj": "10",
-					"disabled": true
-				},
-				{
-					"id": "mwrT9N1v1hBCk-C4B",
-					"name": "@Rare: Acceleration, Altitude Sickness, Bends, Seasickness, Space Sickness, Nanomachines, etc.@",
-					"reference": "B81",
-					"cost_adj": "5",
-					"disabled": true
-				},
-				{
-					"id": "mZzoDVp-MnRjRY1o4",
-					"name": "Immunity",
-					"reference": "B81",
-					"cost_adj": "x1",
-					"disabled": true
-				},
-				{
-					"id": "mrAskBA4fL3noeEyO",
-					"name": "+8 to all HT rolls to resist",
-					"reference": "B81",
-					"cost_adj": "x0.5",
-					"disabled": true
-				},
-				{
-					"id": "mM9ODq9EsPHF6Xd-3",
-					"name": "+3 to all HT rolls to resist",
-					"reference": "B81",
-					"cost_adj": "x1/3",
-					"disabled": true
+					"type": "title_note",
+					"text": "@Resistant To@",
+					"before_built_in": true
 				}
 			],
 			"round_down": true,
 			"calc": {
-				"points": 0
+				"points": 1
 			}
 		},
 		{
@@ -26455,7 +28335,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "thaumatology"
+						"qualifier": "Ritual Magic College"
 					},
 					"amount": 1,
 					"per_level": true
@@ -26465,7 +28345,17 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "ritual magic"
+						"qualifier": "Thaumatology"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "skill_bonus",
+					"selection_type": "skills_with_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Ritual Magic"
 					},
 					"amount": 1,
 					"per_level": true
@@ -26475,6 +28365,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 15,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -26505,6 +28396,7 @@
 			"name": "Sanitized Metabolism",
 			"reference": "B101",
 			"tags": [
+				"Exotic",
 				"Perk",
 				"Physical"
 			],
@@ -27082,6 +28974,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 15,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -27438,7 +29331,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Brawling"
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							}
 						}
 					],
 					"calc": {
@@ -27456,6 +29352,7 @@
 			"reference": "B42",
 			"tags": [
 				"Advantage",
+				"Exotic",
 				"Physical"
 			],
 			"base_points": 5,
@@ -27477,15 +29374,24 @@
 						},
 						{
 							"type": "skill",
-							"name": "Brawling"
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							}
 						},
 						{
 							"type": "skill",
-							"name": "Boxing"
+							"name": {
+								"compare": "is",
+								"qualifier": "Boxing"
+							}
 						},
 						{
 							"type": "skill",
-							"name": "Karate"
+							"name": {
+								"compare": "is",
+								"qualifier": "Karate"
+							}
 						}
 					],
 					"calc": {
@@ -27508,12 +29414,18 @@
 						},
 						{
 							"type": "skill",
-							"name": "Karate",
+							"name": {
+								"compare": "is",
+								"qualifier": "Karate"
+							},
 							"modifier": -2
 						},
 						{
 							"type": "skill",
-							"name": "Brawling",
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							},
 							"modifier": -2
 						}
 					],
@@ -27559,7 +29471,10 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Brawling"
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							}
 						},
 						{
 							"type": "dx"
@@ -27603,6 +29518,7 @@
 			"levels": 1,
 			"calc": {
 				"points": -10,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -27773,6 +29689,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -27919,6 +29836,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 1,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -27960,6 +29878,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -28044,7 +29963,7 @@
 		{
 			"id": "tJi-TQmfqXXVH24kt",
 			"name": "Slave Mentality",
-			"reference": "B154",
+			"reference": "B154,B138",
 			"tags": [
 				"Disadvantage",
 				"Mental"
@@ -28147,6 +30066,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 2,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -28178,6 +30098,7 @@
 			"levels": 1,
 			"calc": {
 				"points": -5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -28429,6 +30350,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -28503,6 +30425,7 @@
 			"levels": 1,
 			"calc": {
 				"points": -5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -28868,7 +30791,10 @@
 					"reference": "B87",
 					"local_notes": "@One class: Mammals, Birds, etc.@",
 					"cost_adj": "-50%",
-					"disabled": true
+					"disabled": true,
+					"calc": {
+						"resolved_notes": "@One class@"
+					}
 				},
 				{
 					"id": "mOcRtg1r-KytcsdYm",
@@ -28876,7 +30802,10 @@
 					"reference": "B87",
 					"local_notes": "@One family: Felines, Parrots, etc.@",
 					"cost_adj": "-60%",
-					"disabled": true
+					"disabled": true,
+					"calc": {
+						"resolved_notes": "@One family@"
+					}
 				},
 				{
 					"id": "muqzxuyupRQzTgZtA",
@@ -28884,7 +30813,10 @@
 					"reference": "B87",
 					"local_notes": "@One species: House Cats, Macaws, etc.@",
 					"cost_adj": "-80%",
-					"disabled": true
+					"disabled": true,
+					"calc": {
+						"resolved_notes": "@One species@"
+					}
 				},
 				{
 					"id": "myNJXwBmTbYvxopmV",
@@ -29039,7 +30971,10 @@
 					"reference": "B87",
 					"local_notes": "@Type: Angels, Demons, Elementals, Faerie, Ghosts, etc.@",
 					"cost_adj": "-50%",
-					"disabled": true
+					"disabled": true,
+					"calc": {
+						"resolved_notes": "@Type@"
+					}
 				},
 				{
 					"id": "mtbPV82y2Xl_-A6zb",
@@ -29246,6 +31181,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 6,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -29285,16 +31221,16 @@
 					"reference": "P79",
 					"local_notes": "@Attack@",
 					"cost_adj": "-60%",
-					"disabled": true
-				},
-				{
-					"id": "mLKT6nC2M9dezueCh",
-					"name": "One Attack Only effects",
-					"reference": "P79",
-					"local_notes": "\u003cscript\u003eself.attachedTo ? \"\" : \"enable me if One Attack Only is used\"\u003c/script\u003e",
-					"cost_adj": "+0",
 					"use_level_from_trait": true,
+					"cost_ignores_level": true,
 					"features": [
+						{
+							"type": "attribute_bonus",
+							"limitation": "striking_only",
+							"attribute": "st",
+							"amount": -1,
+							"per_level": true
+						},
 						{
 							"type": "weapon_effective_st_bonus",
 							"selection_type": "weapons_with_required_skill",
@@ -29304,19 +31240,9 @@
 							},
 							"amount": 1,
 							"leveled": true
-						},
-						{
-							"type": "attribute_bonus",
-							"limitation": "striking_only",
-							"attribute": "st",
-							"amount": -1,
-							"per_level": true
 						}
 					],
-					"disabled": true,
-					"calc": {
-						"resolved_notes": "enable me if One Attack Only is used"
-					}
+					"disabled": true
 				},
 				{
 					"id": "m-UVJk8SZQN5VL4ns",
@@ -29341,6 +31267,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -29617,6 +31544,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 3,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -29700,6 +31628,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 10,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -29932,6 +31861,7 @@
 			"levels": 1,
 			"calc": {
 				"points": -1,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -30155,6 +32085,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 15,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -30314,6 +32245,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 10,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -30413,6 +32345,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -30507,6 +32440,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -30622,6 +32556,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 10,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -30727,6 +32662,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 10,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -30802,6 +32738,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -30885,6 +32822,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -31064,6 +33002,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 10,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -31245,6 +33184,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 10,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -31365,6 +33305,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 10,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -31444,6 +33385,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -31554,6 +33496,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 10,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -31760,6 +33703,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 15,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -31769,6 +33713,7 @@
 			"reference": "B43",
 			"tags": [
 				"Advantage",
+				"Exotic",
 				"Physical"
 			],
 			"base_points": 8,
@@ -31790,15 +33735,24 @@
 						},
 						{
 							"type": "skill",
-							"name": "Brawling"
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							}
 						},
 						{
 							"type": "skill",
-							"name": "Boxing"
+							"name": {
+								"compare": "is",
+								"qualifier": "Boxing"
+							}
 						},
 						{
 							"type": "skill",
-							"name": "Karate"
+							"name": {
+								"compare": "is",
+								"qualifier": "Karate"
+							}
 						}
 					],
 					"calc": {
@@ -31822,15 +33776,24 @@
 						},
 						{
 							"type": "skill",
-							"name": "Brawling"
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							}
 						},
 						{
 							"type": "skill",
-							"name": "Boxing"
+							"name": {
+								"compare": "is",
+								"qualifier": "Boxing"
+							}
 						},
 						{
 							"type": "skill",
-							"name": "Karate"
+							"name": {
+								"compare": "is",
+								"qualifier": "Karate"
+							}
 						}
 					],
 					"calc": {
@@ -32188,6 +34151,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -32197,6 +34161,7 @@
 			"reference": "B92,P87",
 			"tags": [
 				"Advantage",
+				"Exotic",
 				"Physical"
 			],
 			"modifiers": [
@@ -32213,6 +34178,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -32247,6 +34213,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -32254,15 +34221,61 @@
 			"id": "touwUIFalnae02BUl",
 			"name": "Temperature Tolerance",
 			"reference": "B93",
+			"local_notes": "<script>\nif (entity.exists) {\n  var degreesHotter = 0;\n  var degreesColder = 0;\n  const hotMod = self.findActiveModifier(\"Hot\");\n  const coldMod = self.findActiveModifier(\"Cold\");\n  const degreesHotterMod = self.findActiveModifier(\"Degrees Hotter\");\n  const degreesColderMod = self.findActiveModifier(\"Degrees Colder\");\n  if (hotMod) {\n    degreesHotter = $ht * self.level;\n  }\n  if (coldMod) {\n    degreesColder = $ht *self.level;\n  } \n  if (degreesHotterMod) {\n    degreesHotter = degreesHotterMod.level;\n  }\n  if (degreesColderMod) {\n    degreesColder = degreesColderMod.level;\n  }\n  if (degreesHotter == 0 && degreesColder == 0) {\n    degreesHotter = $ht *self.level / 2;\n    degreesColder = $ht *self.level / 2;\n  }\n  var strings = [];\n  if (degreesHotter != 0) {\n    strings.push(degreesHotter + \"° hotter\");\n  }\n  if (degreesColder != 0) {\n    strings.push(degreesColder +\"° colder\");;\n  }\n  strings.join(\" and \")\n} else {\n  \"Will calculate how much the comfort zone is expanded when added to a character sheet\"\n}\n</script>",
 			"tags": [
 				"Advantage",
 				"Physical"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "script_prereq",
+						"script": "var msgs = [];\nvar modifierCount = 0;\nconst hotMod = self.findActiveModifier(\"Hot\");\nconst coldMod = self.findActiveModifier(\"Cold\");\nconst degreesHotterMod = self.findActiveModifier(\"Degrees Hotter\");\nconst degreesColderMod = self.findActiveModifier(\"Degrees Colder\");\nif (hotMod) {\n  modifierCount++;\n}\nif (coldMod) {\n  modifierCount++;\n}\nif (degreesHotterMod || degreesColderMod) {\n  modifierCount++;\n}\nif (modifierCount > 1) {\n  msgs.push(\"Hot, Cold, and Degrees Hotter/Colder must not be mixed\")\n}\nif (entity.exists) {\n  const expectedLevels = $ht * self.level;\n  var foundLevels = 0;\n  if (degreesHotterMod) {\n    foundLevels += degreesHotterMod.level;\n  }\n  if (degreesColderMod) {\n    foundLevels += degreesColderMod.level;\n  }\n  if (foundLevels != 0 && expectedLevels != foundLevels) {\n    msgs.push(`Total levels of Degrees Hotter and Degrees Colder should be ${expectedLevels} not ${foundLevels}`)\n  }\n}\nmsgs.join(\"\\n* \")"
+					}
+				]
+			},
+			"modifiers": [
+				{
+					"id": "MI1VcdSeblizJBfA0",
+					"name": "Choose how to distribute degrees to the character's comfort zone",
+					"reference": "B93",
+					"reference_highlight": "Each level of Temperature Tolerance adds HT degrees to your comfort zone, distributed in any way you wish between the “cold” and “hot” ends of the zone.",
+					"local_notes": "Cold means it all goes to tolerating colder temperatures, Hot means it all goes to tolerating hotter temperatures, and Degrees Hotter and Degrees Colder allocate degrees to expanding the temperature range manually. If no modifiers are picked then degrees are distributed evenly",
+					"children": [
+						{
+							"id": "mvjyobEJOxYbZW4m6",
+							"name": "Hot",
+							"disabled": true
+						},
+						{
+							"id": "mPS-5mvnutZR3JDmq",
+							"name": "Cold",
+							"disabled": true
+						},
+						{
+							"id": "mHi-iuFBpG3_YxV-6",
+							"name": "Degrees Hotter",
+							"levels": 1,
+							"disabled": true
+						},
+						{
+							"id": "m8AT5TarZDUhOwxBf",
+							"name": "Degrees Colder",
+							"levels": 1,
+							"disabled": true
+						}
+					]
+				}
 			],
 			"points_per_level": 1,
 			"can_level": true,
 			"levels": 1,
 			"calc": {
 				"points": 1,
+				"resolved_notes": "Will calculate how much the comfort zone is expanded when added to a character sheet",
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -32441,6 +34454,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 40,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -32672,6 +34686,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 35,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -32923,6 +34938,7 @@
 			"reference": "B95,P86",
 			"tags": [
 				"Advantage",
+				"Exotic",
 				"Physical"
 			],
 			"modifiers": [
@@ -33034,6 +35050,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 50,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -33086,6 +35103,7 @@
 			"levels": 1,
 			"calc": {
 				"points": -1,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -33108,6 +35126,7 @@
 			"reference": "B160",
 			"tags": [
 				"Disadvantage",
+				"Exotic",
 				"Physical"
 			],
 			"base_points": -5,
@@ -33144,6 +35163,7 @@
 			"can_level": true,
 			"calc": {
 				"points": 30,
+				"level": 0,
 				"current_level": 0
 			}
 		},
@@ -33682,64 +35702,188 @@
 			],
 			"modifiers": [
 				{
-					"id": "mfk6rSJWt4pIzdJ01",
-					"name": "@Rare attack@",
-					"reference": "B161",
-					"cost_adj": "-5",
-					"disabled": true
+					"id": "MmwqWrfMAqRDdavTi",
+					"name": "Rarity",
+					"choice": {
+						"type": "count",
+						"qualifier": {
+							"compare": "is",
+							"qualifier": 1
+						}
+					},
+					"children": [
+						{
+							"id": "mfk6rSJWt4pIzdJ01",
+							"name": "Rare",
+							"reference": "B161,B46",
+							"local_notes": "Very narrow: dragon fire, piercing lead, an uncommon substance (silver, etc.), etc.",
+							"nameables": {
+								"Attack Form": {
+									"label": "Attack Form",
+									"tooltip": "The attack form that does extra damage to you.",
+									"options": [
+										"Charged Particle Beams",
+										"Dragon's Fire",
+										"Piercing Lead",
+										"Ultraviolet Lasers",
+										"Silver",
+										"Blessed Weapons"
+									],
+									"free_form": true,
+									"not_blank": true
+								}
+							},
+							"cost_adj": "-5",
+							"hide_notes": true,
+							"disabled": true
+						},
+						{
+							"id": "macTZ6qZnx5YsgWhf",
+							"name": "Occasional",
+							"reference": "B161,B46",
+							"local_notes": "Fairly specific: one common substance (steel, lead, etc.), one exotic class (lasers, disintegrators, etc.), or a narrower Common class",
+							"nameables": {
+								"Attack Form": {
+									"label": "Attack Form",
+									"tooltip": "The attack form that does extra damage to you.",
+									"options": [
+										"Steel",
+										"Lead",
+										"Particle Beams",
+										"Lasers",
+										"Disintegrators",
+										"Shaped Charges",
+										"Magical Electricity",
+										"Piercing Metal"
+									],
+									"free_form": true,
+									"not_blank": true
+								}
+							},
+							"cost_adj": "-10",
+							"hide_notes": true,
+							"disabled": true
+						},
+						{
+							"id": "mVQCV3j1Qd8i0iIic",
+							"name": "Common",
+							"reference": "B161,B46",
+							"local_notes": "Broad: one damage type (burning, crushing, etc.), a class of substances (metal, stone, wood, etc.), or acid, cold, electricity, fire, etc.",
+							"nameables": {
+								"Attack Form": {
+									"label": "Attack Form",
+									"tooltip": "The attack form that does extra damage to you.",
+									"options": [
+										"Burning",
+										"Corrosion",
+										"Crushing",
+										"Cutting",
+										"Impaling",
+										"Piercing",
+										"Toxic",
+										"Metal",
+										"Stone",
+										"Water",
+										"Wood",
+										"Flesh",
+										"Acid",
+										"Cold",
+										"Electricity",
+										"Heat & Fire",
+										"Magical Energy"
+									],
+									"free_form": true,
+									"not_blank": true
+								}
+							},
+							"cost_adj": "-15",
+							"hide_notes": true,
+							"disabled": true
+						},
+						{
+							"id": "m0k_B7kxaUb7C7jQ_",
+							"name": "Very Common",
+							"reference": "B161,B46",
+							"local_notes": "Very broad: melee, ranged, physical or energy attacks, or one power source (magic, psionics, etc.)",
+							"nameables": {
+								"Attack Form": {
+									"label": "Attack Form",
+									"tooltip": "The attack form that does extra damage to you.",
+									"options": [
+										"Ranged Attacks",
+										"Melee Attacks",
+										"Physical Attacks",
+										"Energy Attacks",
+										"Chi",
+										"Magic",
+										"Psionics"
+									],
+									"free_form": true,
+									"not_blank": true
+								}
+							},
+							"cost_adj": "-20",
+							"hide_notes": true,
+							"disabled": true
+						}
+					]
 				},
 				{
-					"id": "macTZ6qZnx5YsgWhf",
-					"name": "@Occasional attack@",
-					"reference": "B161",
-					"cost_adj": "-10",
-					"disabled": true
-				},
-				{
-					"id": "mVQCV3j1Qd8i0iIic",
-					"name": "@Common attack@",
-					"reference": "B161",
-					"cost_adj": "-15",
-					"disabled": true
-				},
-				{
-					"id": "m0k_B7kxaUb7C7jQ_",
-					"name": "@Very common attack@",
-					"reference": "B161",
-					"cost_adj": "-20",
-					"disabled": true
-				},
-				{
-					"id": "mxpugsJd-GlgrAJXL",
-					"name": "Wounding x2",
-					"reference": "B161",
-					"cost_adj": "x2",
-					"disabled": true
-				},
-				{
-					"id": "m64VC6Q-jCWRXz6m4",
-					"name": "Wounding x3",
-					"reference": "B161",
-					"cost_adj": "x3",
-					"disabled": true
-				},
-				{
-					"id": "mKWWc-wDXwKFD4tb6",
-					"name": "Wounding x4",
-					"reference": "B161",
-					"cost_adj": "x4",
-					"disabled": true
+					"id": "MamCAhXrCzdeu1OTV",
+					"name": "Wounding Multiplier",
+					"choice": {
+						"type": "count",
+						"qualifier": {
+							"compare": "is",
+							"qualifier": 1
+						}
+					},
+					"children": [
+						{
+							"id": "mxpugsJd-GlgrAJXL",
+							"name": "x2",
+							"reference": "B161",
+							"cost_adj": "x2",
+							"show_in_title": true,
+							"disabled": true
+						},
+						{
+							"id": "m64VC6Q-jCWRXz6m4",
+							"name": "x3",
+							"reference": "B161",
+							"cost_adj": "x3",
+							"show_in_title": true,
+							"disabled": true
+						},
+						{
+							"id": "mKWWc-wDXwKFD4tb6",
+							"name": "x4",
+							"reference": "B161",
+							"cost_adj": "x4",
+							"show_in_title": true,
+							"disabled": true
+						}
+					]
 				},
 				{
 					"id": "mZcBVnYnVWOlrg7X7",
 					"name": "Fatigue Only",
 					"reference": "B161",
+					"local_notes": "Extra FP loss instead of HP injury, from FP-draining attacks or mundane causes like hot weather",
 					"cost_adj": "-50%",
+					"hide_notes": true,
 					"disabled": true
 				}
 			],
+			"features": [
+				{
+					"type": "title_note",
+					"text": "@Attack Form@",
+					"before_built_in": true
+				}
+			],
 			"calc": {
-				"points": 0
+				"points": -80
 			}
 		},
 		{
@@ -34176,7 +36320,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Brawling"
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							}
 						}
 					],
 					"calc": {
@@ -34527,6 +36674,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 20,
+				"level": 1,
 				"current_level": 1
 			}
 		},

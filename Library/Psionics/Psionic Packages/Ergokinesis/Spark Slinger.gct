@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BcLrUvtf99S8YeA9W",
 	"traits": [
@@ -15,7 +16,7 @@
 						"id": "tNo2MsSZ1oFuqUOeU"
 					},
 					"name": "Static Control",
-					"local_notes": "Manipulate static electricity within \u003cscript\u003eif(entity.exists) {$will} else {\"will-based\"}\u003c/script\u003e ft",
+					"local_notes": "Manipulate static electricity within <script>if(entity.exists) {$will} else {\"will-based\"}</script> ft",
 					"base_points": 1,
 					"calc": {
 						"points": 1,
@@ -26,6 +27,7 @@
 					"id": "Tj_ikUw8fH56jxo8v",
 					"name": "Alternate Abilities",
 					"container_type": "alternative_abilities",
+					"alternative_slots": 1,
 					"children": [
 						{
 							"id": "tVBk8U3eeHIrza7q8",
@@ -113,7 +115,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Lightning"
+											"name": {
+												"compare": "is",
+												"qualifier": "Lightning"
+											}
 										}
 									],
 									"calc": {
@@ -125,6 +130,7 @@
 							"levels": 3,
 							"calc": {
 								"points": 36,
+								"level": 3,
 								"current_level": 3
 							}
 						}
@@ -249,7 +255,10 @@
 					"difficulty": "h",
 					"default": {
 						"type": "skill",
-						"name": "Confuse",
+						"name": {
+							"compare": "is",
+							"qualifier": "Confuse"
+						},
 						"modifier": -6
 					},
 					"limit": 0,

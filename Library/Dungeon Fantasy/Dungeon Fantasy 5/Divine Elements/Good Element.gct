@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "B6R2JT558tLp9EAvs",
 	"traits": [
@@ -56,6 +57,7 @@
 							"levels": 3,
 							"calc": {
 								"points": 30,
+								"level": 3,
 								"current_level": 3
 							}
 						},
@@ -365,6 +367,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 5,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -591,6 +594,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 20,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -616,6 +620,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 10,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -641,6 +646,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 20,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -666,6 +672,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 5,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -691,6 +698,7 @@
 							"levels": 2,
 							"calc": {
 								"points": -10,
+								"level": 2,
 								"current_level": 2
 							}
 						},
@@ -823,12 +831,18 @@
 							"defaults": [
 								{
 									"type": "skill",
-									"name": "Ritual Magic",
+									"name": {
+										"compare": "is",
+										"qualifier": "Ritual Magic"
+									},
 									"modifier": -6
 								},
 								{
 									"type": "skill",
-									"name": "Theology",
+									"name": {
+										"compare": "is",
+										"qualifier": "Theology"
+									},
 									"modifier": -4
 								}
 							],
@@ -896,7 +910,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Dropping",
+											"name": {
+												"compare": "is",
+												"qualifier": "Dropping"
+											},
 											"modifier": -4
 										}
 									],
@@ -958,13 +975,22 @@
 										},
 										{
 											"type": "skill",
-											"name": "Spear Thrower",
+											"name": {
+												"compare": "is",
+												"qualifier": "Spear Thrower"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Thrown Weapon",
-											"specialization": "Harpoon",
+											"name": {
+												"compare": "is",
+												"qualifier": "Thrown Weapon"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Harpoon"
+											},
 											"modifier": -2
 										}
 									],

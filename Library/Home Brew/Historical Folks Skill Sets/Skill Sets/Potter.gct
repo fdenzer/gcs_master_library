@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BR318Sar3pjjrrMHd",
 	"traits": [
@@ -138,6 +139,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -213,12 +215,13 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				}
 			],
 			"calc": {
-				"points": 10
+				"points": 5
 			}
 		},
 		{
@@ -357,6 +360,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -477,12 +481,13 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				}
 			],
 			"calc": {
-				"points": 20
+				"points": 5
 			}
 		}
 	],
@@ -505,7 +510,10 @@
 				},
 				{
 					"type": "skill",
-					"name": "Artist",
+					"name": {
+						"compare": "is",
+						"qualifier": "Artist"
+					},
 					"modifier": -6
 				}
 			],
@@ -529,7 +537,10 @@
 				},
 				{
 					"type": "skill",
-					"name": "Artist",
+					"name": {
+						"compare": "is",
+						"qualifier": "Artist"
+					},
 					"modifier": -6
 				}
 			],
@@ -576,31 +587,58 @@
 						},
 						{
 							"type": "skill",
-							"name": "Artist",
-							"specialization": "Calligraphy",
+							"name": {
+								"compare": "is",
+								"qualifier": "Artist"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Calligraphy"
+							},
 							"modifier": -2
 						},
 						{
 							"type": "skill",
-							"name": "Artist",
-							"specialization": "Drawing",
+							"name": {
+								"compare": "is",
+								"qualifier": "Artist"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Drawing"
+							},
 							"modifier": -2
 						},
 						{
 							"type": "skill",
-							"name": "Artist",
-							"specialization": "Illumination",
+							"name": {
+								"compare": "is",
+								"qualifier": "Artist"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Illumination"
+							},
 							"modifier": -2
 						},
 						{
 							"type": "skill",
-							"name": "Artist",
-							"specialization": "Body Art",
+							"name": {
+								"compare": "is",
+								"qualifier": "Artist"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Body Art"
+							},
 							"modifier": -4
 						},
 						{
 							"type": "skill",
-							"name": "Artist",
+							"name": {
+								"compare": "is",
+								"qualifier": "Artist"
+							},
 							"modifier": -6
 						}
 					],
@@ -621,7 +659,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Alchemy",
+							"name": {
+								"compare": "is",
+								"qualifier": "Alchemy"
+							},
 							"modifier": -3
 						}
 					],
@@ -660,12 +701,18 @@
 						},
 						{
 							"type": "skill",
-							"name": "Finance",
+							"name": {
+								"compare": "is",
+								"qualifier": "Finance"
+							},
 							"modifier": -6
 						},
 						{
 							"type": "skill",
-							"name": "Market Analysis",
+							"name": {
+								"compare": "is",
+								"qualifier": "Market Analysis"
+							},
 							"modifier": -4
 						}
 					],
@@ -721,7 +768,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Geology",
+							"name": {
+								"compare": "is",
+								"qualifier": "Geology"
+							},
 							"modifier": -4
 						}
 					],
@@ -792,13 +842,22 @@
 						},
 						{
 							"type": "skill",
-							"name": "Geography",
-							"specialization": "Physical, Earthlike",
+							"name": {
+								"compare": "is",
+								"qualifier": "Geography"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Physical, Earthlike"
+							},
 							"modifier": -4
 						},
 						{
 							"type": "skill",
-							"name": "Prospecting",
+							"name": {
+								"compare": "is",
+								"qualifier": "Prospecting"
+							},
 							"modifier": -5
 						}
 					],
@@ -835,7 +894,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Biology",
+							"name": {
+								"compare": "is",
+								"qualifier": "Biology"
+							},
 							"modifier": -3
 						}
 					],
@@ -858,8 +920,14 @@
 						},
 						{
 							"type": "skill",
-							"name": "Religious Ritual",
-							"specialization": "@Specialty@",
+							"name": {
+								"compare": "is",
+								"qualifier": "Religious Ritual"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "@Specialty@"
+							},
 							"modifier": -4
 						}
 					],

@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BWILRGgbY-xmW0TXC",
 	"traits": [
@@ -28,6 +29,7 @@
 					"levels": 2,
 					"calc": {
 						"points": 40,
+						"level": 2,
 						"current_level": 2
 					}
 				},
@@ -54,6 +56,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				}
@@ -584,6 +587,7 @@
 							"levels": 1,
 							"calc": {
 								"points": -2,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -835,7 +839,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Psychology",
+							"name": {
+								"compare": "is",
+								"qualifier": "Psychology"
+							},
 							"modifier": -4
 						}
 					],
@@ -860,7 +867,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Acting",
+							"name": {
+								"compare": "is",
+								"qualifier": "Acting"
+							},
 							"modifier": -5
 						}
 					],
@@ -901,7 +911,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Dropping",
+							"name": {
+								"compare": "is",
+								"qualifier": "Dropping"
+							},
 							"modifier": -4
 						}
 					],
@@ -978,8 +991,14 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Geography",
-							"specialization": "@Specialty@",
+							"name": {
+								"compare": "is",
+								"qualifier": "Geography"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "@Specialty@"
+							},
 							"modifier": -3
 						}
 					],
@@ -1005,8 +1024,14 @@
 								},
 								{
 									"type": "skill",
-									"name": "Driving",
-									"specialization": "Motorcycle",
+									"name": {
+										"compare": "is",
+										"qualifier": "Driving"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Motorcycle"
+									},
 									"modifier": -4
 								}
 							],

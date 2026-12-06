@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "B02R7wBCQEEkjYtqq",
 	"traits": [
@@ -241,6 +242,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 15,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -288,6 +290,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 5,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -299,6 +302,7 @@
 										"Advantage",
 										"Power"
 									],
+									"pick_separately": true,
 									"children": [
 										{
 											"id": "triardSEGRCaGPSzV",
@@ -490,6 +494,7 @@
 											"levels": 1,
 											"calc": {
 												"points": 9,
+												"level": 1,
 												"current_level": 1
 											}
 										},
@@ -589,12 +594,18 @@
 						},
 						{
 							"type": "skill",
-							"name": "Aerobatics",
+							"name": {
+								"compare": "is",
+								"qualifier": "Aerobatics"
+							},
 							"modifier": -4
 						},
 						{
 							"type": "skill",
-							"name": "Aquabatics",
+							"name": {
+								"compare": "is",
+								"qualifier": "Aquabatics"
+							},
 							"modifier": -4
 						}
 					],
@@ -611,7 +622,10 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Meditation",
+							"name": {
+								"compare": "is",
+								"qualifier": "Meditation"
+							},
 							"modifier": -4
 						}
 					],
@@ -948,7 +962,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Meditation",
+							"name": {
+								"compare": "is",
+								"qualifier": "Meditation"
+							},
 							"modifier": -5
 						}
 					],

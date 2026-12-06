@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BK-ccQYNefC-DlnV5",
 	"traits": [
@@ -32,6 +33,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 5,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -304,6 +306,7 @@
 											"levels": 10,
 											"calc": {
 												"points": 10,
+												"level": 10,
 												"current_level": 10
 											}
 										}
@@ -351,6 +354,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 20,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -376,6 +380,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 10,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -401,6 +406,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 20,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -450,6 +456,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 10,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -620,7 +627,7 @@
 											"id": "mrDTWKb2dJbXwDeo2",
 											"name": "Minion",
 											"reference": "B38",
-											"local_notes": "IQ 0 or Slave Mentality",
+											"local_notes": "IQ 0 or Heteronomy",
 											"disabled": true
 										},
 										{
@@ -1096,6 +1103,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 5,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -1211,6 +1219,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 1,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -1287,6 +1296,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 5,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -1492,6 +1502,7 @@
 									"levels": 1,
 									"calc": {
 										"points": -1,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -1663,8 +1674,14 @@
 								},
 								{
 									"type": "skill",
-									"name": "Savoir-Faire",
-									"specialization": "Servant",
+									"name": {
+										"compare": "is",
+										"qualifier": "Savoir-Faire"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Servant"
+									},
 									"modifier": -2
 								}
 							],
@@ -1692,13 +1709,22 @@
 									"defaults": [
 										{
 											"type": "skill",
-											"name": "Rapier",
+											"name": {
+												"compare": "is",
+												"qualifier": "Rapier"
+											},
 											"modifier": -3
 										},
 										{
 											"type": "skill",
-											"name": "Combat Art",
-											"specialization": "Rapier",
+											"name": {
+												"compare": "is",
+												"qualifier": "Combat Art"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Rapier"
+											},
 											"modifier": -3
 										},
 										{
@@ -1720,13 +1746,22 @@
 									"defaults": [
 										{
 											"type": "skill",
-											"name": "Saber",
+											"name": {
+												"compare": "is",
+												"qualifier": "Saber"
+											},
 											"modifier": -3
 										},
 										{
 											"type": "skill",
-											"name": "Combat Art",
-											"specialization": "Saber",
+											"name": {
+												"compare": "is",
+												"qualifier": "Combat Art"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Saber"
+											},
 											"modifier": -3
 										},
 										{
@@ -1773,13 +1808,22 @@
 										},
 										{
 											"type": "skill",
-											"name": "Driving",
-											"specialization": "Heavy Wheeled",
+											"name": {
+												"compare": "is",
+												"qualifier": "Driving"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Heavy Wheeled"
+											},
 											"modifier": -2
 										},
 										{
 											"type": "skill",
-											"name": "Driving",
+											"name": {
+												"compare": "is",
+												"qualifier": "Driving"
+											},
 											"modifier": -4
 										}
 									],
@@ -1802,13 +1846,22 @@
 										},
 										{
 											"type": "skill",
-											"name": "Piloting",
-											"specialization": "High-Performance Airplane",
+											"name": {
+												"compare": "is",
+												"qualifier": "Piloting"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "High-Performance Airplane"
+											},
 											"modifier": -2
 										},
 										{
 											"type": "skill",
-											"name": "Piloting",
+											"name": {
+												"compare": "is",
+												"qualifier": "Piloting"
+											},
 											"modifier": -4
 										}
 									],
@@ -1831,8 +1884,14 @@
 										},
 										{
 											"type": "skill",
-											"name": "Animal Handling",
-											"specialization": "@Specialty@",
+											"name": {
+												"compare": "is",
+												"qualifier": "Animal Handling"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "@Specialty@"
+											},
 											"modifier": -3
 										}
 									],
@@ -1874,12 +1933,18 @@
 										},
 										{
 											"type": "skill",
-											"name": "Research",
+											"name": {
+												"compare": "is",
+												"qualifier": "Research"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Current Affairs",
+											"name": {
+												"compare": "is",
+												"qualifier": "Current Affairs"
+											},
 											"modifier": -4
 										}
 									],
@@ -1906,12 +1971,18 @@
 										},
 										{
 											"type": "skill",
-											"name": "Research",
+											"name": {
+												"compare": "is",
+												"qualifier": "Research"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Current Affairs",
+											"name": {
+												"compare": "is",
+												"qualifier": "Current Affairs"
+											},
 											"modifier": -4
 										}
 									],
@@ -1936,12 +2007,18 @@
 										},
 										{
 											"type": "skill",
-											"name": "Research",
+											"name": {
+												"compare": "is",
+												"qualifier": "Research"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Current Affairs",
+											"name": {
+												"compare": "is",
+												"qualifier": "Current Affairs"
+											},
 											"modifier": -4
 										}
 									],
@@ -1968,12 +2045,18 @@
 										},
 										{
 											"type": "skill",
-											"name": "Research",
+											"name": {
+												"compare": "is",
+												"qualifier": "Research"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Current Affairs",
+											"name": {
+												"compare": "is",
+												"qualifier": "Current Affairs"
+											},
 											"modifier": -4
 										}
 									],
@@ -1998,12 +2081,18 @@
 										},
 										{
 											"type": "skill",
-											"name": "Research",
+											"name": {
+												"compare": "is",
+												"qualifier": "Research"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Current Affairs",
+											"name": {
+												"compare": "is",
+												"qualifier": "Current Affairs"
+											},
 											"modifier": -4
 										}
 									],
@@ -2042,7 +2131,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Farming",
+											"name": {
+												"compare": "is",
+												"qualifier": "Farming"
+											},
 											"modifier": -3
 										}
 									],
@@ -2060,7 +2152,10 @@
 									"defaults": [
 										{
 											"type": "skill",
-											"name": "Merchant",
+											"name": {
+												"compare": "is",
+												"qualifier": "Merchant"
+											},
 											"modifier": -3
 										},
 										{
@@ -2105,7 +2200,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Housekeeping",
+											"name": {
+												"compare": "is",
+												"qualifier": "Housekeeping"
+											},
 											"modifier": -5
 										}
 									],
@@ -2126,8 +2224,14 @@
 										},
 										{
 											"type": "skill",
-											"name": "Animal Handling",
-											"specialization": "Raptors",
+											"name": {
+												"compare": "is",
+												"qualifier": "Animal Handling"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Raptors"
+											},
 											"modifier": -3
 										}
 									],
@@ -2150,8 +2254,14 @@
 										},
 										{
 											"type": "skill",
-											"name": "Mathematics",
-											"specialization": "Statistics",
+											"name": {
+												"compare": "is",
+												"qualifier": "Mathematics"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Statistics"
+											},
 											"modifier": -5
 										}
 									],
@@ -2168,17 +2278,26 @@
 									"defaults": [
 										{
 											"type": "skill",
-											"name": "Accounting",
+											"name": {
+												"compare": "is",
+												"qualifier": "Accounting"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Economics",
+											"name": {
+												"compare": "is",
+												"qualifier": "Economics"
+											},
 											"modifier": -3
 										},
 										{
 											"type": "skill",
-											"name": "Merchant",
+											"name": {
+												"compare": "is",
+												"qualifier": "Merchant"
+											},
 											"modifier": -6
 										}
 									],
@@ -2199,12 +2318,18 @@
 										},
 										{
 											"type": "skill",
-											"name": "Economics",
+											"name": {
+												"compare": "is",
+												"qualifier": "Economics"
+											},
 											"modifier": -5
 										},
 										{
 											"type": "skill",
-											"name": "Merchant",
+											"name": {
+												"compare": "is",
+												"qualifier": "Merchant"
+											},
 											"modifier": -4
 										}
 									],

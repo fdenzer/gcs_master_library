@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "Biqd9vZGtyC58Htbt",
 	"traits": [
@@ -349,12 +350,21 @@
 									"defaults": [
 										{
 											"type": "skill",
-											"name": "Innate Attack",
-											"specialization": "Projectile"
+											"name": {
+												"compare": "is",
+												"qualifier": "Innate Attack"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Projectile"
+											}
 										},
 										{
 											"type": "skill",
-											"name": "Innate Attack",
+											"name": {
+												"compare": "is",
+												"qualifier": "Innate Attack"
+											},
 											"modifier": -2
 										},
 										{
@@ -371,6 +381,7 @@
 							"levels": 3,
 							"calc": {
 								"points": 22,
+								"level": 3,
 								"current_level": 3
 							}
 						},
@@ -744,12 +755,21 @@
 									"defaults": [
 										{
 											"type": "skill",
-											"name": "Innate Attack",
-											"specialization": "Projectile"
+											"name": {
+												"compare": "is",
+												"qualifier": "Innate Attack"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Projectile"
+											}
 										},
 										{
 											"type": "skill",
-											"name": "Innate Attack",
+											"name": {
+												"compare": "is",
+												"qualifier": "Innate Attack"
+											},
 											"modifier": -2
 										},
 										{
@@ -766,6 +786,7 @@
 							"levels": 2,
 							"calc": {
 								"points": 15,
+								"level": 2,
 								"current_level": 2
 							}
 						}
@@ -812,7 +833,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Innate Attack",
+									"name": {
+										"compare": "is",
+										"qualifier": "Innate Attack"
+									},
 									"modifier": -2
 								}
 							],

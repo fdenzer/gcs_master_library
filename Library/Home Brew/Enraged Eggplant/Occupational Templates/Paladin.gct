@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "B_7wKkJ5H0tyNknD_",
 	"traits": [
@@ -84,6 +85,7 @@
 							"levels": 3,
 							"calc": {
 								"points": 15,
+								"level": 3,
 								"current_level": 3
 							}
 						},
@@ -138,6 +140,7 @@
 							"levels": 3,
 							"calc": {
 								"points": 15,
+								"level": 3,
 								"current_level": 3
 							}
 						},
@@ -358,6 +361,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 5,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -391,6 +395,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 5,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -431,6 +436,7 @@
 							"levels": 3,
 							"calc": {
 								"points": 6,
+								"level": 3,
 								"current_level": 3
 							}
 						},
@@ -469,6 +475,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 2,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -493,6 +500,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 2,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -517,6 +525,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 2,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -604,6 +613,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 20,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -629,6 +639,7 @@
 							"levels": 3,
 							"calc": {
 								"points": 30,
+								"level": 3,
 								"current_level": 3
 							}
 						},
@@ -654,6 +665,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 20,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -703,6 +715,7 @@
 							"levels": 3,
 							"calc": {
 								"points": 30,
+								"level": 3,
 								"current_level": 3
 							}
 						},
@@ -728,6 +741,7 @@
 							"levels": 4,
 							"calc": {
 								"points": 20,
+								"level": 4,
 								"current_level": 4
 							}
 						},
@@ -894,6 +908,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 2,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -932,6 +947,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 5,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -1213,6 +1229,7 @@
 							"levels": 2,
 							"calc": {
 								"points": 10,
+								"level": 2,
 								"current_level": 2
 							}
 						},
@@ -1286,6 +1303,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 1,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -1449,6 +1467,7 @@
 							"levels": 2,
 							"calc": {
 								"points": 10,
+								"level": 2,
 								"current_level": 2
 							}
 						},
@@ -1530,6 +1549,7 @@
 							"levels": 3,
 							"calc": {
 								"points": 15,
+								"level": 3,
 								"current_level": 3
 							}
 						},
@@ -1643,6 +1663,7 @@
 							"levels": 3,
 							"calc": {
 								"points": 15,
+								"level": 3,
 								"current_level": 3
 							}
 						},
@@ -1714,6 +1735,7 @@
 							"levels": 3,
 							"calc": {
 								"points": 15,
+								"level": 3,
 								"current_level": 3
 							}
 						},
@@ -1862,6 +1884,7 @@
 							"levels": 2,
 							"calc": {
 								"points": 21,
+								"level": 2,
 								"current_level": 2
 							}
 						}
@@ -1909,6 +1932,7 @@
 					"levels": 2,
 					"calc": {
 						"points": 40,
+						"level": 2,
 						"current_level": 2
 					}
 				},
@@ -1934,6 +1958,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 10,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -1983,6 +2008,7 @@
 					"levels": 3,
 					"calc": {
 						"points": 30,
+						"level": 3,
 						"current_level": 3
 					}
 				}
@@ -2624,6 +2650,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -2649,6 +2676,7 @@
 					"levels": 2,
 					"calc": {
 						"points": 10,
+						"level": 2,
 						"current_level": 2
 					}
 				}
@@ -2688,8 +2716,14 @@
 							"defaults": [
 								{
 									"type": "skill",
-									"name": "Geography",
-									"specialization": "@Specialty@",
+									"name": {
+										"compare": "is",
+										"qualifier": "Geography"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "@Specialty@"
+									},
 									"modifier": -3
 								}
 							],
@@ -2709,8 +2743,14 @@
 							"defaults": [
 								{
 									"type": "skill",
-									"name": "Geography",
-									"specialization": "@Specialty@",
+									"name": {
+										"compare": "is",
+										"qualifier": "Geography"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "@Specialty@"
+									},
 									"modifier": -3
 								}
 							],
@@ -2730,8 +2770,14 @@
 							"defaults": [
 								{
 									"type": "skill",
-									"name": "Geography",
-									"specialization": "@Specialty@",
+									"name": {
+										"compare": "is",
+										"qualifier": "Geography"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "@Specialty@"
+									},
 									"modifier": -3
 								}
 							],
@@ -2751,8 +2797,14 @@
 							"defaults": [
 								{
 									"type": "skill",
-									"name": "Geography",
-									"specialization": "@Specialty@",
+									"name": {
+										"compare": "is",
+										"qualifier": "Geography"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "@Specialty@"
+									},
 									"modifier": -3
 								}
 							],
@@ -2772,8 +2824,14 @@
 							"defaults": [
 								{
 									"type": "skill",
-									"name": "Geography",
-									"specialization": "@Specialty@",
+									"name": {
+										"compare": "is",
+										"qualifier": "Geography"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "@Specialty@"
+									},
 									"modifier": -3
 								}
 							],
@@ -2793,8 +2851,14 @@
 							"defaults": [
 								{
 									"type": "skill",
-									"name": "Geography",
-									"specialization": "@Specialty@",
+									"name": {
+										"compare": "is",
+										"qualifier": "Geography"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "@Specialty@"
+									},
 									"modifier": -3
 								}
 							],
@@ -2858,12 +2922,18 @@
 								},
 								{
 									"type": "skill",
-									"name": "Body Language",
+									"name": {
+										"compare": "is",
+										"qualifier": "Body Language"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Psychology",
+									"name": {
+										"compare": "is",
+										"qualifier": "Psychology"
+									},
 									"modifier": -4
 								}
 							],
@@ -2886,7 +2956,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Politics",
+									"name": {
+										"compare": "is",
+										"qualifier": "Politics"
+									},
 									"modifier": -6
 								}
 							],
@@ -2963,15 +3036,24 @@
 								},
 								{
 									"type": "skill",
-									"name": "Esoteric Medicine"
+									"name": {
+										"compare": "is",
+										"qualifier": "Esoteric Medicine"
+									}
 								},
 								{
 									"type": "skill",
-									"name": "Physician"
+									"name": {
+										"compare": "is",
+										"qualifier": "Physician"
+									}
 								},
 								{
 									"type": "skill",
-									"name": "Veterinary",
+									"name": {
+										"compare": "is",
+										"qualifier": "Veterinary"
+									},
 									"modifier": -4
 								}
 							],
@@ -3030,7 +3112,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Innate Attack",
+									"name": {
+										"compare": "is",
+										"qualifier": "Innate Attack"
+									},
 									"modifier": -2
 								}
 							],
@@ -3054,7 +3139,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Innate Attack",
+									"name": {
+										"compare": "is",
+										"qualifier": "Innate Attack"
+									},
 									"modifier": -2
 								}
 							],
@@ -3078,7 +3166,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Innate Attack",
+									"name": {
+										"compare": "is",
+										"qualifier": "Innate Attack"
+									},
 									"modifier": -2
 								}
 							],
@@ -3102,7 +3193,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Innate Attack",
+									"name": {
+										"compare": "is",
+										"qualifier": "Innate Attack"
+									},
 									"modifier": -2
 								}
 							],
@@ -3125,12 +3219,18 @@
 								},
 								{
 									"type": "skill",
-									"name": "Intimidation",
+									"name": {
+										"compare": "is",
+										"qualifier": "Intimidation"
+									},
 									"modifier": -3
 								},
 								{
 									"type": "skill",
-									"name": "Psychology",
+									"name": {
+										"compare": "is",
+										"qualifier": "Psychology"
+									},
 									"modifier": -4
 								}
 							],
@@ -3153,7 +3253,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Spear",
+									"name": {
+										"compare": "is",
+										"qualifier": "Spear"
+									},
 									"modifier": -3
 								}
 							],
@@ -3192,7 +3295,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Shadowing",
+									"name": {
+										"compare": "is",
+										"qualifier": "Shadowing"
+									},
 									"modifier": -5
 								}
 							],
@@ -3215,17 +3321,26 @@
 								},
 								{
 									"type": "skill",
-									"name": "Diagnosis",
+									"name": {
+										"compare": "is",
+										"qualifier": "Diagnosis"
+									},
 									"modifier": -5
 								},
 								{
 									"type": "skill",
-									"name": "Physician",
+									"name": {
+										"compare": "is",
+										"qualifier": "Physician"
+									},
 									"modifier": -5
 								},
 								{
 									"type": "skill",
-									"name": "Surgery",
+									"name": {
+										"compare": "is",
+										"qualifier": "Surgery"
+									},
 									"modifier": -5
 								}
 							],
@@ -3248,7 +3363,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Sociology",
+									"name": {
+										"compare": "is",
+										"qualifier": "Sociology"
+									},
 									"modifier": -4
 								}
 							],
@@ -3271,17 +3389,26 @@
 								},
 								{
 									"type": "skill",
-									"name": "Acting",
+									"name": {
+										"compare": "is",
+										"qualifier": "Acting"
+									},
 									"modifier": -5
 								},
 								{
 									"type": "skill",
-									"name": "Performance",
+									"name": {
+										"compare": "is",
+										"qualifier": "Performance"
+									},
 									"modifier": -2
 								},
 								{
 									"type": "skill",
-									"name": "Politics",
+									"name": {
+										"compare": "is",
+										"qualifier": "Politics"
+									},
 									"modifier": -5
 								}
 							],
@@ -3303,8 +3430,14 @@
 								},
 								{
 									"type": "skill",
-									"name": "Animal Handling",
-									"specialization": "Equines",
+									"name": {
+										"compare": "is",
+										"qualifier": "Animal Handling"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Equines"
+									},
 									"modifier": -3
 								}
 							],
@@ -3369,7 +3502,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Autohypnosis",
+							"name": {
+								"compare": "is",
+								"qualifier": "Autohypnosis"
+							},
 							"modifier": -4
 						}
 					],
@@ -3388,14 +3524,26 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Ritual Magic",
-							"specialization": "@Specialty@",
+							"name": {
+								"compare": "is",
+								"qualifier": "Ritual Magic"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "@Specialty@"
+							},
 							"modifier": -6
 						},
 						{
 							"type": "skill",
-							"name": "Theology",
-							"specialization": "@Specialty@",
+							"name": {
+								"compare": "is",
+								"qualifier": "Theology"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "@Specialty@"
+							},
 							"modifier": -4
 						}
 					],
@@ -3418,8 +3566,14 @@
 						},
 						{
 							"type": "skill",
-							"name": "Religious Ritual",
-							"specialization": "@Specialty@",
+							"name": {
+								"compare": "is",
+								"qualifier": "Religious Ritual"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "@Specialty@"
+							},
 							"modifier": -4
 						}
 					],
@@ -3519,7 +3673,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Dropping",
+									"name": {
+										"compare": "is",
+										"qualifier": "Dropping"
+									},
 									"modifier": -4
 								}
 							],
@@ -3562,13 +3719,22 @@
 								},
 								{
 									"type": "skill",
-									"name": "Spear Thrower",
+									"name": {
+										"compare": "is",
+										"qualifier": "Spear Thrower"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Thrown Weapon",
-									"specialization": "Harpoon",
+									"name": {
+										"compare": "is",
+										"qualifier": "Thrown Weapon"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Harpoon"
+									},
 									"modifier": -2
 								}
 							],
@@ -3592,17 +3758,26 @@
 						},
 						{
 							"type": "skill",
-							"name": "Religious Ritual",
+							"name": {
+								"compare": "is",
+								"qualifier": "Religious Ritual"
+							},
 							"modifier": -3
 						},
 						{
 							"type": "skill",
-							"name": "Ritual Magic",
+							"name": {
+								"compare": "is",
+								"qualifier": "Ritual Magic"
+							},
 							"modifier": -3
 						},
 						{
 							"type": "skill",
-							"name": "Theology",
+							"name": {
+								"compare": "is",
+								"qualifier": "Theology"
+							},
 							"modifier": -3
 						}
 					],
@@ -3644,12 +3819,18 @@
 												},
 												{
 													"type": "skill",
-													"name": "Two-Handed Axe/Mace",
+													"name": {
+														"compare": "is",
+														"qualifier": "Two-Handed Axe/Mace"
+													},
 													"modifier": -3
 												},
 												{
 													"type": "skill",
-													"name": "Flail",
+													"name": {
+														"compare": "is",
+														"qualifier": "Flail"
+													},
 													"modifier": -4
 												}
 											],
@@ -3668,27 +3849,42 @@
 											"defaults": [
 												{
 													"type": "skill",
-													"name": "Force Sword",
+													"name": {
+														"compare": "is",
+														"qualifier": "Force Sword"
+													},
 													"modifier": -4
 												},
 												{
 													"type": "skill",
-													"name": "Rapier",
+													"name": {
+														"compare": "is",
+														"qualifier": "Rapier"
+													},
 													"modifier": -4
 												},
 												{
 													"type": "skill",
-													"name": "Saber",
+													"name": {
+														"compare": "is",
+														"qualifier": "Saber"
+													},
 													"modifier": -4
 												},
 												{
 													"type": "skill",
-													"name": "Shortsword",
+													"name": {
+														"compare": "is",
+														"qualifier": "Shortsword"
+													},
 													"modifier": -2
 												},
 												{
 													"type": "skill",
-													"name": "Two-Handed Sword",
+													"name": {
+														"compare": "is",
+														"qualifier": "Two-Handed Sword"
+													},
 													"modifier": -4
 												},
 												{
@@ -3715,12 +3911,18 @@
 												},
 												{
 													"type": "skill",
-													"name": "Polearm",
+													"name": {
+														"compare": "is",
+														"qualifier": "Polearm"
+													},
 													"modifier": -4
 												},
 												{
 													"type": "skill",
-													"name": "Staff",
+													"name": {
+														"compare": "is",
+														"qualifier": "Staff"
+													},
 													"modifier": -2
 												}
 											],
@@ -3770,12 +3972,18 @@
 										},
 										{
 											"type": "skill",
-											"name": "Axe/Mace",
+											"name": {
+												"compare": "is",
+												"qualifier": "Axe/Mace"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Two-Handed Flail",
+											"name": {
+												"compare": "is",
+												"qualifier": "Two-Handed Flail"
+											},
 											"modifier": -3
 										}
 									],
@@ -3834,12 +4042,18 @@
 												},
 												{
 													"type": "skill",
-													"name": "Polearm",
+													"name": {
+														"compare": "is",
+														"qualifier": "Polearm"
+													},
 													"modifier": -4
 												},
 												{
 													"type": "skill",
-													"name": "Staff",
+													"name": {
+														"compare": "is",
+														"qualifier": "Staff"
+													},
 													"modifier": -2
 												}
 											],
@@ -3862,17 +4076,26 @@
 												},
 												{
 													"type": "skill",
-													"name": "Spear",
+													"name": {
+														"compare": "is",
+														"qualifier": "Spear"
+													},
 													"modifier": -4
 												},
 												{
 													"type": "skill",
-													"name": "Staff",
+													"name": {
+														"compare": "is",
+														"qualifier": "Staff"
+													},
 													"modifier": -4
 												},
 												{
 													"type": "skill",
-													"name": "Two-Handed Axe/Mace",
+													"name": {
+														"compare": "is",
+														"qualifier": "Two-Handed Axe/Mace"
+													},
 													"modifier": -4
 												}
 											],
@@ -3891,12 +4114,18 @@
 											"defaults": [
 												{
 													"type": "skill",
-													"name": "Broadsword",
+													"name": {
+														"compare": "is",
+														"qualifier": "Broadsword"
+													},
 													"modifier": -4
 												},
 												{
 													"type": "skill",
-													"name": "Force Sword",
+													"name": {
+														"compare": "is",
+														"qualifier": "Force Sword"
+													},
 													"modifier": -4
 												},
 												{
@@ -3964,7 +4193,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Acting",
+							"name": {
+								"compare": "is",
+								"qualifier": "Acting"
+							},
 							"modifier": -3
 						}
 					],
@@ -4004,17 +4236,26 @@
 						},
 						{
 							"type": "skill",
-							"name": "Diagnosis",
+							"name": {
+								"compare": "is",
+								"qualifier": "Diagnosis"
+							},
 							"modifier": -5
 						},
 						{
 							"type": "skill",
-							"name": "Physician",
+							"name": {
+								"compare": "is",
+								"qualifier": "Physician"
+							},
 							"modifier": -5
 						},
 						{
 							"type": "skill",
-							"name": "Surgery",
+							"name": {
+								"compare": "is",
+								"qualifier": "Surgery"
+							},
 							"modifier": -5
 						}
 					],
@@ -4037,7 +4278,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Sociology",
+							"name": {
+								"compare": "is",
+								"qualifier": "Sociology"
+							},
 							"modifier": -4
 						}
 					],
@@ -4059,17 +4303,26 @@
 						},
 						{
 							"type": "skill",
-							"name": "Intelligence Analysis",
+							"name": {
+								"compare": "is",
+								"qualifier": "Intelligence Analysis"
+							},
 							"modifier": -6
 						},
 						{
 							"type": "skill",
-							"name": "Tactics",
+							"name": {
+								"compare": "is",
+								"qualifier": "Tactics"
+							},
 							"modifier": -6
 						},
 						{
 							"type": "skill",
-							"name": "Strategy",
+							"name": {
+								"compare": "is",
+								"qualifier": "Strategy"
+							},
 							"modifier": -4
 						}
 					],
@@ -4091,7 +4344,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Strategy",
+							"name": {
+								"compare": "is",
+								"qualifier": "Strategy"
+							},
 							"modifier": -6
 						}
 					],

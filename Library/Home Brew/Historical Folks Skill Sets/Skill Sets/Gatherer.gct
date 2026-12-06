@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BQLWoMh-ltgbc5s8C",
 	"traits": [
@@ -25,6 +26,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -62,6 +64,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -86,12 +89,13 @@
 					"levels": 1,
 					"calc": {
 						"points": 2,
+						"level": 1,
 						"current_level": 1
 					}
 				},
 				{
 					"id": "tyDkjXzoOvNXkIXh2",
-					"name": "Acute Taste \u0026 Smell",
+					"name": "Acute Taste & Smell",
 					"reference": "B35",
 					"tags": [
 						"Advantage",
@@ -110,6 +114,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 2,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -134,6 +139,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 2,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -158,6 +164,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 2,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -293,6 +300,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 10,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -374,12 +382,13 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				}
 			],
 			"calc": {
-				"points": 33
+				"points": 10
 			}
 		}
 	],
@@ -397,8 +406,14 @@
 			"defaults": [
 				{
 					"type": "skill",
-					"name": "Geography",
-					"specialization": "@Specialty@",
+					"name": {
+						"compare": "is",
+						"qualifier": "Geography"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "@Specialty@"
+					},
 					"modifier": -3
 				}
 			],
@@ -438,49 +453,94 @@
 				},
 				{
 					"type": "skill",
-					"name": "Naturalist",
+					"name": {
+						"compare": "is",
+						"qualifier": "Naturalist"
+					},
 					"modifier": -3
 				},
 				{
 					"type": "skill",
-					"name": "Survival",
-					"specialization": "Bank",
+					"name": {
+						"compare": "is",
+						"qualifier": "Survival"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Bank"
+					},
 					"modifier": -4
 				},
 				{
 					"type": "skill",
-					"name": "Survival",
-					"specialization": "Deep Ocean Vent",
+					"name": {
+						"compare": "is",
+						"qualifier": "Survival"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Deep Ocean Vent"
+					},
 					"modifier": -4
 				},
 				{
 					"type": "skill",
-					"name": "Survival",
-					"specialization": "Fresh-Water Lake",
+					"name": {
+						"compare": "is",
+						"qualifier": "Survival"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Fresh-Water Lake"
+					},
 					"modifier": -4
 				},
 				{
 					"type": "skill",
-					"name": "Survival",
-					"specialization": "Open Ocean",
+					"name": {
+						"compare": "is",
+						"qualifier": "Survival"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Open Ocean"
+					},
 					"modifier": -4
 				},
 				{
 					"type": "skill",
-					"name": "Survival",
-					"specialization": "Reef",
+					"name": {
+						"compare": "is",
+						"qualifier": "Survival"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Reef"
+					},
 					"modifier": -4
 				},
 				{
 					"type": "skill",
-					"name": "Survival",
-					"specialization": "River/Stream",
+					"name": {
+						"compare": "is",
+						"qualifier": "Survival"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "River/Stream"
+					},
 					"modifier": -4
 				},
 				{
 					"type": "skill",
-					"name": "Survival",
-					"specialization": "Tropical Lagoon",
+					"name": {
+						"compare": "is",
+						"qualifier": "Survival"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Tropical Lagoon"
+					},
 					"modifier": -4
 				}
 			],
@@ -549,7 +609,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Housekeeping",
+							"name": {
+								"compare": "is",
+								"qualifier": "Housekeeping"
+							},
 							"modifier": -5
 						}
 					],
@@ -571,15 +634,24 @@
 						},
 						{
 							"type": "skill",
-							"name": "Esoteric Medicine"
+							"name": {
+								"compare": "is",
+								"qualifier": "Esoteric Medicine"
+							}
 						},
 						{
 							"type": "skill",
-							"name": "Physician"
+							"name": {
+								"compare": "is",
+								"qualifier": "Physician"
+							}
 						},
 						{
 							"type": "skill",
-							"name": "Veterinary",
+							"name": {
+								"compare": "is",
+								"qualifier": "Veterinary"
+							},
 							"modifier": -4
 						}
 					],
@@ -599,17 +671,26 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Force Sword",
+							"name": {
+								"compare": "is",
+								"qualifier": "Force Sword"
+							},
 							"modifier": -3
 						},
 						{
 							"type": "skill",
-							"name": "Main-Gauche",
+							"name": {
+								"compare": "is",
+								"qualifier": "Main-Gauche"
+							},
 							"modifier": -3
 						},
 						{
 							"type": "skill",
-							"name": "Shortsword",
+							"name": {
+								"compare": "is",
+								"qualifier": "Shortsword"
+							},
 							"modifier": -3
 						},
 						{
@@ -651,12 +732,18 @@
 						},
 						{
 							"type": "skill",
-							"name": "Climbing",
+							"name": {
+								"compare": "is",
+								"qualifier": "Climbing"
+							},
 							"modifier": -4
 						},
 						{
 							"type": "skill",
-							"name": "Seamanship",
+							"name": {
+								"compare": "is",
+								"qualifier": "Seamanship"
+							},
 							"modifier": -4
 						}
 					],
@@ -682,7 +769,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Biology",
+							"name": {
+								"compare": "is",
+								"qualifier": "Biology"
+							},
 							"modifier": -3
 						}
 					],
@@ -707,17 +797,26 @@
 						},
 						{
 							"type": "skill",
-							"name": "Biology",
+							"name": {
+								"compare": "is",
+								"qualifier": "Biology"
+							},
 							"modifier": -5
 						},
 						{
 							"type": "skill",
-							"name": "Herb Lore",
+							"name": {
+								"compare": "is",
+								"qualifier": "Herb Lore"
+							},
 							"modifier": -5
 						},
 						{
 							"type": "skill",
-							"name": "Naturalist",
+							"name": {
+								"compare": "is",
+								"qualifier": "Naturalist"
+							},
 							"modifier": -5
 						}
 					],
@@ -807,49 +906,94 @@
 						},
 						{
 							"type": "skill",
-							"name": "Naturalist",
+							"name": {
+								"compare": "is",
+								"qualifier": "Naturalist"
+							},
 							"modifier": -3
 						},
 						{
 							"type": "skill",
-							"name": "Survival",
-							"specialization": "Bank",
+							"name": {
+								"compare": "is",
+								"qualifier": "Survival"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Bank"
+							},
 							"modifier": -4
 						},
 						{
 							"type": "skill",
-							"name": "Survival",
-							"specialization": "Deep Ocean Vent",
+							"name": {
+								"compare": "is",
+								"qualifier": "Survival"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Deep Ocean Vent"
+							},
 							"modifier": -4
 						},
 						{
 							"type": "skill",
-							"name": "Survival",
-							"specialization": "Fresh-Water Lake",
+							"name": {
+								"compare": "is",
+								"qualifier": "Survival"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Fresh-Water Lake"
+							},
 							"modifier": -4
 						},
 						{
 							"type": "skill",
-							"name": "Survival",
-							"specialization": "Open Ocean",
+							"name": {
+								"compare": "is",
+								"qualifier": "Survival"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Open Ocean"
+							},
 							"modifier": -4
 						},
 						{
 							"type": "skill",
-							"name": "Survival",
-							"specialization": "Reef",
+							"name": {
+								"compare": "is",
+								"qualifier": "Survival"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Reef"
+							},
 							"modifier": -4
 						},
 						{
 							"type": "skill",
-							"name": "Survival",
-							"specialization": "River/Stream",
+							"name": {
+								"compare": "is",
+								"qualifier": "Survival"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "River/Stream"
+							},
 							"modifier": -4
 						},
 						{
 							"type": "skill",
-							"name": "Survival",
-							"specialization": "Tropical Lagoon",
+							"name": {
+								"compare": "is",
+								"qualifier": "Survival"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Tropical Lagoon"
+							},
 							"modifier": -4
 						}
 					],
@@ -891,7 +1035,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Lockpicking",
+							"name": {
+								"compare": "is",
+								"qualifier": "Lockpicking"
+							},
 							"modifier": -3
 						}
 					],

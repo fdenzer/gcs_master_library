@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BuSX_YWoISLSGIfQ2",
 	"traits": [
@@ -184,6 +185,7 @@
 					"levels": 6,
 					"calc": {
 						"points": 36,
+						"level": 6,
 						"current_level": 6
 					}
 				},
@@ -491,6 +493,7 @@
 					"levels": 100,
 					"calc": {
 						"points": 350,
+						"level": 100,
 						"current_level": 100
 					}
 				},
@@ -662,6 +665,7 @@
 					"levels": 3,
 					"calc": {
 						"points": 70,
+						"level": 3,
 						"current_level": 3
 					}
 				},
@@ -739,6 +743,7 @@
 					"levels": 4,
 					"calc": {
 						"points": 8,
+						"level": 4,
 						"current_level": 4
 					}
 				},
@@ -922,6 +927,7 @@
 					"levels": 12,
 					"calc": {
 						"points": 216,
+						"level": 12,
 						"current_level": 12
 					}
 				},
@@ -990,6 +996,7 @@
 					"levels": 10,
 					"calc": {
 						"points": 10,
+						"level": 10,
 						"current_level": 10
 					}
 				},
@@ -1006,6 +1013,7 @@
 					"levels": 9,
 					"calc": {
 						"points": 9,
+						"level": 9,
 						"current_level": 9
 					}
 				},
@@ -1201,6 +1209,7 @@
 					"levels": 2,
 					"calc": {
 						"points": 10,
+						"level": 2,
 						"current_level": 2
 					}
 				}
@@ -1235,6 +1244,7 @@
 					"levels": 1,
 					"calc": {
 						"points": -20,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -1267,6 +1277,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 12,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -1292,6 +1303,7 @@
 					"levels": 2,
 					"calc": {
 						"points": 20,
+						"level": 2,
 						"current_level": 2
 					}
 				},
@@ -1339,6 +1351,7 @@
 					"levels": 56,
 					"calc": {
 						"points": 168,
+						"level": 56,
 						"current_level": 56
 					}
 				}
@@ -1845,6 +1858,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 15,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -1861,6 +1875,7 @@
 					"levels": 2,
 					"calc": {
 						"points": 4,
+						"level": 2,
 						"current_level": 2
 					}
 				},
@@ -2955,6 +2970,7 @@
 					"levels": 2,
 					"calc": {
 						"points": 10,
+						"level": 2,
 						"current_level": 2
 					}
 				},
@@ -3048,7 +3064,10 @@
 				},
 				{
 					"type": "skill",
-					"name": "Innate Attack",
+					"name": {
+						"compare": "is",
+						"qualifier": "Innate Attack"
+					},
 					"modifier": -2
 				}
 			],
@@ -3069,19 +3088,34 @@
 			"defaults": [
 				{
 					"type": "skill",
-					"name": "Astronomy",
+					"name": {
+						"compare": "is",
+						"qualifier": "Astronomy"
+					},
 					"modifier": -5
 				},
 				{
 					"type": "skill",
-					"name": "Navigation",
-					"specialization": "Land",
+					"name": {
+						"compare": "is",
+						"qualifier": "Navigation"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Land"
+					},
 					"modifier": -2
 				},
 				{
 					"type": "skill",
-					"name": "Navigation",
-					"specialization": "Sea",
+					"name": {
+						"compare": "is",
+						"qualifier": "Navigation"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Sea"
+					},
 					"modifier": -2
 				}
 			],
@@ -3107,7 +3141,10 @@
 				},
 				{
 					"type": "skill",
-					"name": "Shadowing",
+					"name": {
+						"compare": "is",
+						"qualifier": "Shadowing"
+					},
 					"modifier": -5
 				}
 			],

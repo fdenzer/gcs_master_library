@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BJn6nxGjzg1YX31rJ",
 	"traits": [
@@ -33,6 +34,7 @@
 							"levels": 2,
 							"calc": {
 								"points": 40,
+								"level": 2,
 								"current_level": 2
 							}
 						}
@@ -454,6 +456,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 5,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -1307,6 +1310,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 5,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -1339,6 +1343,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 15,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -1570,6 +1575,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 15,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -1667,7 +1673,7 @@
 						}
 					],
 					"calc": {
-						"points": 139
+						"points": 20
 					}
 				},
 				{
@@ -2460,6 +2466,7 @@
 							"levels": 1,
 							"calc": {
 								"points": -5,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -2790,12 +2797,12 @@
 						}
 					],
 					"calc": {
-						"points": -495
+						"points": -20
 					}
 				}
 			],
 			"calc": {
-				"points": -316
+				"points": 40
 			}
 		}
 	],
@@ -2825,7 +2832,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Writing",
+									"name": {
+										"compare": "is",
+										"qualifier": "Writing"
+									},
 									"modifier": -3
 								}
 							],
@@ -2944,19 +2954,34 @@
 								},
 								{
 									"type": "skill",
-									"name": "Electronics Repair",
-									"specialization": "Media",
+									"name": {
+										"compare": "is",
+										"qualifier": "Electronics Repair"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Media"
+									},
 									"modifier": -5
 								},
 								{
 									"type": "skill",
-									"name": "Engineer",
-									"specialization": "Electronics",
+									"name": {
+										"compare": "is",
+										"qualifier": "Engineer"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Electronics"
+									},
 									"modifier": -5
 								},
 								{
 									"type": "skill",
-									"name": "Electronics Operation",
+									"name": {
+										"compare": "is",
+										"qualifier": "Electronics Operation"
+									},
 									"modifier": -4
 								}
 							],
@@ -2991,12 +3016,18 @@
 										},
 										{
 											"type": "skill",
-											"name": "Body Language",
+											"name": {
+												"compare": "is",
+												"qualifier": "Body Language"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Psychology",
+											"name": {
+												"compare": "is",
+												"qualifier": "Psychology"
+											},
 											"modifier": -4
 										}
 									],
@@ -3018,19 +3049,34 @@
 										},
 										{
 											"type": "skill",
-											"name": "Electronics Operation",
+											"name": {
+												"compare": "is",
+												"qualifier": "Electronics Operation"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Electronics Repair",
-											"specialization": "Communications",
+											"name": {
+												"compare": "is",
+												"qualifier": "Electronics Repair"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Communications"
+											},
 											"modifier": -5
 										},
 										{
 											"type": "skill",
-											"name": "Engineer",
-											"specialization": "Electronics",
+											"name": {
+												"compare": "is",
+												"qualifier": "Engineer"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Electronics"
+											},
 											"modifier": -5
 										}
 									],
@@ -3055,7 +3101,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Acting",
+											"name": {
+												"compare": "is",
+												"qualifier": "Acting"
+											},
 											"modifier": -5
 										}
 									],
@@ -3078,12 +3127,18 @@
 										},
 										{
 											"type": "skill",
-											"name": "Intimidation",
+											"name": {
+												"compare": "is",
+												"qualifier": "Intimidation"
+											},
 											"modifier": -3
 										},
 										{
 											"type": "skill",
-											"name": "Psychology",
+											"name": {
+												"compare": "is",
+												"qualifier": "Psychology"
+											},
 											"modifier": -4
 										}
 									],
@@ -3107,7 +3162,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Acting",
+											"name": {
+												"compare": "is",
+												"qualifier": "Acting"
+											},
 											"modifier": -3
 										}
 									],
@@ -3131,8 +3189,14 @@
 										},
 										{
 											"type": "skill",
-											"name": "Electronics Operation",
-											"specialization": "Media",
+											"name": {
+												"compare": "is",
+												"qualifier": "Electronics Operation"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Media"
+											},
 											"modifier": -5
 										}
 									],
@@ -3156,17 +3220,26 @@
 										},
 										{
 											"type": "skill",
-											"name": "Acting",
+											"name": {
+												"compare": "is",
+												"qualifier": "Acting"
+											},
 											"modifier": -5
 										},
 										{
 											"type": "skill",
-											"name": "Performance",
+											"name": {
+												"compare": "is",
+												"qualifier": "Performance"
+											},
 											"modifier": -2
 										},
 										{
 											"type": "skill",
-											"name": "Politics",
+											"name": {
+												"compare": "is",
+												"qualifier": "Politics"
+											},
 											"modifier": -5
 										}
 									],
@@ -3189,7 +3262,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Games",
+											"name": {
+												"compare": "is",
+												"qualifier": "Games"
+											},
 											"modifier": -3
 										}
 									],
@@ -3259,7 +3335,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Writing",
+											"name": {
+												"compare": "is",
+												"qualifier": "Writing"
+											},
 											"modifier": -3
 										}
 									],
@@ -3371,12 +3450,18 @@
 										},
 										{
 											"type": "skill",
-											"name": "Body Language",
+											"name": {
+												"compare": "is",
+												"qualifier": "Body Language"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Psychology",
+											"name": {
+												"compare": "is",
+												"qualifier": "Psychology"
+											},
 											"modifier": -4
 										}
 									],
@@ -3398,19 +3483,34 @@
 										},
 										{
 											"type": "skill",
-											"name": "Electronics Operation",
+											"name": {
+												"compare": "is",
+												"qualifier": "Electronics Operation"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Electronics Repair",
-											"specialization": "Communications",
+											"name": {
+												"compare": "is",
+												"qualifier": "Electronics Repair"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Communications"
+											},
 											"modifier": -5
 										},
 										{
 											"type": "skill",
-											"name": "Engineer",
-											"specialization": "Electronics",
+											"name": {
+												"compare": "is",
+												"qualifier": "Engineer"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Electronics"
+											},
 											"modifier": -5
 										}
 									],
@@ -3435,7 +3535,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Acting",
+											"name": {
+												"compare": "is",
+												"qualifier": "Acting"
+											},
 											"modifier": -5
 										}
 									],
@@ -3458,12 +3561,18 @@
 										},
 										{
 											"type": "skill",
-											"name": "Intimidation",
+											"name": {
+												"compare": "is",
+												"qualifier": "Intimidation"
+											},
 											"modifier": -3
 										},
 										{
 											"type": "skill",
-											"name": "Psychology",
+											"name": {
+												"compare": "is",
+												"qualifier": "Psychology"
+											},
 											"modifier": -4
 										}
 									],
@@ -3487,7 +3596,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Acting",
+											"name": {
+												"compare": "is",
+												"qualifier": "Acting"
+											},
 											"modifier": -3
 										}
 									],
@@ -3511,8 +3623,14 @@
 										},
 										{
 											"type": "skill",
-											"name": "Electronics Operation",
-											"specialization": "Media",
+											"name": {
+												"compare": "is",
+												"qualifier": "Electronics Operation"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Media"
+											},
 											"modifier": -5
 										}
 									],
@@ -3536,17 +3654,26 @@
 										},
 										{
 											"type": "skill",
-											"name": "Acting",
+											"name": {
+												"compare": "is",
+												"qualifier": "Acting"
+											},
 											"modifier": -5
 										},
 										{
 											"type": "skill",
-											"name": "Performance",
+											"name": {
+												"compare": "is",
+												"qualifier": "Performance"
+											},
 											"modifier": -2
 										},
 										{
 											"type": "skill",
-											"name": "Politics",
+											"name": {
+												"compare": "is",
+												"qualifier": "Politics"
+											},
 											"modifier": -5
 										}
 									],
@@ -3569,7 +3696,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Games",
+											"name": {
+												"compare": "is",
+												"qualifier": "Games"
+											},
 											"modifier": -3
 										}
 									],
@@ -3593,19 +3723,34 @@
 										},
 										{
 											"type": "skill",
-											"name": "Electronics Repair",
-											"specialization": "Media",
+											"name": {
+												"compare": "is",
+												"qualifier": "Electronics Repair"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Media"
+											},
 											"modifier": -5
 										},
 										{
 											"type": "skill",
-											"name": "Engineer",
-											"specialization": "Electronics",
+											"name": {
+												"compare": "is",
+												"qualifier": "Engineer"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Electronics"
+											},
 											"modifier": -5
 										},
 										{
 											"type": "skill",
-											"name": "Electronics Operation",
+											"name": {
+												"compare": "is",
+												"qualifier": "Electronics Operation"
+											},
 											"modifier": -4
 										}
 									],

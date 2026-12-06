@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BGih6CzNlXOf9RECh",
 	"traits": [
@@ -38,6 +39,7 @@
 					"levels": 10,
 					"calc": {
 						"points": 40,
+						"level": 10,
 						"current_level": 10
 					}
 				},
@@ -412,6 +414,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -419,6 +422,7 @@
 					"id": "TecuCxZ2N4UcLLMCp",
 					"name": "Alternative Abilities",
 					"container_type": "alternative_abilities",
+					"alternative_slots": 1,
 					"children": [
 						{
 							"id": "tpXN11kvpjDI4HWnT",
@@ -453,7 +457,10 @@
 									"defaults": [
 										{
 											"type": "skill",
-											"name": "TK Bullet"
+											"name": {
+												"compare": "is",
+												"qualifier": "TK Bullet"
+											}
 										}
 									],
 									"calc": {
@@ -475,13 +482,22 @@
 									"defaults": [
 										{
 											"type": "skill",
-											"name": "TK Bullet",
+											"name": {
+												"compare": "is",
+												"qualifier": "TK Bullet"
+											},
 											"modifier": -2
 										},
 										{
 											"type": "skill",
-											"name": "Flat Edge",
-											"specialization": "TK Bullet"
+											"name": {
+												"compare": "is",
+												"qualifier": "Flat Edge"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "TK Bullet"
+											}
 										}
 									],
 									"calc": {
@@ -504,13 +520,22 @@
 									"defaults": [
 										{
 											"type": "skill",
-											"name": "TK Bullet",
+											"name": {
+												"compare": "is",
+												"qualifier": "TK Bullet"
+											},
 											"modifier": -5
 										},
 										{
 											"type": "skill",
-											"name": "Flat Edge",
-											"specialization": "TK Bullet"
+											"name": {
+												"compare": "is",
+												"qualifier": "Flat Edge"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "TK Bullet"
+											}
 										}
 									],
 									"calc": {
@@ -532,13 +557,22 @@
 									"defaults": [
 										{
 											"type": "skill",
-											"name": "TK Bullet",
+											"name": {
+												"compare": "is",
+												"qualifier": "TK Bullet"
+											},
 											"modifier": -7
 										},
 										{
 											"type": "skill",
-											"name": "Rapid Fire",
-											"specialization": "TK Bullet"
+											"name": {
+												"compare": "is",
+												"qualifier": "Rapid Fire"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "TK Bullet"
+											}
 										}
 									],
 									"calc": {
@@ -560,13 +594,22 @@
 									"defaults": [
 										{
 											"type": "skill",
-											"name": "TK Bullet",
+											"name": {
+												"compare": "is",
+												"qualifier": "TK Bullet"
+											},
 											"modifier": -2
 										},
 										{
 											"type": "skill",
-											"name": "Silencer",
-											"specialization": "TK Bullet"
+											"name": {
+												"compare": "is",
+												"qualifier": "Silencer"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "TK Bullet"
+											}
 										}
 									],
 									"calc": {
@@ -578,6 +621,7 @@
 							"levels": 7,
 							"calc": {
 								"points": 35,
+								"level": 7,
 								"current_level": 7
 							}
 						},
@@ -616,13 +660,22 @@
 										},
 										{
 											"type": "skill",
-											"name": "Innate Attack",
+											"name": {
+												"compare": "is",
+												"qualifier": "Innate Attack"
+											},
 											"modifier": -2
 										},
 										{
 											"type": "skill",
-											"name": "Innate Attack",
-											"specialization": "Gaze"
+											"name": {
+												"compare": "is",
+												"qualifier": "Innate Attack"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Gaze"
+											}
 										}
 									],
 									"calc": {
@@ -634,6 +687,7 @@
 							"levels": 7,
 							"calc": {
 								"points": 35,
+								"level": 7,
 								"current_level": 7
 							}
 						}
@@ -799,7 +853,10 @@
 					"difficulty": "h",
 					"default": {
 						"type": "skill",
-						"name": "TK Bullet",
+						"name": {
+							"compare": "is",
+							"qualifier": "TK Bullet"
+						},
 						"modifier": -7
 					},
 					"limit": 0,

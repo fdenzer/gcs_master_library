@@ -1,4 +1,5 @@
 {
+	"file_type": "character",
 	"version": 5,
 	"id": "AtEPnT4NIFKnvOgdQ",
 	"total_points": 651,
@@ -27,16 +28,185 @@
 			"bottom_margin": "0.25 in",
 			"right_margin": "0.25 in"
 		},
-		"block_layout": [
-			"reactions conditional_modifiers",
-			"melee",
-			"ranged",
-			"traits skills",
-			"spells",
-			"equipment",
-			"other_equipment",
-			"notes"
-		],
+		"layout": {
+			"root": {
+				"type": "column",
+				"weight": 1,
+				"children": [
+					{
+						"type": "row",
+						"weight": 1,
+						"children": [
+							{
+								"type": "block",
+								"key": "portrait",
+								"weight": 1,
+								"square": true
+							},
+							{
+								"type": "column",
+								"weight": 4.3,
+								"children": [
+									{
+										"type": "row",
+										"weight": 1,
+										"children": [
+											{
+												"type": "block",
+												"key": "identity",
+												"weight": 1.6
+											},
+											{
+												"type": "block",
+												"key": "miscellaneous",
+												"weight": 1
+											}
+										]
+									},
+									{
+										"type": "block",
+										"key": "description",
+										"weight": 1
+									}
+								]
+							},
+							{
+								"type": "block",
+								"key": "points",
+								"weight": 1
+							}
+						]
+					},
+					{
+						"type": "row",
+						"weight": 1,
+						"children": [
+							{
+								"type": "column",
+								"weight": 1.5,
+								"children": [
+									{
+										"type": "row",
+										"weight": 1,
+										"children": [
+											{
+												"type": "column",
+												"weight": 1,
+												"children": [
+													{
+														"type": "block",
+														"key": "primary_attributes",
+														"weight": 1
+													},
+													{
+														"type": "block",
+														"key": "damage",
+														"weight": 1
+													}
+												]
+											},
+											{
+												"type": "block",
+												"key": "secondary_attributes",
+												"weight": 1
+											}
+										]
+									},
+									{
+										"type": "block",
+										"key": "point_pools",
+										"weight": 1
+									}
+								]
+							},
+							{
+								"type": "block",
+								"key": "body",
+								"weight": 1
+							},
+							{
+								"type": "column",
+								"weight": 1.6,
+								"children": [
+									{
+										"type": "block",
+										"key": "encumbrance",
+										"weight": 1
+									},
+									{
+										"type": "block",
+										"key": "lifting",
+										"weight": 1
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "row",
+						"weight": 1,
+						"children": [
+							{
+								"type": "block",
+								"key": "reactions",
+								"weight": 1
+							},
+							{
+								"type": "block",
+								"key": "conditional_modifiers",
+								"weight": 1
+							}
+						]
+					},
+					{
+						"type": "block",
+						"key": "melee",
+						"weight": 1
+					},
+					{
+						"type": "block",
+						"key": "ranged",
+						"weight": 1
+					},
+					{
+						"type": "row",
+						"weight": 1,
+						"children": [
+							{
+								"type": "block",
+								"key": "traits",
+								"weight": 1
+							},
+							{
+								"type": "block",
+								"key": "skills",
+								"weight": 1
+							}
+						]
+					},
+					{
+						"type": "block",
+						"key": "spells",
+						"weight": 1
+					},
+					{
+						"type": "block",
+						"key": "equipment",
+						"weight": 1
+					},
+					{
+						"type": "block",
+						"key": "other_equipment",
+						"weight": 1
+					},
+					{
+						"type": "block",
+						"key": "notes",
+						"weight": 1
+					}
+				]
+			}
+		},
 		"attributes": [
 			{
 				"id": "st",
@@ -110,7 +280,7 @@
 			{
 				"id": "taste_smell",
 				"type": "integer",
-				"name": "Taste \u0026 Smell",
+				"name": "Taste & Smell",
 				"base": "$per",
 				"cost_per_point": 2
 			},
@@ -144,8 +314,30 @@
 				"cost_per_point": 3,
 				"thresholds": [
 					{
+						"id": "l_PDNWed8ysuBCE00",
 						"state": "Unconscious",
 						"value": "-$fp",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"limitation": "lifting_only",
+								"attribute": "st",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge",
@@ -153,9 +345,31 @@
 						]
 					},
 					{
+						"id": "lnGyJXTxPzFpaCevh",
 						"state": "Collapse",
 						"value": "0",
 						"explanation": "Roll vs. Will to do anything besides talk or rest; failure causes unconsciousness\nEach FP you lose below 0 also causes 1 HP of injury\nMove, Dodge and ST are halved (B426)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"limitation": "lifting_only",
+								"attribute": "st",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge",
@@ -163,9 +377,31 @@
 						]
 					},
 					{
+						"id": "lE1K7LVTr3eC50ZcI",
 						"state": "Tired",
 						"value": "Math.ceil($fp / 3) - 1",
 						"explanation": "Move, Dodge and ST are halved (B426)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"limitation": "lifting_only",
+								"attribute": "st",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge",
@@ -173,10 +409,12 @@
 						]
 					},
 					{
+						"id": "lLOYFJDD2mBIFomn6",
 						"state": "Tiring",
 						"value": "$fp - 1"
 					},
 					{
+						"id": "l2gUhVdlJ6R-EcBnr",
 						"state": "Rested",
 						"value": "$fp"
 					}
@@ -192,72 +430,179 @@
 				"cost_adj_percent_per_sm": 10,
 				"thresholds": [
 					{
+						"id": "lGVGeemZBRMZmqpby",
 						"state": "Dead",
 						"value": "Math.round(-$hp * 5)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge"
 						]
 					},
 					{
+						"id": "lkIh-uiE2M7E_8Y42",
 						"state": "Dying #4",
 						"value": "Math.round(-$hp * 4)",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-4 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge"
 						]
 					},
 					{
+						"id": "lfYDujbGLDvkrmV70",
 						"state": "Dying #3",
 						"value": "Math.round(-$hp * 3)",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-3 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge"
 						]
 					},
 					{
+						"id": "lDhj4pjKBROnKz_eR",
 						"state": "Dying #2",
 						"value": "Math.round(-$hp * 2)",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-2 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge"
 						]
 					},
 					{
+						"id": "lI0PqKUltrrP_SFKm",
 						"state": "Dying #1",
 						"value": "-$hp",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-1 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge"
 						]
 					},
 					{
+						"id": "lSnTVRTg_HlMgspH7",
 						"state": "Collapse",
 						"value": "0",
 						"explanation": "Roll vs. HT every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge"
 						]
 					},
 					{
+						"id": "lGAy6QfHhi64YtK_6",
 						"state": "Reeling",
 						"value": "Math.ceil($hp / 3) - 1",
 						"explanation": "Move and Dodge are halved (B419)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge"
 						]
 					},
 					{
+						"id": "l2AfiCuZ3XcQiO5-b",
 						"state": "Wounded",
 						"value": "$hp - 1"
 					},
 					{
+						"id": "luEXH2Vy6hDaxuUHl",
 						"state": "Healthy",
 						"value": "$hp"
 					}
@@ -271,6 +616,7 @@
 				"cost_per_point": 3,
 				"thresholds": [
 					{
+						"id": "lI74uWkNRNEJEbKLy",
 						"state": "",
 						"value": "0"
 					}
@@ -469,7 +815,9 @@
 		"modifiers_display": "inline",
 		"notes_display": "inline",
 		"skill_level_adj_display": "tooltip",
-		"show_spell_adj": true
+		"show_spell_adj": true,
+		"buy_percent": 100,
+		"sell_percent": 50
 	},
 	"attributes": [
 		{
@@ -477,6 +825,7 @@
 			"adj": 15,
 			"calc": {
 				"value": 25,
+				"current": 25,
 				"points": 120
 			}
 		},
@@ -485,6 +834,7 @@
 			"adj": 4,
 			"calc": {
 				"value": 14,
+				"current": 14,
 				"points": 80
 			}
 		},
@@ -493,6 +843,7 @@
 			"adj": 2,
 			"calc": {
 				"value": 12,
+				"current": 12,
 				"points": 40
 			}
 		},
@@ -501,6 +852,7 @@
 			"adj": 2,
 			"calc": {
 				"value": 12,
+				"current": 12,
 				"points": 20
 			}
 		},
@@ -509,6 +861,7 @@
 			"adj": 3,
 			"calc": {
 				"value": 15,
+				"current": 15,
 				"points": 15
 			}
 		},
@@ -517,6 +870,7 @@
 			"adj": 0,
 			"calc": {
 				"value": 17,
+				"current": 17,
 				"points": 0
 			}
 		},
@@ -525,6 +879,7 @@
 			"adj": 3,
 			"calc": {
 				"value": 15,
+				"current": 15,
 				"points": 15
 			}
 		},
@@ -533,6 +888,7 @@
 			"adj": 0,
 			"calc": {
 				"value": 15,
+				"current": 15,
 				"points": 0
 			}
 		},
@@ -541,6 +897,7 @@
 			"adj": 0,
 			"calc": {
 				"value": 15,
+				"current": 15,
 				"points": 0
 			}
 		},
@@ -549,6 +906,7 @@
 			"adj": 0,
 			"calc": {
 				"value": 15,
+				"current": 15,
 				"points": 0
 			}
 		},
@@ -557,6 +915,7 @@
 			"adj": 0,
 			"calc": {
 				"value": 15,
+				"current": 15,
 				"points": 0
 			}
 		},
@@ -565,6 +924,7 @@
 			"adj": 0.5,
 			"calc": {
 				"value": 7,
+				"current": 7,
 				"points": 10
 			}
 		},
@@ -573,6 +933,7 @@
 			"adj": 0,
 			"calc": {
 				"value": 7,
+				"current": 7,
 				"points": 0
 			}
 		},
@@ -609,7 +970,7 @@
 			"id": "t02dcYd48k7RCxowp",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
-				"path": "Dungeon Fantasy RPG\\Dungeon Fantasy RPG Traits.adq",
+				"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Traits.adq",
 				"id": "toNPuaGyShnUdglLO"
 			},
 			"name": "Amphibious",
@@ -628,7 +989,7 @@
 			"id": "tSlCP6XTcCFZcNlG_",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
-				"path": "Dungeon Fantasy RPG\\Dungeon Fantasy RPG Traits.adq",
+				"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Traits.adq",
 				"id": "tyOBWjRMOW0CmOrhe"
 			},
 			"name": "Catfall",
@@ -647,7 +1008,7 @@
 			"id": "thgBg9DC2ddKn-6At",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
-				"path": "Dungeon Fantasy RPG\\Dungeon Fantasy RPG Traits.adq",
+				"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Traits.adq",
 				"id": "tCYtcHP6jABdRlOIR"
 			},
 			"name": "Combat Reflexes",
@@ -715,7 +1076,7 @@
 			"id": "tGT-uZSgVaS8lrYBT",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
-				"path": "Dungeon Fantasy RPG\\Dungeon Fantasy RPG Traits.adq",
+				"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Traits.adq",
 				"id": "tTLUzlQqEmPZUttQX"
 			},
 			"name": "Constriction Attack",
@@ -735,7 +1096,7 @@
 			"id": "t_64EYYSD5AYSqRsi",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
-				"path": "Dungeon Fantasy RPG\\Dungeon Fantasy RPG Traits.adq",
+				"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Traits.adq",
 				"id": "t5mBiqmqx4JwBUmk6"
 			},
 			"name": "Damage Resistance",
@@ -864,6 +1225,7 @@
 			"levels": 6,
 			"calc": {
 				"points": 30,
+				"level": 6,
 				"current_level": 6
 			}
 		},
@@ -871,7 +1233,7 @@
 			"id": "tiLW0vvHWyvPZ8uu0",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
-				"path": "Dungeon Fantasy RPG\\Dungeon Fantasy RPG Traits.adq",
+				"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Traits.adq",
 				"id": "t_rC0dpEcOtapPAQu"
 			},
 			"name": "Doesn't Breathe",
@@ -890,7 +1252,7 @@
 			"id": "tLdJsFYF74hMcnGZr",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
-				"path": "Dungeon Fantasy RPG\\Dungeon Fantasy RPG Traits.adq",
+				"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Traits.adq",
 				"id": "t8PoGv7ExZm8-JEDO"
 			},
 			"name": "Doesn't Eat or Drink",
@@ -909,7 +1271,7 @@
 			"id": "tmIgjKi-hgsHpIFMw",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
-				"path": "Dungeon Fantasy RPG\\Dungeon Fantasy RPG Traits.adq",
+				"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Traits.adq",
 				"id": "tURR7jfQSV4AalhYN"
 			},
 			"name": "Doesn't Sleep",
@@ -934,7 +1296,7 @@
 					"id": "tIJL1eskT22q-in6K",
 					"source": {
 						"library": "richardwilkes/gcs_master_library",
-						"path": "Dungeon Fantasy RPG\\Dungeon Fantasy RPG Traits.adq",
+						"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Traits.adq",
 						"id": "t6WJSEA0EzD1VVdjo"
 					},
 					"name": "Energy Reserve (Druidic)",
@@ -951,6 +1313,7 @@
 					"levels": 12,
 					"calc": {
 						"points": 0,
+						"level": 12,
 						"current_level": 0
 					}
 				},
@@ -958,7 +1321,7 @@
 					"id": "t2_KgY9VJ1mRCwzvK",
 					"source": {
 						"library": "richardwilkes/gcs_master_library",
-						"path": "Dungeon Fantasy RPG\\Dungeon Fantasy RPG Traits.adq",
+						"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Traits.adq",
 						"id": "tZnq60cPlYBsS-p5r"
 					},
 					"name": "Energy Reserve (Holy)",
@@ -975,6 +1338,7 @@
 					"levels": 12,
 					"calc": {
 						"points": 0,
+						"level": 12,
 						"current_level": 0
 					}
 				},
@@ -982,7 +1346,7 @@
 					"id": "tm-tHP05OwKf1vUTK",
 					"source": {
 						"library": "richardwilkes/gcs_master_library",
-						"path": "Dungeon Fantasy RPG\\Dungeon Fantasy RPG Traits.adq",
+						"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Traits.adq",
 						"id": "teyHguv6pL9t7slWN"
 					},
 					"name": "Energy Reserve (Magical)",
@@ -999,6 +1363,7 @@
 					"levels": 12,
 					"calc": {
 						"points": 0,
+						"level": 12,
 						"current_level": 0
 					}
 				}
@@ -1011,7 +1376,7 @@
 			"id": "tUa2Cn_Pcx2siTzpn",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
-				"path": "Dungeon Fantasy RPG\\Dungeon Fantasy RPG Traits.adq",
+				"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Traits.adq",
 				"id": "te1euh97nF2XiJJNI"
 			},
 			"name": "Fanaticism (@Group or ideal@)",
@@ -1042,7 +1407,7 @@
 			"id": "tT6eIfD1RbZeYnjzr",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
-				"path": "Dungeon Fantasy RPG\\Dungeon Fantasy RPG Traits.adq",
+				"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Traits.adq",
 				"id": "tc_Qbi7FjKyAHTlbT"
 			},
 			"name": "High Pain Threshold",
@@ -1073,7 +1438,7 @@
 			"id": "tuLhXBk5OAjJO9cbg",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
-				"path": "Dungeon Fantasy RPG\\Dungeon Fantasy RPG Traits.adq",
+				"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Traits.adq",
 				"id": "tx2oV0d0ynnwr0Jbh"
 			},
 			"name": "Immunity",
@@ -1122,7 +1487,7 @@
 			"id": "tmZeTXIt4iYy-smV2",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
-				"path": "Dungeon Fantasy RPG\\Dungeon Fantasy RPG Traits.adq",
+				"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Traits.adq",
 				"id": "tx2oV0d0ynnwr0Jbh"
 			},
 			"name": "Immunity",
@@ -1171,7 +1536,7 @@
 			"id": "tNkHrMfOCTyeq6NsB",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
-				"path": "Dungeon Fantasy RPG\\Dungeon Fantasy RPG Traits.adq",
+				"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Traits.adq",
 				"id": "tx2oV0d0ynnwr0Jbh"
 			},
 			"name": "Immunity",
@@ -1220,7 +1585,7 @@
 			"id": "tl7rGzqsQLO1_X_sS",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
-				"path": "Dungeon Fantasy RPG\\Dungeon Fantasy RPG Traits.adq",
+				"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Traits.adq",
 				"id": "tB9KU5g1HFeJaXNac"
 			},
 			"name": "Indomitable",
@@ -1238,7 +1603,7 @@
 			"id": "tyNFymcZfeP1MeW2M",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
-				"path": "Dungeon Fantasy RPG\\Dungeon Fantasy RPG Traits.adq",
+				"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Traits.adq",
 				"id": "tLRZovt_AUJXetayE"
 			},
 			"name": "Infravision",
@@ -1257,7 +1622,7 @@
 			"id": "t47nE7RjgrD8GWnh1",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
-				"path": "Dungeon Fantasy RPG\\Dungeon Fantasy RPG Traits.adq",
+				"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Traits.adq",
 				"id": "tAL0OyJ7rtkOUXBq0"
 			},
 			"name": "Nictitating Membrane",
@@ -1288,6 +1653,7 @@
 			"levels": 6,
 			"calc": {
 				"points": 6,
+				"level": 6,
 				"current_level": 6
 			}
 		},
@@ -1295,7 +1661,7 @@
 			"id": "t3UHZdWuSwWtyBJcl",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
-				"path": "Dungeon Fantasy RPG\\Dungeon Fantasy RPG Traits.adq",
+				"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Traits.adq",
 				"id": "taCZh7t4rd8arBOMg"
 			},
 			"name": "No Blood",
@@ -1314,7 +1680,7 @@
 			"id": "tqHLZ8YWZoixPTq8q",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
-				"path": "Dungeon Fantasy RPG\\Dungeon Fantasy RPG Traits.adq",
+				"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Traits.adq",
 				"id": "tTVnQKy_EKMV-xd3v"
 			},
 			"name": "No Brain",
@@ -1333,7 +1699,7 @@
 			"id": "tH2TpUNJPKz5x-kS_",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
-				"path": "Dungeon Fantasy RPG\\Dungeon Fantasy RPG Traits.adq",
+				"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Traits.adq",
 				"id": "tylfTeJ5CIhR_l08p"
 			},
 			"name": "No Neck",
@@ -1352,7 +1718,7 @@
 			"id": "tEZn4rd-xgsxNUrO2",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
-				"path": "Dungeon Fantasy RPG\\Dungeon Fantasy RPG Traits.adq",
+				"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Traits.adq",
 				"id": "ttYoCMsTKb1RJ9AhV"
 			},
 			"name": "No Vitals",
@@ -1371,7 +1737,7 @@
 			"id": "tHCQmbRdPKuFntrx5",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
-				"path": "Dungeon Fantasy RPG\\Dungeon Fantasy RPG Traits.adq",
+				"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Traits.adq",
 				"id": "tIx-NRK1SqrXKA_h7"
 			},
 			"name": "Silence",
@@ -1386,6 +1752,7 @@
 			"levels": 4,
 			"calc": {
 				"points": 20,
+				"level": 4,
 				"current_level": 4
 			}
 		},
@@ -1393,7 +1760,7 @@
 			"id": "tamz2oG4lP89MsxCa",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
-				"path": "Dungeon Fantasy RPG\\Dungeon Fantasy RPG Traits.adq",
+				"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Traits.adq",
 				"id": "tsUu56AhddVhdgRqR"
 			},
 			"name": "Single-Minded",
@@ -1417,7 +1784,7 @@
 					"id": "tV-rVvAv3ma44WLjX",
 					"source": {
 						"library": "richardwilkes/gcs_master_library",
-						"path": "Dungeon Fantasy RPG\\Dungeon Fantasy RPG Traits.adq",
+						"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Traits.adq",
 						"id": "t3weAqCq6xLUfAn_-"
 					},
 					"name": "Magery",
@@ -1456,6 +1823,7 @@
 					"levels": 2,
 					"calc": {
 						"points": 0,
+						"level": 2,
 						"current_level": 0
 					}
 				},
@@ -1463,7 +1831,7 @@
 					"id": "t9_Dcfr4_qdbvG1Aq",
 					"source": {
 						"library": "richardwilkes/gcs_master_library",
-						"path": "Dungeon Fantasy RPG\\Dungeon Fantasy RPG Traits.adq",
+						"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Traits.adq",
 						"id": "tPc7j8CFALW01JAzp"
 					},
 					"name": "Power Investiture",
@@ -1491,6 +1859,7 @@
 					"levels": 2,
 					"calc": {
 						"points": 0,
+						"level": 2,
 						"current_level": 0
 					}
 				},
@@ -1498,7 +1867,7 @@
 					"id": "tu4Ph0Qg7mVXGosAd",
 					"source": {
 						"library": "richardwilkes/gcs_master_library",
-						"path": "Dungeon Fantasy RPG\\Dungeon Fantasy RPG Traits.adq",
+						"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Traits.adq",
 						"id": "ts14v1Ux1MukjzGBL"
 					},
 					"name": "Power Investiture (Druidic)",
@@ -1526,6 +1895,7 @@
 					"levels": 2,
 					"calc": {
 						"points": 0,
+						"level": 2,
 						"current_level": 0
 					}
 				}
@@ -1538,7 +1908,7 @@
 			"id": "tIlko0MfpnD4XA4rG",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
-				"path": "Dungeon Fantasy RPG\\Dungeon Fantasy RPG Traits.adq",
+				"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Traits.adq",
 				"id": "tplsmFNNtQQPCrkfQ"
 			},
 			"name": "Temperature Tolerance (Heat)",
@@ -1560,6 +1930,7 @@
 			"levels": 5,
 			"calc": {
 				"points": 5,
+				"level": 5,
 				"current_level": 5
 			}
 		},
@@ -1567,7 +1938,7 @@
 			"id": "tArs3Yk3P9kJoUBXd",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
-				"path": "Dungeon Fantasy RPG\\Dungeon Fantasy RPG Traits.adq",
+				"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Traits.adq",
 				"id": "tHmCDlcIIgJ4x_Cqg"
 			},
 			"name": "Unfazeable",
@@ -1585,7 +1956,7 @@
 			"id": "txnEVDC8thRmZNgxP",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
-				"path": "Dungeon Fantasy RPG\\Dungeon Fantasy RPG Traits.adq",
+				"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Traits.adq",
 				"id": "tGAx9oGZOa1Fdt-Bz"
 			},
 			"name": "Unkillable",
@@ -1635,7 +2006,7 @@
 			"id": "tie3NnC1iORokmMaG",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
-				"path": "Dungeon Fantasy RPG\\Dungeon Fantasy RPG Traits.adq",
+				"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Traits.adq",
 				"id": "teO4C-aF5rYKVDx7v"
 			},
 			"name": "Unliving",
@@ -1659,12 +2030,11 @@
 					"id": "txQ2YU7Z0ovGyVv4p",
 					"source": {
 						"library": "richardwilkes/gcs_master_library",
-						"path": "Dungeon Fantasy RPG\\Dungeon Fantasy RPG Traits.adq",
+						"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Traits.adq",
 						"id": "tcai2fZI6YXeRMpgJ"
 					},
 					"name": "Sharp Teeth",
 					"reference": "DFA43",
-					"local_notes": "Follow-up: 4d toxic, or 2d with a successful HT-3 roll.",
 					"tags": [
 						"Advantage",
 						"Exotic",
@@ -1673,7 +2043,7 @@
 					"base_points": 1,
 					"weapons": [
 						{
-							"id": "wLJpC6JjI5mupupbZ",
+							"id": "wW-i_-lkflRDM2rgw",
 							"sv": 1,
 							"damage": {
 								"type": "cut",
@@ -1681,11 +2051,14 @@
 								"base": "-1"
 							},
 							"usage": "Bite",
-							"reach": "C,1",
+							"reach": "C",
 							"defaults": [
 								{
 									"type": "skill",
-									"name": "Brawling"
+									"name": {
+										"compare": "is",
+										"qualifier": "Brawling"
+									}
 								},
 								{
 									"type": "dx"
@@ -1705,7 +2078,7 @@
 					"id": "t2iYNO8Et0U_bMzF0",
 					"source": {
 						"library": "richardwilkes/gcs_master_library",
-						"path": "Basic Set\\Basic Set Traits.adq",
+						"path": "Basic Set/Basic Set Traits.adq",
 						"id": "ttP5n0OVmbu8o50uI"
 					},
 					"name": "Innate Attack (Toxic)",
@@ -1716,25 +2089,97 @@
 						"Physical"
 					],
 					"replacements": {
-						"Attack Type": "Venom"
+						"Carrier Attack": "Sharp Teeth"
 					},
 					"modifiers": [
 						{
-							"id": "mA1-WbreDyTGEFjmV",
+							"id": "mksvPN6R3QWC6Q0NF",
 							"source": {
 								"library": "richardwilkes/gcs_master_library",
-								"path": "Basic Set\\Basic Set Enhancement Modifiers.adm",
-								"id": "mcXN1MCeZnZB4Jz2e"
+								"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+								"id": "m1nJdcOiKLxg7pXwe"
 							},
-							"name": "Follow-Up",
+							"name": "Follow-Up (@Carrier Attack@)",
 							"reference": "B105,P102"
 						}
 					],
 					"points_per_level": 4,
+					"weapons": [
+						{
+							"id": "wGzUZL8eU-o5WJf87",
+							"sv": 1,
+							"damage": {
+								"type": "tox",
+								"base_leveled": "1d"
+							},
+							"reach": "C",
+							"parry": "0",
+							"defaults": [
+								{
+									"type": "skill",
+									"name": {
+										"compare": "is",
+										"qualifier": "Brawling"
+									}
+								},
+								{
+									"type": "dx"
+								}
+							],
+							"hide": true,
+							"calc": {
+								"level": 16,
+								"damage": "2d+2 tox",
+								"parry": "12"
+							}
+						},
+						{
+							"id": "WJ460c2ec7NNJYzkw",
+							"sv": 1,
+							"damage": {
+								"type": "tox",
+								"base_leveled": "1d"
+							},
+							"accuracy": "3",
+							"range": "10/100",
+							"rate_of_fire": "1",
+							"recoil": "1",
+							"defaults": [
+								{
+									"type": "skill",
+									"name": {
+										"compare": "is",
+										"qualifier": "Innate Attack"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "@Attack Type@"
+									}
+								},
+								{
+									"type": "skill",
+									"name": {
+										"compare": "is",
+										"qualifier": "Innate Attack"
+									},
+									"modifier": -2
+								},
+								{
+									"type": "dx",
+									"modifier": -4
+								}
+							],
+							"calc": {
+								"level": 10,
+								"damage": "2d tox"
+							}
+						}
+					],
 					"can_level": true,
 					"levels": 2,
 					"calc": {
 						"points": 8,
+						"level": 2,
 						"current_level": 2
 					}
 				},
@@ -1742,7 +2187,7 @@
 					"id": "t1FWb6gvHfNPSwsLz",
 					"source": {
 						"library": "richardwilkes/gcs_master_library",
-						"path": "Basic Set\\Basic Set Traits.adq",
+						"path": "Basic Set/Basic Set Traits.adq",
 						"id": "ttP5n0OVmbu8o50uI"
 					},
 					"name": "Innate Attack (Toxic)",
@@ -1753,38 +2198,113 @@
 						"Physical"
 					],
 					"replacements": {
-						"Attack Type": "Venom"
+						"Carrier Attack": "Sharp Teeth"
 					},
 					"modifiers": [
 						{
-							"id": "mfc3TlqfaciX_8mvA",
+							"id": "mGg_HnPZIDO2cL-by",
 							"source": {
 								"library": "richardwilkes/gcs_master_library",
-								"path": "Basic Set\\Basic Set Enhancement Modifiers.adm",
-								"id": "mcXN1MCeZnZB4Jz2e"
+								"path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+								"id": "m1nJdcOiKLxg7pXwe"
 							},
-							"name": "Follow-Up",
+							"name": "Follow-Up (@Carrier Attack@)",
 							"reference": "B105,P102"
 						},
 						{
 							"id": "mCJbAEPkm05qOuiH-",
 							"source": {
 								"library": "richardwilkes/gcs_master_library",
-								"path": "Basic Set\\Basic Set Limitation Modifiers.adm",
+								"path": "Basic Set/Basic Set Limitation Modifiers.adm",
 								"id": "m-F3ACfcl680ioFta"
 							},
 							"name": "Resistible",
 							"reference": "B115,P105",
-							"local_notes": "HT - 3 to resist",
+							"local_notes": "HT<script>self.attachedTo ? signedValue(self.level-6) : \" + (level - 6)\"</script> to resist",
 							"cost_adj": "-5%",
-							"levels": 3
+							"levels": 3,
+							"calc": {
+								"resolved_notes": "HT-3 to resist"
+							}
 						}
 					],
 					"points_per_level": 4,
+					"weapons": [
+						{
+							"id": "wlBw9pXPedRsNi9xb",
+							"sv": 1,
+							"damage": {
+								"type": "tox",
+								"base_leveled": "1d"
+							},
+							"reach": "C",
+							"parry": "0",
+							"defaults": [
+								{
+									"type": "skill",
+									"name": {
+										"compare": "is",
+										"qualifier": "Brawling"
+									}
+								},
+								{
+									"type": "dx"
+								}
+							],
+							"hide": true,
+							"calc": {
+								"level": 16,
+								"damage": "2d+2 tox",
+								"parry": "12"
+							}
+						},
+						{
+							"id": "WNnbGejR1x-Az8JO6",
+							"sv": 1,
+							"damage": {
+								"type": "tox",
+								"base_leveled": "1d"
+							},
+							"accuracy": "3",
+							"range": "10/100",
+							"rate_of_fire": "1",
+							"recoil": "1",
+							"defaults": [
+								{
+									"type": "skill",
+									"name": {
+										"compare": "is",
+										"qualifier": "Innate Attack"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "@Attack Type@"
+									}
+								},
+								{
+									"type": "skill",
+									"name": {
+										"compare": "is",
+										"qualifier": "Innate Attack"
+									},
+									"modifier": -2
+								},
+								{
+									"type": "dx",
+									"modifier": -4
+								}
+							],
+							"calc": {
+								"level": 10,
+								"damage": "2d tox"
+							}
+						}
+					],
 					"can_level": true,
 					"levels": 2,
 					"calc": {
 						"points": 7,
+						"level": 2,
 						"current_level": 2
 					}
 				}
@@ -1797,7 +2317,7 @@
 			"id": "tmvi4uz6vg8XC1Sq8",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
-				"path": "Dungeon Fantasy RPG\\Dungeon Fantasy RPG Traits.adq",
+				"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Traits.adq",
 				"id": "tCtn3c3n_renJtfx8"
 			},
 			"name": "Vermiform",
@@ -1815,7 +2335,7 @@
 			"id": "tcpdOsiJmqVttFCWR",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
-				"path": "Dungeon Fantasy RPG\\Dungeon Fantasy RPG Traits.adq",
+				"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Traits.adq",
 				"id": "t1X50FfQfpVCqamK3"
 			},
 			"name": "Vibration Sense",
@@ -1845,7 +2365,7 @@
 			"id": "sNyQeOxZJPcDtS-3d",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
-				"path": "Dungeon Fantasy RPG\\Dungeon Fantasy RPG Skills.skl",
+				"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Skills.skl",
 				"id": "sUMFlX9EbNGNn31gm"
 			},
 			"name": "Brawling",
@@ -1882,7 +2402,7 @@
 			"id": "sAlyNnHqVvMp6qd3_",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
-				"path": "Dungeon Fantasy RPG\\Dungeon Fantasy RPG Skills.skl",
+				"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Skills.skl",
 				"id": "s_noq8s2p_bxQytbs"
 			},
 			"name": "Climbing",
@@ -1919,7 +2439,7 @@
 			"id": "sHU_ThVtBbUahAwPO",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
-				"path": "Dungeon Fantasy RPG\\Dungeon Fantasy RPG Skills.skl",
+				"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Skills.skl",
 				"id": "sMr2Nh2BPvr-6pRxQ"
 			},
 			"name": "Intimidation",
@@ -1938,7 +2458,10 @@
 				},
 				{
 					"type": "skill",
-					"name": "Acting",
+					"name": {
+						"compare": "is",
+						"qualifier": "Acting"
+					},
 					"modifier": -3
 				}
 			],
@@ -1959,7 +2482,7 @@
 			"id": "sij8HmJ7Qm1ExbyiS",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
-				"path": "Dungeon Fantasy RPG\\Dungeon Fantasy RPG Skills.skl",
+				"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Skills.skl",
 				"id": "stWUM31sKZ3luEMy2"
 			},
 			"name": "Stealth",
@@ -2000,7 +2523,7 @@
 			"id": "sXQ4ofmMD74qLJWAU",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
-				"path": "Dungeon Fantasy RPG\\Dungeon Fantasy RPG Skills.skl",
+				"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Skills.skl",
 				"id": "sK3qkLzqKpXsXZsdn"
 			},
 			"name": "Swimming",
@@ -2035,7 +2558,7 @@
 			"id": "sBuprAzVOFRXjNw8k",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
-				"path": "Dungeon Fantasy RPG\\Dungeon Fantasy RPG Skills.skl",
+				"path": "Dungeon Fantasy RPG/Dungeon Fantasy RPG Skills.skl",
 				"id": "sac4DNizYhFnr5ncu"
 			},
 			"name": "Theology",
@@ -2052,7 +2575,10 @@
 				},
 				{
 					"type": "skill",
-					"name": "Religious Ritual",
+					"name": {
+						"compare": "is",
+						"qualifier": "Religious Ritual"
+					},
 					"modifier": -4
 				}
 			],
@@ -2094,7 +2620,10 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Wrestling"
+							"name": {
+								"compare": "is",
+								"qualifier": "Wrestling"
+							}
 						}
 					],
 					"calc": {
@@ -2173,7 +2702,7 @@
 		}
 	],
 	"created_date": "2025-03-22T12:17:44-05:00",
-	"modified_date": "2025-03-28T08:10:31-05:00",
+	"modified_date": "2026-11-06T19:15:19Z",
 	"calc": {
 		"swing": "5d-1",
 		"thrust": "2d+2",

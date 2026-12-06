@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BQG-ctjEJ9wshn4oZ",
 	"traits": [
@@ -44,6 +45,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -112,6 +114,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -211,6 +214,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -316,6 +320,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 10,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -399,6 +404,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -562,6 +568,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 10,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -643,12 +650,13 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				}
 			],
 			"calc": {
-				"points": 50
+				"points": 10
 			}
 		}
 	],
@@ -665,7 +673,10 @@
 			"defaults": [
 				{
 					"type": "skill",
-					"name": "Merchant",
+					"name": {
+						"compare": "is",
+						"qualifier": "Merchant"
+					},
 					"modifier": -3
 				},
 				{
@@ -704,8 +715,14 @@
 						},
 						{
 							"type": "skill",
-							"name": "Savoir-Faire",
-							"specialization": "Servant",
+							"name": {
+								"compare": "is",
+								"qualifier": "Savoir-Faire"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Servant"
+							},
 							"modifier": -2
 						}
 					],
@@ -729,8 +746,14 @@
 						},
 						{
 							"type": "skill",
-							"name": "Savoir-Faire",
-							"specialization": "High Society",
+							"name": {
+								"compare": "is",
+								"qualifier": "Savoir-Faire"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "High Society"
+							},
 							"modifier": -2
 						}
 					],
@@ -783,7 +806,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Politics",
+							"name": {
+								"compare": "is",
+								"qualifier": "Politics"
+							},
 							"modifier": -6
 						}
 					],
@@ -817,18 +843,30 @@
 						},
 						{
 							"type": "skill",
-							"name": "Finance",
+							"name": {
+								"compare": "is",
+								"qualifier": "Finance"
+							},
 							"modifier": -4
 						},
 						{
 							"type": "skill",
-							"name": "Mathematics",
-							"specialization": "Statistics",
+							"name": {
+								"compare": "is",
+								"qualifier": "Mathematics"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Statistics"
+							},
 							"modifier": -5
 						},
 						{
 							"type": "skill",
-							"name": "Merchant",
+							"name": {
+								"compare": "is",
+								"qualifier": "Merchant"
+							},
 							"modifier": -5
 						}
 					],
@@ -847,8 +885,14 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Geography",
-							"specialization": "@Specialty@",
+							"name": {
+								"compare": "is",
+								"qualifier": "Geography"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "@Specialty@"
+							},
 							"modifier": -3
 						}
 					],
@@ -869,12 +913,18 @@
 						},
 						{
 							"type": "skill",
-							"name": "Biology",
+							"name": {
+								"compare": "is",
+								"qualifier": "Biology"
+							},
 							"modifier": -5
 						},
 						{
 							"type": "skill",
-							"name": "Gardening",
+							"name": {
+								"compare": "is",
+								"qualifier": "Gardening"
+							},
 							"modifier": -3
 						}
 					],
@@ -965,8 +1015,14 @@
 						},
 						{
 							"type": "skill",
-							"name": "Savoir-Faire",
-							"specialization": "High Society",
+							"name": {
+								"compare": "is",
+								"qualifier": "Savoir-Faire"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "High Society"
+							},
 							"modifier": -3
 						}
 					],
@@ -985,17 +1041,26 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Force Sword",
+							"name": {
+								"compare": "is",
+								"qualifier": "Force Sword"
+							},
 							"modifier": -3
 						},
 						{
 							"type": "skill",
-							"name": "Main-Gauche",
+							"name": {
+								"compare": "is",
+								"qualifier": "Main-Gauche"
+							},
 							"modifier": -3
 						},
 						{
 							"type": "skill",
-							"name": "Shortsword",
+							"name": {
+								"compare": "is",
+								"qualifier": "Shortsword"
+							},
 							"modifier": -3
 						},
 						{
@@ -1021,7 +1086,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Diplomacy",
+							"name": {
+								"compare": "is",
+								"qualifier": "Diplomacy"
+							},
 							"modifier": -5
 						}
 					],
@@ -1043,8 +1111,14 @@
 						},
 						{
 							"type": "skill",
-							"name": "Animal Handling",
-							"specialization": "@Specialty@",
+							"name": {
+								"compare": "is",
+								"qualifier": "Animal Handling"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "@Specialty@"
+							},
 							"modifier": -3
 						}
 					],

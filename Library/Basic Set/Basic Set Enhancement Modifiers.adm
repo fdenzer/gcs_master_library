@@ -1,4 +1,5 @@
 {
+	"file_type": "trait_modifier_list",
 	"version": 5,
 	"rows": [
 		{
@@ -6,7 +7,7 @@
 			"name": "Size Modifier and Reach modifiers",
 			"reference": "BX402",
 			"reference_highlight": "Size Modifier and Reach",
-			"local_notes": "Add these to the traits that grant you melee attacks if you're larger than SM+0.\n\n\u003e [!NOTE]\n\u003e The SM+1 Reach Bonus should not be added to traits that give you attacks with reach greater than C (kicks from Natural Attacks and Claws are fine)",
+			"local_notes": "Add these to the traits that grant you melee attacks if you're larger than SM+0.\n\n> [!NOTE]\n> The SM+1 Reach Bonus should not be added to traits that give you attacks with reach greater than C (kicks from Natural Attacks and Claws are fine)",
 			"children": [
 				{
 					"id": "mw_Qgg67cQLZjxM9z",
@@ -208,13 +209,73 @@
 			"id": "m5qUBbGg9xeI4r3J2",
 			"name": "2x Increased 1/2 D Range",
 			"reference": "B106",
-			"cost_adj": "5%"
+			"cost_adj": "5%",
+			"features": [
+				{
+					"type": "weapon_half_damage_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": 100
+				}
+			]
+		},
+		{
+			"id": "m67BP0mtOdGQ8i2sV",
+			"name": "2x Increased Maximum Range",
+			"reference": "B106",
+			"cost_adj": "+5%",
+			"features": [
+				{
+					"type": "weapon_max_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": 100
+				}
+			]
 		},
 		{
 			"id": "mIgewYjuzmPvs7Jx9",
 			"name": "2x Increased Range",
 			"reference": "B106",
-			"cost_adj": "10%"
+			"cost_adj": "10%",
+			"features": [
+				{
+					"type": "weapon_half_damage_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": 100
+				},
+				{
+					"type": "weapon_max_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": 100
+				}
+			]
 		},
 		{
 			"id": "mibbcaZA6iq5s3ETp",
@@ -226,13 +287,73 @@
 			"id": "mQ81Xfa00tiKIE3rq",
 			"name": "5x Increased 1/2 D Range",
 			"reference": "B106",
-			"cost_adj": "10%"
+			"cost_adj": "10%",
+			"features": [
+				{
+					"type": "weapon_half_damage_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": 400
+				}
+			]
+		},
+		{
+			"id": "memmYES3r0GPfLA0R",
+			"name": "5x Increased Maximum Range",
+			"reference": "B106",
+			"cost_adj": "+10%",
+			"features": [
+				{
+					"type": "weapon_max_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": 400
+				}
+			]
 		},
 		{
 			"id": "mZK4bwt1NTuzRaUUs",
 			"name": "5x Increased Range",
 			"reference": "B106",
-			"cost_adj": "20%"
+			"cost_adj": "20%",
+			"features": [
+				{
+					"type": "weapon_half_damage_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": 400
+				},
+				{
+					"type": "weapon_max_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": 400
+				}
+			]
 		},
 		{
 			"id": "mQ7yALf2YtsIN3s3k",
@@ -244,19 +365,125 @@
 			"id": "mBGfUgwdVmDu-JkEa",
 			"name": "10x Increased 1/2 D Range",
 			"reference": "B106",
-			"cost_adj": "15%"
+			"cost_adj": "15%",
+			"features": [
+				{
+					"type": "weapon_half_damage_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": 900
+				}
+			]
+		},
+		{
+			"id": "mCv68Y4HfYDGmDq6C",
+			"name": "10x Increased Maximum Range",
+			"reference": "B106",
+			"cost_adj": "+15%",
+			"features": [
+				{
+					"type": "weapon_max_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": 900
+				}
+			]
 		},
 		{
 			"id": "mpGDFBAfsyxU5j-2Z",
 			"name": "10x Increased Range",
 			"reference": "B106",
-			"cost_adj": "30%"
+			"cost_adj": "30%",
+			"features": [
+				{
+					"type": "weapon_half_damage_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": 900
+				},
+				{
+					"type": "weapon_max_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": 900
+				}
+			]
+		},
+		{
+			"id": "m5y2Xcf9MbjWqT7wv",
+			"name": "20x Increased Maximum Range",
+			"reference": "B106",
+			"cost_adj": "+20%",
+			"features": [
+				{
+					"type": "weapon_max_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": 1900
+				}
+			]
 		},
 		{
 			"id": "mQ_2bajRRS_CtkWAn",
 			"name": "20x Increased Range",
 			"reference": "B106",
-			"cost_adj": "40%"
+			"cost_adj": "40%",
+			"features": [
+				{
+					"type": "weapon_half_damage_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": 1900
+				},
+				{
+					"type": "weapon_max_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": 1900
+				}
+			]
 		},
 		{
 			"id": "m5gGQNcBlZ5FzYfqz",
@@ -265,10 +492,56 @@
 			"cost_adj": "60%"
 		},
 		{
+			"id": "mUXr_mRZtQoonWFZf",
+			"name": "50x Increased Maximum Range",
+			"reference": "B106",
+			"cost_adj": "+25%",
+			"features": [
+				{
+					"type": "weapon_max_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": 4900
+				}
+			]
+		},
+		{
 			"id": "m-AnXjtgyaWQKXuDo",
 			"name": "50x Increased Range",
 			"reference": "B106",
-			"cost_adj": "50%"
+			"cost_adj": "50%",
+			"features": [
+				{
+					"type": "weapon_half_damage_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": 4900
+				},
+				{
+					"type": "weapon_max_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": 4900
+				}
+			]
 		},
 		{
 			"id": "mAGTsEtAWMD2ns712",
@@ -277,10 +550,56 @@
 			"cost_adj": "80%"
 		},
 		{
+			"id": "mc53zVIK8ImwirG9N",
+			"name": "100x Increased Maximum Range",
+			"reference": "B106",
+			"cost_adj": "+30%",
+			"features": [
+				{
+					"type": "weapon_max_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": 9900
+				}
+			]
+		},
+		{
 			"id": "mpImIeHrC-EfHWB2p",
 			"name": "100x Increased Range",
 			"reference": "B106",
-			"cost_adj": "60%"
+			"cost_adj": "60%",
+			"features": [
+				{
+					"type": "weapon_half_damage_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": 9900
+				},
+				{
+					"type": "weapon_max_range_bonus",
+					"percent": true,
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"level": {
+						"compare": "at_least"
+					},
+					"amount": 9900
+				}
+			]
 		},
 		{
 			"id": "m8p4KceOcvYiszehA",
@@ -331,7 +650,7 @@
 			"id": "mbO8GjGu_NuPTLz6e",
 			"name": "Area Effect",
 			"reference": "B102,P100",
-			"local_notes": "\u003cscript\u003eself.attachedTo ? `${2**self.level} yd` : \"2^level\"\u003c/script\u003e radius",
+			"local_notes": "<script>self.attachedTo ? `${2**self.level} yd` : \"2^level\"</script> radius",
 			"cost_adj": "50%",
 			"levels": 1,
 			"calc": {
@@ -342,25 +661,69 @@
 			"id": "mA3P30XALk8RFhXPu",
 			"name": "Armor Divisor (2)",
 			"reference": "B102",
-			"cost_adj": "50%"
+			"cost_adj": "50%",
+			"features": [
+				{
+					"type": "selector_override",
+					"field": "weapon_armor_divisor",
+					"value": "2",
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					}
+				}
+			]
 		},
 		{
 			"id": "mQfaGES8eczw5tTm8",
 			"name": "Armor Divisor (3)",
 			"reference": "B102",
-			"cost_adj": "100%"
+			"cost_adj": "100%",
+			"features": [
+				{
+					"type": "selector_override",
+					"field": "weapon_armor_divisor",
+					"value": "3",
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					}
+				}
+			]
 		},
 		{
 			"id": "mPgo9nVLD1zpboOGa",
 			"name": "Armor Divisor (5)",
 			"reference": "B102",
-			"cost_adj": "150%"
+			"cost_adj": "150%",
+			"features": [
+				{
+					"type": "selector_override",
+					"field": "weapon_armor_divisor",
+					"value": "5",
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					}
+				}
+			]
 		},
 		{
 			"id": "mvK1VHqf6irw2gc9u",
 			"name": "Armor Divisor (10)",
 			"reference": "B102",
-			"cost_adj": "200%"
+			"cost_adj": "200%",
+			"features": [
+				{
+					"type": "selector_override",
+					"field": "weapon_armor_divisor",
+					"value": "10",
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					}
+				}
+			]
 		},
 		{
 			"id": "mszPouI4XpFXHn0RW",
@@ -494,12 +857,10 @@
 			"id": "mcXN1MCeZnZB4Jz2e",
 			"name": "Follow-Up (@Carrier Attack@)",
 			"reference": "B105,P102",
-			"local_notes": "\u003cscript\u003eself.attachedTo ? \"\" : \"1 point per level\"\u003c/script\u003e",
+			"local_notes": "1 point per level",
 			"cost_adj": "1%",
-			"levels": 1,
-			"calc": {
-				"resolved_notes": "1 point per level"
-			}
+			"hide_notes": true,
+			"levels": 1
 		},
 		{
 			"id": "m1nJdcOiKLxg7pXwe",
@@ -664,60 +1025,218 @@
 			"cost_adj": "40%"
 		},
 		{
-			"id": "mSnn3sk1Bm6j6laQ8",
+			"id": "mRrJ1TYFCHe4pAmMC",
 			"name": "Rapid Fire",
 			"reference": "B108,P105",
 			"local_notes": "RoF 2",
-			"cost_adj": "40%"
+			"cost_adj": "40%",
+			"cost_ignores_level": true,
+			"features": [
+				{
+					"type": "weapon_rof_mode_1_shots_bonus",
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"amount": 1
+				}
+			],
+			"hide_notes": true,
+			"levels": 2
 		},
 		{
-			"id": "m6aVS62LA9baoZhA-",
+			"id": "m-ugZzEPxHEn03cxk",
 			"name": "Rapid Fire",
 			"reference": "B108,P105",
 			"local_notes": "RoF 3",
-			"cost_adj": "50%"
+			"cost_adj": "50%",
+			"cost_ignores_level": true,
+			"features": [
+				{
+					"type": "weapon_rof_mode_1_shots_bonus",
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"amount": 2
+				}
+			],
+			"hide_notes": true,
+			"levels": 3
 		},
 		{
-			"id": "mmt5fNJE9id8AS9Vs",
+			"id": "mzmkAZoVw5SNd8tac",
 			"name": "Rapid Fire",
 			"reference": "B108,P105",
-			"local_notes": "RoF @4-7@",
-			"cost_adj": "70%"
+			"local_notes": "RoF 4-7, set level to the chosen RoF",
+			"cost_adj": "70%",
+			"cost_ignores_level": true,
+			"features": [
+				{
+					"type": "weapon_rof_mode_1_shots_bonus",
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"amount": 1,
+					"leveled": true
+				},
+				{
+					"type": "weapon_rof_mode_1_shots_bonus",
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"amount": -1
+				}
+			],
+			"hide_notes": true,
+			"levels": 4
 		},
 		{
-			"id": "m_qWRLVUfM1oOJHfp",
+			"id": "mXqi-2eNVk9V0sJfv",
 			"name": "Rapid Fire",
 			"reference": "B108,P105",
-			"local_notes": "RoF @8-15@",
-			"cost_adj": "100%"
+			"local_notes": "RoF 8-15, set level to the chosen RoF",
+			"cost_adj": "+100%",
+			"cost_ignores_level": true,
+			"features": [
+				{
+					"type": "weapon_rof_mode_1_shots_bonus",
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"amount": 1,
+					"leveled": true
+				},
+				{
+					"type": "weapon_rof_mode_1_shots_bonus",
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"amount": -1
+				}
+			],
+			"hide_notes": true,
+			"levels": 8
 		},
 		{
-			"id": "mvIs2mory8fojYpYC",
+			"id": "m0TWo4Zq2-A7fDqIg",
 			"name": "Rapid Fire",
 			"reference": "B108,P105",
-			"local_notes": "RoF @16-30@",
-			"cost_adj": "150%"
+			"local_notes": "RoF 16-30, set level to the chosen RoF",
+			"cost_adj": "+150%",
+			"cost_ignores_level": true,
+			"features": [
+				{
+					"type": "weapon_rof_mode_1_shots_bonus",
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"amount": 1,
+					"leveled": true
+				},
+				{
+					"type": "weapon_rof_mode_1_shots_bonus",
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"amount": -1
+				}
+			],
+			"hide_notes": true,
+			"levels": 16
 		},
 		{
-			"id": "mPBnhDlBSAQELx4gL",
+			"id": "mErSiUb4pgcm5TSy5",
 			"name": "Rapid Fire",
 			"reference": "B108,P105",
-			"local_notes": "RoF @31-70@",
-			"cost_adj": "200%"
+			"local_notes": "RoF 31-70, set level to the chosen RoF",
+			"cost_adj": "+200%",
+			"cost_ignores_level": true,
+			"features": [
+				{
+					"type": "weapon_rof_mode_1_shots_bonus",
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"amount": 1,
+					"leveled": true
+				},
+				{
+					"type": "weapon_rof_mode_1_shots_bonus",
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"amount": -1
+				}
+			],
+			"hide_notes": true,
+			"levels": 31
 		},
 		{
-			"id": "mylkdCNCbMia4K8i6",
+			"id": "m17cDrqvmfAZ9O289",
 			"name": "Rapid Fire",
 			"reference": "B108,P105",
-			"local_notes": "RoF @71-150@",
-			"cost_adj": "250%"
+			"local_notes": "RoF 71-150, set level to the chosen RoF",
+			"cost_adj": "+250%",
+			"cost_ignores_level": true,
+			"features": [
+				{
+					"type": "weapon_rof_mode_1_shots_bonus",
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"amount": 1,
+					"leveled": true
+				},
+				{
+					"type": "weapon_rof_mode_1_shots_bonus",
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"amount": -1
+				}
+			],
+			"hide_notes": true,
+			"levels": 71
 		},
 		{
-			"id": "mjSbA98V3wr-oBt-e",
+			"id": "mVrXdPBrnPTibZaaD",
 			"name": "Rapid Fire",
 			"reference": "B108,P105",
-			"local_notes": "RoF @151-300@",
-			"cost_adj": "300%"
+			"local_notes": "RoF 151-300, set level to the chosen RoF",
+			"cost_adj": "+300%",
+			"cost_ignores_level": true,
+			"features": [
+				{
+					"type": "weapon_rof_mode_1_shots_bonus",
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"amount": 1,
+					"leveled": true
+				},
+				{
+					"type": "weapon_rof_mode_1_shots_bonus",
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"amount": -1
+				}
+			],
+			"hide_notes": true,
+			"levels": 151
 		},
 		{
 			"id": "mN8uzsyp52XUdqRIb",
@@ -768,12 +1287,10 @@
 			"id": "msnycFZUVspQ77fd7",
 			"name": "Side Effect (@Side Effect Affliction@)",
 			"reference": "B109,P106",
-			"local_notes": "\u003cscript\u003eself.attachedTo ? \"\" : \"Set level to 50, plus 1 per percentage point of Affliction enhancements included (Stunning is the default, at +0%)\"\u003c/script\u003e",
+			"local_notes": "Set level to 50, plus 1 per percentage point of Affliction enhancements included (Stunning is the default, at +0%)",
 			"cost_adj": "1%",
-			"levels": 50,
-			"calc": {
-				"resolved_notes": "Set level to 50, plus 1 per percentage point of Affliction enhancements included (Stunning is the default, at +0%)"
-			}
+			"hide_notes": true,
+			"levels": 50
 		},
 		{
 			"id": "mzUmNTI_isgbeOkEY",
@@ -785,11 +1302,9 @@
 			"id": "md0iavn_lCSnS1Xkf",
 			"name": "Symptoms (@HP Threshold and Effect@)",
 			"reference": "B109",
-			"local_notes": "\u003cscript\u003eself.attachedTo ? \"\" : \"1 point per level\"\u003c/script\u003e",
+			"local_notes": "1 point per level",
 			"cost_adj": "1%",
-			"calc": {
-				"resolved_notes": "1 point per level"
-			}
+			"hide_notes": true
 		},
 		{
 			"id": "mdFYMCDPzqbAuFeAd",

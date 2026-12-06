@@ -1,4 +1,5 @@
 {
+	"file_type": "character",
 	"version": 5,
 	"id": "AZdeBwDFu3N_ZNytv",
 	"total_points": 200,
@@ -35,16 +36,185 @@
 			"bottom_margin": "0.25 in",
 			"right_margin": "0.25 in"
 		},
-		"block_layout": [
-			"reactions conditional_modifiers",
-			"melee",
-			"ranged",
-			"traits skills",
-			"spells",
-			"equipment",
-			"other_equipment",
-			"notes"
-		],
+		"layout": {
+			"root": {
+				"type": "column",
+				"weight": 1,
+				"children": [
+					{
+						"type": "row",
+						"weight": 1,
+						"children": [
+							{
+								"type": "block",
+								"key": "portrait",
+								"weight": 1,
+								"square": true
+							},
+							{
+								"type": "column",
+								"weight": 4.3,
+								"children": [
+									{
+										"type": "row",
+										"weight": 1,
+										"children": [
+											{
+												"type": "block",
+												"key": "identity",
+												"weight": 1.6
+											},
+											{
+												"type": "block",
+												"key": "miscellaneous",
+												"weight": 1
+											}
+										]
+									},
+									{
+										"type": "block",
+										"key": "description",
+										"weight": 1
+									}
+								]
+							},
+							{
+								"type": "block",
+								"key": "points",
+								"weight": 1
+							}
+						]
+					},
+					{
+						"type": "row",
+						"weight": 1,
+						"children": [
+							{
+								"type": "column",
+								"weight": 1.5,
+								"children": [
+									{
+										"type": "row",
+										"weight": 1,
+										"children": [
+											{
+												"type": "column",
+												"weight": 1,
+												"children": [
+													{
+														"type": "block",
+														"key": "primary_attributes",
+														"weight": 1
+													},
+													{
+														"type": "block",
+														"key": "damage",
+														"weight": 1
+													}
+												]
+											},
+											{
+												"type": "block",
+												"key": "secondary_attributes",
+												"weight": 1
+											}
+										]
+									},
+									{
+										"type": "block",
+										"key": "point_pools",
+										"weight": 1
+									}
+								]
+							},
+							{
+								"type": "block",
+								"key": "body",
+								"weight": 1
+							},
+							{
+								"type": "column",
+								"weight": 1.6,
+								"children": [
+									{
+										"type": "block",
+										"key": "encumbrance",
+										"weight": 1
+									},
+									{
+										"type": "block",
+										"key": "lifting",
+										"weight": 1
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "row",
+						"weight": 1,
+						"children": [
+							{
+								"type": "block",
+								"key": "reactions",
+								"weight": 1
+							},
+							{
+								"type": "block",
+								"key": "conditional_modifiers",
+								"weight": 1
+							}
+						]
+					},
+					{
+						"type": "block",
+						"key": "melee",
+						"weight": 1
+					},
+					{
+						"type": "block",
+						"key": "ranged",
+						"weight": 1
+					},
+					{
+						"type": "row",
+						"weight": 1,
+						"children": [
+							{
+								"type": "block",
+								"key": "traits",
+								"weight": 1
+							},
+							{
+								"type": "block",
+								"key": "skills",
+								"weight": 1
+							}
+						]
+					},
+					{
+						"type": "block",
+						"key": "spells",
+						"weight": 1
+					},
+					{
+						"type": "block",
+						"key": "equipment",
+						"weight": 1
+					},
+					{
+						"type": "block",
+						"key": "other_equipment",
+						"weight": 1
+					},
+					{
+						"type": "block",
+						"key": "notes",
+						"weight": 1
+					}
+				]
+			}
+		},
 		"attributes": [
 			{
 				"id": "st",
@@ -118,7 +288,7 @@
 			{
 				"id": "taste_smell",
 				"type": "integer",
-				"name": "Taste \u0026 Smell",
+				"name": "Taste & Smell",
 				"base": "$per",
 				"cost_per_point": 2
 			},
@@ -152,8 +322,30 @@
 				"cost_per_point": 3,
 				"thresholds": [
 					{
+						"id": "lGd8gJ5rpJxcWN2NP",
 						"state": "Unconscious",
 						"value": "-$fp",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"limitation": "lifting_only",
+								"attribute": "st",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge",
@@ -161,9 +353,31 @@
 						]
 					},
 					{
+						"id": "lg0-0mKfxu0W2DiiD",
 						"state": "Collapse",
 						"value": "0",
 						"explanation": "Roll vs. Will to do anything besides talk or rest; failure causes unconsciousness\nEach FP you lose below 0 also causes 1 HP of injury\nMove, Dodge and ST are halved (B426)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"limitation": "lifting_only",
+								"attribute": "st",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge",
@@ -171,9 +385,31 @@
 						]
 					},
 					{
+						"id": "ldw-T-b43qi46VW2l",
 						"state": "Tired",
 						"value": "Math.ceil($fp / 3) - 1",
 						"explanation": "Move, Dodge and ST are halved (B426)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"limitation": "lifting_only",
+								"attribute": "st",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge",
@@ -181,10 +417,12 @@
 						]
 					},
 					{
+						"id": "lVqOj_1VJDnxxMHT6",
 						"state": "Tiring",
 						"value": "$fp - 1"
 					},
 					{
+						"id": "l7S56hM7PRHYUzWyi",
 						"state": "Rested",
 						"value": "$fp"
 					}
@@ -200,72 +438,179 @@
 				"cost_adj_percent_per_sm": 10,
 				"thresholds": [
 					{
+						"id": "lO_53bgupJN5ss6CQ",
 						"state": "Dead",
 						"value": "Math.round(-$hp * 5)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge"
 						]
 					},
 					{
+						"id": "lzfHmXb7K5lnBVvnQ",
 						"state": "Dying #4",
 						"value": "Math.round(-$hp * 4)",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-4 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge"
 						]
 					},
 					{
+						"id": "lwxbZ2Q8w4loZR6Nl",
 						"state": "Dying #3",
 						"value": "Math.round(-$hp * 3)",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-3 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge"
 						]
 					},
 					{
+						"id": "lyrLhdstu8_RqzEMh",
 						"state": "Dying #2",
 						"value": "Math.round(-$hp * 2)",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-2 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge"
 						]
 					},
 					{
+						"id": "ljNmu6XSLGzorIfQ-",
 						"state": "Dying #1",
 						"value": "-$hp",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-1 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge"
 						]
 					},
 					{
+						"id": "l1lHK57XPmNRetEJA",
 						"state": "Collapse",
 						"value": "0",
 						"explanation": "Roll vs. HT every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge"
 						]
 					},
 					{
+						"id": "lPTUuQJQrCCrysxiw",
 						"state": "Reeling",
 						"value": "Math.ceil($hp / 3) - 1",
 						"explanation": "Move and Dodge are halved (B419)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge"
 						]
 					},
 					{
+						"id": "lfX9iT4am_QgTP-ur",
 						"state": "Wounded",
 						"value": "$hp - 1"
 					},
 					{
+						"id": "lILnvFMaOaKCFqWYv",
 						"state": "Healthy",
 						"value": "$hp"
 					}
@@ -464,7 +809,9 @@
 		"modifiers_display": "inline",
 		"notes_display": "inline",
 		"skill_level_adj_display": "tooltip",
-		"show_spell_adj": true
+		"show_spell_adj": true,
+		"buy_percent": 100,
+		"sell_percent": 50
 	},
 	"attributes": [
 		{
@@ -472,6 +819,7 @@
 			"adj": -1,
 			"calc": {
 				"value": 9,
+				"current": 9,
 				"points": -10
 			}
 		},
@@ -480,6 +828,7 @@
 			"adj": 0,
 			"calc": {
 				"value": 10,
+				"current": 10,
 				"points": 0
 			}
 		},
@@ -488,6 +837,7 @@
 			"adj": 6,
 			"calc": {
 				"value": 16,
+				"current": 16,
 				"points": 120
 			}
 		},
@@ -496,6 +846,7 @@
 			"adj": 1,
 			"calc": {
 				"value": 11,
+				"current": 11,
 				"points": 10
 			}
 		},
@@ -504,6 +855,7 @@
 			"adj": 1,
 			"calc": {
 				"value": 17,
+				"current": 17,
 				"points": 5
 			}
 		},
@@ -512,6 +864,7 @@
 			"adj": 0,
 			"calc": {
 				"value": 17,
+				"current": 17,
 				"points": 0
 			}
 		},
@@ -520,6 +873,7 @@
 			"adj": -1,
 			"calc": {
 				"value": 15,
+				"current": 15,
 				"points": -5
 			}
 		},
@@ -528,6 +882,7 @@
 			"adj": 0,
 			"calc": {
 				"value": 15,
+				"current": 15,
 				"points": 0
 			}
 		},
@@ -536,6 +891,7 @@
 			"adj": 0,
 			"calc": {
 				"value": 15,
+				"current": 15,
 				"points": 0
 			}
 		},
@@ -544,6 +900,7 @@
 			"adj": 0,
 			"calc": {
 				"value": 15,
+				"current": 15,
 				"points": 0
 			}
 		},
@@ -552,6 +909,7 @@
 			"adj": 0,
 			"calc": {
 				"value": 15,
+				"current": 15,
 				"points": 0
 			}
 		},
@@ -560,6 +918,7 @@
 			"adj": -0.25,
 			"calc": {
 				"value": 5,
+				"current": 5,
 				"points": -5
 			}
 		},
@@ -568,6 +927,7 @@
 			"adj": 0,
 			"calc": {
 				"value": 5,
+				"current": 5,
 				"points": 0
 			}
 		},
@@ -612,7 +972,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Brawling"
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							}
 						}
 					],
 					"calc": {
@@ -637,15 +1000,24 @@
 						},
 						{
 							"type": "skill",
-							"name": "Boxing"
+							"name": {
+								"compare": "is",
+								"qualifier": "Boxing"
+							}
 						},
 						{
 							"type": "skill",
-							"name": "Brawling"
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							}
 						},
 						{
 							"type": "skill",
-							"name": "Karate"
+							"name": {
+								"compare": "is",
+								"qualifier": "Karate"
+							}
 						}
 					],
 					"calc": {
@@ -670,16 +1042,25 @@
 						},
 						{
 							"type": "skill",
-							"name": "Brawling",
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							},
 							"modifier": -2
 						},
 						{
 							"type": "skill",
-							"name": "Kicking"
+							"name": {
+								"compare": "is",
+								"qualifier": "Kicking"
+							}
 						},
 						{
 							"type": "skill",
-							"name": "Karate",
+							"name": {
+								"compare": "is",
+								"qualifier": "Karate"
+							},
 							"modifier": -2
 						}
 					],
@@ -721,11 +1102,17 @@
 			"levels": 3,
 			"calc": {
 				"points": 15,
+				"level": 3,
 				"current_level": 3
 			}
 		},
 		{
 			"id": "tg8pG9ktbTVktOQfs",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Traits.adq",
+				"id": "t2aNupoayCBTTx_I3"
+			},
 			"name": "Ritual Magery",
 			"reference": "B66",
 			"tags": [
@@ -800,7 +1187,7 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "thaumatology"
+						"qualifier": "Ritual Magic College"
 					},
 					"amount": 1,
 					"per_level": true
@@ -810,7 +1197,17 @@
 					"selection_type": "skills_with_name",
 					"name": {
 						"compare": "is",
-						"qualifier": "ritual magic"
+						"qualifier": "Thaumatology"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "skill_bonus",
+					"selection_type": "skills_with_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Ritual Magic"
 					},
 					"amount": 1,
 					"per_level": true
@@ -820,6 +1217,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 15,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -837,6 +1235,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 1,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -1018,6 +1417,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 10,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -1057,6 +1457,7 @@
 			"levels": 1,
 			"calc": {
 				"points": -5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -1746,13 +2147,22 @@
 				},
 				{
 					"type": "skill",
-					"name": "Paleontology",
-					"specialization": "Paleoanthropology",
+					"name": {
+						"compare": "is",
+						"qualifier": "Paleontology"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Paleoanthropology"
+					},
 					"modifier": -2
 				},
 				{
 					"type": "skill",
-					"name": "Sociology",
+					"name": {
+						"compare": "is",
+						"qualifier": "Sociology"
+					},
 					"modifier": -3
 				}
 			],
@@ -1786,7 +2196,10 @@
 				},
 				{
 					"type": "skill",
-					"name": "Naturalist",
+					"name": {
+						"compare": "is",
+						"qualifier": "Naturalist"
+					},
 					"modifier": -6
 				}
 			],
@@ -1821,7 +2234,10 @@
 				},
 				{
 					"type": "skill",
-					"name": "Psychology",
+					"name": {
+						"compare": "is",
+						"qualifier": "Psychology"
+					},
 					"modifier": -4
 				}
 			],
@@ -1856,19 +2272,31 @@
 				},
 				{
 					"type": "skill",
-					"name": "Body Language",
+					"name": {
+						"compare": "is",
+						"qualifier": "Body Language"
+					},
 					"modifier": -4
 				},
 				{
 					"type": "skill",
-					"name": "Psychology",
+					"name": {
+						"compare": "is",
+						"qualifier": "Psychology"
+					},
 					"modifier": -4
 				}
 			],
 			"points": 2,
 			"defaulted_from": {
 				"type": "skill",
-				"name": "Psychology",
+				"name": {
+					"compare": "is",
+					"qualifier": "Psychology"
+				},
+				"specialization": {
+					"compare": "is"
+				},
 				"modifier": -4,
 				"level": 10,
 				"adjusted_level": 10,
@@ -1894,17 +2322,26 @@
 				},
 				{
 					"type": "skill",
-					"name": "First Aid",
+					"name": {
+						"compare": "is",
+						"qualifier": "First Aid"
+					},
 					"modifier": -8
 				},
 				{
 					"type": "skill",
-					"name": "Physician",
+					"name": {
+						"compare": "is",
+						"qualifier": "Physician"
+					},
 					"modifier": -4
 				},
 				{
 					"type": "skill",
-					"name": "Veterinary",
+					"name": {
+						"compare": "is",
+						"qualifier": "Veterinary"
+					},
 					"modifier": -5
 				}
 			],
@@ -1965,25 +2402,40 @@
 				},
 				{
 					"type": "skill",
-					"name": "Religious Ritual",
+					"name": {
+						"compare": "is",
+						"qualifier": "Religious Ritual"
+					},
 					"modifier": -3
 				},
 				{
 					"type": "skill",
-					"name": "Ritual Magic",
+					"name": {
+						"compare": "is",
+						"qualifier": "Ritual Magic"
+					},
 					"modifier": -3
 				},
 				{
 					"type": "skill",
-					"name": "Theology",
+					"name": {
+						"compare": "is",
+						"qualifier": "Theology"
+					},
 					"modifier": -3
 				}
 			],
 			"points": 1,
 			"defaulted_from": {
 				"type": "skill",
-				"name": "Ritual Magic",
-				"specialization": "Hermetic",
+				"name": {
+					"compare": "is",
+					"qualifier": "Ritual Magic"
+				},
+				"specialization": {
+					"compare": "is",
+					"qualifier": "Hermetic"
+				},
 				"modifier": -3,
 				"level": 13,
 				"adjusted_level": 13,
@@ -2028,22 +2480,37 @@
 				},
 				{
 					"type": "skill",
-					"name": "Esoteric Medicine"
+					"name": {
+						"compare": "is",
+						"qualifier": "Esoteric Medicine"
+					}
 				},
 				{
 					"type": "skill",
-					"name": "Physician"
+					"name": {
+						"compare": "is",
+						"qualifier": "Physician"
+					}
 				},
 				{
 					"type": "skill",
-					"name": "Veterinary",
+					"name": {
+						"compare": "is",
+						"qualifier": "Veterinary"
+					},
 					"modifier": -4
 				}
 			],
 			"tech_level": "7",
 			"defaulted_from": {
 				"type": "skill",
-				"name": "Physician",
+				"name": {
+					"compare": "is",
+					"qualifier": "Physician"
+				},
+				"specialization": {
+					"compare": "is"
+				},
 				"level": 14,
 				"adjusted_level": 14,
 				"points": -14
@@ -2068,7 +2535,10 @@
 				},
 				{
 					"type": "skill",
-					"name": "Criminology",
+					"name": {
+						"compare": "is",
+						"qualifier": "Criminology"
+					},
 					"modifier": -4
 				}
 			],
@@ -2076,7 +2546,13 @@
 			"points": 1,
 			"defaulted_from": {
 				"type": "skill",
-				"name": "Criminology",
+				"name": {
+					"compare": "is",
+					"qualifier": "Criminology"
+				},
+				"specialization": {
+					"compare": "is"
+				},
 				"modifier": -4,
 				"level": 12,
 				"adjusted_level": 12,
@@ -2105,56 +2581,110 @@
 				},
 				{
 					"type": "skill",
-					"name": "Guns",
-					"specialization": "Grenade Launcher",
+					"name": {
+						"compare": "is",
+						"qualifier": "Guns"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Grenade Launcher"
+					},
 					"modifier": -4
 				},
 				{
 					"type": "skill",
-					"name": "Guns",
-					"specialization": "Gyroc",
+					"name": {
+						"compare": "is",
+						"qualifier": "Guns"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Gyroc"
+					},
 					"modifier": -4
 				},
 				{
 					"type": "skill",
-					"name": "Guns",
-					"specialization": "Light Anti-Armor Weapon",
+					"name": {
+						"compare": "is",
+						"qualifier": "Guns"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Light Anti-Armor Weapon"
+					},
 					"modifier": -4
 				},
 				{
 					"type": "skill",
-					"name": "Guns",
-					"specialization": "Light Machine Gun",
+					"name": {
+						"compare": "is",
+						"qualifier": "Guns"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Light Machine Gun"
+					},
 					"modifier": -2
 				},
 				{
 					"type": "skill",
-					"name": "Guns",
-					"specialization": "Musket",
+					"name": {
+						"compare": "is",
+						"qualifier": "Guns"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Musket"
+					},
 					"modifier": -2
 				},
 				{
 					"type": "skill",
-					"name": "Beam Weapons",
-					"specialization": "Pistol",
+					"name": {
+						"compare": "is",
+						"qualifier": "Beam Weapons"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Pistol"
+					},
 					"modifier": -4
 				},
 				{
 					"type": "skill",
-					"name": "Guns",
-					"specialization": "Rifle",
+					"name": {
+						"compare": "is",
+						"qualifier": "Guns"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Rifle"
+					},
 					"modifier": -2
 				},
 				{
 					"type": "skill",
-					"name": "Guns",
-					"specialization": "Shotgun",
+					"name": {
+						"compare": "is",
+						"qualifier": "Guns"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Shotgun"
+					},
 					"modifier": -2
 				},
 				{
 					"type": "skill",
-					"name": "Guns",
-					"specialization": "Submachine Gun",
+					"name": {
+						"compare": "is",
+						"qualifier": "Guns"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Submachine Gun"
+					},
 					"modifier": -2
 				}
 			],
@@ -2290,12 +2820,18 @@
 				},
 				{
 					"type": "skill",
-					"name": "Chemistry",
+					"name": {
+						"compare": "is",
+						"qualifier": "Chemistry"
+					},
 					"modifier": -5
 				},
 				{
 					"type": "skill",
-					"name": "Physician",
+					"name": {
+						"compare": "is",
+						"qualifier": "Physician"
+					},
 					"modifier": -5
 				}
 			],
@@ -2328,12 +2864,18 @@
 				},
 				{
 					"type": "skill",
-					"name": "First Aid",
+					"name": {
+						"compare": "is",
+						"qualifier": "First Aid"
+					},
 					"modifier": -11
 				},
 				{
 					"type": "skill",
-					"name": "Veterinary",
+					"name": {
+						"compare": "is",
+						"qualifier": "Veterinary"
+					},
 					"modifier": -5
 				}
 			],
@@ -2367,7 +2909,10 @@
 				},
 				{
 					"type": "skill",
-					"name": "Sociology",
+					"name": {
+						"compare": "is",
+						"qualifier": "Sociology"
+					},
 					"modifier": -4
 				}
 			],
@@ -2401,17 +2946,26 @@
 				},
 				{
 					"type": "skill",
-					"name": "Acting",
+					"name": {
+						"compare": "is",
+						"qualifier": "Acting"
+					},
 					"modifier": -5
 				},
 				{
 					"type": "skill",
-					"name": "Performance",
+					"name": {
+						"compare": "is",
+						"qualifier": "Performance"
+					},
 					"modifier": -2
 				},
 				{
 					"type": "skill",
-					"name": "Politics",
+					"name": {
+						"compare": "is",
+						"qualifier": "Politics"
+					},
 					"modifier": -5
 				}
 			],
@@ -2444,7 +2998,10 @@
 				},
 				{
 					"type": "skill",
-					"name": "Writing",
+					"name": {
+						"compare": "is",
+						"qualifier": "Writing"
+					},
 					"modifier": -3
 				}
 			],
@@ -2522,7 +3079,13 @@
 			"points": 4,
 			"defaulted_from": {
 				"type": "skill",
-				"name": "Writing",
+				"name": {
+					"compare": "is",
+					"qualifier": "Writing"
+				},
+				"specialization": {
+					"compare": "is"
+				},
 				"modifier": -3,
 				"level": 12,
 				"adjusted_level": 12,
@@ -2546,7 +3109,10 @@
 			"defaults": [
 				{
 					"type": "skill",
-					"name": "Ritual Magic",
+					"name": {
+						"compare": "is",
+						"qualifier": "Ritual Magic"
+					},
 					"modifier": -6
 				}
 			],
@@ -2675,8 +3241,14 @@
 				},
 				{
 					"type": "skill",
-					"name": "Religious Ritual",
-					"specialization": "Satanism",
+					"name": {
+						"compare": "is",
+						"qualifier": "Religious Ritual"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Satanism"
+					},
 					"modifier": -4
 				}
 			],
@@ -2728,32 +3300,242 @@
 			"children": [
 				{
 					"id": "sgSuMjAqQSHz2KbSm",
-					"name": "Path of Communication and Empathy",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Skills.skl",
+						"id": "sI_NfZOq4jCXMBCTM"
+					},
+					"name": "Ritual Magic College",
+					"reference": "B242,  M200",
+					"reference_highlight": "Ritual Magic",
+					"local_notes": "AKA \"College of @College@\" or \"Path of @College@\"",
+					"tags": [
+						"Magical",
+						"Occult"
+					],
+					"replacements": {
+						"College": "Communication & Empathy",
+						"Core Skill": "Ritual Magic",
+						"Specialty": "Hermetic"
+					},
+					"specialization": "@College@",
 					"difficulty": "iq/vh",
+					"defaults": [
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "@Core Skill@"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "@Specialty@"
+							},
+							"modifier": -6
+						}
+					],
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "skill_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "@Core Skill@"
+								},
+								"specialization": {
+									"compare": "is",
+									"qualifier": "@Specialty@"
+								}
+							},
+							{
+								"type": "script_prereq",
+								"script": "(entity.exists && entity.skillLevel(\"@Core Skill@\", \"@Specialty@\") < self.level) ? \"Skill cannot exceed @Core Skill@ (@Specialty@)\" : \"\""
+							}
+						]
+					},
 					"points": 4,
+					"defaulted_from": {
+						"type": "skill",
+						"name": {
+							"compare": "is",
+							"qualifier": "Ritual Magic"
+						},
+						"specialization": {
+							"compare": "is",
+							"qualifier": "Hermetic"
+						},
+						"modifier": -6,
+						"level": 10,
+						"adjusted_level": 10,
+						"points": -10
+					},
 					"calc": {
-						"level": 15,
-						"rsl": "IQ-1"
+						"level": 16,
+						"rsl": "IQ+0",
+						"resolved_notes": "AKA \"College of Communication & Empathy\" or \"Path of Communication & Empathy\""
 					}
 				},
 				{
 					"id": "svbjfs4J8SCzhgkmu",
-					"name": "Path of Gate",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Skills.skl",
+						"id": "sI_NfZOq4jCXMBCTM"
+					},
+					"name": "Ritual Magic College",
+					"reference": "B242,  M200",
+					"reference_highlight": "Ritual Magic",
+					"local_notes": "AKA \"College of @College@\" or \"Path of @College@\"",
+					"tags": [
+						"Magical",
+						"Occult"
+					],
+					"replacements": {
+						"College": "Gate",
+						"Core Skill": "Ritual Magic",
+						"Specialty": "Hermetic"
+					},
+					"specialization": "@College@",
 					"difficulty": "iq/vh",
+					"defaults": [
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "@Core Skill@"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "@Specialty@"
+							},
+							"modifier": -6
+						}
+					],
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "skill_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "@Core Skill@"
+								},
+								"specialization": {
+									"compare": "is",
+									"qualifier": "@Specialty@"
+								}
+							},
+							{
+								"type": "script_prereq",
+								"script": "(entity.exists && entity.skillLevel(\"@Core Skill@\", \"@Specialty@\") < self.level) ? \"Skill cannot exceed @Core Skill@ (@Specialty@)\" : \"\""
+							}
+						]
+					},
 					"points": 8,
+					"defaulted_from": {
+						"type": "skill",
+						"name": {
+							"compare": "is",
+							"qualifier": "Ritual Magic"
+						},
+						"specialization": {
+							"compare": "is",
+							"qualifier": "Hermetic"
+						},
+						"modifier": -6,
+						"level": 10,
+						"adjusted_level": 10,
+						"points": -10
+					},
 					"calc": {
-						"level": 16,
-						"rsl": "IQ+0"
+						"level": 17,
+						"rsl": "IQ+1",
+						"resolved_notes": "AKA \"College of Gate\" or \"Path of Gate\""
 					}
 				},
 				{
 					"id": "s5Lj0LZR3GnZ_VFy4",
-					"name": "Path of Necromancy",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Skills.skl",
+						"id": "sI_NfZOq4jCXMBCTM"
+					},
+					"name": "Ritual Magic College",
+					"reference": "B242,  M200",
+					"reference_highlight": "Ritual Magic",
+					"local_notes": "AKA \"College of @College@\" or \"Path of @College@\"",
+					"tags": [
+						"Magical",
+						"Occult"
+					],
+					"replacements": {
+						"College": "Necromancy",
+						"Core Skill": "Ritual Magic",
+						"Specialty": "Hermetic"
+					},
+					"specialization": "@College@",
 					"difficulty": "iq/vh",
+					"defaults": [
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "@Core Skill@"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "@Specialty@"
+							},
+							"modifier": -6
+						}
+					],
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "skill_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "@Core Skill@"
+								},
+								"specialization": {
+									"compare": "is",
+									"qualifier": "@Specialty@"
+								}
+							},
+							{
+								"type": "script_prereq",
+								"script": "(entity.exists && entity.skillLevel(\"@Core Skill@\", \"@Specialty@\") < self.level) ? \"Skill cannot exceed @Core Skill@ (@Specialty@)\" : \"\""
+							}
+						]
+					},
 					"points": 1,
+					"defaulted_from": {
+						"type": "skill",
+						"name": {
+							"compare": "is",
+							"qualifier": "Ritual Magic"
+						},
+						"specialization": {
+							"compare": "is",
+							"qualifier": "Hermetic"
+						},
+						"modifier": -6,
+						"level": 10,
+						"adjusted_level": 10,
+						"points": -10
+					},
 					"calc": {
-						"level": 13,
-						"rsl": "IQ-3"
+						"level": 14,
+						"rsl": "IQ-2",
+						"resolved_notes": "AKA \"College of Necromancy\" or \"Path of Necromancy\""
 					}
 				}
 			]
@@ -2762,6 +3544,11 @@
 	"spells": [
 		{
 			"id": "ronRnA7wBMYxMlEsl",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Magic/Ritual Magic Spells.spl",
+				"id": "r23xXtIHIfcUDgl3H"
+			},
 			"name": "Banish",
 			"reference": "M156",
 			"tags": [
@@ -2778,16 +3565,21 @@
 			"maintenance_cost": "-",
 			"casting_time": "5 sec",
 			"duration": "Permanent",
-			"base_skill": "Ritual Magic",
+			"base_skill": "Ritual Magic College",
 			"prereq_count": 11,
 			"points": 6,
 			"calc": {
-				"level": 5,
-				"rsl": "-12"
+				"level": 8,
+				"rsl": "-6"
 			}
 		},
 		{
 			"id": "rusQq9qdYGAijOGYb",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Magic/Ritual Magic Spells.spl",
+				"id": "rsDbdPLUg1mn2Afnz"
+			},
 			"name": "Planar Summons (@Plane@)",
 			"reference": "M82",
 			"tags": [
@@ -2804,16 +3596,21 @@
 			"maintenance_cost": "-",
 			"casting_time": "5 min",
 			"duration": "1 hr",
-			"base_skill": "Ritual Magic",
+			"base_skill": "Ritual Magic College",
 			"prereq_count": 11,
 			"points": 5,
 			"calc": {
-				"level": 4,
-				"rsl": "-13"
+				"level": 10,
+				"rsl": "-7"
 			}
 		},
 		{
 			"id": "r9HF9fpnn1ZmYvJyB",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Magic/Ritual Magic Spells.spl",
+				"id": "rtHAP3-uFU-uWvorq"
+			},
 			"name": "Plane Shift (@Plane@)",
 			"reference": "M83",
 			"tags": [
@@ -2830,25 +3627,30 @@
 			"maintenance_cost": "-",
 			"casting_time": "5 sec",
 			"duration": "Instant",
-			"base_skill": "Ritual Magic",
+			"base_skill": "Ritual Magic College",
 			"prereq_count": 12,
 			"points": 6,
 			"calc": {
-				"level": 4,
-				"rsl": "-13"
+				"level": 10,
+				"rsl": "-7"
 			}
 		},
 		{
 			"id": "rUyCP3ogxPS4O0_3D",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Magic/Ritual Magic Spells.spl",
+				"id": "rJU5QX798IMkYXJQ4"
+			},
 			"name": "Sense Emotion",
 			"reference": "M45",
 			"tags": [
-				"Communication \u0026 Empathy",
+				"Communication & Empathy",
 				"Ritual Magic"
 			],
 			"difficulty": "h",
 			"college": [
-				"Communication \u0026 Empathy"
+				"Communication & Empathy"
 			],
 			"power_source": "Arcane",
 			"spell_class": "Regular",
@@ -2856,16 +3658,21 @@
 			"maintenance_cost": "-",
 			"casting_time": "1 sec",
 			"duration": "Instant",
-			"base_skill": "Ritual Magic",
+			"base_skill": "Ritual Magic College",
 			"prereq_count": 1,
 			"points": 2,
 			"calc": {
-				"level": 11,
-				"rsl": "-6"
+				"level": 16,
+				"rsl": "+0"
 			}
 		},
 		{
 			"id": "rPoiyyduReIPte_O4",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Magic/Ritual Magic Spells.spl",
+				"id": "rfqo5eLiKRkPQAiIv"
+			},
 			"name": "Sense Spirit",
 			"reference": "M149",
 			"tags": [
@@ -2882,25 +3689,30 @@
 			"maintenance_cost": "-",
 			"casting_time": "1 sec",
 			"duration": "Instant",
-			"base_skill": "Ritual Magic",
+			"base_skill": "Ritual Magic College",
 			"prereq_count": 2,
 			"points": 2,
 			"calc": {
-				"level": 10,
-				"rsl": "-7"
+				"level": 13,
+				"rsl": "-1"
 			}
 		},
 		{
 			"id": "rz35yoi_CXcAJjZ3l",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Magic/Ritual Magic Spells.spl",
+				"id": "r9p-kZkMJnJ_1G8RP"
+			},
 			"name": "Truthsayer",
 			"reference": "M45",
 			"tags": [
-				"Communication \u0026 Empathy",
+				"Communication & Empathy",
 				"Ritual Magic"
 			],
 			"difficulty": "h",
 			"college": [
-				"Communication \u0026 Empathy"
+				"Communication & Empathy"
 			],
 			"power_source": "Arcane",
 			"spell_class": "Info",
@@ -2908,17 +3720,17 @@
 			"maintenance_cost": "-",
 			"casting_time": "1 sec",
 			"duration": "Instant",
-			"base_skill": "Ritual Magic",
+			"base_skill": "Ritual Magic College",
 			"prereq_count": 2,
 			"points": 2,
 			"calc": {
-				"level": 10,
-				"rsl": "-7"
+				"level": 15,
+				"rsl": "-1"
 			}
 		}
 	],
 	"created_date": "2023-01-14T22:39:22Z",
-	"modified_date": "2025-06-02T15:59:03-07:00",
+	"modified_date": "2026-07-04T13:07:17+01:00",
 	"calc": {
 		"swing": "1d-1",
 		"thrust": "1d-2",

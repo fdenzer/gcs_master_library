@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BC-nMv7GDjMW3oXCP",
 	"traits": [
@@ -34,6 +35,7 @@
 			"levels": 2,
 			"calc": {
 				"points": 10,
+				"level": 2,
 				"current_level": 2
 			}
 		}
@@ -78,19 +80,34 @@
 			"defaults": [
 				{
 					"type": "skill",
-					"name": "Astronomy",
+					"name": {
+						"compare": "is",
+						"qualifier": "Astronomy"
+					},
 					"modifier": -4
 				},
 				{
 					"type": "skill",
-					"name": "Mathematics",
-					"specialization": "Applied",
+					"name": {
+						"compare": "is",
+						"qualifier": "Mathematics"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Applied"
+					},
 					"modifier": -4
 				},
 				{
 					"type": "skill",
-					"name": "Navigation",
-					"specialization": "Hyperspace",
+					"name": {
+						"compare": "is",
+						"qualifier": "Navigation"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Hyperspace"
+					},
 					"modifier": -5
 				}
 			],
@@ -112,19 +129,34 @@
 				},
 				{
 					"type": "skill",
-					"name": "Spacer",
+					"name": {
+						"compare": "is",
+						"qualifier": "Spacer"
+					},
 					"modifier": -5
 				},
 				{
 					"type": "skill",
-					"name": "Piloting",
-					"specialization": "Low-Performance Spacecraft",
+					"name": {
+						"compare": "is",
+						"qualifier": "Piloting"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Low-Performance Spacecraft"
+					},
 					"modifier": -5
 				},
 				{
 					"type": "skill",
-					"name": "Piloting",
-					"specialization": "High-Performance Spacecraft",
+					"name": {
+						"compare": "is",
+						"qualifier": "Piloting"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "High-Performance Spacecraft"
+					},
 					"modifier": -5
 				}
 			],

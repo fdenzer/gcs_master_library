@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BAIUM0cw26hdibiW2",
 	"traits": [
@@ -140,6 +141,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 10,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -260,6 +262,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 10,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -335,6 +338,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -416,6 +420,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -536,6 +541,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 10,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -618,6 +624,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -635,6 +642,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -660,7 +668,7 @@
 				}
 			],
 			"calc": {
-				"points": 55
+				"points": 10
 			}
 		}
 	],
@@ -681,8 +689,14 @@
 				},
 				{
 					"type": "skill",
-					"name": "Engineer",
-					"specialization": "Civil",
+					"name": {
+						"compare": "is",
+						"qualifier": "Engineer"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Civil"
+					},
 					"modifier": -4
 				}
 			],
@@ -802,7 +816,10 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Merchant",
+							"name": {
+								"compare": "is",
+								"qualifier": "Merchant"
+							},
 							"modifier": -3
 						},
 						{

@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "Bdf2xv2Pb48PZLXTJ",
 	"traits": [
@@ -36,6 +37,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 5,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -61,6 +63,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 5,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -94,6 +97,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 20,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -119,6 +123,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 10,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -145,6 +150,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 5,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -194,6 +200,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 10,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -234,6 +241,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 2,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -393,6 +401,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 2,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -512,6 +521,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 5,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -625,6 +635,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 5,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -753,6 +764,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 5,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -769,6 +781,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 2,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -813,6 +826,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 2,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -829,6 +843,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 2,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -892,6 +907,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 3,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -917,6 +933,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 2,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -933,6 +950,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 1,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -1042,6 +1060,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 10,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -1139,184 +1158,540 @@
 								},
 								{
 									"id": "ttnHhrPcnmAoj1SO0",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "tJTfFdHM7YI5IZR7I"
+									},
 									"name": "Resistant",
-									"reference": "B81",
+									"reference": "B80,P71,MA47",
 									"tags": [
 										"Advantage",
 										"Physical"
 									],
+									"nameables": {
+										"Resistant To": {
+											"label": "Resistant To",
+											"tooltip": "Noxious items or substances that are not direct, physical attacks.",
+											"free_form": true,
+											"not_blank": true
+										}
+									},
+									"replacements": {
+										"Resistant To": "Disease"
+									},
 									"modifiers": [
 										{
-											"id": "mX-48udw1Oilm_VXw",
-											"name": "@Very Common: Metabolic Hazards, etc.@",
-											"reference": "B80",
-											"cost_adj": "30",
-											"disabled": true
+											"id": "MgI2Q-co0LSDtWMUD",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "MGyIDWYhCz-5AW2gB"
+											},
+											"name": "Rarity",
+											"choice": {
+												"type": "count",
+												"qualifier": {
+													"compare": "is",
+													"qualifier": 1
+												}
+											},
+											"children": [
+												{
+													"id": "mX-48udw1Oilm_VXw",
+													"source": {
+														"library": "richardwilkes/gcs_master_library",
+														"path": "Basic Set/Basic Set Traits.adq",
+														"id": "miasoV5-gol3CAou-"
+													},
+													"name": "Very Common",
+													"reference": "B81",
+													"local_notes": "Metabolic Hazards, etc.",
+													"cost_adj": "30",
+													"hide_notes": true,
+													"disabled": true
+												},
+												{
+													"id": "m8Cu5sCDp3eVkouOe",
+													"source": {
+														"library": "richardwilkes/gcs_master_library",
+														"path": "Basic Set/Basic Set Traits.adq",
+														"id": "m3m13i8k5rmxUHN5m"
+													},
+													"name": "Common",
+													"reference": "B81",
+													"local_notes": "Poison, Sickness, etc.",
+													"cost_adj": "15",
+													"hide_notes": true,
+													"disabled": true
+												},
+												{
+													"id": "msIpmppyF1eYqIFkH",
+													"source": {
+														"library": "richardwilkes/gcs_master_library",
+														"path": "Basic Set/Basic Set Traits.adq",
+														"id": "mfbcooS3fbRASV2Gt"
+													},
+													"name": "Occasional",
+													"reference": "B81",
+													"local_notes": "Disease, Ingested Poison, etc.",
+													"cost_adj": "10",
+													"hide_notes": true
+												},
+												{
+													"id": "mCPG6SplEXIzn2nip",
+													"source": {
+														"library": "richardwilkes/gcs_master_library",
+														"path": "Basic Set/Basic Set Traits.adq",
+														"id": "mwrT9N1v1hBCk-C4B"
+													},
+													"name": "Rare",
+													"reference": "B81",
+													"local_notes": "Acceleration, Altitude Sickness, Bends, Seasickness, Space Sickness, Nanomachines, etc.",
+													"cost_adj": "5",
+													"hide_notes": true,
+													"disabled": true
+												}
+											]
 										},
 										{
-											"id": "m8Cu5sCDp3eVkouOe",
-											"name": "@Common: Poison, Sickness, etc.@",
-											"reference": "B81",
-											"cost_adj": "15",
-											"disabled": true
-										},
-										{
-											"id": "msIpmppyF1eYqIFkH",
-											"name": "Disease",
-											"reference": "B81",
-											"cost_adj": "10"
-										},
-										{
-											"id": "mCPG6SplEXIzn2nip",
-											"name": "@Rare: Acceleration, Altitude Sickness, Bends, Seasickness, Space Sickness, Nanomachines, etc.@",
-											"reference": "B81",
-											"cost_adj": "5",
-											"disabled": true
-										},
-										{
-											"id": "mgZm74Us2kYzmWBXl",
-											"name": "Immunity",
-											"reference": "B81",
-											"cost_adj": "x1",
-											"disabled": true
-										},
-										{
-											"id": "mDoXqWTGg4HOxTgEG",
-											"name": "+8 to all HT rolls to resist",
-											"reference": "B81",
-											"cost_adj": "x0.5",
-											"disabled": true
-										},
-										{
-											"id": "mlpO3Mv2vIILYHGA2",
-											"name": "+3 to all HT rolls to resist",
-											"reference": "B81",
-											"cost_adj": "x0.33"
+											"id": "MRMuDXIGz9xzqiz19",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "Mc2JdY_D7kro2JsLp"
+											},
+											"name": "Degree of Resistance",
+											"choice": {
+												"type": "count",
+												"qualifier": {
+													"compare": "is",
+													"qualifier": 1
+												}
+											},
+											"children": [
+												{
+													"id": "mgZm74Us2kYzmWBXl",
+													"source": {
+														"library": "richardwilkes/gcs_master_library",
+														"path": "Basic Set/Basic Set Traits.adq",
+														"id": "mZzoDVp-MnRjRY1o4"
+													},
+													"name": "Immunity",
+													"reference": "B81",
+													"cost_adj": "x1",
+													"show_in_title": true,
+													"disabled": true
+												},
+												{
+													"id": "mDoXqWTGg4HOxTgEG",
+													"source": {
+														"library": "richardwilkes/gcs_master_library",
+														"path": "Basic Set/Basic Set Traits.adq",
+														"id": "mrAskBA4fL3noeEyO"
+													},
+													"name": "+8 to all HT rolls to resist",
+													"reference": "B81",
+													"cost_adj": "x0.5",
+													"features": [
+														{
+															"type": "conditional_modifier",
+															"situation": "to all HT rolls to resist @Resistant To@",
+															"amount": 8
+														}
+													],
+													"disabled": true
+												},
+												{
+													"id": "mlpO3Mv2vIILYHGA2",
+													"source": {
+														"library": "richardwilkes/gcs_master_library",
+														"path": "Basic Set/Basic Set Traits.adq",
+														"id": "mM9ODq9EsPHF6Xd-3"
+													},
+													"name": "+3 to all HT rolls to resist",
+													"reference": "B81",
+													"cost_adj": "x1/3",
+													"features": [
+														{
+															"type": "conditional_modifier",
+															"situation": "to all HT rolls to resist @Resistant To@",
+															"amount": 3
+														}
+													]
+												}
+											]
 										}
 									],
-									"base_points": -1,
+									"preconfigured": true,
+									"features": [
+										{
+											"type": "title_note",
+											"text": "@Resistant To@",
+											"before_built_in": true
+										}
+									],
+									"round_down": true,
 									"calc": {
 										"points": 3
 									}
 								},
 								{
 									"id": "t16dSuiqwl_scWSWN",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "tJTfFdHM7YI5IZR7I"
+									},
 									"name": "Resistant",
-									"reference": "B81",
+									"reference": "B80,P71,MA47",
 									"tags": [
 										"Advantage",
 										"Physical"
 									],
+									"nameables": {
+										"Resistant To": {
+											"label": "Resistant To",
+											"tooltip": "Noxious items or substances that are not direct, physical attacks.",
+											"free_form": true,
+											"not_blank": true
+										}
+									},
+									"replacements": {
+										"Resistant To": "Disease"
+									},
 									"modifiers": [
 										{
-											"id": "mCipZlPkngrVGs64E",
-											"name": "@Very Common: Metabolic Hazards, etc.@",
-											"reference": "B80",
-											"cost_adj": "30",
-											"disabled": true
+											"id": "M2So51z34oanyhqez",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "MGyIDWYhCz-5AW2gB"
+											},
+											"name": "Rarity",
+											"choice": {
+												"type": "count",
+												"qualifier": {
+													"compare": "is",
+													"qualifier": 1
+												}
+											},
+											"children": [
+												{
+													"id": "mCipZlPkngrVGs64E",
+													"source": {
+														"library": "richardwilkes/gcs_master_library",
+														"path": "Basic Set/Basic Set Traits.adq",
+														"id": "miasoV5-gol3CAou-"
+													},
+													"name": "Very Common",
+													"reference": "B81",
+													"local_notes": "Metabolic Hazards, etc.",
+													"cost_adj": "30",
+													"hide_notes": true,
+													"disabled": true
+												},
+												{
+													"id": "mLUj6SI3nAYs2BSdF",
+													"source": {
+														"library": "richardwilkes/gcs_master_library",
+														"path": "Basic Set/Basic Set Traits.adq",
+														"id": "m3m13i8k5rmxUHN5m"
+													},
+													"name": "Common",
+													"reference": "B81",
+													"local_notes": "Poison, Sickness, etc.",
+													"cost_adj": "15",
+													"hide_notes": true,
+													"disabled": true
+												},
+												{
+													"id": "mhXwhc5jm2a7UkXay",
+													"source": {
+														"library": "richardwilkes/gcs_master_library",
+														"path": "Basic Set/Basic Set Traits.adq",
+														"id": "mfbcooS3fbRASV2Gt"
+													},
+													"name": "Occasional",
+													"reference": "B81",
+													"local_notes": "Disease, Ingested Poison, etc.",
+													"cost_adj": "10",
+													"hide_notes": true
+												},
+												{
+													"id": "mc_znUOFrqMdWVA4M",
+													"source": {
+														"library": "richardwilkes/gcs_master_library",
+														"path": "Basic Set/Basic Set Traits.adq",
+														"id": "mwrT9N1v1hBCk-C4B"
+													},
+													"name": "Rare",
+													"reference": "B81",
+													"local_notes": "Acceleration, Altitude Sickness, Bends, Seasickness, Space Sickness, Nanomachines, etc.",
+													"cost_adj": "5",
+													"hide_notes": true,
+													"disabled": true
+												}
+											]
 										},
 										{
-											"id": "mLUj6SI3nAYs2BSdF",
-											"name": "@Common: Poison, Sickness, etc.@",
-											"reference": "B81",
-											"cost_adj": "15",
-											"disabled": true
-										},
-										{
-											"id": "mhXwhc5jm2a7UkXay",
-											"name": "Disease",
-											"reference": "B81",
-											"cost_adj": "10"
-										},
-										{
-											"id": "mc_znUOFrqMdWVA4M",
-											"name": "@Rare: Acceleration, Altitude Sickness, Bends, Seasickness, Space Sickness, Nanomachines, etc.@",
-											"reference": "B81",
-											"cost_adj": "5",
-											"disabled": true
-										},
-										{
-											"id": "mnoGrvwnFBtNhvh2g",
-											"name": "Immunity",
-											"reference": "B81",
-											"cost_adj": "x1",
-											"disabled": true
-										},
-										{
-											"id": "mRB8fWpTHqH0vBdam",
-											"name": "+8 to all HT rolls to resist",
-											"reference": "B81",
-											"cost_adj": "x0.5"
-										},
-										{
-											"id": "mCatb3I4igt6xsyfh",
-											"name": "+3 to all HT rolls to resist",
-											"reference": "B81",
-											"cost_adj": "x0.33",
-											"disabled": true
+											"id": "M2tm-9lPPF9AsmOx-",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "Mc2JdY_D7kro2JsLp"
+											},
+											"name": "Degree of Resistance",
+											"choice": {
+												"type": "count",
+												"qualifier": {
+													"compare": "is",
+													"qualifier": 1
+												}
+											},
+											"children": [
+												{
+													"id": "mnoGrvwnFBtNhvh2g",
+													"source": {
+														"library": "richardwilkes/gcs_master_library",
+														"path": "Basic Set/Basic Set Traits.adq",
+														"id": "mZzoDVp-MnRjRY1o4"
+													},
+													"name": "Immunity",
+													"reference": "B81",
+													"cost_adj": "x1",
+													"show_in_title": true,
+													"disabled": true
+												},
+												{
+													"id": "mRB8fWpTHqH0vBdam",
+													"source": {
+														"library": "richardwilkes/gcs_master_library",
+														"path": "Basic Set/Basic Set Traits.adq",
+														"id": "mrAskBA4fL3noeEyO"
+													},
+													"name": "+8 to all HT rolls to resist",
+													"reference": "B81",
+													"cost_adj": "x0.5",
+													"features": [
+														{
+															"type": "conditional_modifier",
+															"situation": "to all HT rolls to resist @Resistant To@",
+															"amount": 8
+														}
+													]
+												},
+												{
+													"id": "mCatb3I4igt6xsyfh",
+													"source": {
+														"library": "richardwilkes/gcs_master_library",
+														"path": "Basic Set/Basic Set Traits.adq",
+														"id": "mM9ODq9EsPHF6Xd-3"
+													},
+													"name": "+3 to all HT rolls to resist",
+													"reference": "B81",
+													"cost_adj": "x1/3",
+													"features": [
+														{
+															"type": "conditional_modifier",
+															"situation": "to all HT rolls to resist @Resistant To@",
+															"amount": 3
+														}
+													],
+													"disabled": true
+												}
+											]
 										}
 									],
+									"preconfigured": true,
+									"features": [
+										{
+											"type": "title_note",
+											"text": "@Resistant To@",
+											"before_built_in": true
+										}
+									],
+									"round_down": true,
 									"calc": {
 										"points": 5
 									}
 								},
 								{
 									"id": "tb9KNxTy9L29pJxb-",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "tJTfFdHM7YI5IZR7I"
+									},
 									"name": "Resistant",
-									"reference": "B81",
+									"reference": "B80,P71,MA47",
 									"tags": [
 										"Advantage",
 										"Physical"
 									],
+									"nameables": {
+										"Resistant To": {
+											"label": "Resistant To",
+											"tooltip": "Noxious items or substances that are not direct, physical attacks.",
+											"free_form": true,
+											"not_blank": true
+										}
+									},
+									"replacements": {
+										"Resistant To": "Poison"
+									},
 									"modifiers": [
 										{
-											"id": "mahxi78xm6vWyBaOD",
-											"name": "@Very Common: Metabolic Hazards, etc.@",
-											"reference": "B80",
-											"cost_adj": "30",
-											"disabled": true
+											"id": "MmqKJBOWs8D4DREcM",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "MGyIDWYhCz-5AW2gB"
+											},
+											"name": "Rarity",
+											"choice": {
+												"type": "count",
+												"qualifier": {
+													"compare": "is",
+													"qualifier": 1
+												}
+											},
+											"children": [
+												{
+													"id": "mahxi78xm6vWyBaOD",
+													"source": {
+														"library": "richardwilkes/gcs_master_library",
+														"path": "Basic Set/Basic Set Traits.adq",
+														"id": "miasoV5-gol3CAou-"
+													},
+													"name": "Very Common",
+													"reference": "B81",
+													"local_notes": "Metabolic Hazards, etc.",
+													"cost_adj": "30",
+													"hide_notes": true,
+													"disabled": true
+												},
+												{
+													"id": "mBWJa5wlNxdrFI9BH",
+													"source": {
+														"library": "richardwilkes/gcs_master_library",
+														"path": "Basic Set/Basic Set Traits.adq",
+														"id": "m3m13i8k5rmxUHN5m"
+													},
+													"name": "Common",
+													"reference": "B81",
+													"local_notes": "Poison, Sickness, etc.",
+													"cost_adj": "15",
+													"hide_notes": true
+												},
+												{
+													"id": "mOCN45NThJI8o1Etz",
+													"source": {
+														"library": "richardwilkes/gcs_master_library",
+														"path": "Basic Set/Basic Set Traits.adq",
+														"id": "mfbcooS3fbRASV2Gt"
+													},
+													"name": "Occasional",
+													"reference": "B81",
+													"local_notes": "Disease, Ingested Poison, etc.",
+													"cost_adj": "10",
+													"hide_notes": true,
+													"disabled": true
+												},
+												{
+													"id": "mXym3Md0T-BGVMEY2",
+													"source": {
+														"library": "richardwilkes/gcs_master_library",
+														"path": "Basic Set/Basic Set Traits.adq",
+														"id": "mwrT9N1v1hBCk-C4B"
+													},
+													"name": "Rare",
+													"reference": "B81",
+													"local_notes": "Acceleration, Altitude Sickness, Bends, Seasickness, Space Sickness, Nanomachines, etc.",
+													"cost_adj": "5",
+													"hide_notes": true,
+													"disabled": true
+												}
+											]
 										},
 										{
-											"id": "mBWJa5wlNxdrFI9BH",
-											"name": "Poison",
-											"reference": "B81",
-											"cost_adj": "15"
-										},
-										{
-											"id": "mOCN45NThJI8o1Etz",
-											"name": "@Occasional: Disease, Ingested Poison, etc.@",
-											"reference": "B81",
-											"cost_adj": "10",
-											"disabled": true
-										},
-										{
-											"id": "mXym3Md0T-BGVMEY2",
-											"name": "@Rare: Acceleration, Altitude Sickness, Bends, Seasickness, Space Sickness, Nanomachines, etc.@",
-											"reference": "B81",
-											"cost_adj": "5",
-											"disabled": true
-										},
-										{
-											"id": "m4GLQ8D5HrlAePF4i",
-											"name": "Immunity",
-											"reference": "B81",
-											"cost_adj": "x1",
-											"disabled": true
-										},
-										{
-											"id": "mRiq6cCywpix97Yz8",
-											"name": "+8 to all HT rolls to resist",
-											"reference": "B81",
-											"cost_adj": "x0.5",
-											"disabled": true
-										},
-										{
-											"id": "mDg_YiefLSKFq4O7j",
-											"name": "+3 to all HT rolls to resist",
-											"reference": "B81",
-											"cost_adj": "x0.33"
+											"id": "MISEbpcJVim6H0fWz",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "Mc2JdY_D7kro2JsLp"
+											},
+											"name": "Degree of Resistance",
+											"choice": {
+												"type": "count",
+												"qualifier": {
+													"compare": "is",
+													"qualifier": 1
+												}
+											},
+											"children": [
+												{
+													"id": "m4GLQ8D5HrlAePF4i",
+													"source": {
+														"library": "richardwilkes/gcs_master_library",
+														"path": "Basic Set/Basic Set Traits.adq",
+														"id": "mZzoDVp-MnRjRY1o4"
+													},
+													"name": "Immunity",
+													"reference": "B81",
+													"cost_adj": "x1",
+													"show_in_title": true,
+													"disabled": true
+												},
+												{
+													"id": "mRiq6cCywpix97Yz8",
+													"source": {
+														"library": "richardwilkes/gcs_master_library",
+														"path": "Basic Set/Basic Set Traits.adq",
+														"id": "mrAskBA4fL3noeEyO"
+													},
+													"name": "+8 to all HT rolls to resist",
+													"reference": "B81",
+													"cost_adj": "x0.5",
+													"features": [
+														{
+															"type": "conditional_modifier",
+															"situation": "to all HT rolls to resist @Resistant To@",
+															"amount": 8
+														}
+													],
+													"disabled": true
+												},
+												{
+													"id": "mDg_YiefLSKFq4O7j",
+													"source": {
+														"library": "richardwilkes/gcs_master_library",
+														"path": "Basic Set/Basic Set Traits.adq",
+														"id": "mM9ODq9EsPHF6Xd-3"
+													},
+													"name": "+3 to all HT rolls to resist",
+													"reference": "B81",
+													"cost_adj": "x1/3",
+													"features": [
+														{
+															"type": "conditional_modifier",
+															"situation": "to all HT rolls to resist @Resistant To@",
+															"amount": 3
+														}
+													]
+												}
+											]
 										}
 									],
+									"preconfigured": true,
+									"features": [
+										{
+											"type": "title_note",
+											"text": "@Resistant To@",
+											"before_built_in": true
+										}
+									],
+									"round_down": true,
 									"calc": {
 										"points": 5
 									}
@@ -1335,6 +1710,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 1,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -1391,6 +1767,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 5,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -1407,6 +1784,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 1,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -2138,6 +2516,7 @@
 									"levels": 1,
 									"calc": {
 										"points": -5,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -2541,7 +2920,7 @@
 									"id": "tRkgYQY8MFldS3iyk",
 									"name": "Social Stigma (Criminal Record)",
 									"reference": "B155",
-									"local_notes": "-1 Reaction, -2 for cops \u0026 judges",
+									"local_notes": "-1 Reaction, -2 for cops & judges",
 									"tags": [
 										"Disadvantage",
 										"Social"
@@ -2661,6 +3040,7 @@
 							"levels": 3,
 							"calc": {
 								"points": 60,
+								"level": 3,
 								"current_level": 3
 							}
 						},
@@ -2686,6 +3066,7 @@
 							"levels": 2,
 							"calc": {
 								"points": 20,
+								"level": 2,
 								"current_level": 2
 							}
 						},
@@ -2735,6 +3116,7 @@
 							"levels": 4,
 							"calc": {
 								"points": 40,
+								"level": 4,
 								"current_level": 4
 							}
 						},
@@ -2760,6 +3142,7 @@
 							"levels": 1,
 							"calc": {
 								"points": -5,
+								"level": 1,
 								"current_level": 1
 							}
 						}
@@ -2796,17 +3179,26 @@
 							"defaults": [
 								{
 									"type": "skill",
-									"name": "Force Sword",
+									"name": {
+										"compare": "is",
+										"qualifier": "Force Sword"
+									},
 									"modifier": -3
 								},
 								{
 									"type": "skill",
-									"name": "Main-Gauche",
+									"name": {
+										"compare": "is",
+										"qualifier": "Main-Gauche"
+									},
 									"modifier": -3
 								},
 								{
 									"type": "skill",
-									"name": "Shortsword",
+									"name": {
+										"compare": "is",
+										"qualifier": "Shortsword"
+									},
 									"modifier": -3
 								},
 								{
@@ -2947,12 +3339,18 @@
 												},
 												{
 													"type": "skill",
-													"name": "Two-Handed Axe/Mace",
+													"name": {
+														"compare": "is",
+														"qualifier": "Two-Handed Axe/Mace"
+													},
 													"modifier": -3
 												},
 												{
 													"type": "skill",
-													"name": "Flail",
+													"name": {
+														"compare": "is",
+														"qualifier": "Flail"
+													},
 													"modifier": -4
 												}
 											],
@@ -2971,27 +3369,42 @@
 											"defaults": [
 												{
 													"type": "skill",
-													"name": "Force Sword",
+													"name": {
+														"compare": "is",
+														"qualifier": "Force Sword"
+													},
 													"modifier": -4
 												},
 												{
 													"type": "skill",
-													"name": "Rapier",
+													"name": {
+														"compare": "is",
+														"qualifier": "Rapier"
+													},
 													"modifier": -4
 												},
 												{
 													"type": "skill",
-													"name": "Saber",
+													"name": {
+														"compare": "is",
+														"qualifier": "Saber"
+													},
 													"modifier": -4
 												},
 												{
 													"type": "skill",
-													"name": "Shortsword",
+													"name": {
+														"compare": "is",
+														"qualifier": "Shortsword"
+													},
 													"modifier": -2
 												},
 												{
 													"type": "skill",
-													"name": "Two-Handed Sword",
+													"name": {
+														"compare": "is",
+														"qualifier": "Two-Handed Sword"
+													},
 													"modifier": -4
 												},
 												{
@@ -3014,37 +3427,58 @@
 											"defaults": [
 												{
 													"type": "skill",
-													"name": "Broadsword",
+													"name": {
+														"compare": "is",
+														"qualifier": "Broadsword"
+													},
 													"modifier": -2
 												},
 												{
 													"type": "skill",
-													"name": "Force Sword",
+													"name": {
+														"compare": "is",
+														"qualifier": "Force Sword"
+													},
 													"modifier": -4
 												},
 												{
 													"type": "skill",
-													"name": "Jitte/Sai",
+													"name": {
+														"compare": "is",
+														"qualifier": "Jitte/Sai"
+													},
 													"modifier": -3
 												},
 												{
 													"type": "skill",
-													"name": "Knife",
+													"name": {
+														"compare": "is",
+														"qualifier": "Knife"
+													},
 													"modifier": -4
 												},
 												{
 													"type": "skill",
-													"name": "Saber",
+													"name": {
+														"compare": "is",
+														"qualifier": "Saber"
+													},
 													"modifier": -4
 												},
 												{
 													"type": "skill",
-													"name": "Smallsword",
+													"name": {
+														"compare": "is",
+														"qualifier": "Smallsword"
+													},
 													"modifier": -4
 												},
 												{
 													"type": "skill",
-													"name": "Tonfa",
+													"name": {
+														"compare": "is",
+														"qualifier": "Tonfa"
+													},
 													"modifier": -3
 												},
 												{
@@ -3071,12 +3505,18 @@
 												},
 												{
 													"type": "skill",
-													"name": "Polearm",
+													"name": {
+														"compare": "is",
+														"qualifier": "Polearm"
+													},
 													"modifier": -4
 												},
 												{
 													"type": "skill",
-													"name": "Staff",
+													"name": {
+														"compare": "is",
+														"qualifier": "Staff"
+													},
 													"modifier": -2
 												}
 											],
@@ -3099,12 +3539,18 @@
 												},
 												{
 													"type": "skill",
-													"name": "Axe/Mace",
+													"name": {
+														"compare": "is",
+														"qualifier": "Axe/Mace"
+													},
 													"modifier": -4
 												},
 												{
 													"type": "skill",
-													"name": "Two-Handed Flail",
+													"name": {
+														"compare": "is",
+														"qualifier": "Two-Handed Flail"
+													},
 													"modifier": -3
 												}
 											],
@@ -3152,17 +3598,26 @@
 												},
 												{
 													"type": "skill",
-													"name": "Spear",
+													"name": {
+														"compare": "is",
+														"qualifier": "Spear"
+													},
 													"modifier": -4
 												},
 												{
 													"type": "skill",
-													"name": "Staff",
+													"name": {
+														"compare": "is",
+														"qualifier": "Staff"
+													},
 													"modifier": -4
 												},
 												{
 													"type": "skill",
-													"name": "Two-Handed Axe/Mace",
+													"name": {
+														"compare": "is",
+														"qualifier": "Two-Handed Axe/Mace"
+													},
 													"modifier": -4
 												}
 											],
@@ -3185,12 +3640,18 @@
 												},
 												{
 													"type": "skill",
-													"name": "Polearm",
+													"name": {
+														"compare": "is",
+														"qualifier": "Polearm"
+													},
 													"modifier": -4
 												},
 												{
 													"type": "skill",
-													"name": "Staff",
+													"name": {
+														"compare": "is",
+														"qualifier": "Staff"
+													},
 													"modifier": -2
 												}
 											],
@@ -3213,12 +3674,18 @@
 												},
 												{
 													"type": "skill",
-													"name": "Polearm",
+													"name": {
+														"compare": "is",
+														"qualifier": "Polearm"
+													},
 													"modifier": -4
 												},
 												{
 													"type": "skill",
-													"name": "Spear",
+													"name": {
+														"compare": "is",
+														"qualifier": "Spear"
+													},
 													"modifier": -2
 												}
 											],
@@ -3241,17 +3708,26 @@
 												},
 												{
 													"type": "skill",
-													"name": "Axe/Mace",
+													"name": {
+														"compare": "is",
+														"qualifier": "Axe/Mace"
+													},
 													"modifier": -3
 												},
 												{
 													"type": "skill",
-													"name": "Polearm",
+													"name": {
+														"compare": "is",
+														"qualifier": "Polearm"
+													},
 													"modifier": -4
 												},
 												{
 													"type": "skill",
-													"name": "Two-Handed Flail",
+													"name": {
+														"compare": "is",
+														"qualifier": "Two-Handed Flail"
+													},
 													"modifier": -4
 												}
 											],
@@ -3274,17 +3750,26 @@
 												},
 												{
 													"type": "skill",
-													"name": "Flail",
+													"name": {
+														"compare": "is",
+														"qualifier": "Flail"
+													},
 													"modifier": -3
 												},
 												{
 													"type": "skill",
-													"name": "Kusari",
+													"name": {
+														"compare": "is",
+														"qualifier": "Kusari"
+													},
 													"modifier": -4
 												},
 												{
 													"type": "skill",
-													"name": "Two-Handed Axe/Mace",
+													"name": {
+														"compare": "is",
+														"qualifier": "Two-Handed Axe/Mace"
+													},
 													"modifier": -4
 												}
 											],
@@ -3303,12 +3788,18 @@
 											"defaults": [
 												{
 													"type": "skill",
-													"name": "Broadsword",
+													"name": {
+														"compare": "is",
+														"qualifier": "Broadsword"
+													},
 													"modifier": -4
 												},
 												{
 													"type": "skill",
-													"name": "Force Sword",
+													"name": {
+														"compare": "is",
+														"qualifier": "Force Sword"
+													},
 													"modifier": -4
 												},
 												{
@@ -3341,12 +3832,18 @@
 												},
 												{
 													"type": "skill",
-													"name": "Two-Handed Axe/Mace",
+													"name": {
+														"compare": "is",
+														"qualifier": "Two-Handed Axe/Mace"
+													},
 													"modifier": -3
 												},
 												{
 													"type": "skill",
-													"name": "Flail",
+													"name": {
+														"compare": "is",
+														"qualifier": "Flail"
+													},
 													"modifier": -4
 												}
 											],
@@ -3365,27 +3862,42 @@
 											"defaults": [
 												{
 													"type": "skill",
-													"name": "Force Sword",
+													"name": {
+														"compare": "is",
+														"qualifier": "Force Sword"
+													},
 													"modifier": -4
 												},
 												{
 													"type": "skill",
-													"name": "Rapier",
+													"name": {
+														"compare": "is",
+														"qualifier": "Rapier"
+													},
 													"modifier": -4
 												},
 												{
 													"type": "skill",
-													"name": "Saber",
+													"name": {
+														"compare": "is",
+														"qualifier": "Saber"
+													},
 													"modifier": -4
 												},
 												{
 													"type": "skill",
-													"name": "Shortsword",
+													"name": {
+														"compare": "is",
+														"qualifier": "Shortsword"
+													},
 													"modifier": -2
 												},
 												{
 													"type": "skill",
-													"name": "Two-Handed Sword",
+													"name": {
+														"compare": "is",
+														"qualifier": "Two-Handed Sword"
+													},
 													"modifier": -4
 												},
 												{
@@ -3408,37 +3920,58 @@
 											"defaults": [
 												{
 													"type": "skill",
-													"name": "Broadsword",
+													"name": {
+														"compare": "is",
+														"qualifier": "Broadsword"
+													},
 													"modifier": -2
 												},
 												{
 													"type": "skill",
-													"name": "Force Sword",
+													"name": {
+														"compare": "is",
+														"qualifier": "Force Sword"
+													},
 													"modifier": -4
 												},
 												{
 													"type": "skill",
-													"name": "Jitte/Sai",
+													"name": {
+														"compare": "is",
+														"qualifier": "Jitte/Sai"
+													},
 													"modifier": -3
 												},
 												{
 													"type": "skill",
-													"name": "Knife",
+													"name": {
+														"compare": "is",
+														"qualifier": "Knife"
+													},
 													"modifier": -4
 												},
 												{
 													"type": "skill",
-													"name": "Saber",
+													"name": {
+														"compare": "is",
+														"qualifier": "Saber"
+													},
 													"modifier": -4
 												},
 												{
 													"type": "skill",
-													"name": "Smallsword",
+													"name": {
+														"compare": "is",
+														"qualifier": "Smallsword"
+													},
 													"modifier": -4
 												},
 												{
 													"type": "skill",
-													"name": "Tonfa",
+													"name": {
+														"compare": "is",
+														"qualifier": "Tonfa"
+													},
 													"modifier": -3
 												},
 												{
@@ -3465,12 +3998,18 @@
 												},
 												{
 													"type": "skill",
-													"name": "Axe/Mace",
+													"name": {
+														"compare": "is",
+														"qualifier": "Axe/Mace"
+													},
 													"modifier": -4
 												},
 												{
 													"type": "skill",
-													"name": "Two-Handed Flail",
+													"name": {
+														"compare": "is",
+														"qualifier": "Two-Handed Flail"
+													},
 													"modifier": -3
 												}
 											],
@@ -3493,17 +4032,26 @@
 												},
 												{
 													"type": "skill",
-													"name": "Spear",
+													"name": {
+														"compare": "is",
+														"qualifier": "Spear"
+													},
 													"modifier": -4
 												},
 												{
 													"type": "skill",
-													"name": "Staff",
+													"name": {
+														"compare": "is",
+														"qualifier": "Staff"
+													},
 													"modifier": -4
 												},
 												{
 													"type": "skill",
-													"name": "Two-Handed Axe/Mace",
+													"name": {
+														"compare": "is",
+														"qualifier": "Two-Handed Axe/Mace"
+													},
 													"modifier": -4
 												}
 											],
@@ -3526,12 +4074,18 @@
 												},
 												{
 													"type": "skill",
-													"name": "Polearm",
+													"name": {
+														"compare": "is",
+														"qualifier": "Polearm"
+													},
 													"modifier": -4
 												},
 												{
 													"type": "skill",
-													"name": "Staff",
+													"name": {
+														"compare": "is",
+														"qualifier": "Staff"
+													},
 													"modifier": -2
 												}
 											],
@@ -3626,8 +4180,14 @@
 										},
 										{
 											"type": "skill",
-											"name": "Animal Handling",
-											"specialization": "Camel",
+											"name": {
+												"compare": "is",
+												"qualifier": "Animal Handling"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Camel"
+											},
 											"modifier": -3
 										}
 									],
@@ -3649,8 +4209,14 @@
 										},
 										{
 											"type": "skill",
-											"name": "Animal Handling",
-											"specialization": "Equines",
+											"name": {
+												"compare": "is",
+												"qualifier": "Animal Handling"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Equines"
+											},
 											"modifier": -3
 										}
 									],
@@ -3696,15 +4262,24 @@
 										},
 										{
 											"type": "skill",
-											"name": "Esoteric Medicine"
+											"name": {
+												"compare": "is",
+												"qualifier": "Esoteric Medicine"
+											}
 										},
 										{
 											"type": "skill",
-											"name": "Physician"
+											"name": {
+												"compare": "is",
+												"qualifier": "Physician"
+											}
 										},
 										{
 											"type": "skill",
-											"name": "Veterinary",
+											"name": {
+												"compare": "is",
+												"qualifier": "Veterinary"
+											},
 											"modifier": -4
 										}
 									],
@@ -3778,8 +4353,14 @@
 										},
 										{
 											"type": "skill",
-											"name": "Mathematics",
-											"specialization": "Statistics",
+											"name": {
+												"compare": "is",
+												"qualifier": "Mathematics"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Statistics"
+											},
 											"modifier": -5
 										}
 									],
@@ -3801,8 +4382,14 @@
 										},
 										{
 											"type": "skill",
-											"name": "Savoir-Faire",
-											"specialization": "High Society",
+											"name": {
+												"compare": "is",
+												"qualifier": "Savoir-Faire"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "High Society"
+											},
 											"modifier": -3
 										}
 									],
@@ -3841,12 +4428,18 @@
 										},
 										{
 											"type": "skill",
-											"name": "Finance",
+											"name": {
+												"compare": "is",
+												"qualifier": "Finance"
+											},
 											"modifier": -6
 										},
 										{
 											"type": "skill",
-											"name": "Market Analysis",
+											"name": {
+												"compare": "is",
+												"qualifier": "Market Analysis"
+											},
 											"modifier": -4
 										}
 									],
@@ -3906,7 +4499,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Strategy",
+											"name": {
+												"compare": "is",
+												"qualifier": "Strategy"
+											},
 											"modifier": -6
 										}
 									],
@@ -3966,7 +4562,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Acting",
+											"name": {
+												"compare": "is",
+												"qualifier": "Acting"
+											},
 											"modifier": -3
 										}
 									],
@@ -3991,7 +4590,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Shadowing",
+											"name": {
+												"compare": "is",
+												"qualifier": "Shadowing"
+											},
 											"modifier": -5
 										}
 									],
@@ -4014,49 +4616,94 @@
 										},
 										{
 											"type": "skill",
-											"name": "Naturalist",
+											"name": {
+												"compare": "is",
+												"qualifier": "Naturalist"
+											},
 											"modifier": -3
 										},
 										{
 											"type": "skill",
-											"name": "Survival",
-											"specialization": "Bank",
+											"name": {
+												"compare": "is",
+												"qualifier": "Survival"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Bank"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Survival",
-											"specialization": "Deep Ocean Vent",
+											"name": {
+												"compare": "is",
+												"qualifier": "Survival"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Deep Ocean Vent"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Survival",
-											"specialization": "Fresh-Water Lake",
+											"name": {
+												"compare": "is",
+												"qualifier": "Survival"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Fresh-Water Lake"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Survival",
-											"specialization": "Open Ocean",
+											"name": {
+												"compare": "is",
+												"qualifier": "Survival"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Open Ocean"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Survival",
-											"specialization": "Reef",
+											"name": {
+												"compare": "is",
+												"qualifier": "Survival"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Reef"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Survival",
-											"specialization": "River/Stream",
+											"name": {
+												"compare": "is",
+												"qualifier": "Survival"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "River/Stream"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Survival",
-											"specialization": "Tropical Lagoon",
+											"name": {
+												"compare": "is",
+												"qualifier": "Survival"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Tropical Lagoon"
+											},
 											"modifier": -4
 										}
 									],
@@ -4132,7 +4779,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Dropping",
+											"name": {
+												"compare": "is",
+												"qualifier": "Dropping"
+											},
 											"modifier": -4
 										}
 									],
@@ -4175,13 +4825,22 @@
 										},
 										{
 											"type": "skill",
-											"name": "Spear Thrower",
+											"name": {
+												"compare": "is",
+												"qualifier": "Spear Thrower"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Thrown Weapon",
-											"specialization": "Harpoon",
+											"name": {
+												"compare": "is",
+												"qualifier": "Thrown Weapon"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Harpoon"
+											},
 											"modifier": -2
 										}
 									],
@@ -4229,8 +4888,14 @@
 										},
 										{
 											"type": "skill",
-											"name": "Engineer",
-											"specialization": "Body Armor",
+											"name": {
+												"compare": "is",
+												"qualifier": "Engineer"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Body Armor"
+											},
 											"modifier": -4
 										}
 									],
@@ -4255,8 +4920,14 @@
 										},
 										{
 											"type": "skill",
-											"name": "Engineer",
-											"specialization": "Melee Weapons",
+											"name": {
+												"compare": "is",
+												"qualifier": "Engineer"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Melee Weapons"
+											},
 											"modifier": -4
 										}
 									],

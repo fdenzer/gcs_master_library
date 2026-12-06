@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BWTpUhYAG55Vz_laq",
 	"traits": [
@@ -32,6 +33,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 10,
+						"level": 1,
 						"current_level": 1
 					}
 				}
@@ -81,6 +83,7 @@
 							"levels": 2,
 							"calc": {
 								"points": 20,
+								"level": 2,
 								"current_level": 2
 							}
 						},
@@ -109,6 +112,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 20,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -239,6 +243,7 @@
 							"levels": 2,
 							"calc": {
 								"points": 20,
+								"level": 2,
 								"current_level": 2
 							}
 						},
@@ -343,6 +348,7 @@
 							"levels": 2,
 							"calc": {
 								"points": 20,
+								"level": 2,
 								"current_level": 2
 							}
 						},
@@ -431,6 +437,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 5,
+										"level": 1,
 										"current_level": 1
 									}
 								}
@@ -472,6 +479,7 @@
 					"levels": 1,
 					"calc": {
 						"points": -5,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -868,8 +876,6 @@
 					"defaults": [
 						{
 							"type": "iq",
-							"name": "Geography",
-							"specialization": "@Specialty@",
 							"modifier": -4
 						}
 					],
@@ -1035,7 +1041,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Shortsword",
+									"name": {
+										"compare": "is",
+										"qualifier": "Shortsword"
+									},
 									"modifier": -2
 								}
 							],
@@ -1077,7 +1086,10 @@
 							"defaults": [
 								{
 									"type": "skill",
-									"name": "Broadsword",
+									"name": {
+										"compare": "is",
+										"qualifier": "Broadsword"
+									},
 									"modifier": -2
 								},
 								{

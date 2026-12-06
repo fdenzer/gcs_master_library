@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "B_X3GaKhu3HsU9m8f",
 	"traits": [
@@ -48,6 +49,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 2,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -81,6 +83,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 20,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -106,6 +109,7 @@
 							"levels": 3,
 							"calc": {
 								"points": 30,
+								"level": 3,
 								"current_level": 3
 							}
 						},
@@ -131,6 +135,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 20,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -157,6 +162,7 @@
 							"levels": 3,
 							"calc": {
 								"points": 15,
+								"level": 3,
 								"current_level": 3
 							}
 						}
@@ -329,12 +335,13 @@
 									"levels": 1,
 									"calc": {
 										"points": 2,
+										"level": 1,
 										"current_level": 1
 									}
 								},
 								{
 									"id": "tZf4xQ2jZAxk2bqgV",
-									"name": "Acute Taste \u0026 Smell",
+									"name": "Acute Taste & Smell",
 									"reference": "B35",
 									"tags": [
 										"Advantage",
@@ -353,6 +360,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 2,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -377,6 +385,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 2,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -401,6 +410,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 2,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -442,7 +452,10 @@
 											"reference": "B87",
 											"local_notes": "@One class: Mammals, Birds, etc.@",
 											"cost_adj": "-50%",
-											"disabled": true
+											"disabled": true,
+											"calc": {
+												"resolved_notes": "@One class@"
+											}
 										},
 										{
 											"id": "m6Y3K-x-06qzbv5uN",
@@ -450,7 +463,10 @@
 											"reference": "B87",
 											"local_notes": "@One family: Felines, Parrots, etc.@",
 											"cost_adj": "-60%",
-											"disabled": true
+											"disabled": true,
+											"calc": {
+												"resolved_notes": "@One family@"
+											}
 										},
 										{
 											"id": "mO3qk2PJH2y7fKsgt",
@@ -458,7 +474,10 @@
 											"reference": "B87",
 											"local_notes": "@One species: House Cats, Macaws, etc.@",
 											"cost_adj": "-80%",
-											"disabled": true
+											"disabled": true,
+											"calc": {
+												"resolved_notes": "@One species@"
+											}
 										}
 									],
 									"base_points": 5,
@@ -492,6 +511,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 2,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -578,6 +598,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 2,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -659,6 +680,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 2,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -768,6 +790,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 10,
+										"level": 1,
 										"current_level": 1
 									}
 								}
@@ -1077,6 +1100,7 @@
 									"levels": 1,
 									"calc": {
 										"points": -5,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -1102,6 +1126,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 20,
+										"level": 1,
 										"current_level": 1
 									}
 								}
@@ -1179,8 +1204,14 @@
 									"defaults": [
 										{
 											"type": "skill",
-											"name": "Geography",
-											"specialization": "@Specialty@",
+											"name": {
+												"compare": "is",
+												"qualifier": "Geography"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "@Specialty@"
+											},
 											"modifier": -3
 										}
 									],
@@ -1206,7 +1237,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Biology",
+											"name": {
+												"compare": "is",
+												"qualifier": "Biology"
+											},
 											"modifier": -3
 										}
 									],
@@ -1270,7 +1304,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Naturalist",
+											"name": {
+												"compare": "is",
+												"qualifier": "Naturalist"
+											},
 											"modifier": -5
 										}
 									],
@@ -1293,49 +1330,94 @@
 										},
 										{
 											"type": "skill",
-											"name": "Naturalist",
+											"name": {
+												"compare": "is",
+												"qualifier": "Naturalist"
+											},
 											"modifier": -3
 										},
 										{
 											"type": "skill",
-											"name": "Survival",
-											"specialization": "Bank",
+											"name": {
+												"compare": "is",
+												"qualifier": "Survival"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Bank"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Survival",
-											"specialization": "Deep Ocean Vent",
+											"name": {
+												"compare": "is",
+												"qualifier": "Survival"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Deep Ocean Vent"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Survival",
-											"specialization": "Fresh-Water Lake",
+											"name": {
+												"compare": "is",
+												"qualifier": "Survival"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Fresh-Water Lake"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Survival",
-											"specialization": "Open Ocean",
+											"name": {
+												"compare": "is",
+												"qualifier": "Survival"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Open Ocean"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Survival",
-											"specialization": "Reef",
+											"name": {
+												"compare": "is",
+												"qualifier": "Survival"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Reef"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Survival",
-											"specialization": "River/Stream",
+											"name": {
+												"compare": "is",
+												"qualifier": "Survival"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "River/Stream"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Survival",
-											"specialization": "Tropical Lagoon",
+											"name": {
+												"compare": "is",
+												"qualifier": "Survival"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Tropical Lagoon"
+											},
 											"modifier": -4
 										}
 									],
@@ -1399,7 +1481,10 @@
 												},
 												{
 													"type": "skill",
-													"name": "Lockpicking",
+													"name": {
+														"compare": "is",
+														"qualifier": "Lockpicking"
+													},
 													"modifier": -3
 												}
 											],
@@ -1448,17 +1533,26 @@
 											"defaults": [
 												{
 													"type": "skill",
-													"name": "Force Sword",
+													"name": {
+														"compare": "is",
+														"qualifier": "Force Sword"
+													},
 													"modifier": -3
 												},
 												{
 													"type": "skill",
-													"name": "Main-Gauche",
+													"name": {
+														"compare": "is",
+														"qualifier": "Main-Gauche"
+													},
 													"modifier": -3
 												},
 												{
 													"type": "skill",
-													"name": "Shortsword",
+													"name": {
+														"compare": "is",
+														"qualifier": "Shortsword"
+													},
 													"modifier": -3
 												},
 												{
@@ -1506,7 +1600,10 @@
 												},
 												{
 													"type": "skill",
-													"name": "Shadowing",
+													"name": {
+														"compare": "is",
+														"qualifier": "Shadowing"
+													},
 													"modifier": -5
 												}
 											],
@@ -1557,7 +1654,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Housekeeping",
+											"name": {
+												"compare": "is",
+												"qualifier": "Housekeeping"
+											},
 											"modifier": -5
 										}
 									],
@@ -1578,8 +1678,14 @@
 										},
 										{
 											"type": "skill",
-											"name": "Animal Handling",
-											"specialization": "Raptors",
+											"name": {
+												"compare": "is",
+												"qualifier": "Animal Handling"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Raptors"
+											},
 											"modifier": -3
 										}
 									],
@@ -1600,8 +1706,14 @@
 										},
 										{
 											"type": "skill",
-											"name": "Animal Handling",
-											"specialization": "Equines",
+											"name": {
+												"compare": "is",
+												"qualifier": "Animal Handling"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Equines"
+											},
 											"modifier": -5
 										}
 									],
@@ -1625,17 +1737,26 @@
 										},
 										{
 											"type": "skill",
-											"name": "Chemistry",
+											"name": {
+												"compare": "is",
+												"qualifier": "Chemistry"
+											},
 											"modifier": -5
 										},
 										{
 											"type": "skill",
-											"name": "Pharmacy",
+											"name": {
+												"compare": "is",
+												"qualifier": "Pharmacy"
+											},
 											"modifier": -3
 										},
 										{
 											"type": "skill",
-											"name": "Physician",
+											"name": {
+												"compare": "is",
+												"qualifier": "Physician"
+											},
 											"modifier": -3
 										}
 									],
@@ -1654,17 +1775,26 @@
 									"defaults": [
 										{
 											"type": "skill",
-											"name": "Animal Handling",
+											"name": {
+												"compare": "is",
+												"qualifier": "Animal Handling"
+											},
 											"modifier": -6
 										},
 										{
 											"type": "skill",
-											"name": "Physician",
+											"name": {
+												"compare": "is",
+												"qualifier": "Physician"
+											},
 											"modifier": -5
 										},
 										{
 											"type": "skill",
-											"name": "Surgery",
+											"name": {
+												"compare": "is",
+												"qualifier": "Surgery"
+											},
 											"modifier": -5
 										}
 									],
@@ -1688,12 +1818,18 @@
 										},
 										{
 											"type": "skill",
-											"name": "Two-Handed Axe/Mace",
+											"name": {
+												"compare": "is",
+												"qualifier": "Two-Handed Axe/Mace"
+											},
 											"modifier": -3
 										},
 										{
 											"type": "skill",
-											"name": "Flail",
+											"name": {
+												"compare": "is",
+												"qualifier": "Flail"
+											},
 											"modifier": -4
 										}
 									],
@@ -1715,8 +1851,14 @@
 										},
 										{
 											"type": "skill",
-											"name": "Animal Handling",
-											"specialization": "@Specialty@",
+											"name": {
+												"compare": "is",
+												"qualifier": "Animal Handling"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "@Specialty@"
+											},
 											"modifier": -3
 										}
 									],

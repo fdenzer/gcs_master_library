@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BGih6CzNlXOf9RECh",
 	"traits": [
@@ -11,6 +12,7 @@
 					"id": "TIJPb_28bTVi5ydNE",
 					"name": "Alternative Abilities",
 					"container_type": "alternative_abilities",
+					"alternative_slots": 1,
 					"children": [
 						{
 							"id": "tG_zY0SGRjs7pXFhJ",
@@ -33,6 +35,7 @@
 							"levels": 2,
 							"calc": {
 								"points": 26,
+								"level": 2,
 								"current_level": 2
 							}
 						},
@@ -57,6 +60,7 @@
 							"levels": 2,
 							"calc": {
 								"points": 26,
+								"level": 2,
 								"current_level": 2
 							}
 						}
@@ -250,11 +254,12 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				},
 				{
-					"id": "tiMOyfmvC751FSzGp",
+					"id": "tr0F_Jc_awYk83q5P",
 					"source": {
 						"library": "richardwilkes/gcs_master_library",
 						"path": "Psionics/Psionics Traits.adq",
@@ -384,7 +389,10 @@
 					"difficulty": "h",
 					"default": {
 						"type": "skill",
-						"name": "Drain HT",
+						"name": {
+							"compare": "is",
+							"qualifier": "Drain HT"
+						},
 						"modifier": -1
 					},
 					"limit": 0,
@@ -407,7 +415,10 @@
 					"difficulty": "h",
 					"default": {
 						"type": "skill",
-						"name": "Drain ST",
+						"name": {
+							"compare": "is",
+							"qualifier": "Drain ST"
+						},
 						"modifier": -1
 					},
 					"limit": 0,

@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "Bv77m-L9PHpOMQuBH",
 	"traits": [
@@ -32,6 +33,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 5,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -237,7 +239,7 @@
 											"id": "m04P3GljutpperxG0",
 											"name": "Minion",
 											"reference": "B38",
-											"local_notes": "IQ 0 or Slave Mentality",
+											"local_notes": "IQ 0 or Heteronomy",
 											"disabled": true
 										},
 										{
@@ -708,6 +710,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 5,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -1095,6 +1098,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 1,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -1489,6 +1493,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 5,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -1506,6 +1511,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 5,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -1712,6 +1718,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 15,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -1732,12 +1739,12 @@
 								}
 							],
 							"calc": {
-								"points": 149
+								"points": 60
 							}
 						}
 					],
 					"calc": {
-						"points": 174
+						"points": 85
 					}
 				},
 				{
@@ -2367,7 +2374,7 @@
 									"id": "mIiu1eTywQzZioLXI",
 									"name": "Powerful Individual",
 									"reference": "B135",
-									"local_notes": "\\\u003e150% of your starting points",
+									"local_notes": "\\>150% of your starting points",
 									"cost_adj": "-20",
 									"disabled": true
 								},
@@ -2521,6 +2528,7 @@
 							"levels": 1,
 							"calc": {
 								"points": -2,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -3210,6 +3218,7 @@
 							"levels": 1,
 							"calc": {
 								"points": -5,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -3604,12 +3613,12 @@
 						}
 					],
 					"calc": {
-						"points": -648
+						"points": -30
 					}
 				}
 			],
 			"calc": {
-				"points": -474
+				"points": 55
 			}
 		}
 	],
@@ -3641,8 +3650,14 @@
 								},
 								{
 									"type": "skill",
-									"name": "Savoir-Faire",
-									"specialization": "Servant",
+									"name": {
+										"compare": "is",
+										"qualifier": "Savoir-Faire"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Servant"
+									},
 									"modifier": -2
 								}
 							],
@@ -3681,25 +3696,46 @@
 								},
 								{
 									"type": "skill",
-									"name": "Boating",
-									"specialization": "Motorboat",
+									"name": {
+										"compare": "is",
+										"qualifier": "Boating"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Motorboat"
+									},
 									"modifier": -2
 								},
 								{
 									"type": "skill",
-									"name": "Boating",
-									"specialization": "Sailboat",
+									"name": {
+										"compare": "is",
+										"qualifier": "Boating"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Sailboat"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Boating",
-									"specialization": "Unpowered",
+									"name": {
+										"compare": "is",
+										"qualifier": "Boating"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Unpowered"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Seamanship",
+									"name": {
+										"compare": "is",
+										"qualifier": "Seamanship"
+									},
 									"modifier": -4
 								}
 							],
@@ -3743,13 +3779,22 @@
 								},
 								{
 									"type": "skill",
-									"name": "Driving",
-									"specialization": "Heavy Wheeled",
+									"name": {
+										"compare": "is",
+										"qualifier": "Driving"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Heavy Wheeled"
+									},
 									"modifier": -2
 								},
 								{
 									"type": "skill",
-									"name": "Driving",
+									"name": {
+										"compare": "is",
+										"qualifier": "Driving"
+									},
 									"modifier": -4
 								}
 							],
@@ -3827,7 +3872,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Writing",
+									"name": {
+										"compare": "is",
+										"qualifier": "Writing"
+									},
 									"modifier": -5
 								}
 							],
@@ -3850,7 +3898,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Artist",
+									"name": {
+										"compare": "is",
+										"qualifier": "Artist"
+									},
 									"modifier": -6
 								}
 							],
@@ -3890,7 +3941,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Acting",
+									"name": {
+										"compare": "is",
+										"qualifier": "Acting"
+									},
 									"modifier": -5
 								}
 							],
@@ -3931,13 +3985,22 @@
 								},
 								{
 									"type": "skill",
-									"name": "Piloting",
-									"specialization": "High-Performance Airplane",
+									"name": {
+										"compare": "is",
+										"qualifier": "Piloting"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "High-Performance Airplane"
+									},
 									"modifier": -2
 								},
 								{
 									"type": "skill",
-									"name": "Piloting",
+									"name": {
+										"compare": "is",
+										"qualifier": "Piloting"
+									},
 									"modifier": -4
 								}
 							],
@@ -3971,7 +4034,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Housekeeping",
+									"name": {
+										"compare": "is",
+										"qualifier": "Housekeeping"
+									},
 									"modifier": -5
 								}
 							],
@@ -4029,8 +4095,14 @@
 								},
 								{
 									"type": "skill",
-									"name": "Mathematics",
-									"specialization": "Statistics",
+									"name": {
+										"compare": "is",
+										"qualifier": "Mathematics"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Statistics"
+									},
 									"modifier": -5
 								}
 							],
@@ -4052,8 +4124,14 @@
 								},
 								{
 									"type": "skill",
-									"name": "Animal Handling",
-									"specialization": "any",
+									"name": {
+										"compare": "is",
+										"qualifier": "Animal Handling"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "any"
+									},
 									"modifier": -3
 								}
 							],
@@ -4095,12 +4173,18 @@
 								},
 								{
 									"type": "skill",
-									"name": "Research",
+									"name": {
+										"compare": "is",
+										"qualifier": "Research"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Current Affairs",
+									"name": {
+										"compare": "is",
+										"qualifier": "Current Affairs"
+									},
 									"modifier": -4
 								}
 							],
@@ -4148,7 +4232,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Writing",
+									"name": {
+										"compare": "is",
+										"qualifier": "Writing"
+									},
 									"modifier": -3
 								}
 							],
@@ -4254,8 +4341,14 @@
 										},
 										{
 											"type": "skill",
-											"name": "Savoir-Faire",
-											"specialization": "Servant",
+											"name": {
+												"compare": "is",
+												"qualifier": "Savoir-Faire"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Servant"
+											},
 											"modifier": -2
 										}
 									],
@@ -4281,25 +4374,46 @@
 										},
 										{
 											"type": "skill",
-											"name": "Boating",
-											"specialization": "Motorboat",
+											"name": {
+												"compare": "is",
+												"qualifier": "Boating"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Motorboat"
+											},
 											"modifier": -2
 										},
 										{
 											"type": "skill",
-											"name": "Boating",
-											"specialization": "Sailboat",
+											"name": {
+												"compare": "is",
+												"qualifier": "Boating"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Sailboat"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Boating",
-											"specialization": "Unpowered",
+											"name": {
+												"compare": "is",
+												"qualifier": "Boating"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Unpowered"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Seamanship",
+											"name": {
+												"compare": "is",
+												"qualifier": "Seamanship"
+											},
 											"modifier": -4
 										}
 									],
@@ -4343,13 +4457,22 @@
 										},
 										{
 											"type": "skill",
-											"name": "Driving",
-											"specialization": "Heavy Wheeled",
+											"name": {
+												"compare": "is",
+												"qualifier": "Driving"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Heavy Wheeled"
+											},
 											"modifier": -2
 										},
 										{
 											"type": "skill",
-											"name": "Driving",
+											"name": {
+												"compare": "is",
+												"qualifier": "Driving"
+											},
 											"modifier": -4
 										}
 									],
@@ -4427,7 +4550,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Writing",
+											"name": {
+												"compare": "is",
+												"qualifier": "Writing"
+											},
 											"modifier": -5
 										}
 									],
@@ -4450,7 +4576,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Artist",
+											"name": {
+												"compare": "is",
+												"qualifier": "Artist"
+											},
 											"modifier": -6
 										}
 									],
@@ -4490,7 +4619,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Acting",
+											"name": {
+												"compare": "is",
+												"qualifier": "Acting"
+											},
 											"modifier": -5
 										}
 									],
@@ -4531,13 +4663,22 @@
 										},
 										{
 											"type": "skill",
-											"name": "Piloting",
-											"specialization": "High-Performance Airplane",
+											"name": {
+												"compare": "is",
+												"qualifier": "Piloting"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "High-Performance Airplane"
+											},
 											"modifier": -2
 										},
 										{
 											"type": "skill",
-											"name": "Piloting",
+											"name": {
+												"compare": "is",
+												"qualifier": "Piloting"
+											},
 											"modifier": -4
 										}
 									],
@@ -4571,7 +4712,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Housekeeping",
+											"name": {
+												"compare": "is",
+												"qualifier": "Housekeeping"
+											},
 											"modifier": -5
 										}
 									],
@@ -4629,8 +4773,14 @@
 										},
 										{
 											"type": "skill",
-											"name": "Mathematics",
-											"specialization": "Statistics",
+											"name": {
+												"compare": "is",
+												"qualifier": "Mathematics"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Statistics"
+											},
 											"modifier": -5
 										}
 									],
@@ -4652,8 +4802,14 @@
 										},
 										{
 											"type": "skill",
-											"name": "Animal Handling",
-											"specialization": "any",
+											"name": {
+												"compare": "is",
+												"qualifier": "Animal Handling"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "any"
+											},
 											"modifier": -3
 										}
 									],
@@ -4695,12 +4851,18 @@
 										},
 										{
 											"type": "skill",
-											"name": "Research",
+											"name": {
+												"compare": "is",
+												"qualifier": "Research"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Current Affairs",
+											"name": {
+												"compare": "is",
+												"qualifier": "Current Affairs"
+											},
 											"modifier": -4
 										}
 									],

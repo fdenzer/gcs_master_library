@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "Bt4GbrSZt9zs5wEnR",
 	"traits": [
@@ -28,6 +29,7 @@
 					"levels": 4,
 					"calc": {
 						"points": 80,
+						"level": 4,
 						"current_level": 4
 					}
 				},
@@ -53,6 +55,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 10,
+						"level": 1,
 						"current_level": 1
 					}
 				}
@@ -211,6 +214,7 @@
 					"levels": 2,
 					"calc": {
 						"points": 25,
+						"level": 2,
 						"current_level": 2
 					}
 				}
@@ -406,12 +410,18 @@
 						},
 						{
 							"type": "skill",
-							"name": "Performance",
+							"name": {
+								"compare": "is",
+								"qualifier": "Performance"
+							},
 							"modifier": -2
 						},
 						{
 							"type": "skill",
-							"name": "Public Speaking",
+							"name": {
+								"compare": "is",
+								"qualifier": "Public Speaking"
+							},
 							"modifier": -5
 						}
 					],
@@ -434,7 +444,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Politics",
+							"name": {
+								"compare": "is",
+								"qualifier": "Politics"
+							},
 							"modifier": -6
 						}
 					],
@@ -458,7 +471,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Acting",
+							"name": {
+								"compare": "is",
+								"qualifier": "Acting"
+							},
 							"modifier": -5
 						}
 					],
@@ -481,12 +497,18 @@
 						},
 						{
 							"type": "skill",
-							"name": "Intimidation",
+							"name": {
+								"compare": "is",
+								"qualifier": "Intimidation"
+							},
 							"modifier": -3
 						},
 						{
 							"type": "skill",
-							"name": "Psychology",
+							"name": {
+								"compare": "is",
+								"qualifier": "Psychology"
+							},
 							"modifier": -4
 						}
 					],
@@ -509,17 +531,26 @@
 						},
 						{
 							"type": "skill",
-							"name": "Acting",
+							"name": {
+								"compare": "is",
+								"qualifier": "Acting"
+							},
 							"modifier": -5
 						},
 						{
 							"type": "skill",
-							"name": "Performance",
+							"name": {
+								"compare": "is",
+								"qualifier": "Performance"
+							},
 							"modifier": -2
 						},
 						{
 							"type": "skill",
-							"name": "Politics",
+							"name": {
+								"compare": "is",
+								"qualifier": "Politics"
+							},
 							"modifier": -5
 						}
 					],
@@ -566,8 +597,14 @@
 						},
 						{
 							"type": "skill",
-							"name": "Animal Handling",
-							"specialization": "Equines",
+							"name": {
+								"compare": "is",
+								"qualifier": "Animal Handling"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Equines"
+							},
 							"modifier": -3
 						}
 					],
@@ -615,8 +652,14 @@
 							"defaults": [
 								{
 									"type": "skill",
-									"name": "Geography",
-									"specialization": "@Specialty@",
+									"name": {
+										"compare": "is",
+										"qualifier": "Geography"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "@Specialty@"
+									},
 									"modifier": -3
 								}
 							],
@@ -634,7 +677,10 @@
 							"defaults": [
 								{
 									"type": "skill",
-									"name": "Merchant",
+									"name": {
+										"compare": "is",
+										"qualifier": "Merchant"
+									},
 									"modifier": -3
 								},
 								{
@@ -660,7 +706,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Writing",
+									"name": {
+										"compare": "is",
+										"qualifier": "Writing"
+									},
 									"modifier": -3
 								}
 							],
@@ -750,12 +799,18 @@
 								},
 								{
 									"type": "skill",
-									"name": "Body Language",
+									"name": {
+										"compare": "is",
+										"qualifier": "Body Language"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Psychology",
+									"name": {
+										"compare": "is",
+										"qualifier": "Psychology"
+									},
 									"modifier": -4
 								}
 							],
@@ -1054,12 +1109,12 @@
 					"reference": "M107",
 					"tags": [
 						"Knowledge",
-						"Light \u0026 Darkness"
+						"Light & Darkness"
 					],
 					"difficulty": "iq/h",
 					"college": [
 						"Knowledge",
-						"Light \u0026 Darkness"
+						"Light & Darkness"
 					],
 					"power_source": "Arcane",
 					"spell_class": "Regular",
@@ -1241,7 +1296,7 @@
 					],
 					"difficulty": "iq/h",
 					"college": [
-						"Communication \u0026 Empathy"
+						"Communication & Empathy"
 					],
 					"power_source": "Arcane",
 					"spell_class": "Regular",
@@ -1453,7 +1508,7 @@
 					],
 					"difficulty": "iq/h",
 					"college": [
-						"Communication \u0026 Empathy"
+						"Communication & Empathy"
 					],
 					"power_source": "Arcane",
 					"spell_class": "Regular",
@@ -1491,7 +1546,7 @@
 					],
 					"difficulty": "iq/h",
 					"college": [
-						"Communication \u0026 Empathy"
+						"Communication & Empathy"
 					],
 					"power_source": "Arcane",
 					"spell_class": "Info/Area",
@@ -1506,11 +1561,11 @@
 					"name": "Simple Illusion",
 					"reference": "M95",
 					"tags": [
-						"Illusion \u0026 Creation"
+						"Illusion & Creation"
 					],
 					"difficulty": "iq/h",
 					"college": [
-						"Illusion \u0026 Creation"
+						"Illusion & Creation"
 					],
 					"power_source": "Arcane",
 					"spell_class": "Area",
@@ -1628,7 +1683,7 @@
 					],
 					"difficulty": "iq/h",
 					"college": [
-						"Communication \u0026 Empathy"
+						"Communication & Empathy"
 					],
 					"power_source": "Arcane",
 					"spell_class": "Info",

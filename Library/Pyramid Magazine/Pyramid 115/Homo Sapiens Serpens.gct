@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BAsdCFzEttCtMve8p",
 	"traits": [
@@ -65,6 +66,7 @@
 					"levels": 2,
 					"calc": {
 						"points": -10,
+						"level": 2,
 						"current_level": 2
 					}
 				},
@@ -265,6 +267,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 12,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -606,6 +609,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 14,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -713,6 +717,7 @@
 					"can_level": true,
 					"calc": {
 						"points": 5,
+						"level": 0,
 						"current_level": 0
 					}
 				},
@@ -764,7 +769,7 @@
 						{
 							"id": "mxSR1y1OIpmK2AVXQ",
 							"name": "One College",
-							"local_notes": "Communication \u0026 Empathy",
+							"local_notes": "Communication & Empathy",
 							"cost_adj": "-40%",
 							"affects": "levels_only"
 						},
@@ -790,7 +795,7 @@
 							"match": "college_name",
 							"name": {
 								"compare": "is",
-								"qualifier": "Communication \u0026 Empathy"
+								"qualifier": "Communication & Empathy"
 							},
 							"amount": 1,
 							"per_level": true
@@ -810,6 +815,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 6,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -896,6 +902,7 @@
 					"levels": 1,
 					"calc": {
 						"points": -5,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -959,7 +966,10 @@
 							"reference": "B87",
 							"local_notes": "@One class: Mammals, Birds, etc.@",
 							"cost_adj": "-50%",
-							"disabled": true
+							"disabled": true,
+							"calc": {
+								"resolved_notes": "@One class@"
+							}
 						},
 						{
 							"id": "mFtOBIXBk__pAgT2J",
@@ -974,7 +984,10 @@
 							"reference": "B87",
 							"local_notes": "@One species: House Cats, Macaws, etc.@",
 							"cost_adj": "-80%",
-							"disabled": true
+							"disabled": true,
+							"calc": {
+								"resolved_notes": "@One species@"
+							}
 						},
 						{
 							"id": "mS1utln6PxjyInpoh",
@@ -1042,6 +1055,7 @@
 					"levels": 2,
 					"calc": {
 						"points": 6,
+						"level": 2,
 						"current_level": 2
 					}
 				},
@@ -1069,7 +1083,10 @@
 							"defaults": [
 								{
 									"type": "skill",
-									"name": "Brawling"
+									"name": {
+										"compare": "is",
+										"qualifier": "Brawling"
+									}
 								},
 								{
 									"type": "dx"
@@ -1279,7 +1296,7 @@
 					],
 					"difficulty": "iq/h",
 					"college": [
-						"Communication \u0026 Empathy"
+						"Communication & Empathy"
 					],
 					"power_source": "Arcane",
 					"spell_class": "Regular",

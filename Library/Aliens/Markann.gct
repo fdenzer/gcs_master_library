@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BtR9f2dHnJWkCvHcK",
 	"traits": [
@@ -32,6 +33,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 10,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -54,6 +56,7 @@
 							"levels": 2,
 							"calc": {
 								"points": -20,
+								"level": 2,
 								"current_level": 2
 							}
 						}
@@ -68,7 +71,7 @@
 					"children": [
 						{
 							"id": "tSEBRrdQyqdzZyqri",
-							"name": "Acute Taste \u0026 Smell",
+							"name": "Acute Taste & Smell",
 							"reference": "B35",
 							"tags": [
 								"Advantage",
@@ -87,6 +90,7 @@
 							"levels": 2,
 							"calc": {
 								"points": 4,
+								"level": 2,
 								"current_level": 2
 							}
 						},
@@ -214,6 +218,7 @@
 							"levels": 4,
 							"calc": {
 								"points": 20,
+								"level": 4,
 								"current_level": 4
 							}
 						},
@@ -356,6 +361,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 5,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -372,6 +378,7 @@
 							"levels": 2,
 							"calc": {
 								"points": 10,
+								"level": 2,
 								"current_level": 2
 							}
 						},
@@ -388,6 +395,7 @@
 							"levels": 9,
 							"calc": {
 								"points": 9,
+								"level": 9,
 								"current_level": 9
 							}
 						},
@@ -427,6 +435,7 @@
 							"levels": 10,
 							"calc": {
 								"points": 10,
+								"level": 10,
 								"current_level": 10
 							}
 						}
@@ -742,6 +751,7 @@
 							"levels": 1,
 							"calc": {
 								"points": -5,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -820,13 +830,22 @@
 						},
 						{
 							"type": "skill",
-							"name": "Piloting",
-							"specialization": "Vertol",
+							"name": {
+								"compare": "is",
+								"qualifier": "Piloting"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Vertol"
+							},
 							"modifier": -3
 						},
 						{
 							"type": "skill",
-							"name": "Piloting",
+							"name": {
+								"compare": "is",
+								"qualifier": "Piloting"
+							},
 							"modifier": -5
 						}
 					],

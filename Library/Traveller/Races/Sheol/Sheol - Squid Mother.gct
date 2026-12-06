@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "B1sAhhXH95ljo9yp_",
 	"traits": [
@@ -106,6 +107,7 @@
 							"levels": 9999,
 							"calc": {
 								"points": 99990,
+								"level": 9999,
 								"current_level": 9999
 							}
 						},
@@ -128,6 +130,7 @@
 							"levels": 4,
 							"calc": {
 								"points": 40,
+								"level": 4,
 								"current_level": 4
 							}
 						},
@@ -150,6 +153,7 @@
 							"levels": 15,
 							"calc": {
 								"points": 150,
+								"level": 15,
 								"current_level": 15
 							}
 						}
@@ -199,6 +203,7 @@
 							"levels": 9999,
 							"calc": {
 								"points": 19998,
+								"level": 9999,
 								"current_level": 9999
 							}
 						},
@@ -355,7 +360,7 @@
 									"id": "mjvsRbKZiR3qEqc3Y",
 									"name": "Minion",
 									"reference": "B38",
-									"local_notes": "IQ 0 or Slave Mentality",
+									"local_notes": "IQ 0 or Heteronomy",
 									"disabled": true
 								},
 								{
@@ -459,6 +464,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 2,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -794,6 +800,7 @@
 							"levels": 100,
 							"calc": {
 								"points": 500,
+								"level": 100,
 								"current_level": 100
 							}
 						},
@@ -1063,6 +1070,7 @@
 							"levels": 18,
 							"calc": {
 								"points": 270,
+								"level": 18,
 								"current_level": 18
 							}
 						},
@@ -1095,6 +1103,7 @@
 							"levels": 10,
 							"calc": {
 								"points": 300,
+								"level": 10,
 								"current_level": 10
 							}
 						},
@@ -1267,7 +1276,7 @@
 									"id": "mG9ciOKYPg89072z1",
 									"name": "Homogenous",
 									"reference": "B60",
-									"local_notes": "Altered wound modifiers: imp \u0026 pi++ are x1/2, pi+ is x1/3, pi is x1/5, pi- is x1/10",
+									"local_notes": "Altered wound modifiers: imp & pi++ are x1/2, pi+ is x1/3, pi is x1/5, pi- is x1/10",
 									"cost_adj": "40",
 									"disabled": true
 								},
@@ -1322,7 +1331,7 @@
 									"id": "mzCKtuYtHjwxZvMl-",
 									"name": "Unliving",
 									"reference": "B61",
-									"local_notes": "Altered wound modifiers: imp \u0026 pi++ are x1, pi+ is x1/2, pi is x1/3, pi- is x1/5",
+									"local_notes": "Altered wound modifiers: imp & pi++ are x1, pi+ is x1/2, pi is x1/3, pi- is x1/5",
 									"cost_adj": "20",
 									"disabled": true
 								}
@@ -1523,6 +1532,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 5,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -1988,7 +1998,10 @@
 				},
 				{
 					"type": "skill",
-					"name": "Naturalist",
+					"name": {
+						"compare": "is",
+						"qualifier": "Naturalist"
+					},
 					"modifier": -6
 				}
 			],
@@ -2010,7 +2023,10 @@
 				},
 				{
 					"type": "skill",
-					"name": "Alchemy",
+					"name": {
+						"compare": "is",
+						"qualifier": "Alchemy"
+					},
 					"modifier": -3
 				}
 			],
@@ -2030,12 +2046,18 @@
 			"defaults": [
 				{
 					"type": "skill",
-					"name": "Biology",
+					"name": {
+						"compare": "is",
+						"qualifier": "Biology"
+					},
 					"modifier": -5
 				},
 				{
 					"type": "skill",
-					"name": "Bioengineering",
+					"name": {
+						"compare": "is",
+						"qualifier": "Bioengineering"
+					},
 					"modifier": -4
 				}
 			],
@@ -2059,49 +2081,94 @@
 				},
 				{
 					"type": "skill",
-					"name": "Naturalist",
+					"name": {
+						"compare": "is",
+						"qualifier": "Naturalist"
+					},
 					"modifier": -3
 				},
 				{
 					"type": "skill",
-					"name": "Survival",
-					"specialization": "Bank",
+					"name": {
+						"compare": "is",
+						"qualifier": "Survival"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Bank"
+					},
 					"modifier": -4
 				},
 				{
 					"type": "skill",
-					"name": "Survival",
-					"specialization": "Deep Ocean Vent",
+					"name": {
+						"compare": "is",
+						"qualifier": "Survival"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Deep Ocean Vent"
+					},
 					"modifier": -4
 				},
 				{
 					"type": "skill",
-					"name": "Survival",
-					"specialization": "Fresh-Water Lake",
+					"name": {
+						"compare": "is",
+						"qualifier": "Survival"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Fresh-Water Lake"
+					},
 					"modifier": -4
 				},
 				{
 					"type": "skill",
-					"name": "Survival",
-					"specialization": "Open Ocean",
+					"name": {
+						"compare": "is",
+						"qualifier": "Survival"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Open Ocean"
+					},
 					"modifier": -4
 				},
 				{
 					"type": "skill",
-					"name": "Survival",
-					"specialization": "Reef",
+					"name": {
+						"compare": "is",
+						"qualifier": "Survival"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Reef"
+					},
 					"modifier": -4
 				},
 				{
 					"type": "skill",
-					"name": "Survival",
-					"specialization": "River/Stream",
+					"name": {
+						"compare": "is",
+						"qualifier": "Survival"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "River/Stream"
+					},
 					"modifier": -4
 				},
 				{
 					"type": "skill",
-					"name": "Survival",
-					"specialization": "Tropical Lagoon",
+					"name": {
+						"compare": "is",
+						"qualifier": "Survival"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Tropical Lagoon"
+					},
 					"modifier": -4
 				}
 			],

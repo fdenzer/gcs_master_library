@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BU0ThBSJae1D3qfQj",
 	"traits": [
@@ -33,6 +34,7 @@
 							"levels": 3,
 							"calc": {
 								"points": 60,
+								"level": 3,
 								"current_level": 3
 							}
 						}
@@ -453,6 +455,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 5,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -598,6 +601,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 10,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -743,7 +747,7 @@
 						}
 					],
 					"calc": {
-						"points": 131
+						"points": 20
 					}
 				},
 				{
@@ -1265,7 +1269,7 @@
 									"id": "mXR3N73B_kVehyg4X",
 									"name": "Powerful Individual",
 									"reference": "B135",
-									"local_notes": "\\\u003e150% of your starting points",
+									"local_notes": "\\>150% of your starting points",
 									"cost_adj": "-20",
 									"disabled": true
 								},
@@ -1435,6 +1439,7 @@
 							"levels": 1,
 							"calc": {
 								"points": -2,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -2357,6 +2362,7 @@
 							"levels": 1,
 							"calc": {
 								"points": -5,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -2726,12 +2732,12 @@
 						}
 					],
 					"calc": {
-						"points": -582
+						"points": -20
 					}
 				}
 			],
 			"calc": {
-				"points": -391
+				"points": 60
 			}
 		}
 	],
@@ -2769,13 +2775,22 @@
 								},
 								{
 									"type": "skill",
-									"name": "Paleontology",
-									"specialization": "Paleoanthropology",
+									"name": {
+										"compare": "is",
+										"qualifier": "Paleontology"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Paleoanthropology"
+									},
 									"modifier": -2
 								},
 								{
 									"type": "skill",
-									"name": "Sociology",
+									"name": {
+										"compare": "is",
+										"qualifier": "Sociology"
+									},
 									"modifier": -3
 								}
 							],
@@ -2850,7 +2865,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Naturalist",
+									"name": {
+										"compare": "is",
+										"qualifier": "Naturalist"
+									},
 									"modifier": -6
 								}
 							],
@@ -2872,7 +2890,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Alchemy",
+									"name": {
+										"compare": "is",
+										"qualifier": "Alchemy"
+									},
 									"modifier": -3
 								}
 							],
@@ -2903,8 +2924,14 @@
 							"defaults": [
 								{
 									"type": "skill",
-									"name": "Mathematics",
-									"specialization": "Cryptology",
+									"name": {
+										"compare": "is",
+										"qualifier": "Mathematics"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Cryptology"
+									},
 									"modifier": -5
 								}
 							],
@@ -2928,17 +2955,26 @@
 								},
 								{
 									"type": "skill",
-									"name": "Finance",
+									"name": {
+										"compare": "is",
+										"qualifier": "Finance"
+									},
 									"modifier": -3
 								},
 								{
 									"type": "skill",
-									"name": "Market Analysis",
+									"name": {
+										"compare": "is",
+										"qualifier": "Market Analysis"
+									},
 									"modifier": -5
 								},
 								{
 									"type": "skill",
-									"name": "Merchant",
+									"name": {
+										"compare": "is",
+										"qualifier": "Merchant"
+									},
 									"modifier": -6
 								}
 							],
@@ -2974,19 +3010,34 @@
 								},
 								{
 									"type": "skill",
-									"name": "Geology",
-									"specialization": "Earthlike",
+									"name": {
+										"compare": "is",
+										"qualifier": "Geology"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Earthlike"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Meteorology",
-									"specialization": "Earthlike",
+									"name": {
+										"compare": "is",
+										"qualifier": "Meteorology"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Earthlike"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Geography",
+									"name": {
+										"compare": "is",
+										"qualifier": "Geography"
+									},
 									"modifier": -5
 								}
 							],
@@ -3009,13 +3060,22 @@
 								},
 								{
 									"type": "skill",
-									"name": "Geography",
-									"specialization": "Physical, Earthlike",
+									"name": {
+										"compare": "is",
+										"qualifier": "Geography"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Physical, Earthlike"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Prospecting",
+									"name": {
+										"compare": "is",
+										"qualifier": "Prospecting"
+									},
 									"modifier": -5
 								}
 							],
@@ -3105,12 +3165,18 @@
 								},
 								{
 									"type": "skill",
-									"name": "Physics",
+									"name": {
+										"compare": "is",
+										"qualifier": "Physics"
+									},
 									"modifier": -5
 								},
 								{
 									"type": "skill",
-									"name": "Engineer",
+									"name": {
+										"compare": "is",
+										"qualifier": "Engineer"
+									},
 									"modifier": -5
 								}
 							],
@@ -3131,12 +3197,18 @@
 							"defaults": [
 								{
 									"type": "skill",
-									"name": "Biology",
+									"name": {
+										"compare": "is",
+										"qualifier": "Biology"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Paleontology",
+									"name": {
+										"compare": "is",
+										"qualifier": "Paleontology"
+									},
 									"modifier": -2
 								}
 							],
@@ -3176,12 +3248,18 @@
 								},
 								{
 									"type": "skill",
-									"name": "First Aid",
+									"name": {
+										"compare": "is",
+										"qualifier": "First Aid"
+									},
 									"modifier": -11
 								},
 								{
 									"type": "skill",
-									"name": "Veterinary",
+									"name": {
+										"compare": "is",
+										"qualifier": "Veterinary"
+									},
 									"modifier": -5
 								}
 							],
@@ -3244,17 +3322,26 @@
 								},
 								{
 									"type": "skill",
-									"name": "Diagnosis",
+									"name": {
+										"compare": "is",
+										"qualifier": "Diagnosis"
+									},
 									"modifier": -5
 								},
 								{
 									"type": "skill",
-									"name": "Physician",
+									"name": {
+										"compare": "is",
+										"qualifier": "Physician"
+									},
 									"modifier": -5
 								},
 								{
 									"type": "skill",
-									"name": "Surgery",
+									"name": {
+										"compare": "is",
+										"qualifier": "Surgery"
+									},
 									"modifier": -5
 								}
 							],
@@ -3277,7 +3364,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Sociology",
+									"name": {
+										"compare": "is",
+										"qualifier": "Sociology"
+									},
 									"modifier": -4
 								}
 							],
@@ -3299,12 +3389,18 @@
 								},
 								{
 									"type": "skill",
-									"name": "Anthropology",
+									"name": {
+										"compare": "is",
+										"qualifier": "Anthropology"
+									},
 									"modifier": -3
 								},
 								{
 									"type": "skill",
-									"name": "Psychology",
+									"name": {
+										"compare": "is",
+										"qualifier": "Psychology"
+									},
 									"modifier": -4
 								}
 							],
@@ -3321,22 +3417,34 @@
 							"defaults": [
 								{
 									"type": "skill",
-									"name": "First Aid",
+									"name": {
+										"compare": "is",
+										"qualifier": "First Aid"
+									},
 									"modifier": -12
 								},
 								{
 									"type": "skill",
-									"name": "Physician",
+									"name": {
+										"compare": "is",
+										"qualifier": "Physician"
+									},
 									"modifier": -5
 								},
 								{
 									"type": "skill",
-									"name": "Physiology",
+									"name": {
+										"compare": "is",
+										"qualifier": "Physiology"
+									},
 									"modifier": -8
 								},
 								{
 									"type": "skill",
-									"name": "Veterinary",
+									"name": {
+										"compare": "is",
+										"qualifier": "Veterinary"
+									},
 									"modifier": -5
 								}
 							],
@@ -3382,8 +3490,14 @@
 								},
 								{
 									"type": "skill",
-									"name": "Religious Ritual",
-									"specialization": "any",
+									"name": {
+										"compare": "is",
+										"qualifier": "Religious Ritual"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "any"
+									},
 									"modifier": -4
 								}
 							],
@@ -3459,17 +3573,26 @@
 								},
 								{
 									"type": "skill",
-									"name": "Acting",
+									"name": {
+										"compare": "is",
+										"qualifier": "Acting"
+									},
 									"modifier": -5
 								},
 								{
 									"type": "skill",
-									"name": "Performance",
+									"name": {
+										"compare": "is",
+										"qualifier": "Performance"
+									},
 									"modifier": -2
 								},
 								{
 									"type": "skill",
-									"name": "Politics",
+									"name": {
+										"compare": "is",
+										"qualifier": "Politics"
+									},
 									"modifier": -5
 								}
 							],
@@ -3491,7 +3614,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Writing",
+									"name": {
+										"compare": "is",
+										"qualifier": "Writing"
+									},
 									"modifier": -3
 								}
 							],
@@ -3610,8 +3736,14 @@
 								},
 								{
 									"type": "skill",
-									"name": "Savoir-Faire",
-									"specialization": "Servant",
+									"name": {
+										"compare": "is",
+										"qualifier": "Savoir-Faire"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Servant"
+									},
 									"modifier": -2
 								}
 							],
@@ -3674,17 +3806,26 @@
 										},
 										{
 											"type": "skill",
-											"name": "Acting",
+											"name": {
+												"compare": "is",
+												"qualifier": "Acting"
+											},
 											"modifier": -5
 										},
 										{
 											"type": "skill",
-											"name": "Performance",
+											"name": {
+												"compare": "is",
+												"qualifier": "Performance"
+											},
 											"modifier": -2
 										},
 										{
 											"type": "skill",
-											"name": "Politics",
+											"name": {
+												"compare": "is",
+												"qualifier": "Politics"
+											},
 											"modifier": -5
 										}
 									],
@@ -3706,7 +3847,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Writing",
+											"name": {
+												"compare": "is",
+												"qualifier": "Writing"
+											},
 											"modifier": -3
 										}
 									],
@@ -3818,13 +3962,22 @@
 										},
 										{
 											"type": "skill",
-											"name": "Paleontology",
-											"specialization": "Paleoanthropology",
+											"name": {
+												"compare": "is",
+												"qualifier": "Paleontology"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Paleoanthropology"
+											},
 											"modifier": -2
 										},
 										{
 											"type": "skill",
-											"name": "Sociology",
+											"name": {
+												"compare": "is",
+												"qualifier": "Sociology"
+											},
 											"modifier": -3
 										}
 									],
@@ -3899,7 +4052,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Naturalist",
+											"name": {
+												"compare": "is",
+												"qualifier": "Naturalist"
+											},
 											"modifier": -6
 										}
 									],
@@ -3921,7 +4077,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Alchemy",
+											"name": {
+												"compare": "is",
+												"qualifier": "Alchemy"
+											},
 											"modifier": -3
 										}
 									],
@@ -3952,8 +4111,14 @@
 									"defaults": [
 										{
 											"type": "skill",
-											"name": "Mathematics",
-											"specialization": "Cryptology",
+											"name": {
+												"compare": "is",
+												"qualifier": "Mathematics"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Cryptology"
+											},
 											"modifier": -5
 										}
 									],
@@ -3977,17 +4142,26 @@
 										},
 										{
 											"type": "skill",
-											"name": "Finance",
+											"name": {
+												"compare": "is",
+												"qualifier": "Finance"
+											},
 											"modifier": -3
 										},
 										{
 											"type": "skill",
-											"name": "Market Analysis",
+											"name": {
+												"compare": "is",
+												"qualifier": "Market Analysis"
+											},
 											"modifier": -5
 										},
 										{
 											"type": "skill",
-											"name": "Merchant",
+											"name": {
+												"compare": "is",
+												"qualifier": "Merchant"
+											},
 											"modifier": -6
 										}
 									],
@@ -4023,19 +4197,34 @@
 										},
 										{
 											"type": "skill",
-											"name": "Geology",
-											"specialization": "Earthlike",
+											"name": {
+												"compare": "is",
+												"qualifier": "Geology"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Earthlike"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Meteorology",
-											"specialization": "Earthlike",
+											"name": {
+												"compare": "is",
+												"qualifier": "Meteorology"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Earthlike"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Geography",
+											"name": {
+												"compare": "is",
+												"qualifier": "Geography"
+											},
 											"modifier": -5
 										}
 									],
@@ -4058,13 +4247,22 @@
 										},
 										{
 											"type": "skill",
-											"name": "Geography",
-											"specialization": "Physical, Earthlike",
+											"name": {
+												"compare": "is",
+												"qualifier": "Geography"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Physical, Earthlike"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Prospecting",
+											"name": {
+												"compare": "is",
+												"qualifier": "Prospecting"
+											},
 											"modifier": -5
 										}
 									],
@@ -4154,12 +4352,18 @@
 										},
 										{
 											"type": "skill",
-											"name": "Physics",
+											"name": {
+												"compare": "is",
+												"qualifier": "Physics"
+											},
 											"modifier": -5
 										},
 										{
 											"type": "skill",
-											"name": "Engineer",
+											"name": {
+												"compare": "is",
+												"qualifier": "Engineer"
+											},
 											"modifier": -5
 										}
 									],
@@ -4180,12 +4384,18 @@
 									"defaults": [
 										{
 											"type": "skill",
-											"name": "Biology",
+											"name": {
+												"compare": "is",
+												"qualifier": "Biology"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Paleontology",
+											"name": {
+												"compare": "is",
+												"qualifier": "Paleontology"
+											},
 											"modifier": -2
 										}
 									],
@@ -4225,12 +4435,18 @@
 										},
 										{
 											"type": "skill",
-											"name": "First Aid",
+											"name": {
+												"compare": "is",
+												"qualifier": "First Aid"
+											},
 											"modifier": -11
 										},
 										{
 											"type": "skill",
-											"name": "Veterinary",
+											"name": {
+												"compare": "is",
+												"qualifier": "Veterinary"
+											},
 											"modifier": -5
 										}
 									],
@@ -4293,17 +4509,26 @@
 										},
 										{
 											"type": "skill",
-											"name": "Diagnosis",
+											"name": {
+												"compare": "is",
+												"qualifier": "Diagnosis"
+											},
 											"modifier": -5
 										},
 										{
 											"type": "skill",
-											"name": "Physician",
+											"name": {
+												"compare": "is",
+												"qualifier": "Physician"
+											},
 											"modifier": -5
 										},
 										{
 											"type": "skill",
-											"name": "Surgery",
+											"name": {
+												"compare": "is",
+												"qualifier": "Surgery"
+											},
 											"modifier": -5
 										}
 									],
@@ -4326,7 +4551,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Sociology",
+											"name": {
+												"compare": "is",
+												"qualifier": "Sociology"
+											},
 											"modifier": -4
 										}
 									],
@@ -4348,12 +4576,18 @@
 										},
 										{
 											"type": "skill",
-											"name": "Anthropology",
+											"name": {
+												"compare": "is",
+												"qualifier": "Anthropology"
+											},
 											"modifier": -3
 										},
 										{
 											"type": "skill",
-											"name": "Psychology",
+											"name": {
+												"compare": "is",
+												"qualifier": "Psychology"
+											},
 											"modifier": -4
 										}
 									],
@@ -4370,22 +4604,34 @@
 									"defaults": [
 										{
 											"type": "skill",
-											"name": "First Aid",
+											"name": {
+												"compare": "is",
+												"qualifier": "First Aid"
+											},
 											"modifier": -12
 										},
 										{
 											"type": "skill",
-											"name": "Physician",
+											"name": {
+												"compare": "is",
+												"qualifier": "Physician"
+											},
 											"modifier": -5
 										},
 										{
 											"type": "skill",
-											"name": "Physiology",
+											"name": {
+												"compare": "is",
+												"qualifier": "Physiology"
+											},
 											"modifier": -8
 										},
 										{
 											"type": "skill",
-											"name": "Veterinary",
+											"name": {
+												"compare": "is",
+												"qualifier": "Veterinary"
+											},
 											"modifier": -5
 										}
 									],
@@ -4431,8 +4677,14 @@
 										},
 										{
 											"type": "skill",
-											"name": "Religious Ritual",
-											"specialization": "any",
+											"name": {
+												"compare": "is",
+												"qualifier": "Religious Ritual"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "any"
+											},
 											"modifier": -4
 										}
 									],

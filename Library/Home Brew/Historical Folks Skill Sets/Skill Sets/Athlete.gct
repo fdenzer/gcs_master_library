@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "B9r6KWw_yS_QR65sY",
 	"traits": [
@@ -397,6 +398,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 3,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -490,6 +492,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -515,6 +518,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 10,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -564,6 +568,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 10,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -636,6 +641,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 3,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -838,6 +844,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 10,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -939,6 +946,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -965,7 +973,7 @@
 				}
 			],
 			"calc": {
-				"points": 86
+				"points": 15
 			}
 		},
 		{
@@ -1009,7 +1017,7 @@
 				}
 			],
 			"calc": {
-				"points": 2
+				"points": 1
 			}
 		}
 	],
@@ -1057,12 +1065,18 @@
 				},
 				{
 					"type": "skill",
-					"name": "Aerobatics",
+					"name": {
+						"compare": "is",
+						"qualifier": "Aerobatics"
+					},
 					"modifier": -4
 				},
 				{
 					"type": "skill",
-					"name": "Aquabatics",
+					"name": {
+						"compare": "is",
+						"qualifier": "Aquabatics"
+					},
 					"modifier": -4
 				}
 			],
@@ -1146,8 +1160,14 @@
 				},
 				{
 					"type": "skill",
-					"name": "Animal Handling",
-					"specialization": "@Specialty@",
+					"name": {
+						"compare": "is",
+						"qualifier": "Animal Handling"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "@Specialty@"
+					},
 					"modifier": -3
 				}
 			],
@@ -1222,13 +1242,22 @@
 				},
 				{
 					"type": "skill",
-					"name": "Spear Thrower",
+					"name": {
+						"compare": "is",
+						"qualifier": "Spear Thrower"
+					},
 					"modifier": -4
 				},
 				{
 					"type": "skill",
-					"name": "Thrown Weapon",
-					"specialization": "Harpoon",
+					"name": {
+						"compare": "is",
+						"qualifier": "Thrown Weapon"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Harpoon"
+					},
 					"modifier": -2
 				}
 			],

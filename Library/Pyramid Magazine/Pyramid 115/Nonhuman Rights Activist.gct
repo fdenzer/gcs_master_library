@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BJ-Gb3Sx9JJo4SMA7",
 	"traits": [
@@ -18,7 +19,7 @@
 						{
 							"id": "ttMEu2EjvfcaH-56h",
 							"name": "Optionally, Choose a Chimera or Half-Breed Racial Template",
-							"local_notes": "If cost is\u003e 20 points, take balance from template optional advantage budget",
+							"local_notes": "If cost is> 20 points, take balance from template optional advantage budget",
 							"tags": [
 								"Physical"
 							],
@@ -82,6 +83,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 5,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -155,6 +157,7 @@
 							"levels": 2,
 							"calc": {
 								"points": 5,
+								"level": 2,
 								"current_level": 2
 							}
 						},
@@ -541,7 +544,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Diplomacy",
+							"name": {
+								"compare": "is",
+								"qualifier": "Diplomacy"
+							},
 							"modifier": -5
 						}
 					],
@@ -565,12 +571,18 @@
 						},
 						{
 							"type": "skill",
-							"name": "Merchant",
+							"name": {
+								"compare": "is",
+								"qualifier": "Merchant"
+							},
 							"modifier": -5
 						},
 						{
 							"type": "skill",
-							"name": "Psychology",
+							"name": {
+								"compare": "is",
+								"qualifier": "Psychology"
+							},
 							"modifier": -4
 						}
 					],
@@ -600,12 +612,18 @@
 								},
 								{
 									"type": "skill",
-									"name": "Research",
+									"name": {
+										"compare": "is",
+										"qualifier": "Research"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Current Affairs",
+									"name": {
+										"compare": "is",
+										"qualifier": "Current Affairs"
+									},
 									"modifier": -4
 								}
 							],
@@ -630,12 +648,18 @@
 								},
 								{
 									"type": "skill",
-									"name": "Research",
+									"name": {
+										"compare": "is",
+										"qualifier": "Research"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Current Affairs",
+									"name": {
+										"compare": "is",
+										"qualifier": "Current Affairs"
+									},
 									"modifier": -4
 								}
 							],
@@ -660,8 +684,14 @@
 								},
 								{
 									"type": "skill",
-									"name": "Savoir-Faire",
-									"specialization": "Servant",
+									"name": {
+										"compare": "is",
+										"qualifier": "Savoir-Faire"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Servant"
+									},
 									"modifier": -2
 								}
 							],
@@ -679,7 +709,10 @@
 							"defaults": [
 								{
 									"type": "skill",
-									"name": "Merchant",
+									"name": {
+										"compare": "is",
+										"qualifier": "Merchant"
+									},
 									"modifier": -3
 								},
 								{
@@ -706,17 +739,26 @@
 								},
 								{
 									"type": "skill",
-									"name": "Acting",
+									"name": {
+										"compare": "is",
+										"qualifier": "Acting"
+									},
 									"modifier": -5
 								},
 								{
 									"type": "skill",
-									"name": "Performance",
+									"name": {
+										"compare": "is",
+										"qualifier": "Performance"
+									},
 									"modifier": -2
 								},
 								{
 									"type": "skill",
-									"name": "Politics",
+									"name": {
+										"compare": "is",
+										"qualifier": "Politics"
+									},
 									"modifier": -5
 								}
 							],
@@ -739,7 +781,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Politics",
+									"name": {
+										"compare": "is",
+										"qualifier": "Politics"
+									},
 									"modifier": -6
 								}
 							],

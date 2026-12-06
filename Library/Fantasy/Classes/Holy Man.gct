@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BdtOT54eFGVyDkzes",
 	"traits": [
@@ -414,6 +415,7 @@
 							"levels": 2,
 							"calc": {
 								"points": 10,
+								"level": 2,
 								"current_level": 2
 							}
 						},
@@ -534,6 +536,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 10,
+										"level": 1,
 										"current_level": 1
 									}
 								}
@@ -702,7 +705,7 @@
 											"id": "msNhu4eFTdsbpGj0r",
 											"name": "Minion",
 											"reference": "B38",
-											"local_notes": "IQ 0 or Slave Mentality",
+											"local_notes": "IQ 0 or Heteronomy",
 											"disabled": true
 										},
 										{
@@ -809,7 +812,10 @@
 											"reference": "B87",
 											"local_notes": "@One class: Mammals, Birds, etc.@",
 											"cost_adj": "-50%",
-											"disabled": true
+											"disabled": true,
+											"calc": {
+												"resolved_notes": "@One class@"
+											}
 										},
 										{
 											"id": "mUwVQzonTLoKJAJWs",
@@ -817,7 +823,10 @@
 											"reference": "B87",
 											"local_notes": "@One family: Felines, Parrots, etc.@",
 											"cost_adj": "-60%",
-											"disabled": true
+											"disabled": true,
+											"calc": {
+												"resolved_notes": "@One family@"
+											}
 										},
 										{
 											"id": "m-YPu50FiLEhk3jZY",
@@ -825,7 +834,10 @@
 											"reference": "B87",
 											"local_notes": "@One species: House Cats, Macaws, etc.@",
 											"cost_adj": "-80%",
-											"disabled": true
+											"disabled": true,
+											"calc": {
+												"resolved_notes": "@One species@"
+											}
 										}
 									],
 									"base_points": 5,
@@ -889,6 +901,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 5,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -1020,6 +1033,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 2,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -1187,6 +1201,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 10,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -1236,6 +1251,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 5,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -1255,7 +1271,10 @@
 											"reference": "B87",
 											"local_notes": "@Type: Angels, Demons, Elementals, Faerie, Ghosts, etc.@",
 											"cost_adj": "-50%",
-											"disabled": true
+											"disabled": true,
+											"calc": {
+												"resolved_notes": "@Type@"
+											}
 										},
 										{
 											"id": "m5VfyN3dlMJjSUyPK",
@@ -1339,6 +1358,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 5,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -1495,6 +1515,7 @@
 							"levels": 2,
 							"calc": {
 								"points": 40,
+								"level": 2,
 								"current_level": 2
 							}
 						},
@@ -1520,6 +1541,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 10,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -1545,6 +1567,7 @@
 							"levels": 2,
 							"calc": {
 								"points": 10,
+								"level": 2,
 								"current_level": 2
 							}
 						}
@@ -1618,7 +1641,10 @@
 									"defaults": [
 										{
 											"type": "skill",
-											"name": "Merchant",
+											"name": {
+												"compare": "is",
+												"qualifier": "Merchant"
+											},
 											"modifier": -3
 										},
 										{
@@ -1644,8 +1670,14 @@
 										},
 										{
 											"type": "skill",
-											"name": "Engineer",
-											"specialization": "Civil",
+											"name": {
+												"compare": "is",
+												"qualifier": "Engineer"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Civil"
+											},
 											"modifier": -4
 										}
 									],
@@ -1668,7 +1700,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Writing",
+											"name": {
+												"compare": "is",
+												"qualifier": "Writing"
+											},
 											"modifier": -5
 										}
 									],
@@ -1756,17 +1791,26 @@
 										},
 										{
 											"type": "skill",
-											"name": "Religious Ritual",
+											"name": {
+												"compare": "is",
+												"qualifier": "Religious Ritual"
+											},
 											"modifier": -3
 										},
 										{
 											"type": "skill",
-											"name": "Ritual Magic",
+											"name": {
+												"compare": "is",
+												"qualifier": "Ritual Magic"
+											},
 											"modifier": -3
 										},
 										{
 											"type": "skill",
-											"name": "Theology",
+											"name": {
+												"compare": "is",
+												"qualifier": "Theology"
+											},
 											"modifier": -3
 										}
 									],
@@ -1787,7 +1831,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Autohypnosis",
+											"name": {
+												"compare": "is",
+												"qualifier": "Autohypnosis"
+											},
 											"modifier": -4
 										}
 									],
@@ -1814,14 +1861,26 @@
 							"defaults": [
 								{
 									"type": "skill",
-									"name": "Ritual Magic",
-									"specialization": "@Specialty@",
+									"name": {
+										"compare": "is",
+										"qualifier": "Ritual Magic"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "@Specialty@"
+									},
 									"modifier": -6
 								},
 								{
 									"type": "skill",
-									"name": "Theology",
-									"specialization": "@Specialty@",
+									"name": {
+										"compare": "is",
+										"qualifier": "Theology"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "@Specialty@"
+									},
 									"modifier": -4
 								}
 							],
@@ -1844,8 +1903,14 @@
 								},
 								{
 									"type": "skill",
-									"name": "Religious Ritual",
-									"specialization": "@Specialty@",
+									"name": {
+										"compare": "is",
+										"qualifier": "Religious Ritual"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "@Specialty@"
+									},
 									"modifier": -4
 								}
 							],
@@ -1872,12 +1937,18 @@
 										},
 										{
 											"type": "skill",
-											"name": "Body Language",
+											"name": {
+												"compare": "is",
+												"qualifier": "Body Language"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Psychology",
+											"name": {
+												"compare": "is",
+												"qualifier": "Psychology"
+											},
 											"modifier": -4
 										}
 									],
@@ -2007,17 +2078,26 @@
 								},
 								{
 									"type": "skill",
-									"name": "Acting",
+									"name": {
+										"compare": "is",
+										"qualifier": "Acting"
+									},
 									"modifier": -5
 								},
 								{
 									"type": "skill",
-									"name": "Performance",
+									"name": {
+										"compare": "is",
+										"qualifier": "Performance"
+									},
 									"modifier": -2
 								},
 								{
 									"type": "skill",
-									"name": "Politics",
+									"name": {
+										"compare": "is",
+										"qualifier": "Politics"
+									},
 									"modifier": -5
 								}
 							],

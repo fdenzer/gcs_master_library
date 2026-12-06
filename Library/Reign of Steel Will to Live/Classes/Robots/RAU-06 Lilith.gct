@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BPV9R8v-wOQHzrfbW",
 	"traits": [
@@ -310,6 +311,7 @@
 					"levels": 18,
 					"calc": {
 						"points": 81,
+						"level": 18,
 						"current_level": 18
 					}
 				},
@@ -378,6 +380,7 @@
 					"levels": 8,
 					"calc": {
 						"points": 8,
+						"level": 8,
 						"current_level": 8
 					}
 				},
@@ -419,7 +422,10 @@
 							"defaults": [
 								{
 									"type": "skill",
-									"name": "Brawling"
+									"name": {
+										"compare": "is",
+										"qualifier": "Brawling"
+									}
 								},
 								{
 									"type": "dx"
@@ -614,6 +620,7 @@
 							"levels": 2,
 							"calc": {
 								"points": 10,
+								"level": 2,
 								"current_level": 2
 							}
 						},
@@ -642,6 +649,7 @@
 							"levels": 3,
 							"calc": {
 								"points": 59,
+								"level": 3,
 								"current_level": 3
 							}
 						}
@@ -681,6 +689,7 @@
 					"levels": 1,
 					"calc": {
 						"points": -20,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -706,6 +715,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 10,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -755,6 +765,7 @@
 					"levels": 11,
 					"calc": {
 						"points": 110,
+						"level": 11,
 						"current_level": 11
 					}
 				}
@@ -1185,6 +1196,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 15,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -1201,6 +1213,7 @@
 					"levels": 2,
 					"calc": {
 						"points": 4,
+						"level": 2,
 						"current_level": 2
 					}
 				},
@@ -2320,6 +2333,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -2346,6 +2360,7 @@
 					"levels": 2,
 					"calc": {
 						"points": 10,
+						"level": 2,
 						"current_level": 2
 					}
 				}
@@ -2372,12 +2387,18 @@
 				},
 				{
 					"type": "skill",
-					"name": "Performance",
+					"name": {
+						"compare": "is",
+						"qualifier": "Performance"
+					},
 					"modifier": -2
 				},
 				{
 					"type": "skill",
-					"name": "Public Speaking",
+					"name": {
+						"compare": "is",
+						"qualifier": "Public Speaking"
+					},
 					"modifier": -5
 				}
 			],
@@ -2401,8 +2422,14 @@
 				},
 				{
 					"type": "skill",
-					"name": "Engineer",
-					"specialization": "Small Arms",
+					"name": {
+						"compare": "is",
+						"qualifier": "Engineer"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Small Arms"
+					},
 					"modifier": -4
 				}
 			],
@@ -2486,7 +2513,10 @@
 				},
 				{
 					"type": "skill",
-					"name": "Makeup",
+					"name": {
+						"compare": "is",
+						"qualifier": "Makeup"
+					},
 					"modifier": -3
 				}
 			],
@@ -2509,19 +2539,34 @@
 				},
 				{
 					"type": "skill",
-					"name": "Electronics Operation",
+					"name": {
+						"compare": "is",
+						"qualifier": "Electronics Operation"
+					},
 					"modifier": -4
 				},
 				{
 					"type": "skill",
-					"name": "Electronics Repair",
-					"specialization": "Communications",
+					"name": {
+						"compare": "is",
+						"qualifier": "Electronics Repair"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Communications"
+					},
 					"modifier": -5
 				},
 				{
 					"type": "skill",
-					"name": "Engineer",
-					"specialization": "Electronics",
+					"name": {
+						"compare": "is",
+						"qualifier": "Engineer"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Electronics"
+					},
 					"modifier": -5
 				}
 			],
@@ -2547,25 +2592,46 @@
 				},
 				{
 					"type": "skill",
-					"name": "Engineer",
-					"specialization": "Combat",
+					"name": {
+						"compare": "is",
+						"qualifier": "Engineer"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Combat"
+					},
 					"modifier": -3
 				},
 				{
 					"type": "skill",
-					"name": "Engineer",
-					"specialization": "Mining",
+					"name": {
+						"compare": "is",
+						"qualifier": "Engineer"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Mining"
+					},
 					"modifier": -3
 				},
 				{
 					"type": "skill",
-					"name": "Explosives",
-					"specialization": "Underwater Demolition",
+					"name": {
+						"compare": "is",
+						"qualifier": "Explosives"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Underwater Demolition"
+					},
 					"modifier": -2
 				},
 				{
 					"type": "skill",
-					"name": "Explosives",
+					"name": {
+						"compare": "is",
+						"qualifier": "Explosives"
+					},
 					"modifier": -4
 				}
 			],
@@ -2589,12 +2655,18 @@
 				},
 				{
 					"type": "skill",
-					"name": "Intimidation",
+					"name": {
+						"compare": "is",
+						"qualifier": "Intimidation"
+					},
 					"modifier": -3
 				},
 				{
 					"type": "skill",
-					"name": "Psychology",
+					"name": {
+						"compare": "is",
+						"qualifier": "Psychology"
+					},
 					"modifier": -4
 				}
 			],
@@ -2619,25 +2691,46 @@
 				},
 				{
 					"type": "skill",
-					"name": "Cartography",
+					"name": {
+						"compare": "is",
+						"qualifier": "Cartography"
+					},
 					"modifier": -4
 				},
 				{
 					"type": "skill",
-					"name": "Mathematics",
-					"specialization": "Surveying",
+					"name": {
+						"compare": "is",
+						"qualifier": "Mathematics"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Surveying"
+					},
 					"modifier": -4
 				},
 				{
 					"type": "skill",
-					"name": "Navigation",
-					"specialization": "Air",
+					"name": {
+						"compare": "is",
+						"qualifier": "Navigation"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Air"
+					},
 					"modifier": -2
 				},
 				{
 					"type": "skill",
-					"name": "Navigation",
-					"specialization": "Sea",
+					"name": {
+						"compare": "is",
+						"qualifier": "Navigation"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Sea"
+					},
 					"modifier": -2
 				}
 			],
@@ -2660,7 +2753,10 @@
 				},
 				{
 					"type": "skill",
-					"name": "Strategy",
+					"name": {
+						"compare": "is",
+						"qualifier": "Strategy"
+					},
 					"modifier": -6
 				}
 			],
@@ -2682,7 +2778,10 @@
 				},
 				{
 					"type": "skill",
-					"name": "Naturalist",
+					"name": {
+						"compare": "is",
+						"qualifier": "Naturalist"
+					},
 					"modifier": -5
 				}
 			],

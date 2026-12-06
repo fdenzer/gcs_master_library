@@ -1,4 +1,5 @@
 {
+	"file_type": "character",
 	"version": 5,
 	"id": "AP_xT5HGgJHSGAdip",
 	"total_points": 225,
@@ -28,16 +29,185 @@
 			"bottom_margin": "0.25 in",
 			"right_margin": "0.25 in"
 		},
-		"block_layout": [
-			"reactions conditional_modifiers",
-			"melee",
-			"ranged",
-			"traits skills",
-			"spells",
-			"equipment",
-			"other_equipment",
-			"notes"
-		],
+		"layout": {
+			"root": {
+				"type": "column",
+				"weight": 1,
+				"children": [
+					{
+						"type": "row",
+						"weight": 1,
+						"children": [
+							{
+								"type": "block",
+								"key": "portrait",
+								"weight": 1,
+								"square": true
+							},
+							{
+								"type": "column",
+								"weight": 4.3,
+								"children": [
+									{
+										"type": "row",
+										"weight": 1,
+										"children": [
+											{
+												"type": "block",
+												"key": "identity",
+												"weight": 1.6
+											},
+											{
+												"type": "block",
+												"key": "miscellaneous",
+												"weight": 1
+											}
+										]
+									},
+									{
+										"type": "block",
+										"key": "description",
+										"weight": 1
+									}
+								]
+							},
+							{
+								"type": "block",
+								"key": "points",
+								"weight": 1
+							}
+						]
+					},
+					{
+						"type": "row",
+						"weight": 1,
+						"children": [
+							{
+								"type": "column",
+								"weight": 1.5,
+								"children": [
+									{
+										"type": "row",
+										"weight": 1,
+										"children": [
+											{
+												"type": "column",
+												"weight": 1,
+												"children": [
+													{
+														"type": "block",
+														"key": "primary_attributes",
+														"weight": 1
+													},
+													{
+														"type": "block",
+														"key": "damage",
+														"weight": 1
+													}
+												]
+											},
+											{
+												"type": "block",
+												"key": "secondary_attributes",
+												"weight": 1
+											}
+										]
+									},
+									{
+										"type": "block",
+										"key": "point_pools",
+										"weight": 1
+									}
+								]
+							},
+							{
+								"type": "block",
+								"key": "body",
+								"weight": 1
+							},
+							{
+								"type": "column",
+								"weight": 1.6,
+								"children": [
+									{
+										"type": "block",
+										"key": "encumbrance",
+										"weight": 1
+									},
+									{
+										"type": "block",
+										"key": "lifting",
+										"weight": 1
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "row",
+						"weight": 1,
+						"children": [
+							{
+								"type": "block",
+								"key": "reactions",
+								"weight": 1
+							},
+							{
+								"type": "block",
+								"key": "conditional_modifiers",
+								"weight": 1
+							}
+						]
+					},
+					{
+						"type": "block",
+						"key": "melee",
+						"weight": 1
+					},
+					{
+						"type": "block",
+						"key": "ranged",
+						"weight": 1
+					},
+					{
+						"type": "row",
+						"weight": 1,
+						"children": [
+							{
+								"type": "block",
+								"key": "traits",
+								"weight": 1
+							},
+							{
+								"type": "block",
+								"key": "skills",
+								"weight": 1
+							}
+						]
+					},
+					{
+						"type": "block",
+						"key": "spells",
+						"weight": 1
+					},
+					{
+						"type": "block",
+						"key": "equipment",
+						"weight": 1
+					},
+					{
+						"type": "block",
+						"key": "other_equipment",
+						"weight": 1
+					},
+					{
+						"type": "block",
+						"key": "notes",
+						"weight": 1
+					}
+				]
+			}
+		},
 		"attributes": [
 			{
 				"id": "st",
@@ -111,7 +281,7 @@
 			{
 				"id": "taste_smell",
 				"type": "integer",
-				"name": "Taste \u0026 Smell",
+				"name": "Taste & Smell",
 				"base": "$per",
 				"cost_per_point": 2
 			},
@@ -145,8 +315,30 @@
 				"cost_per_point": 3,
 				"thresholds": [
 					{
+						"id": "lNEEf51bqVGNAnBau",
 						"state": "Unconscious",
 						"value": "-$fp",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"limitation": "lifting_only",
+								"attribute": "st",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge",
@@ -154,9 +346,31 @@
 						]
 					},
 					{
+						"id": "lWRck2OZBz3YmCVcX",
 						"state": "Collapse",
 						"value": "0",
 						"explanation": "Roll vs. Will to do anything besides talk or rest; failure causes unconsciousness\nEach FP you lose below 0 also causes 1 HP of injury\nMove, Dodge and ST are halved (B426)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"limitation": "lifting_only",
+								"attribute": "st",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge",
@@ -164,9 +378,31 @@
 						]
 					},
 					{
+						"id": "lDZtE9bGiw_ZldeFm",
 						"state": "Tired",
 						"value": "Math.ceil($fp / 3) - 1",
 						"explanation": "Move, Dodge and ST are halved (B426)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"limitation": "lifting_only",
+								"attribute": "st",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge",
@@ -174,10 +410,12 @@
 						]
 					},
 					{
+						"id": "ldHvR0HThfSAgkct-",
 						"state": "Tiring",
 						"value": "$fp - 1"
 					},
 					{
+						"id": "lmGqGUFTjDbtfdRpJ",
 						"state": "Rested",
 						"value": "$fp"
 					}
@@ -193,72 +431,179 @@
 				"cost_adj_percent_per_sm": 10,
 				"thresholds": [
 					{
+						"id": "lgiJMpV4tLWUxscnF",
 						"state": "Dead",
 						"value": "Math.round(-$hp * 5)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge"
 						]
 					},
 					{
+						"id": "l0BNg_wEucyJTaYIr",
 						"state": "Dying #4",
 						"value": "Math.round(-$hp * 4)",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-4 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge"
 						]
 					},
 					{
+						"id": "lYpCwlJ4BKd26psp6",
 						"state": "Dying #3",
 						"value": "Math.round(-$hp * 3)",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-3 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge"
 						]
 					},
 					{
+						"id": "lIRfBTu2kRyF7iagp",
 						"state": "Dying #2",
 						"value": "Math.round(-$hp * 2)",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-2 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge"
 						]
 					},
 					{
+						"id": "lWw0cdwOvSqPw9Ta4",
 						"state": "Dying #1",
 						"value": "-$hp",
 						"explanation": "Roll vs. HT to avoid death\nRoll vs. HT-1 every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge"
 						]
 					},
 					{
+						"id": "lYjOOr_KgPkXwfQP7",
 						"state": "Collapse",
 						"value": "0",
 						"explanation": "Roll vs. HT every second to avoid falling unconscious\nMove and Dodge are halved (B419)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge"
 						]
 					},
 					{
+						"id": "luEOWvg21G9cDrl0e",
 						"state": "Reeling",
 						"value": "Math.ceil($hp / 3) - 1",
 						"explanation": "Move and Dodge are halved (B419)",
+						"features": [
+							{
+								"type": "attribute_bonus",
+								"attribute": "move",
+								"multiply": true,
+								"amount": 0.5
+							},
+							{
+								"type": "attribute_bonus",
+								"attribute": "dodge",
+								"multiply": true,
+								"amount": 0.5
+							}
+						],
 						"ops": [
 							"halve_move",
 							"halve_dodge"
 						]
 					},
 					{
+						"id": "lhCx5iF7E09_wAY_n",
 						"state": "Wounded",
 						"value": "$hp - 1"
 					},
 					{
+						"id": "lXvppFBfnUXqvs_Hd",
 						"state": "Healthy",
 						"value": "$hp"
 					}
@@ -457,7 +802,9 @@
 		"modifiers_display": "inline",
 		"notes_display": "inline",
 		"skill_level_adj_display": "tooltip",
-		"show_spell_adj": true
+		"show_spell_adj": true,
+		"buy_percent": 100,
+		"sell_percent": 50
 	},
 	"attributes": [
 		{
@@ -465,6 +812,7 @@
 			"adj": 0,
 			"calc": {
 				"value": 10,
+				"current": 10,
 				"points": 0
 			}
 		},
@@ -473,6 +821,7 @@
 			"adj": 2,
 			"calc": {
 				"value": 12,
+				"current": 12,
 				"points": 40
 			}
 		},
@@ -481,6 +830,7 @@
 			"adj": 2,
 			"calc": {
 				"value": 12,
+				"current": 12,
 				"points": 40
 			}
 		},
@@ -489,6 +839,7 @@
 			"adj": 3,
 			"calc": {
 				"value": 13,
+				"current": 13,
 				"points": 30
 			}
 		},
@@ -497,6 +848,7 @@
 			"adj": 0,
 			"calc": {
 				"value": 12,
+				"current": 12,
 				"points": 0
 			}
 		},
@@ -505,6 +857,7 @@
 			"adj": 0,
 			"calc": {
 				"value": 12,
+				"current": 12,
 				"points": 0
 			}
 		},
@@ -513,6 +866,7 @@
 			"adj": 0,
 			"calc": {
 				"value": 12,
+				"current": 12,
 				"points": 0
 			}
 		},
@@ -521,6 +875,7 @@
 			"adj": 0,
 			"calc": {
 				"value": 12,
+				"current": 12,
 				"points": 0
 			}
 		},
@@ -529,6 +884,7 @@
 			"adj": 0,
 			"calc": {
 				"value": 8,
+				"current": 8,
 				"points": 0
 			}
 		},
@@ -537,6 +893,7 @@
 			"adj": 0,
 			"calc": {
 				"value": 12,
+				"current": 12,
 				"points": 0
 			}
 		},
@@ -545,6 +902,7 @@
 			"adj": 0,
 			"calc": {
 				"value": 12,
+				"current": 12,
 				"points": 0
 			}
 		},
@@ -553,6 +911,7 @@
 			"adj": 0,
 			"calc": {
 				"value": 6.25,
+				"current": 6.25,
 				"points": 0
 			}
 		},
@@ -561,6 +920,7 @@
 			"adj": 0,
 			"calc": {
 				"value": 6,
+				"current": 6,
 				"points": 0
 			}
 		},
@@ -605,7 +965,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Brawling"
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							}
 						}
 					],
 					"calc": {
@@ -630,15 +993,24 @@
 						},
 						{
 							"type": "skill",
-							"name": "Boxing"
+							"name": {
+								"compare": "is",
+								"qualifier": "Boxing"
+							}
 						},
 						{
 							"type": "skill",
-							"name": "Brawling"
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							}
 						},
 						{
 							"type": "skill",
-							"name": "Karate"
+							"name": {
+								"compare": "is",
+								"qualifier": "Karate"
+							}
 						}
 					],
 					"calc": {
@@ -663,16 +1035,25 @@
 						},
 						{
 							"type": "skill",
-							"name": "Brawling",
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							},
 							"modifier": -2
 						},
 						{
 							"type": "skill",
-							"name": "Kicking"
+							"name": {
+								"compare": "is",
+								"qualifier": "Kicking"
+							}
 						},
 						{
 							"type": "skill",
-							"name": "Karate",
+							"name": {
+								"compare": "is",
+								"qualifier": "Karate"
+							},
 							"modifier": -2
 						}
 					],
@@ -1217,6 +1598,7 @@
 			"levels": 3,
 			"calc": {
 				"points": 6,
+				"level": 3,
 				"current_level": 3
 			}
 		},
@@ -1286,6 +1668,7 @@
 			"levels": 3,
 			"calc": {
 				"points": 15,
+				"level": 3,
 				"current_level": 3
 			}
 		},
@@ -1303,6 +1686,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -1332,7 +1716,12 @@
 			}
 		},
 		{
-			"id": "tB0-Ea7ij0GQs1iYN",
+			"id": "t3HE9PEPbESV9Bopz",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Traits.adq",
+				"id": "t8HajX_K4BDKPuUop"
+			},
 			"name": "Striking ST",
 			"reference": "B88,P78",
 			"tags": [
@@ -1340,50 +1729,88 @@
 				"Exotic",
 				"Physical"
 			],
+			"replacements": {
+				"Attack": "Bite"
+			},
 			"modifiers": [
 				{
-					"id": "mPT1gi6tMasOkv9KC",
+					"id": "m92Vf6Ybj47KQpnwa",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "mrwY7GUU_azOnL6Um"
+					},
 					"name": "No Fine Manipulators",
 					"cost_adj": "-40%",
 					"disabled": true
 				},
 				{
-					"id": "mrL1eVHsH6grMWagZ",
+					"id": "mDleTLBN7wOOx7VsH",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "moJHQeAfOHdqbF-EM"
+					},
 					"name": "Size",
 					"cost_adj": "-10%",
 					"levels": 1,
 					"disabled": true
 				},
 				{
-					"id": "mzOwCPzNx6_AsJWb-",
+					"id": "mn7bVvcUVyMZ-Ifnr",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "mWYxXWWmWe2yEUKR5"
+					},
 					"name": "Super Effort",
 					"reference": "SU24",
 					"cost_adj": "400%",
 					"disabled": true
 				},
 				{
-					"id": "m3kqVzPXUaFlNgSFG",
+					"id": "mbMo9sFqom2gz5k_M",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "mKJgqHbq-ShcnSx8w"
+					},
 					"name": "One Attack Only",
 					"reference": "P79",
-					"local_notes": "Bite",
+					"local_notes": "@Attack@",
 					"cost_adj": "-60%",
+					"use_level_from_trait": true,
+					"cost_ignores_level": true,
 					"features": [
 						{
+							"type": "attribute_bonus",
+							"limitation": "striking_only",
+							"attribute": "st",
+							"amount": -1,
+							"per_level": true
+						},
+						{
 							"type": "weapon_effective_st_bonus",
-							"selection_type": "weapons_with_name",
-							"specialization": {
+							"selection_type": "weapons_with_required_skill",
+							"usage": {
 								"compare": "is",
-								"qualifier": "Bite"
+								"qualifier": "@Attack@"
 							},
-							"level": {
-								"compare": "at_least"
-							},
-							"amount": 10
+							"amount": 1,
+							"leveled": true
 						}
-					]
+					],
+					"calc": {
+						"resolved_notes": "Bite"
+					}
 				},
 				{
-					"id": "mE79hKbeDhMD_z1rx",
+					"id": "m0Ndwd3EpCx3Majr9",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "m-UVJk8SZQN5VL4ns"
+					},
 					"name": "Know Your Own Strength Pricing Variant",
 					"reference": "PY83:18",
 					"cost_adj": "-4",
@@ -1392,10 +1819,20 @@
 				}
 			],
 			"points_per_level": 5,
+			"features": [
+				{
+					"type": "attribute_bonus",
+					"limitation": "striking_only",
+					"attribute": "st",
+					"amount": 1,
+					"per_level": true
+				}
+			],
 			"can_level": true,
 			"levels": 10,
 			"calc": {
 				"points": 20,
+				"level": 10,
 				"current_level": 10
 			}
 		},
@@ -1511,6 +1948,7 @@
 			"levels": 2,
 			"calc": {
 				"points": 20,
+				"level": 2,
 				"current_level": 2
 			}
 		},
@@ -2153,6 +2591,7 @@
 			"levels": 2,
 			"calc": {
 				"points": -2,
+				"level": 2,
 				"current_level": 2
 			}
 		},
@@ -2271,7 +2710,7 @@
 				"prereqs": [
 					{
 						"type": "script_prereq",
-						"script": "if (entity.exists) {\n  var points = 0;\n  for (const skill of entity.findSkills(\"@Skill@\")) {\n    points += skill.points;\n  }\n  if (points \u003e 0) {\n    \"No points are invested in @Skill@\"\n  } else {\n    \"\"\n  }\n} else {\n  \"\"\n}"
+						"script": "if (entity.exists) {\n  var points = 0;\n  for (const skill of entity.findSkills(\"@Skill@\")) {\n    points += skill.points;\n  }\n  if (points > 0) {\n    \"No points are invested in @Skill@\"\n  } else {\n    \"\"\n  }\n} else {\n  \"\"\n}"
 					}
 				]
 			},
@@ -2356,8 +2795,14 @@
 				},
 				{
 					"type": "skill",
-					"name": "Engineer",
-					"specialization": "Heavy Weapons",
+					"name": {
+						"compare": "is",
+						"qualifier": "Engineer"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Heavy Weapons"
+					},
 					"modifier": -4
 				}
 			],
@@ -2392,12 +2837,18 @@
 				},
 				{
 					"type": "skill",
-					"name": "Two-Handed Axe/Mace",
+					"name": {
+						"compare": "is",
+						"qualifier": "Two-Handed Axe/Mace"
+					},
 					"modifier": -3
 				},
 				{
 					"type": "skill",
-					"name": "Flail",
+					"name": {
+						"compare": "is",
+						"qualifier": "Flail"
+					},
 					"modifier": -4
 				}
 			],
@@ -2455,8 +2906,14 @@
 				},
 				{
 					"type": "skill",
-					"name": "Engineer",
-					"specialization": "Electrical",
+					"name": {
+						"compare": "is",
+						"qualifier": "Engineer"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Electrical"
+					},
 					"modifier": -3
 				}
 			],
@@ -2491,19 +2948,34 @@
 				},
 				{
 					"type": "skill",
-					"name": "Electronics Operation",
-					"specialization": "Sensors",
+					"name": {
+						"compare": "is",
+						"qualifier": "Electronics Operation"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Sensors"
+					},
 					"modifier": -3
 				},
 				{
 					"type": "skill",
-					"name": "Engineer",
-					"specialization": "Electronics",
+					"name": {
+						"compare": "is",
+						"qualifier": "Engineer"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Electronics"
+					},
 					"modifier": -3
 				},
 				{
 					"type": "skill",
-					"name": "Electronics Repair",
+					"name": {
+						"compare": "is",
+						"qualifier": "Electronics Repair"
+					},
 					"modifier": -4
 				}
 			],
@@ -2538,19 +3010,34 @@
 				},
 				{
 					"type": "skill",
-					"name": "Electronics Operation",
-					"specialization": "Sonar",
+					"name": {
+						"compare": "is",
+						"qualifier": "Electronics Operation"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Sonar"
+					},
 					"modifier": -3
 				},
 				{
 					"type": "skill",
-					"name": "Engineer",
-					"specialization": "Electronics",
+					"name": {
+						"compare": "is",
+						"qualifier": "Engineer"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Electronics"
+					},
 					"modifier": -3
 				},
 				{
 					"type": "skill",
-					"name": "Electronics Repair",
+					"name": {
+						"compare": "is",
+						"qualifier": "Electronics Repair"
+					},
 					"modifier": -4
 				}
 			],
@@ -2558,8 +3045,14 @@
 			"points": 2,
 			"defaulted_from": {
 				"type": "skill",
-				"name": "Electronics Repair",
-				"specialization": "Sensors",
+				"name": {
+					"compare": "is",
+					"qualifier": "Electronics Repair"
+				},
+				"specialization": {
+					"compare": "is",
+					"qualifier": "Sensors"
+				},
 				"modifier": -4,
 				"level": 9,
 				"adjusted_level": 9,
@@ -2616,7 +3109,10 @@
 				},
 				{
 					"type": "skill",
-					"name": "Gunner",
+					"name": {
+						"compare": "is",
+						"qualifier": "Gunner"
+					},
 					"modifier": -4
 				}
 			],
@@ -2649,19 +3145,31 @@
 				},
 				{
 					"type": "skill",
-					"name": "Climbing",
+					"name": {
+						"compare": "is",
+						"qualifier": "Climbing"
+					},
 					"modifier": -4
 				},
 				{
 					"type": "skill",
-					"name": "Seamanship",
+					"name": {
+						"compare": "is",
+						"qualifier": "Seamanship"
+					},
 					"modifier": -4
 				}
 			],
 			"points": 2,
 			"defaulted_from": {
 				"type": "skill",
-				"name": "Seamanship",
+				"name": {
+					"compare": "is",
+					"qualifier": "Seamanship"
+				},
+				"specialization": {
+					"compare": "is"
+				},
 				"modifier": -4,
 				"level": 9,
 				"adjusted_level": 9,
@@ -2688,7 +3196,10 @@
 				},
 				{
 					"type": "skill",
-					"name": "Mechanic",
+					"name": {
+						"compare": "is",
+						"qualifier": "Mechanic"
+					},
 					"modifier": -5
 				}
 			],
@@ -2723,18 +3234,30 @@
 				},
 				{
 					"type": "skill",
-					"name": "Engineer",
-					"specialization": "Gasoline Engine",
+					"name": {
+						"compare": "is",
+						"qualifier": "Engineer"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Gasoline Engine"
+					},
 					"modifier": -4
 				},
 				{
 					"type": "skill",
-					"name": "Machinist",
+					"name": {
+						"compare": "is",
+						"qualifier": "Machinist"
+					},
 					"modifier": -5
 				},
 				{
 					"type": "skill",
-					"name": "Mechanic",
+					"name": {
+						"compare": "is",
+						"qualifier": "Mechanic"
+					},
 					"modifier": -4
 				}
 			],
@@ -2767,24 +3290,42 @@
 			"defaults": [
 				{
 					"type": "skill",
-					"name": "Astronomy",
+					"name": {
+						"compare": "is",
+						"qualifier": "Astronomy"
+					},
 					"modifier": -5
 				},
 				{
 					"type": "skill",
-					"name": "Seamanship",
+					"name": {
+						"compare": "is",
+						"qualifier": "Seamanship"
+					},
 					"modifier": -5
 				},
 				{
 					"type": "skill",
-					"name": "Navigation",
-					"specialization": "Air",
+					"name": {
+						"compare": "is",
+						"qualifier": "Navigation"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Air"
+					},
 					"modifier": -2
 				},
 				{
 					"type": "skill",
-					"name": "Navigation",
-					"specialization": "Land",
+					"name": {
+						"compare": "is",
+						"qualifier": "Navigation"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Land"
+					},
 					"modifier": -2
 				}
 			],
@@ -2792,7 +3333,13 @@
 			"points": 2,
 			"defaulted_from": {
 				"type": "skill",
-				"name": "Seamanship",
+				"name": {
+					"compare": "is",
+					"qualifier": "Seamanship"
+				},
+				"specialization": {
+					"compare": "is"
+				},
 				"modifier": -5,
 				"level": 8,
 				"adjusted_level": 8,
@@ -2818,24 +3365,42 @@
 			"defaults": [
 				{
 					"type": "skill",
-					"name": "Astronomy",
+					"name": {
+						"compare": "is",
+						"qualifier": "Astronomy"
+					},
 					"modifier": -5
 				},
 				{
 					"type": "skill",
-					"name": "Seamanship",
+					"name": {
+						"compare": "is",
+						"qualifier": "Seamanship"
+					},
 					"modifier": -5
 				},
 				{
 					"type": "skill",
-					"name": "Navigation",
-					"specialization": "Air",
+					"name": {
+						"compare": "is",
+						"qualifier": "Navigation"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Air"
+					},
 					"modifier": -2
 				},
 				{
 					"type": "skill",
-					"name": "Navigation",
-					"specialization": "Land",
+					"name": {
+						"compare": "is",
+						"qualifier": "Navigation"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Land"
+					},
 					"modifier": -2
 				}
 			],
@@ -2843,7 +3408,13 @@
 			"points": 1,
 			"defaulted_from": {
 				"type": "skill",
-				"name": "Seamanship",
+				"name": {
+					"compare": "is",
+					"qualifier": "Seamanship"
+				},
+				"specialization": {
+					"compare": "is"
+				},
 				"modifier": -5,
 				"level": 8,
 				"adjusted_level": 8,
@@ -2901,7 +3472,10 @@
 				},
 				{
 					"type": "skill",
-					"name": "Diving Suit",
+					"name": {
+						"compare": "is",
+						"qualifier": "Diving Suit"
+					},
 					"modifier": -2
 				}
 			],
@@ -3007,8 +3581,14 @@
 				},
 				{
 					"type": "skill",
-					"name": "Thrown Weapon",
-					"specialization": "Spear",
+					"name": {
+						"compare": "is",
+						"qualifier": "Thrown Weapon"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Spear"
+					},
 					"modifier": -4
 				}
 			],
@@ -3042,63 +3622,120 @@
 				},
 				{
 					"type": "skill",
-					"name": "Naturalist",
+					"name": {
+						"compare": "is",
+						"qualifier": "Naturalist"
+					},
 					"modifier": -3
 				},
 				{
 					"type": "skill",
-					"name": "Survival",
-					"specialization": "Tropical Lagoon",
+					"name": {
+						"compare": "is",
+						"qualifier": "Survival"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Tropical Lagoon"
+					},
 					"modifier": -4
 				},
 				{
 					"type": "skill",
-					"name": "Survival",
-					"specialization": "Arctic",
+					"name": {
+						"compare": "is",
+						"qualifier": "Survival"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Arctic"
+					},
 					"modifier": -3
 				},
 				{
 					"type": "skill",
-					"name": "Survival",
-					"specialization": "Desert",
+					"name": {
+						"compare": "is",
+						"qualifier": "Survival"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Desert"
+					},
 					"modifier": -3
 				},
 				{
 					"type": "skill",
-					"name": "Survival",
-					"specialization": "Jungle",
+					"name": {
+						"compare": "is",
+						"qualifier": "Survival"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Jungle"
+					},
 					"modifier": -3
 				},
 				{
 					"type": "skill",
-					"name": "Survival",
-					"specialization": "Mountain",
+					"name": {
+						"compare": "is",
+						"qualifier": "Survival"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Mountain"
+					},
 					"modifier": -3
 				},
 				{
 					"type": "skill",
-					"name": "Survival",
-					"specialization": "Plains",
+					"name": {
+						"compare": "is",
+						"qualifier": "Survival"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Plains"
+					},
 					"modifier": -3
 				},
 				{
 					"type": "skill",
-					"name": "Survival",
-					"specialization": "Swampland",
+					"name": {
+						"compare": "is",
+						"qualifier": "Survival"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Swampland"
+					},
 					"modifier": -3
 				},
 				{
 					"type": "skill",
-					"name": "Survival",
-					"specialization": "Woodlands",
+					"name": {
+						"compare": "is",
+						"qualifier": "Survival"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Woodlands"
+					},
 					"modifier": -3
 				}
 			],
 			"points": 1,
 			"defaulted_from": {
 				"type": "skill",
-				"name": "Survival",
-				"specialization": "Swampland",
+				"name": {
+					"compare": "is",
+					"qualifier": "Survival"
+				},
+				"specialization": {
+					"compare": "is",
+					"qualifier": "Swampland"
+				},
 				"modifier": -3,
 				"level": 8,
 				"adjusted_level": 8,
@@ -3126,55 +3763,106 @@
 				},
 				{
 					"type": "skill",
-					"name": "Naturalist",
+					"name": {
+						"compare": "is",
+						"qualifier": "Naturalist"
+					},
 					"modifier": -3
 				},
 				{
 					"type": "skill",
-					"name": "Survival",
-					"specialization": "River/Stream",
+					"name": {
+						"compare": "is",
+						"qualifier": "Survival"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "River/Stream"
+					},
 					"modifier": -4
 				},
 				{
 					"type": "skill",
-					"name": "Survival",
-					"specialization": "Arctic",
+					"name": {
+						"compare": "is",
+						"qualifier": "Survival"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Arctic"
+					},
 					"modifier": -3
 				},
 				{
 					"type": "skill",
-					"name": "Survival",
-					"specialization": "Desert",
+					"name": {
+						"compare": "is",
+						"qualifier": "Survival"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Desert"
+					},
 					"modifier": -3
 				},
 				{
 					"type": "skill",
-					"name": "Survival",
-					"specialization": "Jungle",
+					"name": {
+						"compare": "is",
+						"qualifier": "Survival"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Jungle"
+					},
 					"modifier": -3
 				},
 				{
 					"type": "skill",
-					"name": "Survival",
-					"specialization": "Mountain",
+					"name": {
+						"compare": "is",
+						"qualifier": "Survival"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Mountain"
+					},
 					"modifier": -3
 				},
 				{
 					"type": "skill",
-					"name": "Survival",
-					"specialization": "Plains",
+					"name": {
+						"compare": "is",
+						"qualifier": "Survival"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Plains"
+					},
 					"modifier": -3
 				},
 				{
 					"type": "skill",
-					"name": "Survival",
-					"specialization": "Island/Beach",
+					"name": {
+						"compare": "is",
+						"qualifier": "Survival"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Island/Beach"
+					},
 					"modifier": -3
 				},
 				{
 					"type": "skill",
-					"name": "Survival",
-					"specialization": "Woodlands",
+					"name": {
+						"compare": "is",
+						"qualifier": "Survival"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Woodlands"
+					},
 					"modifier": -3
 				}
 			],
@@ -3223,7 +3911,7 @@
 		}
 	],
 	"created_date": "2023-01-16T06:52:39Z",
-	"modified_date": "2026-02-01T22:25:42Z",
+	"modified_date": "2026-09-12T16:39:07+01:00",
 	"calc": {
 		"swing": "1d",
 		"thrust": "1d-2",

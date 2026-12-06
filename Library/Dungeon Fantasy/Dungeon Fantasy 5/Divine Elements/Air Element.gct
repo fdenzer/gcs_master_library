@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BvIC3EhHuegknEFuC",
 	"traits": [
@@ -270,12 +271,21 @@
 									"defaults": [
 										{
 											"type": "skill",
-											"name": "Innate Attack",
-											"specialization": "Breath"
+											"name": {
+												"compare": "is",
+												"qualifier": "Innate Attack"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Breath"
+											}
 										},
 										{
 											"type": "skill",
-											"name": "Innate Attack",
+											"name": {
+												"compare": "is",
+												"qualifier": "Innate Attack"
+											},
 											"modifier": -2
 										},
 										{
@@ -292,6 +302,7 @@
 							"levels": 3,
 							"calc": {
 								"points": 19,
+								"level": 3,
 								"current_level": 3
 							}
 						}
@@ -382,6 +393,7 @@
 							"levels": 4,
 							"calc": {
 								"points": 12,
+								"level": 4,
 								"current_level": 4
 							}
 						},
@@ -500,6 +512,7 @@
 							"levels": 8,
 							"calc": {
 								"points": 38,
+								"level": 8,
 								"current_level": 8
 							}
 						}
@@ -537,7 +550,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Innate Attack",
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
 							"modifier": -2
 						}
 					],

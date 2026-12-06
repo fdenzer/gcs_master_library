@@ -1,4 +1,5 @@
 {
+	"file_type": "trait_list",
 	"version": 5,
 	"rows": [
 		{
@@ -44,6 +45,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 2,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -69,6 +71,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -93,6 +96,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 2,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -165,6 +169,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 27,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -274,6 +279,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 4,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -325,6 +331,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 18,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -359,6 +366,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 3,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -495,6 +503,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 9,
+						"level": 1,
 						"current_level": 1
 					}
 				}
@@ -627,6 +636,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -657,6 +667,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -701,6 +712,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -780,7 +792,7 @@
 					"id": "mq9hNCx5n2v-X9Olg",
 					"name": "Powerful Individual",
 					"reference": "B135",
-					"local_notes": "\\\u003e150% of your starting points",
+					"local_notes": "\\>150% of your starting points",
 					"cost_adj": "-20",
 					"disabled": true
 				},
@@ -1030,6 +1042,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -1201,6 +1214,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 5,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -1397,6 +1411,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 4,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -1428,6 +1443,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 12,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -1488,35 +1504,159 @@
 						},
 						{
 							"id": "txeofxXq6j2wMGEb-",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tJTfFdHM7YI5IZR7I"
+							},
 							"name": "Resistant",
 							"reference": "MH1:44",
-							"local_notes": "Must select +3 or +8",
 							"tags": [
 								"Advantage",
 								"Mental",
 								"Power",
 								"Supernatural"
 							],
+							"nameables": {
+								"Resistant To": {
+									"label": "Resistant To",
+									"tooltip": "Noxious items or substances that are not direct, physical attacks.",
+									"free_form": true,
+									"not_blank": true
+								}
+							},
+							"replacements": {
+								"Resistant To": "Evil Supernatural Powers"
+							},
 							"modifiers": [
 								{
-									"id": "mY6pxGchQoX32RtDs",
-									"name": "Evil Supernatural Powers",
-									"reference": "B81",
-									"cost_adj": "15"
+									"id": "MOIjgowWKvbiIxgRF",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "MGyIDWYhCz-5AW2gB"
+									},
+									"name": "Rarity",
+									"choice": {
+										"type": "count",
+										"qualifier": {
+											"compare": "is",
+											"qualifier": 1
+										}
+									},
+									"children": [
+										{
+											"id": "m0vUEX1Jorn7GBhv7",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "miasoV5-gol3CAou-"
+											},
+											"name": "Very Common",
+											"reference": "B81",
+											"local_notes": "Metabolic Hazards, etc.",
+											"cost_adj": "30",
+											"hide_notes": true,
+											"disabled": true
+										},
+										{
+											"id": "mY6pxGchQoX32RtDs",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "m3m13i8k5rmxUHN5m"
+											},
+											"name": "Common",
+											"reference": "B81",
+											"local_notes": "Poison, Sickness, etc.",
+											"cost_adj": "15",
+											"hide_notes": true
+										},
+										{
+											"id": "mc9pPz67lqtjqaN3m",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mfbcooS3fbRASV2Gt"
+											},
+											"name": "Occasional",
+											"reference": "B81",
+											"local_notes": "Disease, Ingested Poison, etc.",
+											"cost_adj": "10",
+											"hide_notes": true,
+											"disabled": true
+										},
+										{
+											"id": "mVk2-BmhmqCWR3O4o",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mwrT9N1v1hBCk-C4B"
+											},
+											"name": "Rare",
+											"reference": "B81",
+											"local_notes": "Acceleration, Altitude Sickness, Bends, Seasickness, Space Sickness, Nanomachines, etc.",
+											"cost_adj": "5",
+											"hide_notes": true,
+											"disabled": true
+										}
+									]
 								},
 								{
-									"id": "mjASxmvamzfCwwZq2",
-									"name": "+8 to all HT rolls to resist",
-									"reference": "B81",
-									"cost_adj": "x0.5",
-									"disabled": true
-								},
-								{
-									"id": "mi8mA1p5JVpVGvZoS",
-									"name": "+3 to all HT rolls to resist",
-									"reference": "B81",
-									"cost_adj": "x1/3",
-									"disabled": true
+									"id": "MsqRm98DX5frOknPF",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Basic Set/Basic Set Traits.adq",
+										"id": "Mc2JdY_D7kro2JsLp"
+									},
+									"name": "Degree of Resistance",
+									"choice": {
+										"type": "count",
+										"qualifier": {
+											"compare": "is",
+											"qualifier": 1
+										}
+									},
+									"children": [
+										{
+											"id": "mjASxmvamzfCwwZq2",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mrAskBA4fL3noeEyO"
+											},
+											"name": "+8 to all HT rolls to resist",
+											"reference": "B81",
+											"cost_adj": "x0.5",
+											"features": [
+												{
+													"type": "conditional_modifier",
+													"situation": "to all HT rolls to resist @Resistant To@",
+													"amount": 8
+												}
+											],
+											"disabled": true
+										},
+										{
+											"id": "mi8mA1p5JVpVGvZoS",
+											"source": {
+												"library": "richardwilkes/gcs_master_library",
+												"path": "Basic Set/Basic Set Traits.adq",
+												"id": "mM9ODq9EsPHF6Xd-3"
+											},
+											"name": "+3 to all HT rolls to resist",
+											"reference": "B81",
+											"cost_adj": "x1/3",
+											"features": [
+												{
+													"type": "conditional_modifier",
+													"situation": "to all HT rolls to resist @Resistant To@",
+													"amount": 3
+												}
+											],
+											"disabled": true
+										}
+									]
 								},
 								{
 									"id": "mYPbB7ijzS7B7faGs",
@@ -1526,8 +1666,16 @@
 									"cost_adj": "-10%"
 								}
 							],
+							"preconfigured": true,
+							"features": [
+								{
+									"type": "title_note",
+									"text": "@Resistant To@",
+									"before_built_in": true
+								}
+							],
 							"calc": {
-								"points": 14
+								"points": 5
 							}
 						},
 						{
@@ -1626,6 +1774,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 20,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -1828,12 +1977,12 @@
 						}
 					],
 					"calc": {
-						"points": 317
+						"points": 308
 					}
 				}
 			],
 			"calc": {
-				"points": 322
+				"points": 313
 			}
 		},
 		{
@@ -1893,6 +2042,7 @@
 			"levels": 1,
 			"calc": {
 				"points": 5,
+				"level": 1,
 				"current_level": 1
 			}
 		},
@@ -2208,6 +2358,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 8,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -2296,6 +2447,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -2359,12 +2511,21 @@
 									"defaults": [
 										{
 											"type": "skill",
-											"name": "Innate Attack",
-											"specialization": "@Attack Type@"
+											"name": {
+												"compare": "is",
+												"qualifier": "Innate Attack"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "@Attack Type@"
+											}
 										},
 										{
 											"type": "skill",
-											"name": "Innate Attack",
+											"name": {
+												"compare": "is",
+												"qualifier": "Innate Attack"
+											},
 											"modifier": -2
 										},
 										{
@@ -2381,6 +2542,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 20,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -2545,6 +2707,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 6,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -2644,12 +2807,21 @@
 									"defaults": [
 										{
 											"type": "skill",
-											"name": "Innate Attack",
-											"specialization": "@Attack Type@"
+											"name": {
+												"compare": "is",
+												"qualifier": "Innate Attack"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "@Attack Type@"
+											}
 										},
 										{
 											"type": "skill",
-											"name": "Innate Attack",
+											"name": {
+												"compare": "is",
+												"qualifier": "Innate Attack"
+											},
 											"modifier": -2
 										},
 										{
@@ -2666,6 +2838,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 13,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -2697,6 +2870,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 5,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -2728,6 +2902,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 5,
+								"level": 1,
 								"current_level": 1
 							}
 						}
@@ -2751,6 +2926,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -2901,6 +3077,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 4,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -2953,6 +3130,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 31,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -3110,6 +3288,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -3290,6 +3469,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				}

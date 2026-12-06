@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BrIRt7BIvVSHZvHFD",
 	"traits": [
@@ -106,6 +107,7 @@
 							"levels": 3,
 							"calc": {
 								"points": 27,
+								"level": 3,
 								"current_level": 3
 							}
 						},
@@ -128,6 +130,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 10,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -150,6 +153,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 10,
+								"level": 1,
 								"current_level": 1
 							}
 						}
@@ -458,7 +462,7 @@
 					"children": [
 						{
 							"id": "tGlgNRd9X9NVw21v-",
-							"name": "Acute Taste \u0026 Smell",
+							"name": "Acute Taste & Smell",
 							"reference": "B35",
 							"tags": [
 								"Advantage",
@@ -477,6 +481,7 @@
 							"levels": 3,
 							"calc": {
 								"points": 6,
+								"level": 3,
 								"current_level": 3
 							}
 						},
@@ -508,15 +513,24 @@
 										},
 										{
 											"type": "skill",
-											"name": "Brawling"
+											"name": {
+												"compare": "is",
+												"qualifier": "Brawling"
+											}
 										},
 										{
 											"type": "skill",
-											"name": "Boxing"
+											"name": {
+												"compare": "is",
+												"qualifier": "Boxing"
+											}
 										},
 										{
 											"type": "skill",
-											"name": "Karate"
+											"name": {
+												"compare": "is",
+												"qualifier": "Karate"
+											}
 										}
 									],
 									"calc": {
@@ -540,12 +554,18 @@
 										},
 										{
 											"type": "skill",
-											"name": "Brawling",
+											"name": {
+												"compare": "is",
+												"qualifier": "Brawling"
+											},
 											"modifier": -2
 										},
 										{
 											"type": "skill",
-											"name": "Karate",
+											"name": {
+												"compare": "is",
+												"qualifier": "Karate"
+											},
 											"modifier": -2
 										}
 									],
@@ -876,6 +896,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 5,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -952,7 +973,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Brawling"
+											"name": {
+												"compare": "is",
+												"qualifier": "Brawling"
+											}
 										}
 									],
 									"calc": {
@@ -1001,6 +1025,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 2,
+								"level": 1,
 								"current_level": 1
 							}
 						}
@@ -1104,6 +1129,7 @@
 							"levels": 3,
 							"calc": {
 								"points": -15,
+								"level": 3,
 								"current_level": 3
 							}
 						},
@@ -1197,6 +1223,7 @@
 									"levels": 1,
 									"calc": {
 										"points": -5,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -1276,6 +1303,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 4,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -1305,6 +1333,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 1,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -1334,6 +1363,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 1,
+										"level": 1,
 										"current_level": 1
 									}
 								}
@@ -1393,8 +1423,14 @@
 				},
 				{
 					"type": "skill",
-					"name": "Religious Ritual",
-					"specialization": "Tetramorous Way",
+					"name": {
+						"compare": "is",
+						"qualifier": "Religious Ritual"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Tetramorous Way"
+					},
 					"modifier": -4
 				}
 			],

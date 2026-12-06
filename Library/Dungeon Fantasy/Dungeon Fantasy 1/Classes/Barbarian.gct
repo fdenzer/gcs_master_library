@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BFLmpZp7hZSjZns8e",
 	"traits": [
@@ -41,6 +42,7 @@
 							"levels": 3,
 							"calc": {
 								"points": 60,
+								"level": 3,
 								"current_level": 3
 							}
 						},
@@ -66,6 +68,7 @@
 							"levels": 3,
 							"calc": {
 								"points": 30,
+								"level": 3,
 								"current_level": 3
 							}
 						},
@@ -114,6 +117,7 @@
 							"levels": 7,
 							"calc": {
 								"points": 63,
+								"level": 7,
 								"current_level": 7
 							}
 						}
@@ -278,6 +282,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 2,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -332,7 +337,10 @@
 											"reference": "B87",
 											"local_notes": "@One class: Mammals, Birds, etc.@",
 											"cost_adj": "-50%",
-											"disabled": true
+											"disabled": true,
+											"calc": {
+												"resolved_notes": "@One class@"
+											}
 										},
 										{
 											"id": "mfRlcCm3g6MSeACx4",
@@ -340,7 +348,10 @@
 											"reference": "B87",
 											"local_notes": "@One family: Felines, Parrots, etc.@",
 											"cost_adj": "-60%",
-											"disabled": true
+											"disabled": true,
+											"calc": {
+												"resolved_notes": "@One family@"
+											}
 										},
 										{
 											"id": "mBe3w-u0oStwSHUH_",
@@ -348,7 +359,10 @@
 											"reference": "B87",
 											"local_notes": "@One species: House Cats, Macaws, etc.@",
 											"cost_adj": "-80%",
-											"disabled": true
+											"disabled": true,
+											"calc": {
+												"resolved_notes": "@One species@"
+											}
 										}
 									],
 									"base_points": 5,
@@ -444,6 +458,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 2,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -488,6 +503,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 2,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -504,6 +520,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 2,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -529,6 +546,7 @@
 									"levels": 3,
 									"calc": {
 										"points": 30,
+										"level": 3,
 										"current_level": 3
 									}
 								},
@@ -555,6 +573,7 @@
 									"levels": 6,
 									"calc": {
 										"points": 30,
+										"level": 6,
 										"current_level": 6
 									}
 								},
@@ -603,6 +622,7 @@
 									"levels": 3,
 									"calc": {
 										"points": 27,
+										"level": 3,
 										"current_level": 3
 									}
 								},
@@ -651,6 +671,7 @@
 									"levels": 3,
 									"calc": {
 										"points": 9,
+										"level": 3,
 										"current_level": 3
 									}
 								},
@@ -766,6 +787,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 2,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -1086,6 +1108,7 @@
 									"levels": 3,
 									"calc": {
 										"points": 14,
+										"level": 3,
 										"current_level": 3
 									}
 								},
@@ -1164,6 +1187,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 5,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -1180,6 +1204,7 @@
 									"levels": 2,
 									"calc": {
 										"points": 2,
+										"level": 2,
 										"current_level": 2
 									}
 								},
@@ -1301,6 +1326,7 @@
 							"levels": 4,
 							"calc": {
 								"points": 40,
+								"level": 4,
 								"current_level": 4
 							}
 						}
@@ -1477,6 +1503,7 @@
 									"levels": 2,
 									"calc": {
 										"points": -10,
+										"level": 2,
 										"current_level": 2
 									}
 								},
@@ -2002,7 +2029,7 @@
 									"id": "tkBOTLyk3Rfmlvnm_",
 									"name": "Sense of Duty",
 									"reference": "B153",
-									"local_notes": "Friends \u0026 Companions",
+									"local_notes": "Friends & Companions",
 									"tags": [
 										"Disadvantage",
 										"Mental"
@@ -2105,6 +2132,7 @@
 							"levels": 4,
 							"calc": {
 								"points": -20,
+								"level": 4,
 								"current_level": 4
 							}
 						},
@@ -2144,6 +2172,7 @@
 							"levels": 5,
 							"calc": {
 								"points": 9,
+								"level": 5,
 								"current_level": 5
 							}
 						},
@@ -2170,6 +2199,7 @@
 							"levels": 2,
 							"calc": {
 								"points": 10,
+								"level": 2,
 								"current_level": 2
 							}
 						}
@@ -2210,7 +2240,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Survival",
+									"name": {
+										"compare": "is",
+										"qualifier": "Survival"
+									},
 									"modifier": -2
 								}
 							],
@@ -2235,25 +2268,46 @@
 								},
 								{
 									"type": "skill",
-									"name": "Cartography",
+									"name": {
+										"compare": "is",
+										"qualifier": "Cartography"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Mathematics",
-									"specialization": "Surveying",
+									"name": {
+										"compare": "is",
+										"qualifier": "Mathematics"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Surveying"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Navigation",
-									"specialization": "Air",
+									"name": {
+										"compare": "is",
+										"qualifier": "Navigation"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Air"
+									},
 									"modifier": -2
 								},
 								{
 									"type": "skill",
-									"name": "Navigation",
-									"specialization": "Sea",
+									"name": {
+										"compare": "is",
+										"qualifier": "Navigation"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Sea"
+									},
 									"modifier": -2
 								}
 							],
@@ -2281,12 +2335,18 @@
 										},
 										{
 											"type": "skill",
-											"name": "Axe/Mace",
+											"name": {
+												"compare": "is",
+												"qualifier": "Axe/Mace"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Two-Handed Flail",
+											"name": {
+												"compare": "is",
+												"qualifier": "Two-Handed Flail"
+											},
 											"modifier": -3
 										}
 									],
@@ -2313,12 +2373,18 @@
 												},
 												{
 													"type": "skill",
-													"name": "Two-Handed Axe/Mace",
+													"name": {
+														"compare": "is",
+														"qualifier": "Two-Handed Axe/Mace"
+													},
 													"modifier": -3
 												},
 												{
 													"type": "skill",
-													"name": "Flail",
+													"name": {
+														"compare": "is",
+														"qualifier": "Flail"
+													},
 													"modifier": -4
 												}
 											],
@@ -2360,27 +2426,42 @@
 													"defaults": [
 														{
 															"type": "skill",
-															"name": "Force Sword",
+															"name": {
+																"compare": "is",
+																"qualifier": "Force Sword"
+															},
 															"modifier": -4
 														},
 														{
 															"type": "skill",
-															"name": "Rapier",
+															"name": {
+																"compare": "is",
+																"qualifier": "Rapier"
+															},
 															"modifier": -4
 														},
 														{
 															"type": "skill",
-															"name": "Saber",
+															"name": {
+																"compare": "is",
+																"qualifier": "Saber"
+															},
 															"modifier": -4
 														},
 														{
 															"type": "skill",
-															"name": "Shortsword",
+															"name": {
+																"compare": "is",
+																"qualifier": "Shortsword"
+															},
 															"modifier": -2
 														},
 														{
 															"type": "skill",
-															"name": "Two-Handed Sword",
+															"name": {
+																"compare": "is",
+																"qualifier": "Two-Handed Sword"
+															},
 															"modifier": -4
 														},
 														{
@@ -2407,12 +2488,18 @@
 														},
 														{
 															"type": "skill",
-															"name": "Polearm",
+															"name": {
+																"compare": "is",
+																"qualifier": "Polearm"
+															},
 															"modifier": -4
 														},
 														{
 															"type": "skill",
-															"name": "Staff",
+															"name": {
+																"compare": "is",
+																"qualifier": "Staff"
+															},
 															"modifier": -2
 														}
 													],
@@ -2443,12 +2530,18 @@
 												},
 												{
 													"type": "skill",
-													"name": "Axe/Mace",
+													"name": {
+														"compare": "is",
+														"qualifier": "Axe/Mace"
+													},
 													"modifier": -4
 												},
 												{
 													"type": "skill",
-													"name": "Two-Handed Flail",
+													"name": {
+														"compare": "is",
+														"qualifier": "Two-Handed Flail"
+													},
 													"modifier": -3
 												}
 											],
@@ -2500,17 +2593,26 @@
 														},
 														{
 															"type": "skill",
-															"name": "Spear",
+															"name": {
+																"compare": "is",
+																"qualifier": "Spear"
+															},
 															"modifier": -4
 														},
 														{
 															"type": "skill",
-															"name": "Staff",
+															"name": {
+																"compare": "is",
+																"qualifier": "Staff"
+															},
 															"modifier": -4
 														},
 														{
 															"type": "skill",
-															"name": "Two-Handed Axe/Mace",
+															"name": {
+																"compare": "is",
+																"qualifier": "Two-Handed Axe/Mace"
+															},
 															"modifier": -4
 														}
 													],
@@ -2529,12 +2631,18 @@
 													"defaults": [
 														{
 															"type": "skill",
-															"name": "Broadsword",
+															"name": {
+																"compare": "is",
+																"qualifier": "Broadsword"
+															},
 															"modifier": -4
 														},
 														{
 															"type": "skill",
-															"name": "Force Sword",
+															"name": {
+																"compare": "is",
+																"qualifier": "Force Sword"
+															},
 															"modifier": -4
 														},
 														{
@@ -2561,17 +2669,26 @@
 														},
 														{
 															"type": "skill",
-															"name": "Axe/Mace",
+															"name": {
+																"compare": "is",
+																"qualifier": "Axe/Mace"
+															},
 															"modifier": -3
 														},
 														{
 															"type": "skill",
-															"name": "Polearm",
+															"name": {
+																"compare": "is",
+																"qualifier": "Polearm"
+															},
 															"modifier": -4
 														},
 														{
 															"type": "skill",
-															"name": "Two-Handed Flail",
+															"name": {
+																"compare": "is",
+																"qualifier": "Two-Handed Flail"
+															},
 															"modifier": -4
 														}
 													],
@@ -2602,17 +2719,26 @@
 												},
 												{
 													"type": "skill",
-													"name": "Flail",
+													"name": {
+														"compare": "is",
+														"qualifier": "Flail"
+													},
 													"modifier": -3
 												},
 												{
 													"type": "skill",
-													"name": "Kusari",
+													"name": {
+														"compare": "is",
+														"qualifier": "Kusari"
+													},
 													"modifier": -4
 												},
 												{
 													"type": "skill",
-													"name": "Two-Handed Axe/Mace",
+													"name": {
+														"compare": "is",
+														"qualifier": "Two-Handed Axe/Mace"
+													},
 													"modifier": -4
 												}
 											],
@@ -2639,49 +2765,94 @@
 								},
 								{
 									"type": "skill",
-									"name": "Naturalist",
+									"name": {
+										"compare": "is",
+										"qualifier": "Naturalist"
+									},
 									"modifier": -3
 								},
 								{
 									"type": "skill",
-									"name": "Survival",
-									"specialization": "Arctic",
+									"name": {
+										"compare": "is",
+										"qualifier": "Survival"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Arctic"
+									},
 									"modifier": -3
 								},
 								{
 									"type": "skill",
-									"name": "Survival",
-									"specialization": "Desert",
+									"name": {
+										"compare": "is",
+										"qualifier": "Survival"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Desert"
+									},
 									"modifier": -3
 								},
 								{
 									"type": "skill",
-									"name": "Survival",
-									"specialization": "Island/Beach",
+									"name": {
+										"compare": "is",
+										"qualifier": "Survival"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Island/Beach"
+									},
 									"modifier": -3
 								},
 								{
 									"type": "skill",
-									"name": "Survival",
-									"specialization": "Jungle",
+									"name": {
+										"compare": "is",
+										"qualifier": "Survival"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Jungle"
+									},
 									"modifier": -3
 								},
 								{
 									"type": "skill",
-									"name": "Survival",
-									"specialization": "Mountain",
+									"name": {
+										"compare": "is",
+										"qualifier": "Survival"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Mountain"
+									},
 									"modifier": -3
 								},
 								{
 									"type": "skill",
-									"name": "Survival",
-									"specialization": "Swampland",
+									"name": {
+										"compare": "is",
+										"qualifier": "Survival"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Swampland"
+									},
 									"modifier": -3
 								},
 								{
 									"type": "skill",
-									"name": "Survival",
-									"specialization": "Woodlands",
+									"name": {
+										"compare": "is",
+										"qualifier": "Survival"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Woodlands"
+									},
 									"modifier": -3
 								}
 							],
@@ -2703,7 +2874,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Naturalist",
+									"name": {
+										"compare": "is",
+										"qualifier": "Naturalist"
+									},
 									"modifier": -5
 								}
 							],
@@ -2750,13 +2924,22 @@
 										},
 										{
 											"type": "skill",
-											"name": "Spear Thrower",
+											"name": {
+												"compare": "is",
+												"qualifier": "Spear Thrower"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Thrown Weapon",
-											"specialization": "Harpoon",
+											"name": {
+												"compare": "is",
+												"qualifier": "Thrown Weapon"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Harpoon"
+											},
 											"modifier": -2
 										}
 									],
@@ -2799,8 +2982,14 @@
 										},
 										{
 											"type": "skill",
-											"name": "Thrown Weapon",
-											"specialization": "Spear",
+											"name": {
+												"compare": "is",
+												"qualifier": "Thrown Weapon"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Spear"
+											},
 											"modifier": -2
 										}
 									],
@@ -2853,8 +3042,14 @@
 										},
 										{
 											"type": "skill",
-											"name": "Thrown Weapon",
-											"specialization": "Spear",
+											"name": {
+												"compare": "is",
+												"qualifier": "Thrown Weapon"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Spear"
+											},
 											"modifier": -4
 										}
 									],
@@ -2878,7 +3073,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Dropping",
+											"name": {
+												"compare": "is",
+												"qualifier": "Dropping"
+											},
 											"modifier": -4
 										}
 									],
@@ -2975,13 +3173,22 @@
 								},
 								{
 									"type": "skill",
-									"name": "Naturalist",
+									"name": {
+										"compare": "is",
+										"qualifier": "Naturalist"
+									},
 									"modifier": -6
 								},
 								{
 									"type": "skill",
-									"name": "Mimicry",
-									"specialization": "Bird Calls",
+									"name": {
+										"compare": "is",
+										"qualifier": "Mimicry"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Bird Calls"
+									},
 									"modifier": -6
 								}
 							],
@@ -3007,7 +3214,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Biology",
+									"name": {
+										"compare": "is",
+										"qualifier": "Biology"
+									},
 									"modifier": -3
 								}
 							],
@@ -3146,15 +3356,24 @@
 										},
 										{
 											"type": "skill",
-											"name": "Esoteric Medicine"
+											"name": {
+												"compare": "is",
+												"qualifier": "Esoteric Medicine"
+											}
 										},
 										{
 											"type": "skill",
-											"name": "Physician"
+											"name": {
+												"compare": "is",
+												"qualifier": "Physician"
+											}
 										},
 										{
 											"type": "skill",
-											"name": "Veterinary",
+											"name": {
+												"compare": "is",
+												"qualifier": "Veterinary"
+											},
 											"modifier": -4
 										}
 									],
@@ -3219,7 +3438,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Shadowing",
+											"name": {
+												"compare": "is",
+												"qualifier": "Shadowing"
+											},
 											"modifier": -5
 										}
 									],
@@ -3280,7 +3502,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Makeup",
+									"name": {
+										"compare": "is",
+										"qualifier": "Makeup"
+									},
 									"modifier": -3
 								}
 							],
@@ -3305,7 +3530,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Acting",
+									"name": {
+										"compare": "is",
+										"qualifier": "Acting"
+									},
 									"modifier": -3
 								}
 							],
@@ -3557,16 +3785,25 @@
 								},
 								{
 									"type": "skill",
-									"name": "Axe/Mace"
+									"name": {
+										"compare": "is",
+										"qualifier": "Axe/Mace"
+									}
 								},
 								{
 									"type": "skill",
-									"name": "Flail",
+									"name": {
+										"compare": "is",
+										"qualifier": "Flail"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Two-Handed Axe/Mace",
+									"name": {
+										"compare": "is",
+										"qualifier": "Two-Handed Axe/Mace"
+									},
 									"modifier": -3
 								}
 							],
@@ -3650,18 +3887,36 @@
 								},
 								{
 									"type": "skill",
-									"name": "Shield",
-									"specialization": "Buckler"
+									"name": {
+										"compare": "is",
+										"qualifier": "Shield"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Buckler"
+									}
 								},
 								{
 									"type": "skill",
-									"name": "Shield",
-									"specialization": "Force Shield"
+									"name": {
+										"compare": "is",
+										"qualifier": "Shield"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Force Shield"
+									}
 								},
 								{
 									"type": "skill",
-									"name": "Shield",
-									"specialization": "Shield"
+									"name": {
+										"compare": "is",
+										"qualifier": "Shield"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Shield"
+									}
 								}
 							],
 							"calc": {
@@ -3726,7 +3981,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Bow"
+									"name": {
+										"compare": "is",
+										"qualifier": "Bow"
+									}
 								}
 							],
 							"calc": {
@@ -3786,31 +4044,49 @@
 								},
 								{
 									"type": "skill",
-									"name": "Broadsword"
+									"name": {
+										"compare": "is",
+										"qualifier": "Broadsword"
+									}
 								},
 								{
 									"type": "skill",
-									"name": "Force Sword",
+									"name": {
+										"compare": "is",
+										"qualifier": "Force Sword"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Rapier",
+									"name": {
+										"compare": "is",
+										"qualifier": "Rapier"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Saber",
+									"name": {
+										"compare": "is",
+										"qualifier": "Saber"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Shortsword",
+									"name": {
+										"compare": "is",
+										"qualifier": "Shortsword"
+									},
 									"modifier": -2
 								},
 								{
 									"type": "skill",
-									"name": "Two-Handed Sword",
+									"name": {
+										"compare": "is",
+										"qualifier": "Two-Handed Sword"
+									},
 									"modifier": -4
 								}
 							],
@@ -3837,31 +4113,49 @@
 								},
 								{
 									"type": "skill",
-									"name": "Broadsword"
+									"name": {
+										"compare": "is",
+										"qualifier": "Broadsword"
+									}
 								},
 								{
 									"type": "skill",
-									"name": "Force Sword",
+									"name": {
+										"compare": "is",
+										"qualifier": "Force Sword"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Rapier",
+									"name": {
+										"compare": "is",
+										"qualifier": "Rapier"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Saber",
+									"name": {
+										"compare": "is",
+										"qualifier": "Saber"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Shortsword",
+									"name": {
+										"compare": "is",
+										"qualifier": "Shortsword"
+									},
 									"modifier": -2
 								},
 								{
 									"type": "skill",
-									"name": "Two-Handed Sword",
+									"name": {
+										"compare": "is",
+										"qualifier": "Two-Handed Sword"
+									},
 									"modifier": -4
 								}
 							],
@@ -3908,16 +4202,25 @@
 								},
 								{
 									"type": "skill",
-									"name": "Spear"
+									"name": {
+										"compare": "is",
+										"qualifier": "Spear"
+									}
 								},
 								{
 									"type": "skill",
-									"name": "Polearm",
+									"name": {
+										"compare": "is",
+										"qualifier": "Polearm"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Staff",
+									"name": {
+										"compare": "is",
+										"qualifier": "Staff"
+									},
 									"modifier": -2
 								}
 							],
@@ -3947,18 +4250,33 @@
 								},
 								{
 									"type": "skill",
-									"name": "Thrown Weapon",
-									"specialization": "Spear"
+									"name": {
+										"compare": "is",
+										"qualifier": "Thrown Weapon"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Spear"
+									}
 								},
 								{
 									"type": "skill",
-									"name": "Spear Thrower",
+									"name": {
+										"compare": "is",
+										"qualifier": "Spear Thrower"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Thrown Weapon",
-									"specialization": "Harpoon",
+									"name": {
+										"compare": "is",
+										"qualifier": "Thrown Weapon"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Harpoon"
+									},
 									"modifier": -2
 								}
 							],
@@ -4003,18 +4321,36 @@
 								},
 								{
 									"type": "skill",
-									"name": "Shield",
-									"specialization": "Buckler"
+									"name": {
+										"compare": "is",
+										"qualifier": "Shield"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Buckler"
+									}
 								},
 								{
 									"type": "skill",
-									"name": "Shield",
-									"specialization": "Force Shield"
+									"name": {
+										"compare": "is",
+										"qualifier": "Shield"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Force Shield"
+									}
 								},
 								{
 									"type": "skill",
-									"name": "Shield",
-									"specialization": "Shield"
+									"name": {
+										"compare": "is",
+										"qualifier": "Shield"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Shield"
+									}
 								}
 							],
 							"calc": {
@@ -4089,18 +4425,36 @@
 								},
 								{
 									"type": "skill",
-									"name": "Shield",
-									"specialization": "Buckler"
+									"name": {
+										"compare": "is",
+										"qualifier": "Shield"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Buckler"
+									}
 								},
 								{
 									"type": "skill",
-									"name": "Shield",
-									"specialization": "Force Shield"
+									"name": {
+										"compare": "is",
+										"qualifier": "Shield"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Force Shield"
+									}
 								},
 								{
 									"type": "skill",
-									"name": "Shield",
-									"specialization": "Shield"
+									"name": {
+										"compare": "is",
+										"qualifier": "Shield"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Shield"
+									}
 								}
 							],
 							"calc": {
@@ -4164,16 +4518,25 @@
 								},
 								{
 									"type": "skill",
-									"name": "Flail"
+									"name": {
+										"compare": "is",
+										"qualifier": "Flail"
+									}
 								},
 								{
 									"type": "skill",
-									"name": "Axe/Mace",
+									"name": {
+										"compare": "is",
+										"qualifier": "Axe/Mace"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Two-Handed Flail",
+									"name": {
+										"compare": "is",
+										"qualifier": "Two-Handed Flail"
+									},
 									"modifier": -3
 								}
 							],
@@ -4220,16 +4583,25 @@
 								},
 								{
 									"type": "skill",
-									"name": "Axe/Mace"
+									"name": {
+										"compare": "is",
+										"qualifier": "Axe/Mace"
+									}
 								},
 								{
 									"type": "skill",
-									"name": "Flail",
+									"name": {
+										"compare": "is",
+										"qualifier": "Flail"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Two-Handed Axe/Mace",
+									"name": {
+										"compare": "is",
+										"qualifier": "Two-Handed Axe/Mace"
+									},
 									"modifier": -3
 								}
 							],
@@ -4256,21 +4628,33 @@
 								},
 								{
 									"type": "skill",
-									"name": "Two-Handed Axe/Mace"
+									"name": {
+										"compare": "is",
+										"qualifier": "Two-Handed Axe/Mace"
+									}
 								},
 								{
 									"type": "skill",
-									"name": "Axe/Mace",
+									"name": {
+										"compare": "is",
+										"qualifier": "Axe/Mace"
+									},
 									"modifier": -3
 								},
 								{
 									"type": "skill",
-									"name": "Polearm",
+									"name": {
+										"compare": "is",
+										"qualifier": "Polearm"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Two-Handed Flail",
+									"name": {
+										"compare": "is",
+										"qualifier": "Two-Handed Flail"
+									},
 									"modifier": -4
 								}
 							],
@@ -4300,8 +4684,14 @@
 								},
 								{
 									"type": "skill",
-									"name": "Thrown Weapon",
-									"specialization": "Axe/Mace",
+									"name": {
+										"compare": "is",
+										"qualifier": "Thrown Weapon"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Axe/Mace"
+									},
 									"modifier": -4
 								}
 							],
@@ -4363,21 +4753,33 @@
 								},
 								{
 									"type": "skill",
-									"name": "Polearm"
+									"name": {
+										"compare": "is",
+										"qualifier": "Polearm"
+									}
 								},
 								{
 									"type": "skill",
-									"name": "Spear",
+									"name": {
+										"compare": "is",
+										"qualifier": "Spear"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Staff",
+									"name": {
+										"compare": "is",
+										"qualifier": "Staff"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Two-Handed Axe/Mace",
+									"name": {
+										"compare": "is",
+										"qualifier": "Two-Handed Axe/Mace"
+									},
 									"modifier": -4
 								}
 							],
@@ -4404,21 +4806,33 @@
 								},
 								{
 									"type": "skill",
-									"name": "Polearm"
+									"name": {
+										"compare": "is",
+										"qualifier": "Polearm"
+									}
 								},
 								{
 									"type": "skill",
-									"name": "Spear",
+									"name": {
+										"compare": "is",
+										"qualifier": "Spear"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Staff",
+									"name": {
+										"compare": "is",
+										"qualifier": "Staff"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Two-Handed Axe/Mace",
+									"name": {
+										"compare": "is",
+										"qualifier": "Two-Handed Axe/Mace"
+									},
 									"modifier": -4
 								}
 							],
@@ -4445,21 +4859,33 @@
 								},
 								{
 									"type": "skill",
-									"name": "Polearm"
+									"name": {
+										"compare": "is",
+										"qualifier": "Polearm"
+									}
 								},
 								{
 									"type": "skill",
-									"name": "Spear",
+									"name": {
+										"compare": "is",
+										"qualifier": "Spear"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Staff",
+									"name": {
+										"compare": "is",
+										"qualifier": "Staff"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Two-Handed Axe/Mace",
+									"name": {
+										"compare": "is",
+										"qualifier": "Two-Handed Axe/Mace"
+									},
 									"modifier": -4
 								}
 							],
@@ -4548,7 +4974,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Bow"
+									"name": {
+										"compare": "is",
+										"qualifier": "Bow"
+									}
 								}
 							],
 							"calc": {
@@ -4610,8 +5039,14 @@
 								},
 								{
 									"type": "skill",
-									"name": "Thrown Weapon",
-									"specialization": "Stick"
+									"name": {
+										"compare": "is",
+										"qualifier": "Thrown Weapon"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Stick"
+									}
 								}
 							],
 							"calc": {
@@ -4658,16 +5093,25 @@
 								},
 								{
 									"type": "skill",
-									"name": "Spear"
+									"name": {
+										"compare": "is",
+										"qualifier": "Spear"
+									}
 								},
 								{
 									"type": "skill",
-									"name": "Polearm",
+									"name": {
+										"compare": "is",
+										"qualifier": "Polearm"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Staff",
+									"name": {
+										"compare": "is",
+										"qualifier": "Staff"
+									},
 									"modifier": -2
 								}
 							],
@@ -4694,16 +5138,25 @@
 								},
 								{
 									"type": "skill",
-									"name": "Spear"
+									"name": {
+										"compare": "is",
+										"qualifier": "Spear"
+									}
 								},
 								{
 									"type": "skill",
-									"name": "Polearm",
+									"name": {
+										"compare": "is",
+										"qualifier": "Polearm"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Staff",
+									"name": {
+										"compare": "is",
+										"qualifier": "Staff"
+									},
 									"modifier": -2
 								}
 							],
@@ -4733,18 +5186,33 @@
 								},
 								{
 									"type": "skill",
-									"name": "Thrown Weapon",
-									"specialization": "Spear"
+									"name": {
+										"compare": "is",
+										"qualifier": "Thrown Weapon"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Spear"
+									}
 								},
 								{
 									"type": "skill",
-									"name": "Spear Thrower",
+									"name": {
+										"compare": "is",
+										"qualifier": "Spear Thrower"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Thrown Weapon",
-									"specialization": "Harpoon",
+									"name": {
+										"compare": "is",
+										"qualifier": "Thrown Weapon"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Harpoon"
+									},
 									"modifier": -2
 								}
 							],
@@ -4789,20 +5257,38 @@
 								},
 								{
 									"type": "skill",
-									"name": "Shield",
-									"specialization": "Buckler",
+									"name": {
+										"compare": "is",
+										"qualifier": "Shield"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Buckler"
+									},
 									"modifier": -2
 								},
 								{
 									"type": "skill",
-									"name": "Shield",
-									"specialization": "Force Shield",
+									"name": {
+										"compare": "is",
+										"qualifier": "Shield"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Force Shield"
+									},
 									"modifier": -2
 								},
 								{
 									"type": "skill",
-									"name": "Shield",
-									"specialization": "Shield"
+									"name": {
+										"compare": "is",
+										"qualifier": "Shield"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Shield"
+									}
 								}
 							],
 							"calc": {
@@ -4879,21 +5365,33 @@
 								},
 								{
 									"type": "skill",
-									"name": "Two-Handed Axe/Mace"
+									"name": {
+										"compare": "is",
+										"qualifier": "Two-Handed Axe/Mace"
+									}
 								},
 								{
 									"type": "skill",
-									"name": "Axe/Mace",
+									"name": {
+										"compare": "is",
+										"qualifier": "Axe/Mace"
+									},
 									"modifier": -3
 								},
 								{
 									"type": "skill",
-									"name": "Polearm",
+									"name": {
+										"compare": "is",
+										"qualifier": "Polearm"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Two-Handed Flail",
+									"name": {
+										"compare": "is",
+										"qualifier": "Two-Handed Flail"
+									},
 									"modifier": -4
 								}
 							],
@@ -4940,16 +5438,25 @@
 								},
 								{
 									"type": "skill",
-									"name": "Axe/Mace"
+									"name": {
+										"compare": "is",
+										"qualifier": "Axe/Mace"
+									}
 								},
 								{
 									"type": "skill",
-									"name": "Flail",
+									"name": {
+										"compare": "is",
+										"qualifier": "Flail"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Two-Handed Axe/Mace",
+									"name": {
+										"compare": "is",
+										"qualifier": "Two-Handed Axe/Mace"
+									},
 									"modifier": -3
 								}
 							],
@@ -4976,21 +5483,33 @@
 								},
 								{
 									"type": "skill",
-									"name": "Two-Handed Axe/Mace"
+									"name": {
+										"compare": "is",
+										"qualifier": "Two-Handed Axe/Mace"
+									}
 								},
 								{
 									"type": "skill",
-									"name": "Axe/Mace",
+									"name": {
+										"compare": "is",
+										"qualifier": "Axe/Mace"
+									},
 									"modifier": -3
 								},
 								{
 									"type": "skill",
-									"name": "Polearm",
+									"name": {
+										"compare": "is",
+										"qualifier": "Polearm"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Two-Handed Flail",
+									"name": {
+										"compare": "is",
+										"qualifier": "Two-Handed Flail"
+									},
 									"modifier": -4
 								}
 							],
@@ -5020,8 +5539,14 @@
 								},
 								{
 									"type": "skill",
-									"name": "Thrown Weapon",
-									"specialization": "Axe/Mace",
+									"name": {
+										"compare": "is",
+										"qualifier": "Thrown Weapon"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Axe/Mace"
+									},
 									"modifier": -4
 								}
 							],
@@ -5083,16 +5608,25 @@
 								},
 								{
 									"type": "skill",
-									"name": "Flail"
+									"name": {
+										"compare": "is",
+										"qualifier": "Flail"
+									}
 								},
 								{
 									"type": "skill",
-									"name": "Axe/Mace",
+									"name": {
+										"compare": "is",
+										"qualifier": "Axe/Mace"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Two-Handed Flail",
+									"name": {
+										"compare": "is",
+										"qualifier": "Two-Handed Flail"
+									},
 									"modifier": -3
 								}
 							],
@@ -5117,7 +5651,10 @@
 							"defaults": [
 								{
 									"type": "skill",
-									"name": "Bolas"
+									"name": {
+										"compare": "is",
+										"qualifier": "Bolas"
+									}
 								}
 							],
 							"calc": {
@@ -5164,21 +5701,33 @@
 								},
 								{
 									"type": "skill",
-									"name": "Two-Handed Flail"
+									"name": {
+										"compare": "is",
+										"qualifier": "Two-Handed Flail"
+									}
 								},
 								{
 									"type": "skill",
-									"name": "Flail",
+									"name": {
+										"compare": "is",
+										"qualifier": "Flail"
+									},
 									"modifier": -3
 								},
 								{
 									"type": "skill",
-									"name": "Kusari",
+									"name": {
+										"compare": "is",
+										"qualifier": "Kusari"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Two-Handed Axe/Mace",
+									"name": {
+										"compare": "is",
+										"qualifier": "Two-Handed Axe/Mace"
+									},
 									"modifier": -4
 								}
 							],
@@ -5238,16 +5787,25 @@
 								},
 								{
 									"type": "skill",
-									"name": "Spear"
+									"name": {
+										"compare": "is",
+										"qualifier": "Spear"
+									}
 								},
 								{
 									"type": "skill",
-									"name": "Polearm",
+									"name": {
+										"compare": "is",
+										"qualifier": "Polearm"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Staff",
+									"name": {
+										"compare": "is",
+										"qualifier": "Staff"
+									},
 									"modifier": -2
 								}
 							],
@@ -5277,18 +5835,33 @@
 								},
 								{
 									"type": "skill",
-									"name": "Thrown Weapon",
-									"specialization": "Spear"
+									"name": {
+										"compare": "is",
+										"qualifier": "Thrown Weapon"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Spear"
+									}
 								},
 								{
 									"type": "skill",
-									"name": "Spear Thrower",
+									"name": {
+										"compare": "is",
+										"qualifier": "Spear Thrower"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Thrown Weapon",
-									"specialization": "Harpoon",
+									"name": {
+										"compare": "is",
+										"qualifier": "Thrown Weapon"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Harpoon"
+									},
 									"modifier": -2
 								}
 							],
@@ -5335,16 +5908,25 @@
 								},
 								{
 									"type": "skill",
-									"name": "Two-Handed Sword"
+									"name": {
+										"compare": "is",
+										"qualifier": "Two-Handed Sword"
+									}
 								},
 								{
 									"type": "skill",
-									"name": "Broadsword",
+									"name": {
+										"compare": "is",
+										"qualifier": "Broadsword"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Force Sword",
+									"name": {
+										"compare": "is",
+										"qualifier": "Force Sword"
+									},
 									"modifier": -4
 								}
 							],
@@ -5371,16 +5953,25 @@
 								},
 								{
 									"type": "skill",
-									"name": "Two-Handed Sword"
+									"name": {
+										"compare": "is",
+										"qualifier": "Two-Handed Sword"
+									}
 								},
 								{
 									"type": "skill",
-									"name": "Broadsword",
+									"name": {
+										"compare": "is",
+										"qualifier": "Broadsword"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Force Sword",
+									"name": {
+										"compare": "is",
+										"qualifier": "Force Sword"
+									},
 									"modifier": -4
 								}
 							],

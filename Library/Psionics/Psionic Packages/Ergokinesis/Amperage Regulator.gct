@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BGyMnP7tCiyx1C2CU",
 	"traits": [
@@ -7,6 +8,7 @@
 			"name": "Amperage Regulator",
 			"reference": "PSIS22",
 			"container_type": "alternative_abilities",
+			"alternative_slots": 1,
 			"children": [
 				{
 					"id": "t4EbHGTVmHq_ztmwE",
@@ -29,6 +31,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 12,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -53,6 +56,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 11,
+						"level": 1,
 						"current_level": 1
 					}
 				}
@@ -172,7 +176,10 @@
 					"difficulty": "h",
 					"default": {
 						"type": "skill",
-						"name": "Dampen",
+						"name": {
+							"compare": "is",
+							"qualifier": "Dampen"
+						},
 						"modifier": -4
 					},
 					"limit": 0,

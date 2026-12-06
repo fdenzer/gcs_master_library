@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BVUmNB0gv6AEVKtbf",
 	"traits": [
@@ -32,6 +33,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 10,
+								"level": 1,
 								"current_level": 1
 							}
 						}
@@ -374,6 +376,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 3,
+								"level": 1,
 								"current_level": 1
 							}
 						}
@@ -729,7 +732,11 @@
 									"selection_type": "skills_with_name",
 									"name": {
 										"compare": "is",
-										"qualifier": "Sleep (Telepathy)"
+										"qualifier": "Sleep"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Telepathy"
 									},
 									"amount": 1,
 									"per_level": true
@@ -933,6 +940,7 @@
 							"levels": 8,
 							"calc": {
 								"points": 40,
+								"level": 8,
 								"current_level": 8
 							}
 						},
@@ -961,6 +969,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 4,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -1177,7 +1186,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Beam Weapons",
+							"name": {
+								"compare": "is",
+								"qualifier": "Beam Weapons"
+							},
 							"modifier": -4
 						}
 					],
@@ -1197,27 +1209,42 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Broadsword",
+							"name": {
+								"compare": "is",
+								"qualifier": "Broadsword"
+							},
 							"modifier": -3
 						},
 						{
 							"type": "skill",
-							"name": "Shortsword",
+							"name": {
+								"compare": "is",
+								"qualifier": "Shortsword"
+							},
 							"modifier": -3
 						},
 						{
 							"type": "skill",
-							"name": "Two-Handed Sword",
+							"name": {
+								"compare": "is",
+								"qualifier": "Two-Handed Sword"
+							},
 							"modifier": -3
 						},
 						{
 							"type": "skill",
-							"name": "Jitte/Sai",
+							"name": {
+								"compare": "is",
+								"qualifier": "Jitte/Sai"
+							},
 							"modifier": -3
 						},
 						{
 							"type": "skill",
-							"name": "Knife",
+							"name": {
+								"compare": "is",
+								"qualifier": "Knife"
+							},
 							"modifier": -3
 						},
 						{
@@ -1245,8 +1272,14 @@
 						},
 						{
 							"type": "skill",
-							"name": "Shield",
-							"specialization": "Buckler",
+							"name": {
+								"compare": "is",
+								"qualifier": "Shield"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Buckler"
+							},
 							"modifier": -2
 						}
 					],

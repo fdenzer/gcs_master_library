@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BwlTwzosnupkOmxfq",
 	"traits": [
@@ -41,6 +42,7 @@
 							"levels": 2,
 							"calc": {
 								"points": 40,
+								"level": 2,
 								"current_level": 2
 							}
 						},
@@ -66,6 +68,7 @@
 							"levels": 3,
 							"calc": {
 								"points": 60,
+								"level": 3,
 								"current_level": 3
 							}
 						}
@@ -120,6 +123,7 @@
 									"levels": 3,
 									"calc": {
 										"points": 15,
+										"level": 3,
 										"current_level": 3
 									}
 								},
@@ -154,12 +158,13 @@
 									"levels": 3,
 									"calc": {
 										"points": 15,
+										"level": 3,
 										"current_level": 3
 									}
 								}
 							],
 							"calc": {
-								"points": 30
+								"points": 15
 							}
 						},
 						{
@@ -480,6 +485,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 1,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -647,6 +653,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 5,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -681,6 +688,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 5,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -714,6 +722,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 1,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -747,6 +756,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 1,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -821,6 +831,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 5,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -838,6 +849,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 5,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -866,7 +878,11 @@
 											"selection_type": "skills_with_name",
 											"name": {
 												"compare": "is",
-												"qualifier": "Expert Skill (Military Science)"
+												"qualifier": "Expert Skill"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Military Science"
 											},
 											"amount": 1
 										},
@@ -963,6 +979,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 10,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -1083,6 +1100,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 10,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -1231,12 +1249,12 @@
 								}
 							],
 							"calc": {
-								"points": 161
+								"points": 25
 							}
 						}
 					],
 					"calc": {
-						"points": 191
+						"points": 40
 					}
 				},
 				{
@@ -1389,7 +1407,7 @@
 									"id": "mTGZ7G299oA0oEpXm",
 									"name": "Powerful Individual",
 									"reference": "B135",
-									"local_notes": "\\\u003e150% of your starting points",
+									"local_notes": "\\>150% of your starting points",
 									"cost_adj": "-20",
 									"disabled": true
 								},
@@ -1906,12 +1924,12 @@
 						}
 					],
 					"calc": {
-						"points": -165
+						"points": -30
 					}
 				}
 			],
 			"calc": {
-				"points": 126
+				"points": 110
 			}
 		}
 	],
@@ -1960,7 +1978,10 @@
 							"defaults": [
 								{
 									"type": "skill",
-									"name": "Merchant",
+									"name": {
+										"compare": "is",
+										"qualifier": "Merchant"
+									},
 									"modifier": -3
 								},
 								{
@@ -2024,7 +2045,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Games",
+									"name": {
+										"compare": "is",
+										"qualifier": "Games"
+									},
 									"modifier": -3
 								}
 							],
@@ -2046,19 +2070,34 @@
 								},
 								{
 									"type": "skill",
-									"name": "Spacer",
+									"name": {
+										"compare": "is",
+										"qualifier": "Spacer"
+									},
 									"modifier": -5
 								},
 								{
 									"type": "skill",
-									"name": "Piloting",
-									"specialization": "Low-Performance Spacecraft",
+									"name": {
+										"compare": "is",
+										"qualifier": "Piloting"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Low-Performance Spacecraft"
+									},
 									"modifier": -5
 								},
 								{
 									"type": "skill",
-									"name": "Piloting",
-									"specialization": "High-Performance Spacecraft",
+									"name": {
+										"compare": "is",
+										"qualifier": "Piloting"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "High-Performance Spacecraft"
+									},
 									"modifier": -5
 								}
 							],
@@ -2114,17 +2153,26 @@
 								},
 								{
 									"type": "skill",
-									"name": "Diving Suit",
+									"name": {
+										"compare": "is",
+										"qualifier": "Diving Suit"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "NBC Suit",
+									"name": {
+										"compare": "is",
+										"qualifier": "NBC Suit"
+									},
 									"modifier": -2
 								},
 								{
 									"type": "skill",
-									"name": "Battlesuit",
+									"name": {
+										"compare": "is",
+										"qualifier": "Battlesuit"
+									},
 									"modifier": -2
 								}
 							],
@@ -2158,14 +2206,26 @@
 										},
 										{
 											"type": "skill",
-											"name": "Piloting",
-											"specialization": "Aerospace",
+											"name": {
+												"compare": "is",
+												"qualifier": "Piloting"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Aerospace"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Piloting",
-											"specialization": "Low-Performance Spacecraft",
+											"name": {
+												"compare": "is",
+												"qualifier": "Piloting"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Low-Performance Spacecraft"
+											},
 											"modifier": -2
 										}
 									],
@@ -2188,13 +2248,22 @@
 										},
 										{
 											"type": "skill",
-											"name": "Piloting",
-											"specialization": "High-Performance Airplane",
+											"name": {
+												"compare": "is",
+												"qualifier": "Piloting"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "High-Performance Airplane"
+											},
 											"modifier": -2
 										},
 										{
 											"type": "skill",
-											"name": "Piloting",
+											"name": {
+												"compare": "is",
+												"qualifier": "Piloting"
+											},
 											"modifier": -4
 										}
 									],
@@ -2238,8 +2307,14 @@
 										},
 										{
 											"type": "skill",
-											"name": "Savoir-Faire",
-											"specialization": "High Society",
+											"name": {
+												"compare": "is",
+												"qualifier": "Savoir-Faire"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "High Society"
+											},
 											"modifier": -2
 										}
 									],
@@ -2261,19 +2336,34 @@
 										},
 										{
 											"type": "skill",
-											"name": "Electronics Repair",
-											"specialization": "Sensors",
+											"name": {
+												"compare": "is",
+												"qualifier": "Electronics Repair"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Sensors"
+											},
 											"modifier": -5
 										},
 										{
 											"type": "skill",
-											"name": "Engineer",
-											"specialization": "Electronics",
+											"name": {
+												"compare": "is",
+												"qualifier": "Engineer"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Electronics"
+											},
 											"modifier": -5
 										},
 										{
 											"type": "skill",
-											"name": "Electronics Operation",
+											"name": {
+												"compare": "is",
+												"qualifier": "Electronics Operation"
+											},
 											"modifier": -4
 										}
 									],
@@ -2296,17 +2386,26 @@
 										},
 										{
 											"type": "skill",
-											"name": "Intelligence Analysis",
+											"name": {
+												"compare": "is",
+												"qualifier": "Intelligence Analysis"
+											},
 											"modifier": -6
 										},
 										{
 											"type": "skill",
-											"name": "Tactics",
+											"name": {
+												"compare": "is",
+												"qualifier": "Tactics"
+											},
 											"modifier": -6
 										},
 										{
 											"type": "skill",
-											"name": "Strategy",
+											"name": {
+												"compare": "is",
+												"qualifier": "Strategy"
+											},
 											"modifier": -4
 										}
 									],
@@ -2328,19 +2427,34 @@
 										},
 										{
 											"type": "skill",
-											"name": "Electronics Operation",
+											"name": {
+												"compare": "is",
+												"qualifier": "Electronics Operation"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Electronics Repair",
-											"specialization": "Communications",
+											"name": {
+												"compare": "is",
+												"qualifier": "Electronics Repair"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Communications"
+											},
 											"modifier": -5
 										},
 										{
 											"type": "skill",
-											"name": "Engineer",
-											"specialization": "Electronics",
+											"name": {
+												"compare": "is",
+												"qualifier": "Engineer"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Electronics"
+											},
 											"modifier": -5
 										}
 									],
@@ -2380,19 +2494,34 @@
 									"defaults": [
 										{
 											"type": "skill",
-											"name": "Astronomy",
+											"name": {
+												"compare": "is",
+												"qualifier": "Astronomy"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Mathematics",
-											"specialization": "Applied",
+											"name": {
+												"compare": "is",
+												"qualifier": "Mathematics"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Applied"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Navigation",
-											"specialization": "Hyperspace",
+											"name": {
+												"compare": "is",
+												"qualifier": "Navigation"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Hyperspace"
+											},
 											"modifier": -5
 										}
 									],
@@ -2414,19 +2543,34 @@
 									"defaults": [
 										{
 											"type": "skill",
-											"name": "Astronomy",
+											"name": {
+												"compare": "is",
+												"qualifier": "Astronomy"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Mathematics",
-											"specialization": "Applied",
+											"name": {
+												"compare": "is",
+												"qualifier": "Mathematics"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Applied"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Navigation",
-											"specialization": "Space",
+											"name": {
+												"compare": "is",
+												"qualifier": "Navigation"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Space"
+											},
 											"modifier": -5
 										}
 									],
@@ -2477,7 +2621,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Guns",
+									"name": {
+										"compare": "is",
+										"qualifier": "Guns"
+									},
 									"modifier": -4
 								}
 							],
@@ -2552,7 +2699,10 @@
 									"defaults": [
 										{
 											"type": "skill",
-											"name": "Merchant",
+											"name": {
+												"compare": "is",
+												"qualifier": "Merchant"
+											},
 											"modifier": -3
 										},
 										{
@@ -2616,7 +2766,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Games",
+											"name": {
+												"compare": "is",
+												"qualifier": "Games"
+											},
 											"modifier": -3
 										}
 									],
@@ -2638,19 +2791,34 @@
 										},
 										{
 											"type": "skill",
-											"name": "Spacer",
+											"name": {
+												"compare": "is",
+												"qualifier": "Spacer"
+											},
 											"modifier": -5
 										},
 										{
 											"type": "skill",
-											"name": "Piloting",
-											"specialization": "Low-Performance Spacecraft",
+											"name": {
+												"compare": "is",
+												"qualifier": "Piloting"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Low-Performance Spacecraft"
+											},
 											"modifier": -5
 										},
 										{
 											"type": "skill",
-											"name": "Piloting",
-											"specialization": "High-Performance Spacecraft",
+											"name": {
+												"compare": "is",
+												"qualifier": "Piloting"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "High-Performance Spacecraft"
+											},
 											"modifier": -5
 										}
 									],
@@ -2706,17 +2874,26 @@
 										},
 										{
 											"type": "skill",
-											"name": "Diving Suit",
+											"name": {
+												"compare": "is",
+												"qualifier": "Diving Suit"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "NBC Suit",
+											"name": {
+												"compare": "is",
+												"qualifier": "NBC Suit"
+											},
 											"modifier": -2
 										},
 										{
 											"type": "skill",
-											"name": "Battlesuit",
+											"name": {
+												"compare": "is",
+												"qualifier": "Battlesuit"
+											},
 											"modifier": -2
 										}
 									],
@@ -2739,14 +2916,26 @@
 										},
 										{
 											"type": "skill",
-											"name": "Piloting",
-											"specialization": "Aerospace",
+											"name": {
+												"compare": "is",
+												"qualifier": "Piloting"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Aerospace"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Piloting",
-											"specialization": "Low-Performance Spacecraft",
+											"name": {
+												"compare": "is",
+												"qualifier": "Piloting"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Low-Performance Spacecraft"
+											},
 											"modifier": -2
 										}
 									],
@@ -2769,13 +2958,22 @@
 										},
 										{
 											"type": "skill",
-											"name": "Piloting",
-											"specialization": "High-Performance Airplane",
+											"name": {
+												"compare": "is",
+												"qualifier": "Piloting"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "High-Performance Airplane"
+											},
 											"modifier": -2
 										},
 										{
 											"type": "skill",
-											"name": "Piloting",
+											"name": {
+												"compare": "is",
+												"qualifier": "Piloting"
+											},
 											"modifier": -4
 										}
 									],
@@ -2819,8 +3017,14 @@
 										},
 										{
 											"type": "skill",
-											"name": "Savoir-Faire",
-											"specialization": "High Society",
+											"name": {
+												"compare": "is",
+												"qualifier": "Savoir-Faire"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "High Society"
+											},
 											"modifier": -2
 										}
 									],
@@ -2842,19 +3046,34 @@
 										},
 										{
 											"type": "skill",
-											"name": "Electronics Repair",
-											"specialization": "Sensors",
+											"name": {
+												"compare": "is",
+												"qualifier": "Electronics Repair"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Sensors"
+											},
 											"modifier": -5
 										},
 										{
 											"type": "skill",
-											"name": "Engineer",
-											"specialization": "Electronics",
+											"name": {
+												"compare": "is",
+												"qualifier": "Engineer"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Electronics"
+											},
 											"modifier": -5
 										},
 										{
 											"type": "skill",
-											"name": "Electronics Operation",
+											"name": {
+												"compare": "is",
+												"qualifier": "Electronics Operation"
+											},
 											"modifier": -4
 										}
 									],
@@ -2877,17 +3096,26 @@
 										},
 										{
 											"type": "skill",
-											"name": "Intelligence Analysis",
+											"name": {
+												"compare": "is",
+												"qualifier": "Intelligence Analysis"
+											},
 											"modifier": -6
 										},
 										{
 											"type": "skill",
-											"name": "Tactics",
+											"name": {
+												"compare": "is",
+												"qualifier": "Tactics"
+											},
 											"modifier": -6
 										},
 										{
 											"type": "skill",
-											"name": "Strategy",
+											"name": {
+												"compare": "is",
+												"qualifier": "Strategy"
+											},
 											"modifier": -4
 										}
 									],
@@ -2909,19 +3137,34 @@
 										},
 										{
 											"type": "skill",
-											"name": "Electronics Operation",
+											"name": {
+												"compare": "is",
+												"qualifier": "Electronics Operation"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Electronics Repair",
-											"specialization": "Communications",
+											"name": {
+												"compare": "is",
+												"qualifier": "Electronics Repair"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Communications"
+											},
 											"modifier": -5
 										},
 										{
 											"type": "skill",
-											"name": "Engineer",
-											"specialization": "Electronics",
+											"name": {
+												"compare": "is",
+												"qualifier": "Engineer"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Electronics"
+											},
 											"modifier": -5
 										}
 									],
@@ -2961,19 +3204,34 @@
 									"defaults": [
 										{
 											"type": "skill",
-											"name": "Astronomy",
+											"name": {
+												"compare": "is",
+												"qualifier": "Astronomy"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Mathematics",
-											"specialization": "Applied",
+											"name": {
+												"compare": "is",
+												"qualifier": "Mathematics"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Applied"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Navigation",
-											"specialization": "Hyperspace",
+											"name": {
+												"compare": "is",
+												"qualifier": "Navigation"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Hyperspace"
+											},
 											"modifier": -5
 										}
 									],
@@ -2995,19 +3253,34 @@
 									"defaults": [
 										{
 											"type": "skill",
-											"name": "Astronomy",
+											"name": {
+												"compare": "is",
+												"qualifier": "Astronomy"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Mathematics",
-											"specialization": "Applied",
+											"name": {
+												"compare": "is",
+												"qualifier": "Mathematics"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Applied"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Navigation",
-											"specialization": "Space",
+											"name": {
+												"compare": "is",
+												"qualifier": "Navigation"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Space"
+											},
 											"modifier": -5
 										}
 									],

@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "B6F3YcR13JpDS1gHy",
 	"traits": [
@@ -28,6 +29,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 20,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -53,6 +55,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 10,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -78,6 +81,7 @@
 					"levels": 6,
 					"calc": {
 						"points": 120,
+						"level": 6,
 						"current_level": 6
 					}
 				}
@@ -116,12 +120,13 @@
 							"levels": 1,
 							"calc": {
 								"points": 2,
+								"level": 1,
 								"current_level": 1
 							}
 						},
 						{
 							"id": "tnAoDx13CPz_urDvF",
-							"name": "Acute Taste \u0026 Smell",
+							"name": "Acute Taste & Smell",
 							"reference": "B35",
 							"tags": [
 								"Advantage",
@@ -140,6 +145,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 2,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -164,6 +170,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 2,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -188,6 +195,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 2,
+								"level": 1,
 								"current_level": 1
 							}
 						}
@@ -234,7 +242,10 @@
 							"reference": "B87",
 							"local_notes": "@One class: Mammals, Birds, etc.@",
 							"cost_adj": "-50%",
-							"disabled": true
+							"disabled": true,
+							"calc": {
+								"resolved_notes": "@One class@"
+							}
 						},
 						{
 							"id": "my9CeYGcVAB5Qy4pv",
@@ -242,7 +253,10 @@
 							"reference": "B87",
 							"local_notes": "@One family: Felines, Parrots, etc.@",
 							"cost_adj": "-60%",
-							"disabled": true
+							"disabled": true,
+							"calc": {
+								"resolved_notes": "@One family@"
+							}
 						},
 						{
 							"id": "mxdbPjbVWfvYXMFcN",
@@ -250,7 +264,10 @@
 							"reference": "B87",
 							"local_notes": "@One species: House Cats, Macaws, etc.@",
 							"cost_adj": "-80%",
-							"disabled": true
+							"disabled": true,
+							"calc": {
+								"resolved_notes": "@One species@"
+							}
 						}
 					],
 					"base_points": 5,
@@ -603,6 +620,7 @@
 									"levels": 10,
 									"calc": {
 										"points": 48,
+										"level": 10,
 										"current_level": 10
 									}
 								},
@@ -719,6 +737,7 @@
 									"levels": 10,
 									"calc": {
 										"points": 48,
+										"level": 10,
 										"current_level": 10
 									}
 								}
@@ -909,6 +928,7 @@
 									"levels": 6,
 									"calc": {
 										"points": 24,
+										"level": 6,
 										"current_level": 6
 									}
 								}
@@ -1031,6 +1051,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 137,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -1244,6 +1265,7 @@
 							"levels": 4,
 							"calc": {
 								"points": 100,
+								"level": 4,
 								"current_level": 4
 							}
 						},
@@ -1484,6 +1506,7 @@
 							"levels": 2,
 							"calc": {
 								"points": 10,
+								"level": 2,
 								"current_level": 2
 							}
 						}
@@ -1562,6 +1585,7 @@
 							"levels": 5,
 							"calc": {
 								"points": 50,
+								"level": 5,
 								"current_level": 5
 							}
 						},
@@ -1886,6 +1910,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 50,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -2134,6 +2159,7 @@
 							"levels": 5,
 							"calc": {
 								"points": 18,
+								"level": 5,
 								"current_level": 5
 							}
 						},
@@ -2817,6 +2843,7 @@
 							"levels": 2,
 							"calc": {
 								"points": 10,
+								"level": 2,
 								"current_level": 2
 							}
 						}
@@ -2991,6 +3018,7 @@
 					"levels": 1,
 					"calc": {
 						"points": -5,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -3214,7 +3242,10 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Meditation",
+							"name": {
+								"compare": "is",
+								"qualifier": "Meditation"
+							},
 							"modifier": -4
 						}
 					],
@@ -3237,7 +3268,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Politics",
+							"name": {
+								"compare": "is",
+								"qualifier": "Politics"
+							},
 							"modifier": -6
 						}
 					],
@@ -3290,7 +3324,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Shadowing",
+							"name": {
+								"compare": "is",
+								"qualifier": "Shadowing"
+							},
 							"modifier": -5
 						}
 					],
@@ -3312,7 +3349,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Games",
+							"name": {
+								"compare": "is",
+								"qualifier": "Games"
+							},
 							"modifier": -3
 						}
 					],
@@ -3352,12 +3392,18 @@
 						},
 						{
 							"type": "skill",
-							"name": "Observation",
+							"name": {
+								"compare": "is",
+								"qualifier": "Observation"
+							},
 							"modifier": -5
 						},
 						{
 							"type": "skill",
-							"name": "Stealth",
+							"name": {
+								"compare": "is",
+								"qualifier": "Stealth"
+							},
 							"modifier": -4
 						}
 					],

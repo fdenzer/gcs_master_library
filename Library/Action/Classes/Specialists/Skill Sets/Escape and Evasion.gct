@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BpoMM5Z2tLDLMknbr",
 	"traits": [
@@ -29,6 +30,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -121,6 +123,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				}
@@ -153,7 +156,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Survival",
+							"name": {
+								"compare": "is",
+								"qualifier": "Survival"
+							},
 							"modifier": -2
 						}
 					],
@@ -231,12 +237,18 @@
 						},
 						{
 							"type": "skill",
-							"name": "Observation",
+							"name": {
+								"compare": "is",
+								"qualifier": "Observation"
+							},
 							"modifier": -5
 						},
 						{
 							"type": "skill",
-							"name": "Stealth",
+							"name": {
+								"compare": "is",
+								"qualifier": "Stealth"
+							},
 							"modifier": -4
 						}
 					],

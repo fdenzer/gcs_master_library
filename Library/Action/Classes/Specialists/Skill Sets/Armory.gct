@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "B-8uXNRjluEPUubjq",
 	"traits": [
@@ -120,6 +121,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 10,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -215,8 +217,14 @@
 						},
 						{
 							"type": "skill",
-							"name": "Engineer",
-							"specialization": "Heavy Weapons",
+							"name": {
+								"compare": "is",
+								"qualifier": "Engineer"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Heavy Weapons"
+							},
 							"modifier": -4
 						}
 					],
@@ -241,8 +249,14 @@
 						},
 						{
 							"type": "skill",
-							"name": "Engineer",
-							"specialization": "Small Arms",
+							"name": {
+								"compare": "is",
+								"qualifier": "Engineer"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Small Arms"
+							},
 							"modifier": -4
 						}
 					],
@@ -266,12 +280,18 @@
 						},
 						{
 							"type": "skill",
-							"name": "Chemistry",
+							"name": {
+								"compare": "is",
+								"qualifier": "Chemistry"
+							},
 							"modifier": -3
 						},
 						{
 							"type": "skill",
-							"name": "Explosives",
+							"name": {
+								"compare": "is",
+								"qualifier": "Explosives"
+							},
 							"modifier": -4
 						}
 					],
@@ -294,7 +314,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Mechanic",
+							"name": {
+								"compare": "is",
+								"qualifier": "Mechanic"
+							},
 							"modifier": -5
 						}
 					],

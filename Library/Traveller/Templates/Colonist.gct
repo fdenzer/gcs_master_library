@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BHDaW2PJy34AD-edx",
 	"traits": [
@@ -33,6 +34,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 10,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -82,6 +84,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 10,
+								"level": 1,
 								"current_level": 1
 							}
 						}
@@ -139,7 +142,10 @@
 									"reference": "B87",
 									"local_notes": "@One class: Mammals, Birds, etc.@",
 									"cost_adj": "-50%",
-									"disabled": true
+									"disabled": true,
+									"calc": {
+										"resolved_notes": "@One class@"
+									}
 								},
 								{
 									"id": "m2qKeaIWKHbyaSHWg",
@@ -147,7 +153,10 @@
 									"reference": "B87",
 									"local_notes": "@One family: Felines, Parrots, etc.@",
 									"cost_adj": "-60%",
-									"disabled": true
+									"disabled": true,
+									"calc": {
+										"resolved_notes": "@One family@"
+									}
 								},
 								{
 									"id": "mqfKj3F2pTdLq8hb_",
@@ -155,7 +164,10 @@
 									"reference": "B87",
 									"local_notes": "@One species: House Cats, Macaws, etc.@",
 									"cost_adj": "-80%",
-									"disabled": true
+									"disabled": true,
+									"calc": {
+										"resolved_notes": "@One species@"
+									}
 								}
 							],
 							"base_points": 5,
@@ -247,6 +259,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 1,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -430,6 +443,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 2,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -462,6 +476,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 15,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -556,6 +571,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 5,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -639,6 +655,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 5,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -749,6 +766,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 10,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -775,12 +793,12 @@
 						}
 					],
 					"calc": {
-						"points": 85
+						"points": 20
 					}
 				}
 			],
 			"calc": {
-				"points": 105
+				"points": 40
 			}
 		},
 		{
@@ -1599,6 +1617,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 2,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -2777,49 +2796,94 @@
 								},
 								{
 									"type": "skill",
-									"name": "Naturalist",
+									"name": {
+										"compare": "is",
+										"qualifier": "Naturalist"
+									},
 									"modifier": -3
 								},
 								{
 									"type": "skill",
-									"name": "Survival",
-									"specialization": "Bank",
+									"name": {
+										"compare": "is",
+										"qualifier": "Survival"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Bank"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Survival",
-									"specialization": "Deep Ocean Vent",
+									"name": {
+										"compare": "is",
+										"qualifier": "Survival"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Deep Ocean Vent"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Survival",
-									"specialization": "Fresh-Water Lake",
+									"name": {
+										"compare": "is",
+										"qualifier": "Survival"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Fresh-Water Lake"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Survival",
-									"specialization": "Open Ocean",
+									"name": {
+										"compare": "is",
+										"qualifier": "Survival"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Open Ocean"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Survival",
-									"specialization": "Reef",
+									"name": {
+										"compare": "is",
+										"qualifier": "Survival"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Reef"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Survival",
-									"specialization": "River/Stream",
+									"name": {
+										"compare": "is",
+										"qualifier": "Survival"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "River/Stream"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Survival",
-									"specialization": "Tropical Lagoon",
+									"name": {
+										"compare": "is",
+										"qualifier": "Survival"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Tropical Lagoon"
+									},
 									"modifier": -4
 								}
 							],
@@ -2845,13 +2909,22 @@
 								},
 								{
 									"type": "skill",
-									"name": "Driving",
-									"specialization": "Heavy Wheeled",
+									"name": {
+										"compare": "is",
+										"qualifier": "Driving"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Heavy Wheeled"
+									},
 									"modifier": -2
 								},
 								{
 									"type": "skill",
-									"name": "Driving",
+									"name": {
+										"compare": "is",
+										"qualifier": "Driving"
+									},
 									"modifier": -4
 								}
 							],
@@ -2882,7 +2955,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Guns",
+									"name": {
+										"compare": "is",
+										"qualifier": "Guns"
+									},
 									"modifier": -4
 								}
 							],
@@ -2934,7 +3010,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Survival",
+											"name": {
+												"compare": "is",
+												"qualifier": "Survival"
+											},
 											"modifier": -2
 										}
 									],
@@ -2972,8 +3051,14 @@
 										},
 										{
 											"type": "skill",
-											"name": "Engineer",
-											"specialization": "Electrical",
+											"name": {
+												"compare": "is",
+												"qualifier": "Engineer"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Electrical"
+											},
 											"modifier": -3
 										}
 									],
@@ -2995,12 +3080,18 @@
 										},
 										{
 											"type": "skill",
-											"name": "Biology",
+											"name": {
+												"compare": "is",
+												"qualifier": "Biology"
+											},
 											"modifier": -5
 										},
 										{
 											"type": "skill",
-											"name": "Gardening",
+											"name": {
+												"compare": "is",
+												"qualifier": "Gardening"
+											},
 											"modifier": -3
 										}
 									],
@@ -3039,7 +3130,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Farming",
+											"name": {
+												"compare": "is",
+												"qualifier": "Farming"
+											},
 											"modifier": -3
 										}
 									],
@@ -3079,7 +3173,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Mechanic",
+											"name": {
+												"compare": "is",
+												"qualifier": "Mechanic"
+											},
 											"modifier": -5
 										}
 									],
@@ -3119,18 +3216,30 @@
 										},
 										{
 											"type": "skill",
-											"name": "Engineer",
-											"specialization": "Aerospace",
+											"name": {
+												"compare": "is",
+												"qualifier": "Engineer"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Aerospace"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Machinist",
+											"name": {
+												"compare": "is",
+												"qualifier": "Machinist"
+											},
 											"modifier": -5
 										},
 										{
 											"type": "skill",
-											"name": "Mechanic",
+											"name": {
+												"compare": "is",
+												"qualifier": "Mechanic"
+											},
 											"modifier": -4
 										}
 									],
@@ -3153,12 +3262,18 @@
 										},
 										{
 											"type": "skill",
-											"name": "Finance",
+											"name": {
+												"compare": "is",
+												"qualifier": "Finance"
+											},
 											"modifier": -6
 										},
 										{
 											"type": "skill",
-											"name": "Market Analysis",
+											"name": {
+												"compare": "is",
+												"qualifier": "Market Analysis"
+											},
 											"modifier": -4
 										}
 									],
@@ -3198,8 +3313,14 @@
 										},
 										{
 											"type": "skill",
-											"name": "Animal Handling",
-											"specialization": "any",
+											"name": {
+												"compare": "is",
+												"qualifier": "Animal Handling"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "any"
+											},
 											"modifier": -3
 										}
 									],
@@ -3256,7 +3377,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Smith",
+											"name": {
+												"compare": "is",
+												"qualifier": "Smith"
+											},
 											"modifier": -4
 										}
 									],
@@ -3323,19 +3447,34 @@
 										},
 										{
 											"type": "skill",
-											"name": "Animal Handling",
-											"specialization": "any",
+											"name": {
+												"compare": "is",
+												"qualifier": "Animal Handling"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "any"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Riding",
-											"specialization": "any",
+											"name": {
+												"compare": "is",
+												"qualifier": "Riding"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "any"
+											},
 											"modifier": -2
 										},
 										{
 											"type": "skill",
-											"name": "Teamster",
+											"name": {
+												"compare": "is",
+												"qualifier": "Teamster"
+											},
 											"modifier": -3
 										}
 									],
@@ -3357,7 +3496,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Naturalist",
+											"name": {
+												"compare": "is",
+												"qualifier": "Naturalist"
+											},
 											"modifier": -5
 										}
 									],
@@ -3406,15 +3548,24 @@
 								},
 								{
 									"type": "skill",
-									"name": "Esoteric Medicine"
+									"name": {
+										"compare": "is",
+										"qualifier": "Esoteric Medicine"
+									}
 								},
 								{
 									"type": "skill",
-									"name": "Physician"
+									"name": {
+										"compare": "is",
+										"qualifier": "Physician"
+									}
 								},
 								{
 									"type": "skill",
-									"name": "Veterinary",
+									"name": {
+										"compare": "is",
+										"qualifier": "Veterinary"
+									},
 									"modifier": -4
 								}
 							],
@@ -3449,49 +3600,94 @@
 										},
 										{
 											"type": "skill",
-											"name": "Naturalist",
+											"name": {
+												"compare": "is",
+												"qualifier": "Naturalist"
+											},
 											"modifier": -3
 										},
 										{
 											"type": "skill",
-											"name": "Survival",
-											"specialization": "Bank",
+											"name": {
+												"compare": "is",
+												"qualifier": "Survival"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Bank"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Survival",
-											"specialization": "Deep Ocean Vent",
+											"name": {
+												"compare": "is",
+												"qualifier": "Survival"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Deep Ocean Vent"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Survival",
-											"specialization": "Fresh-Water Lake",
+											"name": {
+												"compare": "is",
+												"qualifier": "Survival"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Fresh-Water Lake"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Survival",
-											"specialization": "Open Ocean",
+											"name": {
+												"compare": "is",
+												"qualifier": "Survival"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Open Ocean"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Survival",
-											"specialization": "Reef",
+											"name": {
+												"compare": "is",
+												"qualifier": "Survival"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Reef"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Survival",
-											"specialization": "River/Stream",
+											"name": {
+												"compare": "is",
+												"qualifier": "Survival"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "River/Stream"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Survival",
-											"specialization": "Tropical Lagoon",
+											"name": {
+												"compare": "is",
+												"qualifier": "Survival"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Tropical Lagoon"
+											},
 											"modifier": -4
 										}
 									],
@@ -3517,13 +3713,22 @@
 										},
 										{
 											"type": "skill",
-											"name": "Driving",
-											"specialization": "Heavy Wheeled",
+											"name": {
+												"compare": "is",
+												"qualifier": "Driving"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Heavy Wheeled"
+											},
 											"modifier": -2
 										},
 										{
 											"type": "skill",
-											"name": "Driving",
+											"name": {
+												"compare": "is",
+												"qualifier": "Driving"
+											},
 											"modifier": -4
 										}
 									],
@@ -3564,7 +3769,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Survival",
+											"name": {
+												"compare": "is",
+												"qualifier": "Survival"
+											},
 											"modifier": -2
 										}
 									],
@@ -3602,8 +3810,14 @@
 										},
 										{
 											"type": "skill",
-											"name": "Engineer",
-											"specialization": "Electrical",
+											"name": {
+												"compare": "is",
+												"qualifier": "Engineer"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Electrical"
+											},
 											"modifier": -3
 										}
 									],
@@ -3625,12 +3839,18 @@
 										},
 										{
 											"type": "skill",
-											"name": "Biology",
+											"name": {
+												"compare": "is",
+												"qualifier": "Biology"
+											},
 											"modifier": -5
 										},
 										{
 											"type": "skill",
-											"name": "Gardening",
+											"name": {
+												"compare": "is",
+												"qualifier": "Gardening"
+											},
 											"modifier": -3
 										}
 									],
@@ -3669,7 +3889,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Farming",
+											"name": {
+												"compare": "is",
+												"qualifier": "Farming"
+											},
 											"modifier": -3
 										}
 									],
@@ -3709,7 +3932,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Mechanic",
+											"name": {
+												"compare": "is",
+												"qualifier": "Mechanic"
+											},
 											"modifier": -5
 										}
 									],
@@ -3749,18 +3975,30 @@
 										},
 										{
 											"type": "skill",
-											"name": "Engineer",
-											"specialization": "Aerospace",
+											"name": {
+												"compare": "is",
+												"qualifier": "Engineer"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Aerospace"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Machinist",
+											"name": {
+												"compare": "is",
+												"qualifier": "Machinist"
+											},
 											"modifier": -5
 										},
 										{
 											"type": "skill",
-											"name": "Mechanic",
+											"name": {
+												"compare": "is",
+												"qualifier": "Mechanic"
+											},
 											"modifier": -4
 										}
 									],
@@ -3783,12 +4021,18 @@
 										},
 										{
 											"type": "skill",
-											"name": "Finance",
+											"name": {
+												"compare": "is",
+												"qualifier": "Finance"
+											},
 											"modifier": -6
 										},
 										{
 											"type": "skill",
-											"name": "Market Analysis",
+											"name": {
+												"compare": "is",
+												"qualifier": "Market Analysis"
+											},
 											"modifier": -4
 										}
 									],
@@ -3828,8 +4072,14 @@
 										},
 										{
 											"type": "skill",
-											"name": "Animal Handling",
-											"specialization": "any",
+											"name": {
+												"compare": "is",
+												"qualifier": "Animal Handling"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "any"
+											},
 											"modifier": -3
 										}
 									],
@@ -3886,7 +4136,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Smith",
+											"name": {
+												"compare": "is",
+												"qualifier": "Smith"
+											},
 											"modifier": -4
 										}
 									],
@@ -3953,19 +4206,34 @@
 										},
 										{
 											"type": "skill",
-											"name": "Animal Handling",
-											"specialization": "any",
+											"name": {
+												"compare": "is",
+												"qualifier": "Animal Handling"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "any"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Riding",
-											"specialization": "any",
+											"name": {
+												"compare": "is",
+												"qualifier": "Riding"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "any"
+											},
 											"modifier": -2
 										},
 										{
 											"type": "skill",
-											"name": "Teamster",
+											"name": {
+												"compare": "is",
+												"qualifier": "Teamster"
+											},
 											"modifier": -3
 										}
 									],
@@ -3987,7 +4255,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Naturalist",
+											"name": {
+												"compare": "is",
+												"qualifier": "Naturalist"
+											},
 											"modifier": -5
 										}
 									],
@@ -4011,7 +4282,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Guns",
+											"name": {
+												"compare": "is",
+												"qualifier": "Guns"
+											},
 											"modifier": -4
 										}
 									],

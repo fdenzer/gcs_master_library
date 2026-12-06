@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BY56g_rekdf_f2qEp",
 	"traits": [
@@ -41,6 +42,7 @@
 							"levels": 3,
 							"calc": {
 								"points": 60,
+								"level": 3,
 								"current_level": 3
 							}
 						},
@@ -66,6 +68,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 10,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -91,6 +94,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 20,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -140,6 +144,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 10,
+								"level": 1,
 								"current_level": 1
 							}
 						}
@@ -243,12 +248,13 @@
 									"levels": 1,
 									"calc": {
 										"points": 2,
+										"level": 1,
 										"current_level": 1
 									}
 								},
 								{
 									"id": "tHlJ-V80ceOKz7XFP",
-									"name": "Acute Taste \u0026 Smell",
+									"name": "Acute Taste & Smell",
 									"reference": "B35",
 									"tags": [
 										"Advantage",
@@ -267,6 +273,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 2,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -291,6 +298,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 2,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -315,6 +323,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 2,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -428,6 +437,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 5,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -457,6 +467,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 2,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -501,6 +512,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 2,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -517,6 +529,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 2,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -566,6 +579,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 5,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -582,6 +596,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 1,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -919,12 +934,12 @@
 								}
 							],
 							"calc": {
-								"points": 115
+								"points": 15
 							}
 						}
 					],
 					"calc": {
-						"points": 130
+						"points": 30
 					}
 				},
 				{
@@ -1149,7 +1164,7 @@
 											"id": "m1mIdIzarzGVKC0Cd",
 											"name": "Powerful Individual",
 											"reference": "B135",
-											"local_notes": "\\\u003e150% of your starting points",
+											"local_notes": "\\>150% of your starting points",
 											"cost_adj": "-20",
 											"disabled": true
 										},
@@ -1501,17 +1516,17 @@
 								}
 							],
 							"calc": {
-								"points": -140
+								"points": -20
 							}
 						}
 					],
 					"calc": {
-						"points": -140
+						"points": -20
 					}
 				}
 			],
 			"calc": {
-				"points": 90
+				"points": 110
 			}
 		}
 	],
@@ -1668,27 +1683,42 @@
 									"defaults": [
 										{
 											"type": "skill",
-											"name": "Force Sword",
+											"name": {
+												"compare": "is",
+												"qualifier": "Force Sword"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Rapier",
+											"name": {
+												"compare": "is",
+												"qualifier": "Rapier"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Saber",
+											"name": {
+												"compare": "is",
+												"qualifier": "Saber"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Shortsword",
+											"name": {
+												"compare": "is",
+												"qualifier": "Shortsword"
+											},
 											"modifier": -2
 										},
 										{
 											"type": "skill",
-											"name": "Two-Handed Sword",
+											"name": {
+												"compare": "is",
+												"qualifier": "Two-Handed Sword"
+											},
 											"modifier": -4
 										},
 										{
@@ -1728,8 +1758,14 @@
 								},
 								{
 									"type": "skill",
-									"name": "Engineer",
-									"specialization": "Body Armor",
+									"name": {
+										"compare": "is",
+										"qualifier": "Engineer"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Body Armor"
+									},
 									"modifier": -4
 								}
 							],
@@ -1754,8 +1790,14 @@
 								},
 								{
 									"type": "skill",
-									"name": "Engineer",
-									"specialization": "Melee Weapons",
+									"name": {
+										"compare": "is",
+										"qualifier": "Engineer"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Melee Weapons"
+									},
 									"modifier": -4
 								}
 							],
@@ -1796,8 +1838,14 @@
 								},
 								{
 									"type": "skill",
-									"name": "Animal Handling",
-									"specialization": "Equines",
+									"name": {
+										"compare": "is",
+										"qualifier": "Animal Handling"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Equines"
+									},
 									"modifier": -3
 								}
 							],
@@ -1819,7 +1867,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Strategy",
+									"name": {
+										"compare": "is",
+										"qualifier": "Strategy"
+									},
 									"modifier": -6
 								}
 							],
@@ -1875,8 +1926,14 @@
 										},
 										{
 											"type": "skill",
-											"name": "Mathematics",
-											"specialization": "Statistics",
+											"name": {
+												"compare": "is",
+												"qualifier": "Mathematics"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Statistics"
+											},
 											"modifier": -5
 										}
 									],
@@ -1934,17 +1991,26 @@
 										},
 										{
 											"type": "skill",
-											"name": "Intelligence Analysis",
+											"name": {
+												"compare": "is",
+												"qualifier": "Intelligence Analysis"
+											},
 											"modifier": -6
 										},
 										{
 											"type": "skill",
-											"name": "Tactics",
+											"name": {
+												"compare": "is",
+												"qualifier": "Tactics"
+											},
 											"modifier": -6
 										},
 										{
 											"type": "skill",
-											"name": "Strategy",
+											"name": {
+												"compare": "is",
+												"qualifier": "Strategy"
+											},
 											"modifier": -4
 										}
 									],

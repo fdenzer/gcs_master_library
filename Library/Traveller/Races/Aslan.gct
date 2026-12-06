@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BcMQzvOSoQttlpFwC",
 	"traits": [
@@ -35,6 +36,7 @@
 							"levels": 1,
 							"calc": {
 								"points": -20,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -84,6 +86,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 10,
+								"level": 1,
 								"current_level": 1
 							}
 						}
@@ -117,12 +120,13 @@
 							"levels": 3,
 							"calc": {
 								"points": 6,
+								"level": 3,
 								"current_level": 3
 							}
 						},
 						{
 							"id": "tuezdQAypf_Pl8Ev7",
-							"name": "Acute Taste \u0026 Smell",
+							"name": "Acute Taste & Smell",
 							"reference": "B35",
 							"tags": [
 								"Advantage",
@@ -141,6 +145,7 @@
 							"levels": 3,
 							"calc": {
 								"points": 6,
+								"level": 3,
 								"current_level": 3
 							}
 						},
@@ -158,6 +163,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 2,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -198,6 +204,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 2,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -532,6 +539,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 3,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -610,6 +618,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 19,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -626,6 +635,7 @@
 							"levels": 10,
 							"calc": {
 								"points": 10,
+								"level": 10,
 								"current_level": 10
 							}
 						},
@@ -656,15 +666,24 @@
 										},
 										{
 											"type": "skill",
-											"name": "Brawling"
+											"name": {
+												"compare": "is",
+												"qualifier": "Brawling"
+											}
 										},
 										{
 											"type": "skill",
-											"name": "Boxing"
+											"name": {
+												"compare": "is",
+												"qualifier": "Boxing"
+											}
 										},
 										{
 											"type": "skill",
-											"name": "Karate"
+											"name": {
+												"compare": "is",
+												"qualifier": "Karate"
+											}
 										}
 									],
 									"calc": {
@@ -687,12 +706,18 @@
 										},
 										{
 											"type": "skill",
-											"name": "Karate",
+											"name": {
+												"compare": "is",
+												"qualifier": "Karate"
+											},
 											"modifier": -2
 										},
 										{
 											"type": "skill",
-											"name": "Brawling",
+											"name": {
+												"compare": "is",
+												"qualifier": "Brawling"
+											},
 											"modifier": -2
 										}
 									],
@@ -718,6 +743,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 1,
+								"level": 1,
 								"current_level": 1
 							}
 						}
@@ -758,6 +784,7 @@
 							"levels": 1,
 							"calc": {
 								"points": -5,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -859,6 +886,7 @@
 							"levels": 1,
 							"calc": {
 								"points": -5,
+								"level": 1,
 								"current_level": 1
 							}
 						}
@@ -891,7 +919,7 @@
 								"prereqs": [
 									{
 										"type": "script_prereq",
-										"script": "if (entity.exists) {\n  var points = 0;\n  for (const skill of entity.findSkills(\"@Skill@\")) {\n    points += skill.points;\n  }\n  if (points \u003e 0) {\n    \"No points are invested in @Skill@\"\n  } else {\n    \"\"\n  }\n} else {\n  \"\"\n}"
+										"script": "if (entity.exists) {\n  var points = 0;\n  for (const skill of entity.findSkills(\"@Skill@\")) {\n    points += skill.points;\n  }\n  if (points > 0) {\n    \"No points are invested in @Skill@\"\n  } else {\n    \"\"\n  }\n} else {\n  \"\"\n}"
 									}
 								]
 							},

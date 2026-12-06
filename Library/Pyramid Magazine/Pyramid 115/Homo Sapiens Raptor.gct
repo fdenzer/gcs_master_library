@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BddUpLklj-ROjNFLS",
 	"traits": [
@@ -162,6 +163,7 @@
 					"levels": 4,
 					"calc": {
 						"points": 8,
+						"level": 4,
 						"current_level": 4
 					}
 				},
@@ -191,12 +193,18 @@
 								},
 								{
 									"type": "skill",
-									"name": "Brawling",
+									"name": {
+										"compare": "is",
+										"qualifier": "Brawling"
+									},
 									"modifier": -2
 								},
 								{
 									"type": "skill",
-									"name": "Karate",
+									"name": {
+										"compare": "is",
+										"qualifier": "Karate"
+									},
 									"modifier": -2
 								}
 							],
@@ -237,15 +245,24 @@
 								},
 								{
 									"type": "skill",
-									"name": "Brawling"
+									"name": {
+										"compare": "is",
+										"qualifier": "Brawling"
+									}
 								},
 								{
 									"type": "skill",
-									"name": "Boxing"
+									"name": {
+										"compare": "is",
+										"qualifier": "Boxing"
+									}
 								},
 								{
 									"type": "skill",
-									"name": "Karate"
+									"name": {
+										"compare": "is",
+										"qualifier": "Karate"
+									}
 								}
 							],
 							"calc": {
@@ -279,6 +296,7 @@
 					"levels": 2,
 					"calc": {
 						"points": -10,
+						"level": 2,
 						"current_level": 2
 					}
 				},
@@ -463,6 +481,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 20,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -502,6 +521,7 @@
 					"levels": 1,
 					"calc": {
 						"points": -2,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -671,6 +691,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 20,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -697,6 +718,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -759,7 +781,10 @@
 							"reference": "B87",
 							"local_notes": "@One class: Mammals, Birds, etc.@",
 							"cost_adj": "-50%",
-							"disabled": true
+							"disabled": true,
+							"calc": {
+								"resolved_notes": "@One class@"
+							}
 						},
 						{
 							"id": "mga5qnsKaFfrCTNgI",
@@ -774,7 +799,10 @@
 							"reference": "B87",
 							"local_notes": "@One species: House Cats, Macaws, etc.@",
 							"cost_adj": "-80%",
-							"disabled": true
+							"disabled": true,
+							"calc": {
+								"resolved_notes": "@One species@"
+							}
 						},
 						{
 							"id": "m_Py1RLR57y0_7Fw7",
@@ -818,6 +846,7 @@
 					"levels": 2,
 					"calc": {
 						"points": 10,
+						"level": 2,
 						"current_level": 2
 					}
 				},

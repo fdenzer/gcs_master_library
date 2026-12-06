@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BlTpWkhTs79zY-u6n",
 	"traits": [
@@ -33,6 +34,7 @@
 							"levels": 1,
 							"calc": {
 								"points": -10,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -66,6 +68,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 20,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -91,6 +94,7 @@
 							"levels": 4,
 							"calc": {
 								"points": 80,
+								"level": 4,
 								"current_level": 4
 							}
 						}
@@ -135,12 +139,13 @@
 									"levels": 1,
 									"calc": {
 										"points": 2,
+										"level": 1,
 										"current_level": 1
 									}
 								},
 								{
 									"id": "tD4NKnpiYvhg5YW59",
-									"name": "Acute Taste \u0026 Smell",
+									"name": "Acute Taste & Smell",
 									"reference": "B35",
 									"tags": [
 										"Advantage",
@@ -159,6 +164,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 2,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -183,6 +189,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 2,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -207,6 +214,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 2,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -590,12 +598,13 @@
 									"levels": 1,
 									"calc": {
 										"points": 1,
+										"level": 1,
 										"current_level": 1
 									}
 								}
 							],
 							"calc": {
-								"points": 47
+								"points": 10
 							}
 						},
 						{
@@ -690,12 +699,13 @@
 							"levels": 3,
 							"calc": {
 								"points": 35,
+								"level": 3,
 								"current_level": 3
 							}
 						}
 					],
 					"calc": {
-						"points": 82
+						"points": 45
 					}
 				},
 				{
@@ -925,7 +935,7 @@
 											"id": "mTclj3UDnBM7NdEdO",
 											"name": "Powerful Individual",
 											"reference": "B135",
-											"local_notes": "\\\u003e150% of your starting points",
+											"local_notes": "\\>150% of your starting points",
 											"cost_adj": "-20",
 											"disabled": true
 										},
@@ -1069,6 +1079,7 @@
 									"levels": 1,
 									"calc": {
 										"points": -2,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -1126,6 +1137,7 @@
 									"levels": 1,
 									"calc": {
 										"points": -3,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -1357,17 +1369,17 @@
 								}
 							],
 							"calc": {
-								"points": -151
+								"points": -25
 							}
 						}
 					],
 					"calc": {
-						"points": -151
+						"points": -25
 					}
 				}
 			],
 			"calc": {
-				"points": 21
+				"points": 110
 			}
 		}
 	],
@@ -1443,11 +1455,14 @@
 												},
 												{
 													"type": "skill",
-													"name": "Innate Attack",
+													"name": {
+														"compare": "is",
+														"qualifier": "Innate Attack"
+													},
 													"modifier": -2
 												}
 											],
-											"points": 2
+											"points": 1
 										}
 									]
 								},
@@ -1507,12 +1522,18 @@
 								},
 								{
 									"type": "skill",
-									"name": "Polearm",
+									"name": {
+										"compare": "is",
+										"qualifier": "Polearm"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Spear",
+									"name": {
+										"compare": "is",
+										"qualifier": "Spear"
+									},
 									"modifier": -2
 								}
 							],
@@ -1539,18 +1560,30 @@
 								},
 								{
 									"type": "skill",
-									"name": "Finance",
+									"name": {
+										"compare": "is",
+										"qualifier": "Finance"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Mathematics",
-									"specialization": "Statistics",
+									"name": {
+										"compare": "is",
+										"qualifier": "Mathematics"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Statistics"
+									},
 									"modifier": -5
 								},
 								{
 									"type": "skill",
-									"name": "Merchant",
+									"name": {
+										"compare": "is",
+										"qualifier": "Merchant"
+									},
 									"modifier": -5
 								}
 							],
@@ -1573,7 +1606,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Politics",
+									"name": {
+										"compare": "is",
+										"qualifier": "Politics"
+									},
 									"modifier": -6
 								}
 							],
@@ -1595,12 +1631,18 @@
 								},
 								{
 									"type": "skill",
-									"name": "Finance",
+									"name": {
+										"compare": "is",
+										"qualifier": "Finance"
+									},
 									"modifier": -6
 								},
 								{
 									"type": "skill",
-									"name": "Market Analysis",
+									"name": {
+										"compare": "is",
+										"qualifier": "Market Analysis"
+									},
 									"modifier": -4
 								}
 							],
@@ -1640,7 +1682,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Writing",
+									"name": {
+										"compare": "is",
+										"qualifier": "Writing"
+									},
 									"modifier": -3
 								}
 							],
@@ -1730,7 +1775,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Games",
+									"name": {
+										"compare": "is",
+										"qualifier": "Games"
+									},
 									"modifier": -3
 								}
 							],
@@ -2246,7 +2294,7 @@
 							],
 							"difficulty": "iq/h",
 							"college": [
-								"Light \u0026 Darkness"
+								"Light & Darkness"
 							],
 							"power_source": "Arcane",
 							"spell_class": "Regular",
@@ -2341,7 +2389,7 @@
 							],
 							"difficulty": "iq/h",
 							"college": [
-								"Communication \u0026 Empathy"
+								"Communication & Empathy"
 							],
 							"power_source": "Arcane",
 							"spell_class": "Info/Area",
@@ -2414,6 +2462,51 @@
 							"id": "PMlqZacGpUkLHyoeb",
 							"name": "Air and Earth",
 							"children": [
+								{
+									"id": "poE7JctPORk2-fr9O",
+									"source": {
+										"library": "richardwilkes/gcs_master_library",
+										"path": "Magic/Magic Spells.spl",
+										"id": "pRSVvS7brLZomcwjj"
+									},
+									"name": "Body of Air",
+									"reference": "M24",
+									"tags": [
+										"Air"
+									],
+									"difficulty": "iq/h",
+									"college": [
+										"Air"
+									],
+									"power_source": "Arcane",
+									"spell_class": "Regular",
+									"resist": "HT",
+									"casting_cost": "4",
+									"maintenance_cost": "1",
+									"casting_time": "5 sec",
+									"duration": "1 min",
+									"prereq_count": 3,
+									"prereqs": {
+										"type": "prereq_list",
+										"all": true,
+										"prereqs": [
+											{
+												"type": "spell_prereq",
+												"sub_type": "name",
+												"has": true,
+												"qualifier": {
+													"compare": "is",
+													"qualifier": "shape air"
+												},
+												"quantity": {
+													"compare": "at_least",
+													"qualifier": 1
+												}
+											}
+										]
+									},
+									"points": 1
+								},
 								{
 									"id": "pnqN5eKAiXIlye9fQ",
 									"name": "Create Air",
@@ -2611,8 +2704,14 @@
 												},
 												{
 													"type": "skill",
-													"name": "Innate Attack",
-													"specialization": "Beam"
+													"name": {
+														"compare": "is",
+														"qualifier": "Innate Attack"
+													},
+													"specialization": {
+														"compare": "is",
+														"qualifier": "Beam"
+													}
 												}
 											],
 											"calc": {
@@ -2872,15 +2971,24 @@
 												},
 												{
 													"type": "skill",
-													"name": "Boxing"
+													"name": {
+														"compare": "is",
+														"qualifier": "Boxing"
+													}
 												},
 												{
 													"type": "skill",
-													"name": "Brawling"
+													"name": {
+														"compare": "is",
+														"qualifier": "Brawling"
+													}
 												},
 												{
 													"type": "skill",
-													"name": "Karate"
+													"name": {
+														"compare": "is",
+														"qualifier": "Karate"
+													}
 												}
 											],
 											"calc": {
@@ -3293,15 +3401,24 @@
 												},
 												{
 													"type": "skill",
-													"name": "Boxing"
+													"name": {
+														"compare": "is",
+														"qualifier": "Boxing"
+													}
 												},
 												{
 													"type": "skill",
-													"name": "Brawling"
+													"name": {
+														"compare": "is",
+														"qualifier": "Brawling"
+													}
 												},
 												{
 													"type": "skill",
-													"name": "Karate"
+													"name": {
+														"compare": "is",
+														"qualifier": "Karate"
+													}
 												}
 											],
 											"calc": {
@@ -3550,7 +3667,7 @@
 									],
 									"difficulty": "iq/h",
 									"college": [
-										"Communication \u0026 Empathy"
+										"Communication & Empathy"
 									],
 									"power_source": "Arcane",
 									"spell_class": "Regular",
@@ -3648,7 +3765,7 @@
 									],
 									"difficulty": "iq/h",
 									"college": [
-										"Communication \u0026 Empathy"
+										"Communication & Empathy"
 									],
 									"power_source": "Arcane",
 									"spell_class": "Regular",
@@ -3699,7 +3816,7 @@
 									],
 									"difficulty": "iq/h",
 									"college": [
-										"Communication \u0026 Empathy"
+										"Communication & Empathy"
 									],
 									"power_source": "Arcane",
 									"spell_class": "Regular",
@@ -3775,7 +3892,7 @@
 									],
 									"difficulty": "iq/h",
 									"college": [
-										"Communication \u0026 Empathy"
+										"Communication & Empathy"
 									],
 									"power_source": "Arcane",
 									"spell_class": "Info",
@@ -4238,7 +4355,7 @@
 									],
 									"difficulty": "iq/h",
 									"college": [
-										"Light \u0026 Darkness"
+										"Light & Darkness"
 									],
 									"power_source": "Arcane",
 									"spell_class": "Regular",
@@ -4276,7 +4393,7 @@
 									],
 									"difficulty": "iq/h",
 									"college": [
-										"Light \u0026 Darkness"
+										"Light & Darkness"
 									],
 									"power_source": "Arcane",
 									"spell_class": "Area",
@@ -4314,7 +4431,7 @@
 									],
 									"difficulty": "iq/h",
 									"college": [
-										"Communication \u0026 Empathy"
+										"Communication & Empathy"
 									],
 									"power_source": "Arcane",
 									"spell_class": "Regular",
@@ -4488,7 +4605,7 @@
 									],
 									"difficulty": "iq/h",
 									"college": [
-										"Communication \u0026 Empathy"
+										"Communication & Empathy"
 									],
 									"power_source": "Arcane",
 									"spell_class": "Regular",
@@ -4526,7 +4643,7 @@
 									],
 									"difficulty": "iq/h",
 									"college": [
-										"Communication \u0026 Empathy"
+										"Communication & Empathy"
 									],
 									"power_source": "Arcane",
 									"spell_class": "Info",

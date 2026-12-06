@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BGuMajYXvD6riclfu",
 	"traits": [
@@ -29,12 +30,18 @@
 						},
 						{
 							"type": "skill",
-							"name": "Brawling",
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							},
 							"modifier": -2
 						},
 						{
 							"type": "skill",
-							"name": "Karate",
+							"name": {
+								"compare": "is",
+								"qualifier": "Karate"
+							},
 							"modifier": -2
 						}
 					],
@@ -125,7 +132,10 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Brawling"
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							}
 						},
 						{
 							"type": "dx"
@@ -227,6 +237,7 @@
 			"levels": 2,
 			"calc": {
 				"points": 20,
+				"level": 2,
 				"current_level": 2
 			}
 		},
@@ -326,6 +337,7 @@
 			"levels": 5,
 			"calc": {
 				"points": 15,
+				"level": 5,
 				"current_level": 5
 			}
 		},
@@ -378,7 +390,10 @@
 							"reference": "B87",
 							"local_notes": "@One class: Mammals, Birds, etc.@",
 							"cost_adj": "-50%",
-							"disabled": true
+							"disabled": true,
+							"calc": {
+								"resolved_notes": "@One class@"
+							}
 						},
 						{
 							"id": "mrJS7cZooqephGeDE",
@@ -393,7 +408,10 @@
 							"reference": "B87",
 							"local_notes": "@One species: House Cats, Macaws, etc.@",
 							"cost_adj": "-80%",
-							"disabled": true
+							"disabled": true,
+							"calc": {
+								"resolved_notes": "@One species@"
+							}
 						},
 						{
 							"id": "m0rS_j7zBtmPTlcBh",

@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BpjZl6JrUs5bh8Odp",
 	"traits": [
@@ -29,6 +30,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 3,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -82,6 +84,7 @@
 							"levels": 2,
 							"calc": {
 								"points": 20,
+								"level": 2,
 								"current_level": 2
 							}
 						},
@@ -111,6 +114,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 10,
+										"level": 1,
 										"current_level": 1
 									}
 								},
@@ -160,6 +164,7 @@
 									"levels": 1,
 									"calc": {
 										"points": 10,
+										"level": 1,
 										"current_level": 1
 									}
 								}
@@ -205,8 +210,14 @@
 								},
 								{
 									"type": "skill",
-									"name": "Driving",
-									"specialization": "Motorcycle",
+									"name": {
+										"compare": "is",
+										"qualifier": "Driving"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Motorcycle"
+									},
 									"modifier": -4
 								}
 							],
@@ -312,12 +323,18 @@
 								},
 								{
 									"type": "skill",
-									"name": "Aerobatics",
+									"name": {
+										"compare": "is",
+										"qualifier": "Aerobatics"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Aquabatics",
+									"name": {
+										"compare": "is",
+										"qualifier": "Aquabatics"
+									},
 									"modifier": -4
 								}
 							],

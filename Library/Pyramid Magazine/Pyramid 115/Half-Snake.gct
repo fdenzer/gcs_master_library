@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BTnp_f5zGeIMXs8dd",
 	"traits": [
@@ -332,6 +333,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 7,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -405,6 +407,7 @@
 					"levels": 1,
 					"calc": {
 						"points": -5,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -454,7 +457,10 @@
 							"reference": "B87",
 							"local_notes": "@One class: Mammals, Birds, etc.@",
 							"cost_adj": "-50%",
-							"disabled": true
+							"disabled": true,
+							"calc": {
+								"resolved_notes": "@One class@"
+							}
 						},
 						{
 							"id": "mQxUBwUUoTOjZ8RCA",
@@ -462,7 +468,10 @@
 							"reference": "B87",
 							"local_notes": "@One family: Felines, Parrots, etc.@",
 							"cost_adj": "-60%",
-							"disabled": true
+							"disabled": true,
+							"calc": {
+								"resolved_notes": "@One family@"
+							}
 						},
 						{
 							"id": "mUTprjyEzL9SMjsR3",
@@ -521,7 +530,10 @@
 							"defaults": [
 								{
 									"type": "skill",
-									"name": "Brawling"
+									"name": {
+										"compare": "is",
+										"qualifier": "Brawling"
+									}
 								},
 								{
 									"type": "dx"

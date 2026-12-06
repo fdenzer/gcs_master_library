@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BL09bIAkn2QIQbiSh",
 	"traits": [
@@ -252,8 +253,14 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Geography",
-							"specialization": "@Specialty@",
+							"name": {
+								"compare": "is",
+								"qualifier": "Geography"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "@Specialty@"
+							},
 							"modifier": -3
 						}
 					],
@@ -277,12 +284,18 @@
 						},
 						{
 							"type": "skill",
-							"name": "Research",
+							"name": {
+								"compare": "is",
+								"qualifier": "Research"
+							},
 							"modifier": -4
 						},
 						{
 							"type": "skill",
-							"name": "Current Affairs",
+							"name": {
+								"compare": "is",
+								"qualifier": "Current Affairs"
+							},
 							"modifier": -4
 						}
 					],
@@ -311,8 +324,14 @@
 								},
 								{
 									"type": "skill",
-									"name": "Savoir-Faire",
-									"specialization": "Servant",
+									"name": {
+										"compare": "is",
+										"qualifier": "Savoir-Faire"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Servant"
+									},
 									"modifier": -2
 								}
 							],
@@ -337,7 +356,10 @@
 								},
 								{
 									"type": "skill",
-									"name": "Streetwise",
+									"name": {
+										"compare": "is",
+										"qualifier": "Streetwise"
+									},
 									"modifier": -3
 								}
 							],
@@ -361,8 +383,14 @@
 								},
 								{
 									"type": "skill",
-									"name": "Savoir-Faire",
-									"specialization": "High Society",
+									"name": {
+										"compare": "is",
+										"qualifier": "Savoir-Faire"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "High Society"
+									},
 									"modifier": -2
 								}
 							],

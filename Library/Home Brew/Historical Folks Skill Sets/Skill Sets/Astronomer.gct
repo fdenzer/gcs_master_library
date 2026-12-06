@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BAhHs9j4gNDMXFXdF",
 	"traits": [
@@ -34,6 +35,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 2,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -84,6 +86,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 2,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -204,6 +207,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 10,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -374,6 +378,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 10,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -390,6 +395,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 1,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -726,6 +732,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 10,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -743,12 +750,13 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				}
 			],
 			"calc": {
-				"points": 55
+				"points": 10
 			}
 		},
 		{
@@ -895,12 +903,18 @@
 								},
 								{
 									"type": "skill",
-									"name": "Physics",
+									"name": {
+										"compare": "is",
+										"qualifier": "Physics"
+									},
 									"modifier": -5
 								},
 								{
 									"type": "skill",
-									"name": "Engineer",
+									"name": {
+										"compare": "is",
+										"qualifier": "Engineer"
+									},
 									"modifier": -5
 								}
 							],
@@ -964,12 +978,18 @@
 								},
 								{
 									"type": "skill",
-									"name": "Fast-Talk",
+									"name": {
+										"compare": "is",
+										"qualifier": "Fast-Talk"
+									},
 									"modifier": -3
 								},
 								{
 									"type": "skill",
-									"name": "Occultism",
+									"name": {
+										"compare": "is",
+										"qualifier": "Occultism"
+									},
 									"modifier": -3
 								}
 							],
@@ -991,12 +1011,18 @@
 								},
 								{
 									"type": "skill",
-									"name": "Physics",
+									"name": {
+										"compare": "is",
+										"qualifier": "Physics"
+									},
 									"modifier": -5
 								},
 								{
 									"type": "skill",
-									"name": "Engineer",
+									"name": {
+										"compare": "is",
+										"qualifier": "Engineer"
+									},
 									"modifier": -5
 								}
 							],
@@ -1037,25 +1063,46 @@
 						},
 						{
 							"type": "skill",
-							"name": "Cartography",
+							"name": {
+								"compare": "is",
+								"qualifier": "Cartography"
+							},
 							"modifier": -4
 						},
 						{
 							"type": "skill",
-							"name": "Mathematics",
-							"specialization": "Surveying",
+							"name": {
+								"compare": "is",
+								"qualifier": "Mathematics"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Surveying"
+							},
 							"modifier": -4
 						},
 						{
 							"type": "skill",
-							"name": "Navigation",
-							"specialization": "Air",
+							"name": {
+								"compare": "is",
+								"qualifier": "Navigation"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Air"
+							},
 							"modifier": -2
 						},
 						{
 							"type": "skill",
-							"name": "Navigation",
-							"specialization": "Sea",
+							"name": {
+								"compare": "is",
+								"qualifier": "Navigation"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Sea"
+							},
 							"modifier": -2
 						}
 					],
@@ -1077,24 +1124,42 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Astronomy",
+							"name": {
+								"compare": "is",
+								"qualifier": "Astronomy"
+							},
 							"modifier": -5
 						},
 						{
 							"type": "skill",
-							"name": "Seamanship",
+							"name": {
+								"compare": "is",
+								"qualifier": "Seamanship"
+							},
 							"modifier": -5
 						},
 						{
 							"type": "skill",
-							"name": "Navigation",
-							"specialization": "Air",
+							"name": {
+								"compare": "is",
+								"qualifier": "Navigation"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Air"
+							},
 							"modifier": -2
 						},
 						{
 							"type": "skill",
-							"name": "Navigation",
-							"specialization": "Land",
+							"name": {
+								"compare": "is",
+								"qualifier": "Navigation"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Land"
+							},
 							"modifier": -2
 						}
 					],
@@ -1136,8 +1201,14 @@
 						},
 						{
 							"type": "skill",
-							"name": "Religious Ritual",
-							"specialization": "@Specialty@",
+							"name": {
+								"compare": "is",
+								"qualifier": "Religious Ritual"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "@Specialty@"
+							},
 							"modifier": -4
 						}
 					],
@@ -1194,12 +1265,18 @@
 						},
 						{
 							"type": "skill",
-							"name": "Fast-Talk",
+							"name": {
+								"compare": "is",
+								"qualifier": "Fast-Talk"
+							},
 							"modifier": -3
 						},
 						{
 							"type": "skill",
-							"name": "Occultism",
+							"name": {
+								"compare": "is",
+								"qualifier": "Occultism"
+							},
 							"modifier": -3
 						}
 					],
@@ -1221,12 +1298,18 @@
 						},
 						{
 							"type": "skill",
-							"name": "Physics",
+							"name": {
+								"compare": "is",
+								"qualifier": "Physics"
+							},
 							"modifier": -5
 						},
 						{
 							"type": "skill",
-							"name": "Engineer",
+							"name": {
+								"compare": "is",
+								"qualifier": "Engineer"
+							},
 							"modifier": -5
 						}
 					],

@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BQXFet8tyF-8XYDKa",
 	"traits": [
@@ -27,6 +28,7 @@
 					"levels": 3,
 					"calc": {
 						"points": 6,
+						"level": 3,
 						"current_level": 3
 					}
 				},
@@ -335,6 +337,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 3,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -408,6 +411,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 30,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -548,6 +552,7 @@
 					"levels": 2,
 					"calc": {
 						"points": 2,
+						"level": 2,
 						"current_level": 2
 					}
 				},
@@ -564,6 +569,7 @@
 					"levels": 9,
 					"calc": {
 						"points": 9,
+						"level": 9,
 						"current_level": 9
 					}
 				},
@@ -581,6 +587,7 @@
 					"levels": 5,
 					"calc": {
 						"points": 20,
+						"level": 5,
 						"current_level": 5
 					}
 				},
@@ -767,6 +774,7 @@
 					"levels": 2,
 					"calc": {
 						"points": 10,
+						"level": 2,
 						"current_level": 2
 					}
 				}
@@ -801,6 +809,7 @@
 					"levels": 1,
 					"calc": {
 						"points": -20,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -826,6 +835,7 @@
 					"levels": 5,
 					"calc": {
 						"points": -100,
+						"level": 5,
 						"current_level": 5
 					}
 				},
@@ -851,6 +861,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 10,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -899,6 +910,7 @@
 					"levels": 4,
 					"calc": {
 						"points": 24,
+						"level": 4,
 						"current_level": 4
 					}
 				}
@@ -1500,6 +1512,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 15,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -2607,6 +2620,7 @@
 					"levels": 5,
 					"calc": {
 						"points": 25,
+						"level": 5,
 						"current_level": 5
 					}
 				},
@@ -2662,19 +2676,34 @@
 				},
 				{
 					"type": "skill",
-					"name": "Electronics Repair",
-					"specialization": "Sensors",
+					"name": {
+						"compare": "is",
+						"qualifier": "Electronics Repair"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Sensors"
+					},
 					"modifier": -5
 				},
 				{
 					"type": "skill",
-					"name": "Engineer",
-					"specialization": "Electronics",
+					"name": {
+						"compare": "is",
+						"qualifier": "Engineer"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Electronics"
+					},
 					"modifier": -5
 				},
 				{
 					"type": "skill",
-					"name": "Electronics Operation",
+					"name": {
+						"compare": "is",
+						"qualifier": "Electronics Operation"
+					},
 					"modifier": -4
 				}
 			],

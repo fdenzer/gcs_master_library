@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "B0nmVQ9U27-CvrkxR",
 	"traits": [
@@ -238,6 +239,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -245,6 +247,7 @@
 					"id": "T_00OK3LsK2o3fHzc",
 					"name": "Alternate Abilities",
 					"container_type": "alternative_abilities",
+					"alternative_slots": 1,
 					"children": [
 						{
 							"id": "t9Zrs3dYM_ToAEJ2k",
@@ -582,7 +585,10 @@
 					"difficulty": "h",
 					"default": {
 						"type": "skill",
-						"name": "Netrunning",
+						"name": {
+							"compare": "is",
+							"qualifier": "Netrunning"
+						},
 						"modifier": -5
 					},
 					"limit": 0,

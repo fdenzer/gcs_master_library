@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BgyKZ6dabnSRBgtgW",
 	"traits": [
@@ -41,6 +42,7 @@
 							"levels": 2,
 							"calc": {
 								"points": 40,
+								"level": 2,
 								"current_level": 2
 							}
 						},
@@ -66,6 +68,7 @@
 							"levels": 2,
 							"calc": {
 								"points": 20,
+								"level": 2,
 								"current_level": 2
 							}
 						},
@@ -91,6 +94,7 @@
 							"levels": 2,
 							"calc": {
 								"points": 40,
+								"level": 2,
 								"current_level": 2
 							}
 						}
@@ -201,6 +205,7 @@
 									"can_level": true,
 									"calc": {
 										"points": 0,
+										"level": 0,
 										"current_level": 0
 									}
 								},
@@ -233,6 +238,7 @@
 									"can_level": true,
 									"calc": {
 										"points": 0,
+										"level": 0,
 										"current_level": 0
 									}
 								},
@@ -257,6 +263,7 @@
 									"can_level": true,
 									"calc": {
 										"points": 0,
+										"level": 0,
 										"current_level": 0
 									}
 								},
@@ -281,6 +288,7 @@
 									"can_level": true,
 									"calc": {
 										"points": 0,
+										"level": 0,
 										"current_level": 0
 									}
 								},
@@ -307,6 +315,7 @@
 									"can_level": true,
 									"calc": {
 										"points": 0,
+										"level": 0,
 										"current_level": 0
 									}
 								},
@@ -332,6 +341,7 @@
 									"can_level": true,
 									"calc": {
 										"points": 0,
+										"level": 0,
 										"current_level": 0
 									}
 								},
@@ -588,6 +598,7 @@
 									"can_level": true,
 									"calc": {
 										"points": 0,
+										"level": 0,
 										"current_level": 0
 									}
 								},
@@ -603,6 +614,7 @@
 									"can_level": true,
 									"calc": {
 										"points": 0,
+										"level": 0,
 										"current_level": 0
 									}
 								},
@@ -622,7 +634,10 @@
 											"reference": "B87",
 											"local_notes": "@Type: Angels, Demons, Elementals, Faerie, Ghosts, etc.@",
 											"cost_adj": "-50%",
-											"disabled": true
+											"disabled": true,
+											"calc": {
+												"resolved_notes": "@Type@"
+											}
 										},
 										{
 											"id": "mTfEn-wqFzHXo77N8",
@@ -671,6 +686,7 @@
 									"can_level": true,
 									"calc": {
 										"points": 0,
+										"level": 0,
 										"current_level": 0
 									}
 								},
@@ -930,6 +946,7 @@
 							"levels": 6,
 							"calc": {
 								"points": 70,
+								"level": 6,
 								"current_level": 6
 							}
 						},
@@ -967,6 +984,7 @@
 							"levels": 3,
 							"calc": {
 								"points": 30,
+								"level": 3,
 								"current_level": 3
 							}
 						}
@@ -1728,6 +1746,7 @@
 									"can_level": true,
 									"calc": {
 										"points": 0,
+										"level": 0,
 										"current_level": 0
 									}
 								},
@@ -1832,8 +1851,14 @@
 												},
 												{
 													"type": "skill",
-													"name": "Shield",
-													"specialization": "Force",
+													"name": {
+														"compare": "is",
+														"qualifier": "Shield"
+													},
+													"specialization": {
+														"compare": "is",
+														"qualifier": "Force"
+													},
 													"modifier": -2
 												}
 											],
@@ -1856,22 +1881,34 @@
 												},
 												{
 													"type": "skill",
-													"name": "Shortsword",
+													"name": {
+														"compare": "is",
+														"qualifier": "Shortsword"
+													},
 													"modifier": -4
 												},
 												{
 													"type": "skill",
-													"name": "Main-Gauche",
+													"name": {
+														"compare": "is",
+														"qualifier": "Main-Gauche"
+													},
 													"modifier": -3
 												},
 												{
 													"type": "skill",
-													"name": "Rapier",
+													"name": {
+														"compare": "is",
+														"qualifier": "Rapier"
+													},
 													"modifier": -3
 												},
 												{
 													"type": "skill",
-													"name": "Saber",
+													"name": {
+														"compare": "is",
+														"qualifier": "Saber"
+													},
 													"modifier": -3
 												}
 											],
@@ -1896,12 +1933,18 @@
 										},
 										{
 											"type": "skill",
-											"name": "Polearm",
+											"name": {
+												"compare": "is",
+												"qualifier": "Polearm"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Spear",
+											"name": {
+												"compare": "is",
+												"qualifier": "Spear"
+											},
 											"modifier": -2
 										}
 									],
@@ -1931,7 +1974,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Innate Attack",
+											"name": {
+												"compare": "is",
+												"qualifier": "Innate Attack"
+											},
 											"modifier": -2
 										}
 									],
@@ -1955,7 +2001,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Innate Attack",
+											"name": {
+												"compare": "is",
+												"qualifier": "Innate Attack"
+											},
 											"modifier": -2
 										}
 									],
@@ -1979,7 +2028,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Innate Attack",
+											"name": {
+												"compare": "is",
+												"qualifier": "Innate Attack"
+											},
 											"modifier": -2
 										}
 									],
@@ -2003,7 +2055,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Innate Attack",
+											"name": {
+												"compare": "is",
+												"qualifier": "Innate Attack"
+											},
 											"modifier": -2
 										}
 									],
@@ -2070,12 +2125,18 @@
 										},
 										{
 											"type": "skill",
-											"name": "Aerobatics",
+											"name": {
+												"compare": "is",
+												"qualifier": "Aerobatics"
+											},
 											"modifier": -4
 										},
 										{
 											"type": "skill",
-											"name": "Aquabatics",
+											"name": {
+												"compare": "is",
+												"qualifier": "Aquabatics"
+											},
 											"modifier": -4
 										}
 									],
@@ -2154,7 +2215,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Politics",
+											"name": {
+												"compare": "is",
+												"qualifier": "Politics"
+											},
 											"modifier": -6
 										}
 									],
@@ -2178,7 +2242,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Acting",
+											"name": {
+												"compare": "is",
+												"qualifier": "Acting"
+											},
 											"modifier": -5
 										}
 									],
@@ -2200,15 +2267,24 @@
 										},
 										{
 											"type": "skill",
-											"name": "Esoteric Medicine"
+											"name": {
+												"compare": "is",
+												"qualifier": "Esoteric Medicine"
+											}
 										},
 										{
 											"type": "skill",
-											"name": "Physician"
+											"name": {
+												"compare": "is",
+												"qualifier": "Physician"
+											}
 										},
 										{
 											"type": "skill",
-											"name": "Veterinary",
+											"name": {
+												"compare": "is",
+												"qualifier": "Veterinary"
+											},
 											"modifier": -4
 										}
 									],
@@ -2286,7 +2362,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Shadowing",
+											"name": {
+												"compare": "is",
+												"qualifier": "Shadowing"
+											},
 											"modifier": -5
 										}
 									],
@@ -2310,8 +2389,14 @@
 										},
 										{
 											"type": "skill",
-											"name": "Savoir-Faire",
-											"specialization": "Servant",
+											"name": {
+												"compare": "is",
+												"qualifier": "Savoir-Faire"
+											},
+											"specialization": {
+												"compare": "is",
+												"qualifier": "Servant"
+											},
 											"modifier": -2
 										}
 									],
@@ -2350,7 +2435,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Criminology",
+											"name": {
+												"compare": "is",
+												"qualifier": "Criminology"
+											},
 											"modifier": -5
 										}
 									],
@@ -2398,7 +2486,10 @@
 										},
 										{
 											"type": "skill",
-											"name": "Throwing",
+											"name": {
+												"compare": "is",
+												"qualifier": "Throwing"
+											},
 											"modifier": -2
 										}
 									],

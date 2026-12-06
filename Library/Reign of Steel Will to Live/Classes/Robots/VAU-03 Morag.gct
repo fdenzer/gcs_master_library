@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "BYMeH4jHLLNyQbtMF",
 	"traits": [
@@ -460,6 +461,7 @@
 					"levels": 50,
 					"calc": {
 						"points": 150,
+						"level": 50,
 						"current_level": 50
 					}
 				},
@@ -616,6 +618,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 30,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -687,6 +690,7 @@
 					"levels": 12,
 					"calc": {
 						"points": 216,
+						"level": 12,
 						"current_level": 12
 					}
 				},
@@ -713,6 +717,7 @@
 					"levels": 138,
 					"calc": {
 						"points": 138,
+						"level": 138,
 						"current_level": 138
 					}
 				},
@@ -730,6 +735,7 @@
 					"levels": 2,
 					"calc": {
 						"points": 10,
+						"level": 2,
 						"current_level": 2
 					}
 				},
@@ -1434,6 +1440,7 @@
 					"levels": 2,
 					"calc": {
 						"points": -40,
+						"level": 2,
 						"current_level": 2
 					}
 				},
@@ -1459,6 +1466,7 @@
 					"levels": 2,
 					"calc": {
 						"points": 20,
+						"level": 2,
 						"current_level": 2
 					}
 				},
@@ -1507,6 +1515,7 @@
 					"levels": 60,
 					"calc": {
 						"points": 360,
+						"level": 60,
 						"current_level": 60
 					}
 				}
@@ -1546,6 +1555,7 @@
 					"levels": 1,
 					"calc": {
 						"points": -5,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -2007,6 +2017,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 15,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -2023,6 +2034,7 @@
 					"levels": 2,
 					"calc": {
 						"points": 4,
+						"level": 2,
 						"current_level": 2
 					}
 				},
@@ -3116,6 +3128,7 @@
 					"levels": 2,
 					"calc": {
 						"points": 10,
+						"level": 2,
 						"current_level": 2
 					}
 				},
@@ -3171,19 +3184,34 @@
 				},
 				{
 					"type": "skill",
-					"name": "Electronics Repair",
-					"specialization": "Sonar",
+					"name": {
+						"compare": "is",
+						"qualifier": "Electronics Repair"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Sonar"
+					},
 					"modifier": -5
 				},
 				{
 					"type": "skill",
-					"name": "Engineer",
-					"specialization": "Electronics",
+					"name": {
+						"compare": "is",
+						"qualifier": "Engineer"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Electronics"
+					},
 					"modifier": -5
 				},
 				{
 					"type": "skill",
-					"name": "Electronics Operation",
+					"name": {
+						"compare": "is",
+						"qualifier": "Electronics Operation"
+					},
 					"modifier": -4
 				}
 			],
@@ -3208,7 +3236,10 @@
 				},
 				{
 					"type": "skill",
-					"name": "Innate Attack",
+					"name": {
+						"compare": "is",
+						"qualifier": "Innate Attack"
+					},
 					"modifier": -2
 				}
 			],
@@ -3231,18 +3262,30 @@
 				},
 				{
 					"type": "skill",
-					"name": "Engineer",
-					"specialization": "Mini-Sub",
+					"name": {
+						"compare": "is",
+						"qualifier": "Engineer"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Mini-Sub"
+					},
 					"modifier": -4
 				},
 				{
 					"type": "skill",
-					"name": "Machinist",
+					"name": {
+						"compare": "is",
+						"qualifier": "Machinist"
+					},
 					"modifier": -5
 				},
 				{
 					"type": "skill",
-					"name": "Mechanic",
+					"name": {
+						"compare": "is",
+						"qualifier": "Mechanic"
+					},
 					"modifier": -4
 				}
 			],
@@ -3264,24 +3307,42 @@
 			"defaults": [
 				{
 					"type": "skill",
-					"name": "Astronomy",
+					"name": {
+						"compare": "is",
+						"qualifier": "Astronomy"
+					},
 					"modifier": -5
 				},
 				{
 					"type": "skill",
-					"name": "Seamanship",
+					"name": {
+						"compare": "is",
+						"qualifier": "Seamanship"
+					},
 					"modifier": -5
 				},
 				{
 					"type": "skill",
-					"name": "Navigation",
-					"specialization": "Air",
+					"name": {
+						"compare": "is",
+						"qualifier": "Navigation"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Air"
+					},
 					"modifier": -2
 				},
 				{
 					"type": "skill",
-					"name": "Navigation",
-					"specialization": "Land",
+					"name": {
+						"compare": "is",
+						"qualifier": "Navigation"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Land"
+					},
 					"modifier": -2
 				}
 			],

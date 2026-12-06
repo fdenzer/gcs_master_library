@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "B8ehx6j7AWkZB34cJ",
 	"traits": [
@@ -15,7 +16,7 @@
 			"children": [
 				{
 					"id": "t5lyBVyTDy3tqDbf9",
-					"name": "Acute Taste \u0026 Smell",
+					"name": "Acute Taste & Smell",
 					"reference": "B35",
 					"tags": [
 						"Advantage",
@@ -34,6 +35,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 2,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -135,6 +137,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -263,6 +266,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -279,12 +283,13 @@
 					"levels": 1,
 					"calc": {
 						"points": 1,
+						"level": 1,
 						"current_level": 1
 					}
 				}
 			],
 			"calc": {
-				"points": 14
+				"points": 10
 			}
 		}
 	],
@@ -304,7 +309,10 @@
 				},
 				{
 					"type": "skill",
-					"name": "Housekeeping",
+					"name": {
+						"compare": "is",
+						"qualifier": "Housekeeping"
+					},
 					"modifier": -5
 				}
 			],
@@ -327,12 +335,18 @@
 				},
 				{
 					"type": "skill",
-					"name": "Finance",
+					"name": {
+						"compare": "is",
+						"qualifier": "Finance"
+					},
 					"modifier": -6
 				},
 				{
 					"type": "skill",
-					"name": "Market Analysis",
+					"name": {
+						"compare": "is",
+						"qualifier": "Market Analysis"
+					},
 					"modifier": -4
 				}
 			],
@@ -361,7 +375,10 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Merchant",
+							"name": {
+								"compare": "is",
+								"qualifier": "Merchant"
+							},
 							"modifier": -3
 						},
 						{
@@ -388,7 +405,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Artist",
+							"name": {
+								"compare": "is",
+								"qualifier": "Artist"
+							},
 							"modifier": -6
 						}
 					],
@@ -423,17 +443,26 @@
 					"defaults": [
 						{
 							"type": "skill",
-							"name": "Force Sword",
+							"name": {
+								"compare": "is",
+								"qualifier": "Force Sword"
+							},
 							"modifier": -3
 						},
 						{
 							"type": "skill",
-							"name": "Main-Gauche",
+							"name": {
+								"compare": "is",
+								"qualifier": "Main-Gauche"
+							},
 							"modifier": -3
 						},
 						{
 							"type": "skill",
-							"name": "Shortsword",
+							"name": {
+								"compare": "is",
+								"qualifier": "Shortsword"
+							},
 							"modifier": -3
 						},
 						{
@@ -459,12 +488,18 @@
 						},
 						{
 							"type": "skill",
-							"name": "Finance",
+							"name": {
+								"compare": "is",
+								"qualifier": "Finance"
+							},
 							"modifier": -6
 						},
 						{
 							"type": "skill",
-							"name": "Market Analysis",
+							"name": {
+								"compare": "is",
+								"qualifier": "Market Analysis"
+							},
 							"modifier": -4
 						}
 					],
@@ -556,8 +591,14 @@
 						},
 						{
 							"type": "skill",
-							"name": "Savoir-Faire",
-							"specialization": "Servant",
+							"name": {
+								"compare": "is",
+								"qualifier": "Savoir-Faire"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Servant"
+							},
 							"modifier": -2
 						}
 					],
@@ -581,8 +622,14 @@
 						},
 						{
 							"type": "skill",
-							"name": "Savoir-Faire",
-							"specialization": "High Society",
+							"name": {
+								"compare": "is",
+								"qualifier": "Savoir-Faire"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "High Society"
+							},
 							"modifier": -2
 						}
 					],

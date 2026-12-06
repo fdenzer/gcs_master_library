@@ -1,4 +1,5 @@
 {
+	"file_type": "skill_list",
 	"version": 5,
 	"rows": [
 		{
@@ -13,8 +14,14 @@
 			"difficulty": "h",
 			"default": {
 				"type": "skill",
-				"name": "Guns",
-				"specialization": "@Guns specialty@",
+				"name": {
+					"compare": "is",
+					"qualifier": "Guns"
+				},
+				"specialization": {
+					"compare": "is",
+					"qualifier": "@Guns specialty@"
+				},
 				"modifier": -7
 			},
 			"limit": -4,
@@ -32,8 +39,14 @@
 			"difficulty": "h",
 			"default": {
 				"type": "skill",
-				"name": "Guns",
-				"specialization": "@Guns specialty@",
+				"name": {
+					"compare": "is",
+					"qualifier": "Guns"
+				},
+				"specialization": {
+					"compare": "is",
+					"qualifier": "@Guns specialty@"
+				},
 				"modifier": -2
 			},
 			"limit": 0,
@@ -65,8 +78,14 @@
 			"difficulty": "a",
 			"default": {
 				"type": "skill",
-				"name": "Guns",
-				"specialization": "@Guns specialty@"
+				"name": {
+					"compare": "is",
+					"qualifier": "Guns"
+				},
+				"specialization": {
+					"compare": "is",
+					"qualifier": "@Guns specialty@"
+				}
 			},
 			"limit": 3,
 			"points": 1
@@ -83,8 +102,14 @@
 			"difficulty": "a",
 			"default": {
 				"type": "skill",
-				"name": "Guns",
-				"specialization": "@Guns specialty@"
+				"name": {
+					"compare": "is",
+					"qualifier": "Guns"
+				},
+				"specialization": {
+					"compare": "is",
+					"qualifier": "@Guns specialty@"
+				}
 			},
 			"limit": 4,
 			"points": 1
@@ -101,7 +126,10 @@
 			"difficulty": "h",
 			"default": {
 				"type": "skill",
-				"name": "Riding"
+				"name": {
+					"compare": "is",
+					"qualifier": "Riding"
+				}
 			},
 			"limit": 4,
 			"points": 2
@@ -118,7 +146,10 @@
 			"difficulty": "h",
 			"default": {
 				"type": "skill",
-				"name": "Driving"
+				"name": {
+					"compare": "is",
+					"qualifier": "Driving"
+				}
 			},
 			"limit": 4,
 			"points": 2
@@ -135,7 +166,10 @@
 			"difficulty": "h",
 			"default": {
 				"type": "skill",
-				"name": "Piloting"
+				"name": {
+					"compare": "is",
+					"qualifier": "Piloting"
+				}
 			},
 			"limit": 4,
 			"points": 2
@@ -152,8 +186,14 @@
 			"difficulty": "a",
 			"default": {
 				"type": "skill",
-				"name": "Fast-Draw",
-				"specialization": "Ammo",
+				"name": {
+					"compare": "is",
+					"qualifier": "Fast-Draw"
+				},
+				"specialization": {
+					"compare": "is",
+					"qualifier": "Ammo"
+				},
 				"modifier": -2
 			},
 			"limit": 0,
@@ -171,8 +211,14 @@
 			"difficulty": "h",
 			"default": {
 				"type": "skill",
-				"name": "@Shooting skill@",
-				"specialization": "@Specialty@",
+				"name": {
+					"compare": "is",
+					"qualifier": "@Shooting skill@"
+				},
+				"specialization": {
+					"compare": "is",
+					"qualifier": "@Specialty@"
+				},
 				"modifier": -4
 			},
 			"limit": 0,
@@ -190,8 +236,14 @@
 			"difficulty": "h",
 			"default": {
 				"type": "skill",
-				"name": "Guns",
-				"specialization": "Pistol",
+				"name": {
+					"compare": "is",
+					"qualifier": "Guns"
+				},
+				"specialization": {
+					"compare": "is",
+					"qualifier": "Pistol"
+				},
 				"modifier": -4
 			},
 			"limit": 0,
@@ -209,8 +261,14 @@
 			"difficulty": "h",
 			"default": {
 				"type": "skill",
-				"name": "Guns",
-				"specialization": "@Guns specialty@",
+				"name": {
+					"compare": "is",
+					"qualifier": "Guns"
+				},
+				"specialization": {
+					"compare": "is",
+					"qualifier": "@Guns specialty@"
+				},
 				"modifier": -4
 			},
 			"limit": 0,
@@ -228,7 +286,10 @@
 			"difficulty": "a",
 			"default": {
 				"type": "skill",
-				"name": "Armoury",
+				"name": {
+					"compare": "is",
+					"qualifier": "Armoury"
+				},
 				"modifier": -4
 			},
 			"limit": 0,
@@ -238,7 +299,7 @@
 			"id": "q54bz4KeTmXm77gz0",
 			"name": "Immediate Action",
 			"reference": "TS44",
-			"local_notes": "IQ-based (SL-\u003cscript\u003eMath.max(self.level-$dx+$iq,0)\u003c/script\u003e)",
+			"local_notes": "IQ-based (SL-<script>Math.max(self.level-$dx+$iq,0)</script>)",
 			"tags": [
 				"Firearms",
 				"Tactical Shooting",
@@ -247,14 +308,20 @@
 			"difficulty": "a",
 			"default": {
 				"type": "skill",
-				"name": "@Shooting skill@",
-				"specialization": "@Specialty@",
+				"name": {
+					"compare": "is",
+					"qualifier": "@Shooting skill@"
+				},
+				"specialization": {
+					"compare": "is",
+					"qualifier": "@Specialty@"
+				},
 				"modifier": -4
 			},
 			"limit": 0,
 			"points": 1,
 			"calc": {
-				"resolved_notes": "IQ-based (SL-ReferenceError: $dx is not defined at \u003ceval\u003e:1:21(5))"
+				"resolved_notes": "IQ-based (SL-ReferenceError: $dx is not defined at <eval>:1:21(5))"
 			}
 		},
 		{
@@ -269,8 +336,14 @@
 			"difficulty": "a",
 			"default": {
 				"type": "skill",
-				"name": "Guns",
-				"specialization": "Pistol",
+				"name": {
+					"compare": "is",
+					"qualifier": "Guns"
+				},
+				"specialization": {
+					"compare": "is",
+					"qualifier": "Pistol"
+				},
 				"modifier": -4
 			},
 			"limit": -1,
@@ -288,8 +361,14 @@
 			"difficulty": "a",
 			"default": {
 				"type": "skill",
-				"name": "Guns",
-				"specialization": "@Guns specialty@",
+				"name": {
+					"compare": "is",
+					"qualifier": "Guns"
+				},
+				"specialization": {
+					"compare": "is",
+					"qualifier": "@Guns specialty@"
+				},
 				"modifier": -4
 			},
 			"limit": -2,
@@ -308,8 +387,14 @@
 			"difficulty": "h",
 			"default": {
 				"type": "skill",
-				"name": "Guns",
-				"specialization": "@Guns specialty@",
+				"name": {
+					"compare": "is",
+					"qualifier": "Guns"
+				},
+				"specialization": {
+					"compare": "is",
+					"qualifier": "@Guns specialty@"
+				},
 				"modifier": -4
 			},
 			"limit": 0,
@@ -345,8 +430,14 @@
 			"difficulty": "a",
 			"default": {
 				"type": "skill",
-				"name": "Guns",
-				"specialization": "@Guns specialty@",
+				"name": {
+					"compare": "is",
+					"qualifier": "Guns"
+				},
+				"specialization": {
+					"compare": "is",
+					"qualifier": "@Guns specialty@"
+				},
 				"modifier": -6
 			},
 			"limit": 0,
@@ -378,8 +469,14 @@
 			"difficulty": "a",
 			"default": {
 				"type": "skill",
-				"name": "Guns",
-				"specialization": "@Guns specialty@",
+				"name": {
+					"compare": "is",
+					"qualifier": "Guns"
+				},
+				"specialization": {
+					"compare": "is",
+					"qualifier": "@Guns specialty@"
+				},
 				"modifier": -6
 			},
 			"limit": 0,
@@ -414,8 +511,14 @@
 			"difficulty": "h",
 			"default": {
 				"type": "skill",
-				"name": "@Guns/Gunner/Liquid Projector@",
-				"specialization": "@Specialty@",
+				"name": {
+					"compare": "is",
+					"qualifier": "@Guns/Gunner/Liquid Projector@"
+				},
+				"specialization": {
+					"compare": "is",
+					"qualifier": "@Specialty@"
+				},
 				"modifier": -2
 			},
 			"limit": -1,
@@ -433,8 +536,14 @@
 			"difficulty": "h",
 			"default": {
 				"type": "skill",
-				"name": "@Guns/Gunner/Liquid Projector@",
-				"specialization": "@Specialty@",
+				"name": {
+					"compare": "is",
+					"qualifier": "@Guns/Gunner/Liquid Projector@"
+				},
+				"specialization": {
+					"compare": "is",
+					"qualifier": "@Specialty@"
+				},
 				"modifier": -10
 			},
 			"limit": -5,
@@ -452,8 +561,14 @@
 			"difficulty": "h",
 			"default": {
 				"type": "skill",
-				"name": "@Guns/Gunner/Liquid Projector@",
-				"specialization": "@Specialty@",
+				"name": {
+					"compare": "is",
+					"qualifier": "@Guns/Gunner/Liquid Projector@"
+				},
+				"specialization": {
+					"compare": "is",
+					"qualifier": "@Specialty@"
+				},
 				"modifier": -8
 			},
 			"limit": -4,
@@ -471,8 +586,14 @@
 			"difficulty": "h",
 			"default": {
 				"type": "skill",
-				"name": "@Guns/Gunner/Liquid Projector@",
-				"specialization": "@Specialty@",
+				"name": {
+					"compare": "is",
+					"qualifier": "@Guns/Gunner/Liquid Projector@"
+				},
+				"specialization": {
+					"compare": "is",
+					"qualifier": "@Specialty@"
+				},
 				"modifier": -9
 			},
 			"limit": -4,
@@ -490,8 +611,14 @@
 			"difficulty": "h",
 			"default": {
 				"type": "skill",
-				"name": "@Guns/Gunner/Liquid Projector@",
-				"specialization": "@Specialty@",
+				"name": {
+					"compare": "is",
+					"qualifier": "@Guns/Gunner/Liquid Projector@"
+				},
+				"specialization": {
+					"compare": "is",
+					"qualifier": "@Specialty@"
+				},
 				"modifier": -5
 			},
 			"limit": -2,
@@ -509,8 +636,14 @@
 			"difficulty": "h",
 			"default": {
 				"type": "skill",
-				"name": "@Guns/Gunner/Liquid Projector@",
-				"specialization": "@Specialty@",
+				"name": {
+					"compare": "is",
+					"qualifier": "@Guns/Gunner/Liquid Projector@"
+				},
+				"specialization": {
+					"compare": "is",
+					"qualifier": "@Specialty@"
+				},
 				"modifier": -4
 			},
 			"limit": -2,
@@ -528,8 +661,14 @@
 			"difficulty": "h",
 			"default": {
 				"type": "skill",
-				"name": "@Guns/Gunner/Liquid Projector@",
-				"specialization": "@Specialty@",
+				"name": {
+					"compare": "is",
+					"qualifier": "@Guns/Gunner/Liquid Projector@"
+				},
+				"specialization": {
+					"compare": "is",
+					"qualifier": "@Specialty@"
+				},
 				"modifier": -3
 			},
 			"limit": -1,
@@ -547,8 +686,14 @@
 			"difficulty": "h",
 			"default": {
 				"type": "skill",
-				"name": "@Guns/Gunner/Liquid Projector@",
-				"specialization": "@Specialty@",
+				"name": {
+					"compare": "is",
+					"qualifier": "@Guns/Gunner/Liquid Projector@"
+				},
+				"specialization": {
+					"compare": "is",
+					"qualifier": "@Specialty@"
+				},
 				"modifier": -4
 			},
 			"limit": -2,
@@ -566,8 +711,14 @@
 			"difficulty": "h",
 			"default": {
 				"type": "skill",
-				"name": "@Guns/Gunner/Liquid Projector@",
-				"specialization": "@Specialty@",
+				"name": {
+					"compare": "is",
+					"qualifier": "@Guns/Gunner/Liquid Projector@"
+				},
+				"specialization": {
+					"compare": "is",
+					"qualifier": "@Specialty@"
+				},
 				"modifier": -2
 			},
 			"limit": -1,
@@ -585,8 +736,14 @@
 			"difficulty": "h",
 			"default": {
 				"type": "skill",
-				"name": "@Guns/Gunner/Liquid Projector@",
-				"specialization": "@Specialty@",
+				"name": {
+					"compare": "is",
+					"qualifier": "@Guns/Gunner/Liquid Projector@"
+				},
+				"specialization": {
+					"compare": "is",
+					"qualifier": "@Specialty@"
+				},
 				"modifier": -5
 			},
 			"limit": -2,
@@ -604,8 +761,14 @@
 			"difficulty": "h",
 			"default": {
 				"type": "skill",
-				"name": "@Guns/Gunner/Liquid Projector@",
-				"specialization": "@Specialty@",
+				"name": {
+					"compare": "is",
+					"qualifier": "@Guns/Gunner/Liquid Projector@"
+				},
+				"specialization": {
+					"compare": "is",
+					"qualifier": "@Specialty@"
+				},
 				"modifier": -3
 			},
 			"limit": -1,
@@ -623,8 +786,14 @@
 			"difficulty": "h",
 			"default": {
 				"type": "skill",
-				"name": "@Guns/Gunner/Liquid Projector@",
-				"specialization": "@Specialty@",
+				"name": {
+					"compare": "is",
+					"qualifier": "@Guns/Gunner/Liquid Projector@"
+				},
+				"specialization": {
+					"compare": "is",
+					"qualifier": "@Specialty@"
+				},
 				"modifier": -7
 			},
 			"limit": -3,
@@ -642,8 +811,14 @@
 			"difficulty": "h",
 			"default": {
 				"type": "skill",
-				"name": "@Guns/Gunner/Liquid Projector@",
-				"specialization": "@Specialty@",
+				"name": {
+					"compare": "is",
+					"qualifier": "@Guns/Gunner/Liquid Projector@"
+				},
+				"specialization": {
+					"compare": "is",
+					"qualifier": "@Specialty@"
+				},
 				"modifier": -3
 			},
 			"limit": -1,
@@ -661,8 +836,14 @@
 			"difficulty": "h",
 			"default": {
 				"type": "skill",
-				"name": "Guns",
-				"specialization": "Pistol",
+				"name": {
+					"compare": "is",
+					"qualifier": "Guns"
+				},
+				"specialization": {
+					"compare": "is",
+					"qualifier": "Pistol"
+				},
 				"modifier": -2
 			},
 			"limit": 0,
@@ -680,8 +861,14 @@
 			"difficulty": "h",
 			"default": {
 				"type": "skill",
-				"name": "Guns",
-				"specialization": "Pistol",
+				"name": {
+					"compare": "is",
+					"qualifier": "Guns"
+				},
+				"specialization": {
+					"compare": "is",
+					"qualifier": "Pistol"
+				},
 				"modifier": -2
 			},
 			"limit": 0,
@@ -699,8 +886,14 @@
 			"difficulty": "h",
 			"default": {
 				"type": "skill",
-				"name": "Armoury",
-				"specialization": "Small Arms",
+				"name": {
+					"compare": "is",
+					"qualifier": "Armoury"
+				},
+				"specialization": {
+					"compare": "is",
+					"qualifier": "Small Arms"
+				},
 				"modifier": -5
 			},
 			"limit": 0,

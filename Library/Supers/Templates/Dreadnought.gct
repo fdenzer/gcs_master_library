@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "B0jwR4TowRgBKflYG",
 	"traits": [
@@ -28,6 +29,7 @@
 					"levels": 2,
 					"calc": {
 						"points": 10,
+						"level": 2,
 						"current_level": 2
 					}
 				},
@@ -61,6 +63,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 20,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -86,6 +89,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 10,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -111,6 +115,7 @@
 					"levels": 6,
 					"calc": {
 						"points": 120,
+						"level": 6,
 						"current_level": 6
 					}
 				},
@@ -160,6 +165,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 10,
+						"level": 1,
 						"current_level": 1
 					}
 				}
@@ -310,6 +316,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 10,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -339,6 +346,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 5,
+								"level": 1,
 								"current_level": 1
 							}
 						}
@@ -385,6 +393,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 5,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -401,6 +410,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 1,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -546,6 +556,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 10,
+								"level": 1,
 								"current_level": 1
 							}
 						},
@@ -649,6 +660,7 @@
 					"levels": 125,
 					"calc": {
 						"points": 300,
+						"level": 125,
 						"current_level": 125
 					}
 				},
@@ -765,6 +777,7 @@
 					"levels": 10,
 					"calc": {
 						"points": 25,
+						"level": 10,
 						"current_level": 10
 					}
 				},
@@ -1088,6 +1101,7 @@
 					"levels": 3,
 					"calc": {
 						"points": 26,
+						"level": 3,
 						"current_level": 3
 					}
 				},
@@ -1429,6 +1443,7 @@
 					"levels": 60,
 					"calc": {
 						"points": 375,
+						"level": 60,
 						"current_level": 60
 					}
 				},
@@ -1545,6 +1560,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 7,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -1656,6 +1672,7 @@
 							"levels": 1,
 							"calc": {
 								"points": 3,
+								"level": 1,
 								"current_level": 1
 							}
 						}
@@ -1863,6 +1880,7 @@
 					"levels": 1,
 					"calc": {
 						"points": -1,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -1895,7 +1913,7 @@
 							"id": "mjedfJaGPpuTOVhVy",
 							"name": "Powerful Individual",
 							"reference": "B135",
-							"local_notes": "\\\u003e150% of your starting points",
+							"local_notes": "\\>150% of your starting points",
 							"cost_adj": "-20",
 							"disabled": true
 						},
@@ -2301,19 +2319,34 @@
 						},
 						{
 							"type": "skill",
-							"name": "Electronics Operation",
+							"name": {
+								"compare": "is",
+								"qualifier": "Electronics Operation"
+							},
 							"modifier": -4
 						},
 						{
 							"type": "skill",
-							"name": "Electronics Repair",
-							"specialization": "Communications",
+							"name": {
+								"compare": "is",
+								"qualifier": "Electronics Repair"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Communications"
+							},
 							"modifier": -5
 						},
 						{
 							"type": "skill",
-							"name": "Engineer",
-							"specialization": "Electronics",
+							"name": {
+								"compare": "is",
+								"qualifier": "Engineer"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Electronics"
+							},
 							"modifier": -5
 						}
 					],
@@ -2363,7 +2396,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Biology",
+							"name": {
+								"compare": "is",
+								"qualifier": "Biology"
+							},
 							"modifier": -3
 						}
 					],
@@ -2388,7 +2424,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Shadowing",
+							"name": {
+								"compare": "is",
+								"qualifier": "Shadowing"
+							},
 							"modifier": -5
 						}
 					],

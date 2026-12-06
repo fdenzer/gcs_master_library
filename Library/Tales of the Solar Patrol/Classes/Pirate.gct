@@ -1,4 +1,5 @@
 {
+	"file_type": "template",
 	"version": 5,
 	"id": "B0bqiZ2LbfdkzItUq",
 	"traits": [
@@ -36,6 +37,7 @@
 					"levels": 2,
 					"calc": {
 						"points": 40,
+						"level": 2,
 						"current_level": 2
 					}
 				},
@@ -85,6 +87,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 10,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -110,6 +113,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 10,
+						"level": 1,
 						"current_level": 1
 					}
 				}
@@ -144,6 +148,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				}
@@ -313,7 +318,7 @@
 							"id": "mCeSdPzwTyejJyUe-",
 							"name": "Minion",
 							"reference": "B38",
-							"local_notes": "IQ 0 or Slave Mentality",
+							"local_notes": "IQ 0 or Heteronomy",
 							"disabled": true
 						},
 						{
@@ -470,6 +475,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -973,6 +979,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 5,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -1004,6 +1011,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 2,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -1232,6 +1240,7 @@
 					"levels": 1,
 					"calc": {
 						"points": 15,
+						"level": 1,
 						"current_level": 1
 					}
 				},
@@ -1378,7 +1387,7 @@
 							"id": "mPPxkLFPbe3ofhy17",
 							"name": "Powerful Individual",
 							"reference": "B135",
-							"local_notes": "\\\u003e150% of your starting points",
+							"local_notes": "\\>150% of your starting points",
 							"cost_adj": "-20",
 							"disabled": true
 						},
@@ -1677,17 +1686,22 @@
 							}
 						},
 						{
-							"id": "tZJnRrAJ7IYGf1jZR",
-							"name": "Code of Honor",
-							"reference": "B163",
-							"local_notes": "Pirates",
+							"id": "tIjXMDp2Q6KysRJeg",
+							"source": {
+								"library": "richardwilkes/gcs_master_library",
+								"path": "Basic Set/Basic Set Traits.adq",
+								"id": "tqq24I9NJrLajsURv"
+							},
+							"name": "Code of Honor (Pirate's)",
+							"reference": "B127",
+							"local_notes": "Always avenge an insult, regardless of the danger; your buddy’s foe is your own; never attack a fellow crewman or buddy except in a fair, open duel.",
 							"tags": [
-								"Mental",
-								"Quirk"
+								"Disadvantage",
+								"Mental"
 							],
-							"base_points": -15,
+							"base_points": -5,
 							"calc": {
-								"points": -15
+								"points": -5
 							}
 						},
 						{
@@ -1991,12 +2005,12 @@
 						}
 					],
 					"calc": {
-						"points": -225
+						"points": -215
 					}
 				}
 			],
 			"calc": {
-				"points": -240
+				"points": -230
 			}
 		}
 	],
@@ -2023,13 +2037,22 @@
 						},
 						{
 							"type": "skill",
-							"name": "Beam Weapons",
+							"name": {
+								"compare": "is",
+								"qualifier": "Beam Weapons"
+							},
 							"modifier": -4
 						},
 						{
 							"type": "skill",
-							"name": "Guns",
-							"specialization": "Pistol",
+							"name": {
+								"compare": "is",
+								"qualifier": "Guns"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Pistol"
+							},
 							"modifier": -4
 						}
 					],
@@ -2080,17 +2103,26 @@
 							"defaults": [
 								{
 									"type": "skill",
-									"name": "Force Sword",
+									"name": {
+										"compare": "is",
+										"qualifier": "Force Sword"
+									},
 									"modifier": -3
 								},
 								{
 									"type": "skill",
-									"name": "Main-Gauche",
+									"name": {
+										"compare": "is",
+										"qualifier": "Main-Gauche"
+									},
 									"modifier": -3
 								},
 								{
 									"type": "skill",
-									"name": "Shortsword",
+									"name": {
+										"compare": "is",
+										"qualifier": "Shortsword"
+									},
 									"modifier": -3
 								},
 								{
@@ -2124,8 +2156,14 @@
 								},
 								{
 									"type": "skill",
-									"name": "Engineer",
-									"specialization": "Battlesuits",
+									"name": {
+										"compare": "is",
+										"qualifier": "Engineer"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Battlesuits"
+									},
 									"modifier": -4
 								}
 							],
@@ -2148,13 +2186,22 @@
 								},
 								{
 									"type": "skill",
-									"name": "Beam Weapons",
+									"name": {
+										"compare": "is",
+										"qualifier": "Beam Weapons"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Guns",
-									"specialization": "Pistol",
+									"name": {
+										"compare": "is",
+										"qualifier": "Guns"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Pistol"
+									},
 									"modifier": -4
 								}
 							],
@@ -2193,19 +2240,34 @@
 								},
 								{
 									"type": "skill",
-									"name": "Electronics Operation",
+									"name": {
+										"compare": "is",
+										"qualifier": "Electronics Operation"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Electronics Repair",
-									"specialization": "Communications",
+									"name": {
+										"compare": "is",
+										"qualifier": "Electronics Repair"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Communications"
+									},
 									"modifier": -5
 								},
 								{
 									"type": "skill",
-									"name": "Engineer",
-									"specialization": "Electronics",
+									"name": {
+										"compare": "is",
+										"qualifier": "Engineer"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Electronics"
+									},
 									"modifier": -5
 								}
 							],
@@ -2247,12 +2309,18 @@
 								},
 								{
 									"type": "skill",
-									"name": "Finance",
+									"name": {
+										"compare": "is",
+										"qualifier": "Finance"
+									},
 									"modifier": -6
 								},
 								{
 									"type": "skill",
-									"name": "Market Analysis",
+									"name": {
+										"compare": "is",
+										"qualifier": "Market Analysis"
+									},
 									"modifier": -4
 								}
 							],
@@ -2274,18 +2342,30 @@
 								},
 								{
 									"type": "skill",
-									"name": "Engineer",
-									"specialization": "Aerospace",
+									"name": {
+										"compare": "is",
+										"qualifier": "Engineer"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Aerospace"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Machinist",
+									"name": {
+										"compare": "is",
+										"qualifier": "Machinist"
+									},
 									"modifier": -5
 								},
 								{
 									"type": "skill",
-									"name": "Mechanic",
+									"name": {
+										"compare": "is",
+										"qualifier": "Mechanic"
+									},
 									"modifier": -4
 								}
 							],
@@ -2306,19 +2386,34 @@
 							"defaults": [
 								{
 									"type": "skill",
-									"name": "Astronomy",
+									"name": {
+										"compare": "is",
+										"qualifier": "Astronomy"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Mathematics",
-									"specialization": "Applied",
+									"name": {
+										"compare": "is",
+										"qualifier": "Mathematics"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Applied"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Navigation",
-									"specialization": "Hyperspace",
+									"name": {
+										"compare": "is",
+										"qualifier": "Navigation"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Hyperspace"
+									},
 									"modifier": -5
 								}
 							],
@@ -2340,14 +2435,26 @@
 								},
 								{
 									"type": "skill",
-									"name": "Piloting",
-									"specialization": "Aerospace",
+									"name": {
+										"compare": "is",
+										"qualifier": "Piloting"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Aerospace"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Piloting",
-									"specialization": "Low-Performance Spacecraft",
+									"name": {
+										"compare": "is",
+										"qualifier": "Piloting"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Low-Performance Spacecraft"
+									},
 									"modifier": -2
 								}
 							],
@@ -2369,14 +2476,26 @@
 								},
 								{
 									"type": "skill",
-									"name": "Piloting",
-									"specialization": "Aerospace",
+									"name": {
+										"compare": "is",
+										"qualifier": "Piloting"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Aerospace"
+									},
 									"modifier": -4
 								},
 								{
 									"type": "skill",
-									"name": "Piloting",
-									"specialization": "High-Performance Spacecraft",
+									"name": {
+										"compare": "is",
+										"qualifier": "Piloting"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "High-Performance Spacecraft"
+									},
 									"modifier": -2
 								}
 							],
@@ -2430,8 +2549,14 @@
 							"defaults": [
 								{
 									"type": "skill",
-									"name": "Armoury",
-									"specialization": "Heavy Weapons",
+									"name": {
+										"compare": "is",
+										"qualifier": "Armoury"
+									},
+									"specialization": {
+										"compare": "is",
+										"qualifier": "Heavy Weapons"
+									},
 									"modifier": -6
 								}
 							],
@@ -2486,7 +2611,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Geography",
+							"name": {
+								"compare": "is",
+								"qualifier": "Geography"
+							},
 							"modifier": -3
 						}
 					],
@@ -2509,12 +2637,18 @@
 						},
 						{
 							"type": "skill",
-							"name": "Two-Handed Axe/Mace",
+							"name": {
+								"compare": "is",
+								"qualifier": "Two-Handed Axe/Mace"
+							},
 							"modifier": -3
 						},
 						{
 							"type": "skill",
-							"name": "Flail",
+							"name": {
+								"compare": "is",
+								"qualifier": "Flail"
+							},
 							"modifier": -4
 						}
 					],
@@ -2537,12 +2671,18 @@
 						},
 						{
 							"type": "skill",
-							"name": "Net",
+							"name": {
+								"compare": "is",
+								"qualifier": "Net"
+							},
 							"modifier": -4
 						},
 						{
 							"type": "skill",
-							"name": "Shield",
+							"name": {
+								"compare": "is",
+								"qualifier": "Shield"
+							},
 							"modifier": -4
 						}
 					],
@@ -2564,7 +2704,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Forgery",
+							"name": {
+								"compare": "is",
+								"qualifier": "Forgery"
+							},
 							"modifier": -2
 						}
 					],
@@ -2588,12 +2731,18 @@
 						},
 						{
 							"type": "skill",
-							"name": "Body Language",
+							"name": {
+								"compare": "is",
+								"qualifier": "Body Language"
+							},
 							"modifier": -4
 						},
 						{
 							"type": "skill",
-							"name": "Psychology",
+							"name": {
+								"compare": "is",
+								"qualifier": "Psychology"
+							},
 							"modifier": -4
 						}
 					],
@@ -2648,25 +2797,46 @@
 						},
 						{
 							"type": "skill",
-							"name": "Engineer",
-							"specialization": "Combat",
+							"name": {
+								"compare": "is",
+								"qualifier": "Engineer"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Combat"
+							},
 							"modifier": -3
 						},
 						{
 							"type": "skill",
-							"name": "Engineer",
-							"specialization": "Mining",
+							"name": {
+								"compare": "is",
+								"qualifier": "Engineer"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Mining"
+							},
 							"modifier": -3
 						},
 						{
 							"type": "skill",
-							"name": "Explosives",
-							"specialization": "Underwater Demolition",
+							"name": {
+								"compare": "is",
+								"qualifier": "Explosives"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Underwater Demolition"
+							},
 							"modifier": -2
 						},
 						{
 							"type": "skill",
-							"name": "Explosives",
+							"name": {
+								"compare": "is",
+								"qualifier": "Explosives"
+							},
 							"modifier": -4
 						}
 					],
@@ -2691,7 +2861,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Acting",
+							"name": {
+								"compare": "is",
+								"qualifier": "Acting"
+							},
 							"modifier": -5
 						}
 					],
@@ -2735,7 +2908,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Gunner",
+							"name": {
+								"compare": "is",
+								"qualifier": "Gunner"
+							},
 							"modifier": -4
 						}
 					],
@@ -2758,12 +2934,18 @@
 						},
 						{
 							"type": "skill",
-							"name": "Intimidation",
+							"name": {
+								"compare": "is",
+								"qualifier": "Intimidation"
+							},
 							"modifier": -3
 						},
 						{
 							"type": "skill",
-							"name": "Psychology",
+							"name": {
+								"compare": "is",
+								"qualifier": "Psychology"
+							},
 							"modifier": -4
 						}
 					],
@@ -2805,7 +2987,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Shadowing",
+							"name": {
+								"compare": "is",
+								"qualifier": "Shadowing"
+							},
 							"modifier": -5
 						}
 					],
@@ -2827,12 +3012,18 @@
 						},
 						{
 							"type": "skill",
-							"name": "Filch",
+							"name": {
+								"compare": "is",
+								"qualifier": "Filch"
+							},
 							"modifier": -5
 						},
 						{
 							"type": "skill",
-							"name": "Sleight of Hand",
+							"name": {
+								"compare": "is",
+								"qualifier": "Sleight of Hand"
+							},
 							"modifier": -4
 						}
 					],
@@ -2854,7 +3045,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Criminology",
+							"name": {
+								"compare": "is",
+								"qualifier": "Criminology"
+							},
 							"modifier": -5
 						}
 					],
@@ -2920,15 +3114,24 @@
 						},
 						{
 							"type": "skill",
-							"name": "Esoteric Medicine"
+							"name": {
+								"compare": "is",
+								"qualifier": "Esoteric Medicine"
+							}
 						},
 						{
 							"type": "skill",
-							"name": "Physician"
+							"name": {
+								"compare": "is",
+								"qualifier": "Physician"
+							}
 						},
 						{
 							"type": "skill",
-							"name": "Veterinary",
+							"name": {
+								"compare": "is",
+								"qualifier": "Veterinary"
+							},
 							"modifier": -4
 						}
 					],
@@ -2969,8 +3172,14 @@
 						},
 						{
 							"type": "skill",
-							"name": "Mathematics",
-							"specialization": "Statistics",
+							"name": {
+								"compare": "is",
+								"qualifier": "Mathematics"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Statistics"
+							},
 							"modifier": -5
 						}
 					],
@@ -2993,7 +3202,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Sleight of Hand",
+							"name": {
+								"compare": "is",
+								"qualifier": "Sleight of Hand"
+							},
 							"modifier": -3
 						}
 					],
@@ -3033,7 +3245,10 @@
 						},
 						{
 							"type": "skill",
-							"name": "Lockpicking",
+							"name": {
+								"compare": "is",
+								"qualifier": "Lockpicking"
+							},
 							"modifier": -3
 						}
 					],
